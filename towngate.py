@@ -387,6 +387,28 @@ def _shallow_exposed_substrate(W,name,core,region,y,side,k,rng):
     return core
 
 
+def _local_plaster_spall(name,x0,x1,z0,z1,k,rng):
+    """One asymmetrical scenic coating loss, not physical structural damage.
+
+    The scene has a genuine material boundary: exposed clay in a shallow
+    recess of the decorative coating. No light, streak or texture painted.
+    The unmeasured position and shape are our artistic choices.
+    """
+    if name!="portal pier 0 upper facade" or k["age"]<.35:return None
+    w=x1-x0;h=z1-z0
+    center=np.array([x0+.53*w,z0+.72*h]);scale=np.array([w*.24,h*.16])
+    phase=float(rng.uniform(0,2*math.pi))
+    angles=np.linspace(0,2*math.pi,13,endpoint=False)
+    outline=[]
+    for a in angles:
+        v=1.+.16*math.sin(3*a+phase)+float(rng.uniform(-.065,.065))
+        q=center+scale*v*np.array([math.cos(a),math.sin(a)])
+        outline.append(tuple(q))
+    outline=np.asarray(_round_outline(outline,0.035,passes=1))
+    def ring(scale):return [tuple(p) for p in center+(outline-center)*scale]
+    return ring(.72),ring(.88),ring(1.)
+
+
 def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
     core=_macro_core(name,x0,x1,y0,y1,z0,z1,k)
     # A gently softened top on the actually exposed scenic masses; the
@@ -397,6 +419,9 @@ def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
     edge=_edge_erosion(name,x0,x1,z0,z1,k,rng)
     if edge is not None:
         core=_shallow_exposed_substrate(W,name,core,edge,y1,1,k,rng)
+    spall=_local_plaster_spall(name,x0,x1,z0,z1,k,rng)
+    if spall is not None:
+        core=_shallow_exposed_substrate(W,name+" local visual spall",core,spall,y1,1,k,rng)
     if beam_cut is not None:
         core=core-beam_cut
     crest=_crest_trim(name,x0,x1,y0,y1,z1,k)
