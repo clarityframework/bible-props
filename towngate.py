@@ -387,6 +387,41 @@ def _shallow_exposed_substrate(W,name,core,region,y,side,k,rng):
     return core
 
 
+def _plaster_surface_wear(name,x0,x1,y0,y1,z0,z1,k):
+    """Invented small material loss on exposed scenic plaster only.
+
+    Use the bench's documented physical inward wear callback; no painted
+    light, pigment map, new external material or functional geometry.
+    Exact scale and pattern are ours, not measured from an ancient object.
+    """
+    rng=_named_rng(k,name,149);width=x1-x0;height=z1-z0
+    sites=[]
+    for _ in range(7):
+        sites.append((x0+width*float(rng.uniform(.16,.84)),
+                      z0+height*float(rng.uniform(.17,.83)),
+                      width*float(rng.uniform(.07,.17)),
+                      height*float(rng.uniform(.08,.21)),
+                      float(rng.uniform(.006,.023))))
+    phase=float(rng.uniform(0,2*math.pi));amp=float(k['age'])
+    def wear(V,N):
+        x=V[:,0];z=V[:,2];u=(x-x0)/width;v=(z-z0)/height
+        # Exact zero at and near material boundaries and non-front surfaces.
+        support=np.clip((np.minimum(u,1-u)-.045)/.14,0,1)*np.clip((np.minimum(v,1-v)-.09)/.16,0,1)
+        support=support*support*(3-2*support)
+        outward=np.clip((N[:,1]-.68)/.25,0,1)
+        surface=np.clip((V[:,1]-(y1-.025))/.025,0,1)
+        d=np.zeros(len(V),dtype=np.float64)
+        for a,b,sx,sz,h in sites:
+            d+=h*np.exp(-((x-a)/sx)**2-((z-b)/sz)**2)
+        # Fine but broad shallow relief variation, not a light/shadow value.
+        ripple=.0035*(.5+.5*np.sin(16*u+9*v+phase+.65*np.sin(23*v+phase)))
+        result=np.minimum(.027,amp*(d+ripple))*support*outward*surface
+        if not np.isfinite(result).all() or np.any(result<0) or np.any(result>.027):
+            raise Misfit('Scenic inward wear outside bounded material loss')
+        return result
+    return wear
+
+
 def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
     core=_macro_core(name,x0,x1,y0,y1,z0,z1,k)
     # A gently softened top on the actually exposed scenic masses; the
@@ -409,7 +444,8 @@ def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
         tone="clay_plaster_warm"
     elif name=="wing 1 upper wall":
         tone="clay_plaster_mellow"
-    W.solid(name,core,(0,0,1),fine=0.38,worn=0.22,role=tone)
+    W.solid(name,core,(0,0,1),fine=0.38,worn=0.22,
+            rub=_plaster_surface_wear(name,x0,x1,y0,y1,z0,z1,k),role=tone)
 
 
 def _rock_face(pts,y,side,rise,buried,rounding):
