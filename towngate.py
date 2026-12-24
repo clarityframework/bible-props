@@ -39,26 +39,30 @@ TRY = [
 ]
 STUFF = dict(
     foot=("stone", "#948574"),
+    foot_bronze=("stone", "#987c63"),
     foot_dark=("stone", "#766e63"),
     foot_light=("stone", "#b2a28b"),
     wall=("brick", "#b59a75"),
-    wall_bronze=("brick", "#ad825b"),
+    wall_bronze=("plaster", "#a77d57"),
     wall_babylon=("brick", "#b58a5f"),
     wall_herod=("stone", "#c7b995"),
     wall_rome=("stone", "#96918a"),
     wall_medieval=("stone", "#a69b85"),
     plaster=("plaster", "#b9a78b"),
     arch_earth=("brick", "#a88157"),
+    arch_bronze=("plaster", "#a9825d"),
     arch_stone=("stone", "#aa9b87"),
     lintel=("wood", "#766047"),
     door=("wood", "#765136"),
     bench=("stone", "#a59680"),
     road=("stone", "#b4a18a"),
+    road_bronze=("stone", "#a3937d"),
+    earth_bronze=("plaster", "#a78665"),
 )
 PERIOD = {
     # Facade silhouette and scene-scale masonry relief, not block sizes
     # copied from actual monuments.
-    "bronze": ("wall_bronze", 0.56, 0.88, True),
+    "bronze": ("wall_bronze", 0.32, 0.56, True),
     "iron": ("wall", 0.30, 0.58, False),
     "babylon": ("wall_babylon", 0.48, 0.76, True),
     "herod": ("wall_herod", 0.96, 1.65, False),
@@ -209,7 +213,7 @@ def _overlap_rect(a,b,c,d,bb):
 
 
 def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
-           k, rng, arches=(), cut=None, surface=True, returns=()):
+           k, rng, arches=(), cut=None, surface=True, returns=(), return_zones=None):
     if x1 <= x0 or z1 <= z0:
         return
     core = block(x0, x1, y0, y1, z0, z1)
@@ -221,9 +225,31 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
     age = k["age"]
     earth = k["period"]=="iron" and role=="wall"
     rough = k["period"]=="iron" and role=="foot"
+    bronze_earth = k["period"]=="bronze" and role=="wall_bronze"
+    bronze_foot = k["period"]=="bronze" and role=="foot_bronze"
+    irregular = rough or bronze_foot
+    # Soft, continuous earthen masses on the outer part of the piers.
+    # The scenic portal is visually set back from these rounded surfaces.
+    # This is invented geometry for an image, not a structural wall design.
+    bulge=None
+    if k["period"]=="bronze" and name.startswith("portal pier"):
+        width=x1-x0
+        if "pier 0 " in name:
+            xa,xb=x0+0.045,x0+0.62*width
+        else:
+            xa,xb=x1-0.62*width,x1-0.045
+        bulge=(xa,xb,z0,z1)
+        q=soft(block(xa,xb,y1-0.10,y1+0.32,z0,z1),
+               min(0.12,(z1-z0)*0.14,(xb-xa)*0.16))
+        core=core.fuse(q)
+        if len(core.solids())!=1:
+            raise Misfit(f"{name}: earthen scenic mass disconnected")
+    phase=float(rng.uniform(0,2*math.pi)) if bronze_earth else 0.0
     orderly = k["period"] in ("babylon", "herod")
     if rough:
         row,stone_w=0.37,0.78
+    elif bronze_foot:
+        row,stone_w=0.31,0.57
     rows = max(1, round((z1 - z0) / row))
     ze = _course_edges(z0,z1,rows,rng,False,orderly)
     # A modest whole material fragment with missing irregular edges, placed
@@ -249,25 +275,39 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                 xa,xb,za,zb=xe[i],xe[i+1],ze[j],ze[j+1]
                 if _arch_exclusion(xa,xb,za,zb,arches) or _lintel_exclusion(xa,xb,za,zb,k):
                     continue
-                cells=_rough_cells(xa,xb,za,zb,rng) if rough else [(xa,xb,za,zb)]
+                cells=_rough_cells(xa,xb,za,zb,rng) if irregular else [(xa,xb,za,zb)]
                 for u,(a,b,c,d) in enumerate(cells):
-                    gap=((0.015+0.006*age)*rng.uniform(0.78,1.22) if earth else (0.025+0.01*age)*rng.uniform(0.78,1.22) if rough else (0.023+0.012*age)*rng.uniform(0.87,1.13))
+                    # Weathered mud shows courses in broad regions, with
+                    # neighboring faces fading into continuous earthen
+                    # surface. No image is projected onto the geometry.
+                    if bronze_earth:
+                        u0=((a+b)/2-x0)/(x1-x0)
+                        v0=((c+d)/2-z0)/(z1-z0)
+                        reveal=float(np.clip(0.44+0.29*math.sin(4.6*u0+phase)*math.cos(4.8*v0+0.7)+0.25*math.cos(5.2*v0+phase*0.65),0,1))
+                        if reveal < 0.18:
+                            continue
+                        gap=(0.009+0.012*reveal)*rng.uniform(0.82,1.18)
+                    else:
+                        gap=((0.015+0.006*age)*rng.uniform(0.78,1.22) if earth else (0.025+0.01*age)*rng.uniform(0.78,1.22) if irregular else (0.023+0.012*age)*rng.uniform(0.87,1.13))
                     xx0,xx1,zz0,zz1=a+gap/2,b-gap/2,c+gap/2,d-gap/2
                     if xx1<=xx0 or zz1<=zz0:
                         continue
                     if earth:
                         rounding=min((xx1-xx0)*0.07,(zz1-zz0)*0.12,0.011)
                         rise=float(rng.uniform(0.018,0.036))
-                    elif rough:
+                    elif bronze_earth:
+                        rounding=min((xx1-xx0)*0.07,(zz1-zz0)*0.12,0.008+0.004*age)
+                        rise=0.007+0.025*reveal
+                    elif irregular:
                         rounding=min((xx1-xx0)*0.12,(zz1-zz0)*0.13,0.024)
                         rise=float(rng.uniform(0.055,0.105))
                     else:
                         rounding=min((xx1-xx0)*0.14,(zz1-zz0)*0.18,0.038+0.016*age)
                         rise=0.075+rng.uniform(0.0,0.055)*(0.4+age)
                     margin=min(0.11,(xx1-xx0)*0.16,(zz1-zz0)*0.18) if role=="wall_herod" else 0.0
-                    pts=_angular_points(xx0,xx1,zz0,zz1,rng) if rough else None
+                    pts=_angular_points(xx0,xx1,zz0,zz1,rng,shape=1.0 if irregular else 0.33) if irregular or (bronze_earth and rng.random()<0.38) else None
                     for side,y in ((1,y1),(-1,y0)):
-                        if side==1 and _overlap_rect(a,b,c,d,plaster):
+                        if side==1 and (_overlap_rect(a,b,c,d,plaster) or _overlap_rect(a,b,c,d,bulge)):
                             continue
                         if rough and side==1 and color_left and rng.random()<0.22:
                             # A few independent shaded stone faces, meeting
@@ -279,12 +319,12 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                             color_left-=1
                             continue
                         if pts is not None:
-                            faces.append(_polygon_face(pts,y,side,rise,0.060,rounding))
+                            faces.append(_polygon_face(pts,y,side,rise,0.045 if bronze_earth else 0.060,rounding))
                         else:
                             faces.append(_face_cell(xx0,xx1,zz0,zz1,y,side,
                                                    rise if not margin else 0.055,
-                                                   rounding,0.045 if earth else 0.070,
-                                                   front_only=earth))
+                                                   rounding,0.045 if earth or bronze_earth else 0.070,
+                                                   front_only=earth or bronze_earth))
                         if margin:
                             faces.append(_face_cell(xx0+margin,xx1-margin,zz0+margin,zz1-margin,
                                                     y+side*0.04,side,0.067,min(rounding,0.028),0.032))
@@ -297,29 +337,37 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
     # The shallow return meshes are integral to the same scenic core.
     for side in returns:
         x=x0 if side==-1 else x1
-        # Above the opening the adjacent header is a different scenic
-        # core, so no return projects into it.
         expose=z1
         for cx,rr,spring,arc in arches:
             if abs(x-(cx-rr if side==1 else cx+rr))<1e-6:
                 expose=min(expose,spring-0.012)
-        for j in range(rows):
-            n=max(1,round((y1-y0)/stone_w))
-            ue=_course_edges(y0,y1,n,rng,j%2,orderly)
-            for i in range(n):
-                a,b,c,d=ue[i],ue[i+1],ze[j],min(ze[j+1],expose)
-                g=0.017 if earth else 0.027
-                if b-a<=g or d-c<=g:
+        zones=(return_zones or {}).get(side,[(y0,y1,z0,expose)])
+        for ya,yb,za,zb in zones:
+            if yb<=ya or zb<=za:
+                continue
+            for j in range(rows):
+                # Preserve the baseline random sequence even for rows
+                # clipped out of the old Iron returns.
+                n=max(1,round((yb-ya)/stone_w))
+                ue=_course_edges(ya,yb,n,rng,j%2,orderly)
+                c,d=max(ze[j],za),min(ze[j+1],zb,expose)
+                g=0.017 if earth or bronze_earth else 0.027
+                if d-c<=g:
                     continue
-                # Rz(90) turns the model's local y normal into -x.
-                ur0,ur1,zr0,zr1=a+g/2,b-g/2,c+g/2,d-g/2
-                if rough:
-                    pts=_angular_points(ur0,ur1,zr0,zr1,rng)
-                    q=_polygon_face(pts,-x,-side,0.043,0.060,0.015)
-                else:
-                    q=_face_cell(ur0,ur1,zr0,zr1,-x,-side,0.024 if earth else 0.043,
-                                 0.009 if earth else 0.015,0.050,front_only=True)
-                faces.append(Rot(0,0,90)*q)
+                for i in range(n):
+                    a,b=ue[i],ue[i+1]
+                    if b-a<=g:
+                        continue
+                    ur0,ur1,zr0,zr1=a+g/2,b-g/2,c+g/2,d-g/2
+                    if irregular:
+                        pts=_angular_points(ur0,ur1,zr0,zr1,rng)
+                        q=_polygon_face(pts,-x,-side,0.043,0.060,0.015)
+                    else:
+                        if bronze_earth and math.sin(phase+0.8*j+0.65*i)<-0.25:
+                            continue
+                        q=_face_cell(ur0,ur1,zr0,zr1,-x,-side,0.024 if earth or bronze_earth else 0.043,
+                                     0.009 if earth or bronze_earth else 0.015,0.050,front_only=True)
+                    faces.append(Rot(0,0,90)*q)
     if faces:
         core=core.fuse(*faces)
     if len(core.solids()) != 1:
@@ -335,20 +383,26 @@ def _sector(cx, z, inner, outer, a, b, y, depth, n):
 
 
 def _arch_decoration(W, name, cx, r, spring, y, k, rear=False):
-    # Real modeled relief wedges on a continuous scenic band; not engineered
-    # arch masonry. Broadly rounded silhouette with no copied monument.
-    role = "arch_earth" if k["period"] in ("bronze", "babylon") else "arch_stone"
-    inner, outer = r + 0.025, r + 0.36
-    ring = _sector(cx, spring, inner, outer, 0, math.pi, y-0.046 if rear else y, 0.046, 25)
-    wedges = []
-    count = 9
+    # Visual surface wedges only; no engineering arch design.
+    # Bronze uses a very low, near-earth-colored layer so the opening
+    # reads as part of the earthen mass rather than an applied stone ring.
+    bronze = k["period"]=="bronze"
+    role = "arch_bronze" if bronze else "arch_earth" if k["period"]=="babylon" else "arch_stone"
+    inner,outer=r+0.025,r+(0.32 if bronze else 0.36)
+    base_depth=0.021 if bronze else 0.046
+    offset=0.012 if bronze else 0.030
+    wedge_depth=0.024 if bronze else 0.075
+    ring=_sector(cx,spring,inner,outer,0,math.pi,y-base_depth if rear else y,base_depth,25)
+    wedges=[]
+    count=13 if bronze else 9
     for j in range(count):
-        a, b = math.pi*j/count + 0.008, math.pi*(j+1)/count - 0.008
-        wedges.append(_sector(cx, spring, inner+0.012, outer-0.012, a, b, y-0.105 if rear else y+0.03, 0.075, 5))
-    ring = ring.fuse(*wedges)
-    if len(ring.solids()) != 1:
+        a,b=math.pi*j/count+0.008,math.pi*(j+1)/count-0.008
+        wedges.append(_sector(cx,spring,inner+0.012,outer-0.012,a,b,
+                              (y-offset-wedge_depth if bronze else y-0.105) if rear else y+offset,wedge_depth,5))
+    ring=ring.fuse(*wedges)
+    if len(ring.solids())!=1:
         raise Misfit("Scenic arch band disconnected")
-    W.solid(name, ring, (0,0,1), fine=0.31, worn=0.27, role=role)
+    W.solid(name,ring,(0,0,1),fine=0.31,worn=0.27,role=role)
 
 
 def _door_panel(W, side, k, spring, y, r):
@@ -356,7 +410,7 @@ def _door_panel(W, side, k, spring, y, r):
     # operational door mechanism. Geometry is limited to wooden surfaces.
     angle = {"open": 90, "half": 48, "shut": 0}[k["doors"]]
     u = math.radians(angle)
-    span = r - (0.29 if k["period"]=="iron" else 0.18)
+    span = r - (0.29 if k["period"] in ("iron","bronze") else 0.18)
     hh = min(2.95, spring - 0.15)
     local = soft(Box(span, 0.11, hh), 0.018)
     pieces = []
@@ -367,7 +421,7 @@ def _door_panel(W, side, k, spring, y, r):
     if len(local.solids()) != 1:
         raise Misfit('Scenic wooden surface detached')
     sign = -side
-    x = side*(r-(0.235 if k["period"]=="iron" else 0.12)) + sign*math.cos(u)*span/2
+    x = side*(r-(0.235 if k["period"] in ("iron","bronze") else 0.12)) + sign*math.cos(u)*span/2
     cy = y - math.sin(u)*span/2
     rz = -angle if side == -1 else 180 + angle
     solid = Pos(x, cy, hh/2 + 0.045)*Rot(0,0,rz)*local
@@ -390,8 +444,12 @@ def form(**raw):
     opens, extent = _layout(k)
     h, t, wing = k["height"], k["thick"], k["wing"]
     y0, y1 = -t/2, t/2
+    if k["period"]=="bronze":
+        # Invented enclosed civic-space depth, not a measured monument.
+        y0-=0.55*t
     role, row, stone_w, arched = PERIOD[k["period"]]
-    foot_height = min(1.25, h*0.24) if k["period"] in ("iron", "bronze") else 0.0
+    foot_height = min(0.55,h*0.11) if k["period"]=="bronze" else min(1.25,h*0.24) if k["period"]=="iron" else 0.0
+    foot_role="foot_bronze" if k["period"]=="bronze" else "foot"
     spans = []
     prev = -extent
     for cx, r, spring, arc in opens:
@@ -401,14 +459,22 @@ def form(**raw):
     for i, (a, b) in enumerate(spans):
         outer = i in (0, len(spans)-1)
         top = h + (0.65 if outer and k["towers"] else 0)
-        ret=tuple(s for s,ok in ((-1,i>0),(1,i<len(spans)-1)) if ok) if k["period"]=="iron" else ()
+        ret=tuple(s for s,ok in ((-1,i>0),(1,i<len(spans)-1)) if ok) if k["period"] in ("iron","bronze") else ()
+        zones={}
+        if k["period"]=="bronze" and outer:
+            side=-1 if i==0 else 1
+            ret=ret+(side,)
+            wing_top=h*0.86
+            behind_wing=-t*0.72/2-0.14
+            zones[side]=[(y0,behind_wing,0,wing_top-0.025),
+                         (y0,y1,wing_top+0.025,top)]
         if foot_height:
             _panel(W, f"portal pier {i} fieldstone base", a,b,y0,y1,0,foot_height,
-                   "foot",0.56,0.91,k,rng,opens,returns=ret)
+                   foot_role,0.56,0.91,k,rng,opens,returns=ret,return_zones=zones)
         _panel(W, f"portal pier {i} upper facade", a,b,y0,y1,foot_height,top,
-               role,row,stone_w,k,rng,opens,returns=ret)
+               role,row,stone_w,k,rng,opens,returns=ret,return_zones=zones)
     for i, (cx, r, spring, arc) in enumerate(opens):
-        cut = Pos(cx,0,spring)*Rot(90,0,0)*Cylinder(r,t+0.7) if arc else None
+        cut = (Pos(cx,(y0+y1)/2,spring)*Rot(90,0,0)*Cylinder(r,y1-y0+0.7) if k["period"]=="bronze" else Pos(cx,0,spring)*Rot(90,0,0)*Cylinder(r,t+0.7)) if arc else None
         _panel(W, f"entrance upper scenic wall {i}", cx-r,cx+r,y0,y1,spring,h,
                role,row,stone_w,k,rng,opens,cut=cut)
         if arc:
@@ -424,9 +490,9 @@ def form(**raw):
         thin = t*0.72
         if foot_height:
             _panel(W,f"wing {side} stone foot",a,b,-thin/2,thin/2,0,foot_height,
-                   "foot",0.60,1.05,k,rng,returns=(side,) if k["period"]=="iron" else ())
+                   foot_role,0.60,1.05,k,rng,returns=(side,) if k["period"] in ("iron","bronze") else ())
         _panel(W,f"wing {side} upper wall",a,b,-thin/2,thin/2,foot_height,h*0.86,
-               role,row,stone_w,k,rng,returns=(side,) if k["period"]=="iron" else ())
+               role,row,stone_w,k,rng,returns=(side,) if k["period"] in ("iron","bronze") else ())
         # Low repeated skyline ornaments only, no functional defense.
         if k["battlements"]:
             for i, x in enumerate(np.linspace(a+0.52,b-0.52,4)):
@@ -436,7 +502,8 @@ def form(**raw):
         # gate mechanism, as in the civic-life references.
         r0 = k["passage"]/2
         x0,x1 = sorted((side*(extent+0.27),side*(extent+1.88)))
-        _seat(W,f"street bench {side}",x0,x1,y1+0.20,y1+0.65,rng if k["period"]=="iron" else None)
+        if k["period"]!="bronze":
+            _seat(W,f"street bench {side}",x0,x1,y1+0.20,y1+0.65,rng if k["period"]=="iron" else None)
         # A small rough paving area beside the central unblocked earth road.
         if k["period"]=="iron":
             # Individual irregular low street stones rather than a
@@ -449,6 +516,24 @@ def form(**raw):
                 pts=_angular_points(lo,hi,yp,yq,rng)
                 q=soft(extrude(Polygon(*pts,align=None),amount=float(rng.uniform(0.047,0.085))),0.013)
                 W.solid(f"rough street stone {side} {j}",q,(1,0,0),fine=0.30,worn=0.25,role="road")
+        elif k["period"]=="bronze":
+            # Rounded earth and scattered stones by the approach, an
+            # invented scenic foreground, not a reconstructed earthwork.
+            # The center remains ordinary earth from the unchanged bench.
+            lo,hi=sorted((side*(r0+0.26),side*(r0+2.0)))
+            ed=_course_edges(lo,hi,5,rng,True,False)
+            for j in range(5):
+                a,b=ed[j]+0.025,ed[j+1]-0.025
+                yc=y1+float(rng.uniform(0.62,1.32))
+                d=float(rng.uniform(0.20,0.38))
+                pts=_angular_points(a,b,yc-d/2,yc+d/2,rng,shape=1.35)
+                q=soft(extrude(Polygon(*pts,align=None),amount=float(rng.uniform(0.055,0.12))),0.018)
+                W.solid(f"scattered approach stone {side} {j}",q,(1,0,0),fine=0.28,worn=0.30,role="road_bronze")
+            # Low natural-colored ground margin, not defensive earthwork.
+            ma,mb=sorted((side*(r0+1.25),side*(r0+2.7)))
+            pts=_angular_points(ma,mb,y1+1.63,y1+2.47,rng,shape=0.75)
+            q=soft(extrude(Polygon(*pts,align=None),amount=0.13),0.047)
+            W.solid(f"irregular earth margin {side}",q,(1,0,0),fine=0.32,worn=0.35,role="earth_bronze")
         else:
             road = soft(block(x0-0.08,x1+0.08,y1+0.73,y1+1.42,0,0.075),0.018)
             W.solid(f"street stone paving {side}",road,(1,0,0),fine=0.28,worn=0.28,role="road")
@@ -493,14 +578,14 @@ def way(**raw):
         return None
     opens,_=_layout(k)
     _,r,spring,_=next(x for x in opens if x[0]==0)
-    margin = 0.055 if k["period"]=="iron" else 0.0
+    margin = 0.055 if k["period"] in ("iron","bronze") else 0.0
     if k["doors"] is not None:
         a=math.radians(90 if k["doors"]=="open" else 48)
-        margin=(0.335+(r-0.29)*math.cos(a)) if k["period"]=="iron" else (0.22+(r-0.18)*math.cos(a))
+        margin=(0.335+(r-0.29)*math.cos(a)) if k["period"] in ("iron","bronze") else (0.22+(r-0.18)*math.cos(a))
     clear = r-margin
     if clear<=0:
         return None
-    return dict(min=(-clear,-k["thick"]/2-k["rooms"]*1.86-0.4,0.0),
+    return dict(min=(-clear,-k["thick"]*(1.05 if k["period"]=="bronze" else 0.5)-k["rooms"]*1.86-0.4,0.0),
                 max=(clear,k["thick"]/2+1.6,spring-0.15))
 
 
