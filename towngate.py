@@ -598,42 +598,57 @@ def _seat(W, name, x0, x1, y0, y1, rng=None):
     W.solid(name,shape,(1,0,0),fine=0.28,worn=0.37,role="bench")
 
 
+def _clip_scenic_cell(points, normal, offset):
+    """Clip a decorative footprint to a half-plane; no Boolean solids."""
+    result=[]
+    for a,b in zip(points,np.roll(points,-1,axis=0)):
+        va=float(a@normal-offset); vb=float(b@normal-offset)
+        if va<=0: result.append(a)
+        if (va<0<vb) or (vb<0<va):
+            result.append(a+(b-a)*(va/(va-vb)))
+    return np.array(result)
+
+
 def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
-    """Irregular shallow civic earth with partly embedded stone surfaces."""
+    """Stationary low relief of irregular weathered public paving.
+
+    Only surface appearance: the renderer supplies its unchanged earth plane.
+    No civil, load-bearing, access-control or defensive design is implied.
+    All numerical relief parameters are our invented scenic choices.
+    """
     rng=_named_rng(k,name,37)
-    pts=np.array(_round_outline(_angular_points(x0,x1,y0,y1,rng,shape=0.72),0.085))
-    center=pts.mean(0)
-    upper=center+(pts-center)*0.87
-    bottom=Polygon(*[tuple(p) for p in pts],align=None)
-    top=Pos(0,0,0.035)*Polygon(*[tuple(p) for p in upper],align=None)
-    ground=loft([bottom,top])
-    xe0,xef=x0+(x1-x0)*0.19,x1-(x1-x0)*0.19
-    ye=_course_edges(y0+(y1-y0)*0.18,y1-(y1-y0)*0.18,rows,rng,False,False)
-    for j in range(rows):
-        xe=_course_edges(xe0,xef,cols,rng,j%2,False)
-        for i in range(cols):
-            if rng.random()<0.20:
-                continue
-            xa=xe[i]+float(rng.uniform(0.018,0.055))
-            xb=xe[i+1]-float(rng.uniform(0.018,0.055))
-            ya=ye[j]+float(rng.uniform(0.018,0.050))
-            yb=ye[j+1]-float(rng.uniform(0.018,0.050))
-            if xb<=xa or yb<=ya:
-                continue
-            p=_round_outline(_angular_points(xa,xb,ya,yb,rng,shape=1.05),0.035)
-            if not all(_inside_poly(x,y,[tuple(v) for v in upper]) for x,y in p):
-                continue
-            # Actual stone volumes partly set into the ground solid.
-            # The identical stone is removed from that earth so the fit
-            # test sees no overlapping material. The clear scene box
-            # lies before/after this scenic ground, not within it.
-            stone=soft(Pos(0,0,0.008)*extrude(Polygon(*p,align=None),amount=float(rng.uniform(0.058,0.104))),0.018)
-            ground=ground-stone
-            W.solid(f"{name} embedded irregular stone {j} {i}",stone,(1,0,0),
-                    fine=0.29,worn=0.26,role="road_muted" if (i+j)%3 else "road")
-    if len(ground.solids())!=1:
-        raise Misfit(f"{name}: civic earth surface disconnected")
-    W.solid(name,ground,(1,0,0),fine=0.35,worn=0.15,role="civic_earth")
+    width=x1-x0; depth=y1-y0
+    nx=cols+2; ny=rows+1
+    seeds=[]
+    for j in range(ny):
+        for i in range(nx):
+            seeds.append(np.array([x0+(i+0.5+rng.uniform(-0.30,0.30))*width/nx,
+                                    y0+(j+0.5+rng.uniform(-0.30,0.30))*depth/ny]))
+    bounds=np.array([[x0,y0],[x1,y0],[x1,y1],[x0,y1]])
+    for index,seed in enumerate(seeds):
+        poly=bounds.copy()
+        for j,other in enumerate(seeds):
+            if j==index: continue
+            direction=other-seed
+            poly=_clip_scenic_cell(poly,direction,float((other+seed)@direction*0.5))
+            if len(poly)<3: raise Misfit("Empty decorative paving footprint")
+        center=poly.mean(0)
+        # Faint earth joints and rounded visual corners entirely inside cell.
+        # Low faceted relief blends into the scene ground rather than floating.
+        poly=center+(poly-center)*float(rng.uniform(0.85,0.94))
+        poly=np.array(_round_outline(poly,0.025,passes=1))
+        if len(poly)<3: raise Misfit("Invalid decorative paving footprint")
+        h=float(rng.uniform(0.023,0.048))
+        if index//nx in (0,ny-1) or index%nx in (0,nx-1): h*=0.72
+        sections=[]
+        for z,f in ((0.0,0.93),(0.23*h,1.0),(0.80*h,0.96),(h,0.90)):
+            layer=center+(poly-center)*f
+            sections.append(Pos(0,0,z)*Polygon(*[tuple(q) for q in layer],align=None))
+        stone=loft(sections,ruled=True)
+        if len(stone.solids())!=1:
+            raise Misfit("Decorative pavement relief is disconnected")
+        W.solid(f"{name} surface stone {index}",stone,(1,0,0),fine=0.18,
+                worn=0.21,role="road_muted" if rng.random()<0.79 else "road")
 
 
 def form(**raw):
