@@ -418,6 +418,7 @@ def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None,niche_cut=None):
 def _rock_face(pts,y,side,rise,buried,rounding,dressed=False):
     """Broad uneven rounded scenic stone, not a flat polygon extrusion."""
     p=np.array(pts,float)
+    authored_lo=p.min(axis=0); authored_hi=p.max(axis=0)
     center=p.mean(0)
     w,h=np.ptp(p,axis=0)
     if w<0.46 or h<0.25:
@@ -434,7 +435,14 @@ def _rock_face(pts,y,side,rise,buried,rounding,dressed=False):
         xz=center+(p-center)*factor
         face=Pos(0,y+side*off,0)*Rot(90,0,0)*Polygon(*[tuple(q) for q in xz],align=None)
         sections.append(face)
-    q=loft(sections)
+    # A bounded presentation-only experiment: ruled loft interpolation
+    # between the same shrinking decorative outlines. The old smooth loft
+    # overshot its X/Z outline bounds; do not accept a hidden mass trim.
+    q=loft(sections,ruled=True)
+    bb=q.bounding_box()
+    if (bb.min.X<authored_lo[0]-1e-6 or bb.max.X>authored_hi[0]+1e-6 or
+            bb.min.Z<authored_lo[1]-1e-6 or bb.max.Z>authored_hi[1]+1e-6):
+        raise Misfit("Ruled scenic stone escaped its authored face envelope")
     if len(q.solids())!=1:
         raise Misfit("Rounded scenic stone disconnected")
     return q
