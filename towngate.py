@@ -619,12 +619,18 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
     rng=_named_rng(k,name,37)
     width=x1-x0; depth=y1-y0
     nx=cols+2; ny=rows+1
+    # Deliberately irregular convex scenic boundary; sparse, differentiated
+    # edge stones fade into the unchanged renderer ground. Not a road plan.
+    bounds=np.array(_angular_points(x0,x1,y0,y1,rng,shape=1.05))
     seeds=[]
+    mid=np.array([(x0+x1)*.5,(y0+y1)*.5])
+    scale=np.array([width*.5,depth*.5])
     for j in range(ny):
         for i in range(nx):
-            seeds.append(np.array([x0+(i+0.5+rng.uniform(-0.30,0.30))*width/nx,
-                                    y0+(j+0.5+rng.uniform(-0.30,0.30))*depth/ny]))
-    bounds=np.array([[x0,y0],[x1,y0],[x1,y1],[x0,y1]])
+            seed=np.array([x0+(i+0.5+rng.uniform(-0.36,0.36))*width/nx,
+                           y0+(j+0.5+rng.uniform(-0.36,0.36))*depth/ny])
+            if _inside_poly(seed[0],seed[1],bounds): seeds.append(seed)
+    if len(seeds)<6: raise Misfit("Insufficient visual ground samples")
     for index,seed in enumerate(seeds):
         poly=bounds.copy()
         for j,other in enumerate(seeds):
@@ -633,13 +639,17 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
             poly=_clip_scenic_cell(poly,direction,float((other+seed)@direction*0.5))
             if len(poly)<3: raise Misfit("Empty decorative paving footprint")
         center=poly.mean(0)
-        # Faint earth joints and rounded visual corners entirely inside cell.
-        # Low faceted relief blends into the scene ground rather than floating.
-        poly=center+(poly-center)*float(rng.uniform(0.85,0.94))
+        radial=float(np.linalg.norm((center-mid)/scale))
+        feather=float(np.clip((radial-.55)/.58,0,1))
+        # Drop only some outermost pieces and give the surviving edge pieces
+        # more surrounding bare earth, lower relief and uneven apparent scale.
+        # This is a visual weathered terrain patch, not a structural pavement.
+        if feather>.72 and rng.random()<.31: continue
+        coverage=float(rng.uniform(.89,.96))*(1.-.37*feather)
+        poly=center+(poly-center)*coverage
         poly=np.array(_round_outline(poly,0.025,passes=1))
         if len(poly)<3: raise Misfit("Invalid decorative paving footprint")
-        h=float(rng.uniform(0.023,0.048))
-        if index//nx in (0,ny-1) or index%nx in (0,nx-1): h*=0.72
+        h=float(rng.uniform(0.022,0.051))*(1.-.58*feather)
         sections=[]
         for z,f in ((0.0,0.93),(0.23*h,1.0),(0.80*h,0.96),(h,0.90)):
             layer=center+(poly-center)*f
@@ -759,7 +769,7 @@ def form(**raw):
         rr=k["passage"]/2
         # Irregular earthen plaza, not an isolated line of scattered slabs.
         # It begins outside the conservative virtual placement box.
-        _ground_cluster(W,"front worn civic earth", -rr-0.65,rr+0.65,y1+0.72,y1+3.28,k,3,4)
+        _ground_cluster(W,"front worn civic earth", -rr-2.9,rr+2.9,y1+0.72,y1+3.28,k,3,7)
         rear_end=y0-k["rooms"]*1.86-0.4
         _ground_cluster(W,"rear worn civic earth",-rr*0.9,rr*0.9,rear_end-1.55,rear_end-0.06,k,2,3)
         if k["rooms"]:
