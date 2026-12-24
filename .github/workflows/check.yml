@@ -1,0 +1,41 @@
+name: check
+# By hand, or on a pull request. It reads, builds and says what is wrong. It can write nothing.
+# No secrets, no actions from others, so there is nothing to pin: only git, Python and three pinned packages.
+on:
+  workflow_dispatch:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    # while the repository is private, a pull request starts nothing
+    if: github.event_name == 'workflow_dispatch' || github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: get the files, without a token
+        run: |
+          git init -q . && git fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_REF" && git checkout -q FETCH_HEAD
+      - name: a pull request may not change the bench
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_BASE_REF"
+          bench="base.py work.py look.py check.py chair.py stool.py requirements.txt AGENTS.md .github"
+          git diff --exit-code --stat FETCH_HEAD HEAD -- $bench || { echo "the bench was changed: say why in the pull request instead"; exit 1; }
+      - name: install
+        run: |
+          py=$(ls -d /opt/hostedtoolcache/Python/3.13.*/x64/bin/python3 2>/dev/null | sort -V | tail -1)
+          "${py:-python3}" -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/python" -m pip install -q --only-binary :all: -r requirements.txt
+      - name: build every thing, without a network
+        run: |
+          bad=0
+          for f in *.py; do
+            n=${f%.py}; case $n in base|work|look|look_more|check) continue;; esac
+            echo "::group::$n"
+            sudo unshare -n -- sudo -u "$USER" env -i PATH=/usr/bin:/bin HOME=/nonexistent PYTHONDONTWRITEBYTECODE=1 "$RUNNER_TEMP/venv/bin/python" check.py "$n" || { bad=1; echo "::error::$n does not pass"; }
+            echo "::endgroup::"
+          done
+          exit $bad
