@@ -56,14 +56,14 @@ STUFF = dict(
     wall_rome=("stone", "#9b968b"),
     rome_arch=("stone", "#b0a694"),
     rome_rubble=("stone", "#827b70"),
-    rome_brick=("brick", "#a46b54"),
-    rome_plaster_ochre=("plaster", "#c6a874"),
+    rome_brick=("brick", "#a77960"),
+    rome_plaster_ochre=("plaster", "#bda88b"),
     rome_plaster_pale=("plaster", "#c8b89b"),
     rome_plaster_red=("plaster", "#a16657"),
     rome_road_mortar=("plaster", "#9f9789"),
-    rome_road_dark=("stone", "#72736c"),
-    rome_road_middle=("stone", "#87857d"),
-    rome_road_light=("stone", "#9d978a"),
+    rome_road_dark=("stone", "#827d73"),
+    rome_road_middle=("stone", "#8c877d"),
+    rome_road_light=("stone", "#979084"),
     wall_medieval=("stone", "#a69b85"),
     plaster=("plaster", "#ae9979"),
     arch_earth=("brick", "#a88157"),
@@ -478,7 +478,7 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                     continue
                 cells=_rough_cells(xa,xb,za,zb,rng) if rough else [(xa,xb,za,zb)]
                 for u,(a,b,c,d) in enumerate(cells):
-                    gap=((0.013+0.005*age)*rng.uniform(0.80,1.20) if roman_face else
+                    gap=((0.009+0.004*age)*rng.uniform(0.80,1.20) if roman_face else
                          (0.017+0.008*age)*rng.uniform(0.78,1.22) if rough else
                          (0.023+0.012*age)*rng.uniform(0.87,1.13))
                     xx0,xx1,zz0,zz1=a+gap/2,b-gap/2,c+gap/2,d-gap/2
@@ -486,7 +486,7 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                         continue
                     if roman_face:
                         rounding=min((xx1-xx0)*0.09,(zz1-zz0)*0.13,0.019)
-                        rise=float(rng.uniform(0.018,0.043) if role=="rome_brick" else rng.uniform(0.026,0.056))
+                        rise=float(rng.uniform(0.011,0.028) if role=="wall_rome" else rng.uniform(0.018,0.043) if role=="rome_brick" else rng.uniform(0.026,0.050))
                     elif rough:
                         rounding=min((xx1-xx0)*0.15,(zz1-zz0)*0.15,0.033)
                         rise=float(rng.uniform(0.042,0.082))
@@ -559,9 +559,9 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
         a,b=z0+0.24,z1-0.31
         if b-a>0.64:
             faces.extend((
-                soft(block(cx-w/2,cx+w/2,y1-0.035,y1+0.098,a+0.10,b-0.10),0.020),
-                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.115,a,a+0.17),0.018),
-                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.115,b-0.17,b),0.018),
+                soft(block(cx-w/2,cx+w/2,y1-0.035,y1+0.045,a+0.10,b-0.10),0.020),
+                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,a,a+0.17),0.018),
+                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,b-0.17,b),0.018),
             ))
     if faces:
         core=core.fuse(*faces)
@@ -674,77 +674,148 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
 
 
 def _roman_wing(W,name,a,b,thin,top,side,k,rng):
-    """Roman-inspired public street color/material fields, not built structure."""
-    # Keep the existing scene envelope. Different visible sections read as
-    # stone, brick and colored plaster without elaborate boolean cavities.
+    """A coherent worn plaster-and-stone civic appearance, not built structure."""
     y0,y1=-thin/2,thin/2
     zfoot=min(0.96,top*0.23)
     _panel(W,name+" rough stone lower face",a,b,y0,y1,0,zfoot,
            "rome_rubble",0.39,0.73,k,rng,returns=(side,))
-    cut=a+(b-a)*(0.56 if side==-1 else 0.42)
-    near=(cut,b) if side==-1 else (a,cut)
-    far=(a,cut) if side==-1 else (cut,b)
-    exposed="rome_brick" if side==-1 else "rome_rubble"
-    _panel(W,name+" visible masonry field",near[0],near[1],y0,y1,zfoot,top,
-           exposed,0.27 if side==-1 else 0.46,0.63 if side==-1 else 0.85,k,rng)
-    zband=zfoot+min(0.78,(top-zfoot)*0.29)
-    lower="rome_plaster_red" if side==1 else "rome_plaster_ochre"
-    upper="rome_plaster_pale" if side==1 else "rome_plaster_ochre"
-    # One continuous paint field on the left; a contrasting painted
-    # lower register on the right. Pigments are artistic, not measured.
-    if lower==upper:
-        q=soft(block(far[0],far[1],y0,y1,zfoot,top),0.035,
-               lambda e: abs(e.center().Z-top)<1e-5)
-        W.solid(name+" continuous warm plaster face",q,(0,0,1),fine=0.36,worn=0.22,role=upper)
-    else:
-        q=block(far[0],far[1],y0,y1,zfoot,zband)
-        W.solid(name+" red ochre plaster register",q,(0,0,1),fine=0.36,worn=0.22,role=lower)
-        q=soft(block(far[0],far[1],y0,y1,zband,top),0.035,
-               lambda e: abs(e.center().Z-top)<1e-5)
-        W.solid(name+" continuous pale plaster face",q,(0,0,1),fine=0.36,worn=0.22,role=upper)
+    core=soft(block(a,b,y0,y1,zfoot,top),0.035,
+              lambda e: abs(e.center().Z-top)<1e-5)
+    # A small irregular lower-edge material loss, not a rectangular
+    # swatch or decorative window. Both wings retain the same finish.
+    if side==1 and k["age"]>0.15:
+        prng=_named_rng(k,"Roman plaster edge",95)
+        xb=b-0.018
+        xa=xb-(b-a)*(0.23+0.19*k["age"])
+        xs=np.linspace(xa,xb,7)
+        height=(top-zfoot)*(0.48+0.52*k["age"])
+        contour=np.array([0.012,0.055,0.10,0.17,0.13,0.22,0.18])
+        contour+=prng.uniform(-0.009,0.009,len(contour))
+        upper=_open_round([(float(x),float(zfoot+height*h)) for x,h in zip(xs,contour)],passes=1)
+        pts=[(float(xa),zfoot),(float(xb),zfoot)]+upper[::-1]
+        # One shallow exact extrusion bounds the actual material change.
+        # The matching exposed face remains slightly below the plaster.
+        cutter=_polygon_face(pts,y1+0.014,-1,0.037,0.0,0.0)
+        field=_polygon_face(pts,y1-0.023,1,0.016,0.0,0.0)
+        brick=[]
+        zmax=max(z for _,z in pts)
+        rows=max(1,round((zmax-zfoot)/0.22))
+        ze=_course_edges(zfoot,zmax,rows,prng,False,False)
+        for j in range(rows):
+            xe=_course_edges(xa,xb,max(1,round((xb-xa)/0.53)),prng,j%2,False)
+            for i in range(len(xe)-1):
+                x0,x1=xe[i]+0.009,xe[i+1]-0.009
+                z0,z1=ze[j]+0.005,ze[j+1]-0.005
+                if x1<=x0 or z1<=z0 or _plaster_relation(x0,x1,z0,z1,pts)!="covered":
+                    continue
+                face=_round_outline(_angular_points(x0,x1,z0,z1,prng,shape=0.19),0.009)
+                brick.append(_polygon_face(face,y1-0.020,1,0.016,0.0,0.0))
+        if brick:
+            field=field.fuse(*brick)
+        core=core-cutter
+        if len(core.solids())!=1 or len(field.solids())!=1:
+            raise Misfit("Roman scenic plaster material boundary disconnected")
+        W.solid(name+" small lower-edge brick appearance",field,(0,0,1),
+                fine=0.34,worn=0.13,role="rome_brick")
+    if len(core.solids())!=1:
+        raise Misfit("Roman continuous scenic plaster disconnected")
+    W.solid(name+" continuous warm plaster face",core,(0,0,1),fine=0.36,
+            worn=0.22,role="rome_plaster_ochre")
 
 
-def _roman_paving(W,x0,x1,y0,y1,k):
-    """Low contiguous worn scenic paving, not a real road construction plan."""
-    rng=_named_rng(k,"roman civic paving",37)
-    outline=np.asarray(_round_outline(_angular_points(x0,x1,y0,y1,rng,shape=0.30),0.095))
-    center=outline.mean(0)
-    upper=center+(outline-center)*0.965
-    floor_z=0.020
-    ground=loft([Polygon(*[tuple(v) for v in outline],align=None),
-                 Pos(0,0,floor_z)*Polygon(*[tuple(v) for v in upper],align=None)],ruled=True)
-    if len(ground.solids())!=1:
-        raise Misfit("Roman civic scenic ground disconnected")
-    W.solid("Roman continuous low paving field",ground,(1,0,0),fine=0.31,worn=0.10,role="rome_road_mortar")
-    xlo,xhi=x0+0.18,x1-0.18
-    ylo,yhi=y0+0.17,y1-0.17
-    rows=3
-    cols=max(6,min(12,round((xhi-xlo)/0.86)))
-    ye=_course_edges(ylo,yhi,rows,rng,False,False)
+def _clip_scenic_cell(poly,n,b):
+    """Clip a convex visual stone region to a nearest-point half-plane."""
+    if len(poly)<3:
+        return []
+    result=[]
+    p=np.asarray(poly[-1],float)
+    dp=float(p@n-b)
+    for q0 in poly:
+        q=np.asarray(q0,float)
+        dq=float(q@n-b)
+        pin,qin=dp<=1e-9,dq<=1e-9
+        if pin!=qin:
+            result.append(tuple(p+(q-p)*(dp/(dp-dq))))
+        if qin:
+            result.append(tuple(q))
+        p,dp=q,dq
+    clean=[]
+    for q in result:
+        if not clean or np.linalg.norm(np.asarray(q)-np.asarray(clean[-1]))>1e-6:
+            clean.append(q)
+    if len(clean)>1 and np.linalg.norm(np.asarray(clean[0])-np.asarray(clean[-1]))<1e-6:
+        clean.pop()
+    return clean
+
+
+def _scenic_area(poly):
+    return abs(sum(x0*y1-x1*y0 for (x0,y0),(x1,y1) in zip(poly,poly[1:]+poly[:1])))*0.5
+
+
+def _roman_street_field(W,name,back,front,l0,r0,l1,r1,rows,k):
+    """Nonfunctional worn stone appearance, no road or building specification."""
+    rng=_named_rng(k,name,39)
+    boundary=[(l0,back),(r0,back),(r1,front),(l1,front)]
+    seeds=[]
+    for j in range(rows):
+        v=(j+0.5+float(rng.uniform(-0.30,0.30)))/rows
+        left,right=l0+(l1-l0)*v,r0+(r1-r0)*v
+        cols=max(3,min(11,round((right-left)/0.86)))
+        for i in range(cols):
+            u=np.clip((i+0.5+float(rng.uniform(-0.36,0.36))+(0.15 if j%2 else -0.15))/cols,0.025,0.975)
+            seeds.append(np.asarray([left+(right-left)*u,back+(front-back)*(v+float(rng.uniform(-0.16,0.16))/rows)]))
     palette=("rome_road_dark","rome_road_middle","rome_road_light")
     count=0
-    for j in range(rows):
-        xe=_course_edges(xlo,xhi,cols,rng,j%2,False)
-        for i in range(cols):
-            gap=float(rng.uniform(0.009,0.020))
-            xa,xb=xe[i]+gap/2,xe[i+1]-gap/2
-            ya,yb=ye[j]+gap/2,ye[j+1]-gap/2
-            p=_round_outline(_angular_points(xa,xb,ya,yb,rng,shape=0.31),0.032)
-            if not all(_inside_poly(x,y,[tuple(v) for v in upper]) for x,y in p):
+    for i,p in enumerate(seeds):
+        cell=boundary[:]
+        for j,q in enumerate(seeds):
+            if i==j:
                 continue
-            height=float(rng.uniform(0.032,0.073))
-            # All slabs occupy a distinct non-intersecting appearance cell.
-            # They touch the shallow scenic field, with no parts below ground.
-            stone=Pos(0,0,floor_z)*extrude(Polygon(*p,align=None),amount=height)
-            stone=soft(stone,0.012,lambda e: abs(e.center().Z-floor_z-height)<1e-5)
-            if len(stone.solids())!=1:
-                raise Misfit("Roman scenic paving slab disconnected")
-            shade=palette[int(rng.choice(3,p=[0.25,0.50,0.25]))]
-            W.solid(f"Roman varied paving face {j} {i}",stone,(1,0,0),
-                    fine=0.26,worn=0.19,role=shade)
-            count+=1
-    if count<cols*2:
-        raise Misfit("Roman civic paving lacked its contiguous visible field")
+            n=q-p
+            cell=_clip_scenic_cell(cell,n,float((q@q-p@p)/2))
+            if len(cell)<3:
+                break
+        if len(cell)<3 or _scenic_area(cell)<0.025:
+            continue
+        outline=np.asarray(cell,float)
+        center=outline.mean(0)
+        outline=center+(outline-center)*float(rng.uniform(0.956,0.984))
+        p=np.asarray(_round_outline([tuple(v) for v in outline],0.026))
+        center=p.mean(0)
+        mid=center+(p-center)*0.985
+        top=center+(p-center)*float(rng.uniform(0.875,0.950))
+        w,h=np.maximum(np.ptp(top,axis=0),0.01)
+        height=float(rng.uniform(0.020,0.028))
+        slope=rng.uniform(-0.003,0.003,2)
+        pts=[(float(x),float(y),float(height+slope[0]*(x-center[0])/w+slope[1]*(y-center[1])/h)) for x,y in top]
+        # The inclined top is an actual planar face inside the convex
+        # source cell, rather than texture/shadow painted onto a plate.
+        upper=make_face([Line(pts[j],pts[(j+1)%len(pts)]) for j in range(len(pts))])
+        stone=loft([Polygon(*[tuple(v) for v in p],align=None),
+                    Pos(0,0,0.010)*Polygon(*[tuple(v) for v in mid],align=None),upper],ruled=True)
+        if len(stone.solids())!=1:
+            raise Misfit("Roman scenic ground face disconnected")
+        shade=palette[int(rng.choice(3,p=[0.15,0.70,0.15]))]
+        W.solid(f"{name} stone {i}",stone,(1,0,0),fine=0.26,worn=0.06,role=shade)
+        count+=1
+    if count<max(4,int(len(seeds)*0.8)):
+        raise Misfit("Roman civic street lacked its continuous visual coverage")
+
+
+def _roman_paving(W,k,opens,y0,y1):
+    """Continuous visual street from the civic foreground to the aperture."""
+    r=k["passage"]/2
+    reach=max(abs(c)+rr for c,rr,_,_ in opens)
+    narrow=r-0.13
+    broad=reach+0.54
+    threshold=y1+0.19
+    # The two touching polygons represent only the appearance of a
+    # public paved ground surface in the scene. Individual irregular
+    # stones directly contact the earth plane, without a pale stage base.
+    _roman_street_field(W,"Roman inner civic paving",y0-1.55,threshold,
+                        -narrow,narrow,-narrow,narrow,3,k)
+    _roman_street_field(W,"Roman foreground civic paving",threshold,y1+5.75,
+                        -narrow,narrow,-broad-0.11,broad+0.23,6,k)
 
 
 def form(**raw):
@@ -855,10 +926,7 @@ def form(**raw):
                 ba,bb = sorted((side*(outer-0.42),side*(outer-0.06)))
                 _seat(W,f"bay seat {side} {j}",ba,bb,sy-1.36,sy-0.23,rng if k["period"]=="iron" else None)
     if k["period"]=="rome":
-        reach=max(abs(c)+r for c,r,_,_ in opens)
-        # A broad, nearly continuous civic foreground outside the virtual
-        # actor placement box; no change to the passage or door mechanics.
-        _roman_paving(W,-reach-0.38,reach+0.67,y1+1.66,y1+4.48,k)
+        _roman_paving(W,k,opens,y0,y1)
     if k["period"]=="iron":
         rr=k["passage"]/2
         # Irregular earthen plaza, not an isolated line of scattered slabs.
@@ -894,7 +962,10 @@ def way(**raw):
     clear = r-margin
     if clear<=0:
         return None
-    return dict(min=(-clear,-k["thick"]*(1.25 if k["period"]=="iron" else 0.5)-k["rooms"]*1.86-0.4,0.0),
+    # Only the Roman visual floor has gently raised paving; this is a
+    # conservative actor-placement height, not physical route engineering.
+    scenic_floor=0.035 if k["period"]=="rome" else 0.0
+    return dict(min=(-clear,-k["thick"]*(1.25 if k["period"]=="iron" else 0.5)-k["rooms"]*1.86-0.4,scenic_floor),
                 max=(clear,k["thick"]/2+(0.55 if k["period"]=="iron" else 1.6),spring-0.15))
 
 
