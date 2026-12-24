@@ -20,7 +20,7 @@ actual security fittings, defensive performance, or construction plans.
 
 import math
 import numpy as np
-from base import Misfit
+from base import Misfit, volume
 from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, make_face, loft, extrude
 from work import Work, block, soft, main
 
@@ -721,6 +721,35 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
     W.solid(name+" earth margin",ground,(1,0,0),fine=0.32,worn=0.11,role="civic_earth")
 
 
+def _trim_neighboring_scenic_relief(W,name,neighbor):
+    """Remove only a measured, minute interpenetration of visible scene solids.
+
+    This is an exact presentation-surface trim, not a generic collision
+    repair, a physical assembly, or a structural calculation.
+    """
+    part,other=W.P[name],W.P[neighbor]
+    a,b=part.solid.bounding_box(),other.solid.bounding_box()
+    if any(min(getattr(a.max,d),getattr(b.max,d))-
+           max(getattr(a.min,d),getattr(b.min,d))<=1e-6 for d in "XYZ"):
+        return
+    overlap=volume(part.solid,other.solid)
+    if not math.isfinite(overlap) or overlap<0.0:
+        raise Misfit(f"{name}: invalid scenic surface overlap")
+    if overlap<=1e-10:
+        return
+    # Limit to a small isolated edge error, not a scene mass intersection.
+    limit=1e-5
+    if overlap>limit:
+        raise Misfit(f"{name}: large scenic surface overlap with {neighbor}")
+    trimmed=part.solid-other.solid
+    if trimmed is None or len(trimmed.solids())!=1:
+        raise Misfit(f"{name}: scenic edge trim disconnected the visible solid")
+    removed=float(part.solid.volume-trimmed.volume)
+    if not math.isfinite(removed) or removed < -1e-9 or removed > 1.01*limit:
+        raise Misfit(f"{name}: scenic edge trim exceeded its small surface limit")
+    part.solid=trimmed
+
+
 def form(**raw):
     k = _settings(raw)
     rng = np.random.default_rng(k["seed"])
@@ -877,6 +906,16 @@ def form(**raw):
         _,r,spring,_=next(x for x in opens if x[0]==0)
         for side in (-1,1):
             _door_panel(W,side,k,spring,y1-0.17,r)
+    if k["period"]=="iron":
+        # V7's actual default fit exposed three tiny intersections at
+        # aesthetic stone/clay and stone/stone relief boundaries. Retain
+        # the first visible stone face and remove the minute duplicate
+        # surface from its named neighbor. Keep the unchanged bench fit
+        # test as the independent full-scene acceptance requirement.
+        for i,side in ((0,-1),(1,1)):
+            foot=f"portal pier {i} fieldstone base"
+            _trim_neighboring_scenic_relief(W,f"portal pier {i} upper facade",foot)
+            _trim_neighboring_scenic_relief(W,f"wing {side} stone foot",foot)
     return W.done()
 
 
