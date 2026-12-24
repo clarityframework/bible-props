@@ -22,7 +22,7 @@ actual security fittings, defensive performance, or construction plans.
 import math
 import numpy as np
 from base import Misfit
-from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, make_face, loft, extrude
+from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, Face, Wire, make_solid, make_face, loft, extrude
 from work import Work, block, soft, main
 
 BIG = 8.0
@@ -760,7 +760,102 @@ def _scenic_crown_profile(points,anchor,width,height,tilt):
     return make_face([Line(vertices[j],vertices[(j+1)%len(vertices)]) for j in range(len(vertices))])
 
 
-def _roman_worn_stone(cell,area,median,rng):
+def _roman_local_worn_face(p,anchor,width,sculpt_seed):
+    """A closed, low non-planar scenic stone surface for a limited art test.
+
+    All vertices are constrained to the same convex ground-appearance
+    cell. This is actual surface geometry, not a light map or a practical
+    paving/road design. Existing other parts are unchanged.
+    """
+    rng=np.random.default_rng(sculpt_seed)
+    signed=sum(a[0]*b[1]-b[0]*a[1] for a,b in zip(p,np.roll(p,-1,axis=0)))
+    if abs(signed)<1e-8:
+        raise Misfit("Roman scenic stone footprint degenerate")
+    if signed<0:
+        p=p[::-1].copy()
+    angle=float(rng.uniform(0,2*math.pi))
+    direction=np.array([math.cos(angle),math.sin(angle)])
+    perpendicular=np.array([-direction[1],direction[0]])
+    phase=float(rng.uniform(0,2*math.pi))
+    def h(points,r):
+        q=(points-anchor)/width
+        a,b=q@direction,q@perpendicular
+        fade=float(np.clip((1-r)*4.0,0.,1.))
+        # A broad low mound off center and a shallow worn patch immediately
+        # beside it, with gradual blending instead of a circular crater.
+        mound=np.exp(-((a-.16)/.14)**2-((b+.07)/.17)**2)
+        d=np.sqrt(((a+.14)/.17)**2+((b-.10)/.15)**2)
+        t=np.clip((1.0-d)/.55,0.,1.)
+        worn=t*t*(3.-2.*t)*fade
+        plateau=.0135+.004*a+.002*b
+        z=.005+.022*(1.-r**1.6)+fade*(.013*mound+.0035*np.sin(phase+4.0*a+5.0*b))
+        return np.clip(z*(1.-worn)+plateau*worn,.0035,.0328)
+    vertices=[]
+    vertices.extend((float(x),float(y),0.) for x,y in p)
+    # The same ordered convex rays give a non-self-crossing planar
+    # subdivision, with an exact shared edge for every adjacent facet.
+    radii=(1.,.78,.49,.25)
+    for radius in radii:
+        q=anchor+(p-anchor)*radius
+        zz=h(q,radius)
+        vertices.extend((float(x),float(y),float(z)) for (x,y),z in zip(q,zz))
+    vertices.append((float(anchor[0]),float(anchor[1]),float(h(anchor[None,:],0.)[0])))
+    count=len(p)
+    tip=len(vertices)-1
+    faces=[tuple(reversed(range(count)))]  # bottom, outward normal down
+    for i in range(count):
+        j=(i+1)%count
+        faces.append((i,j,count+j,count+i))
+    for ring in range(1,len(radii)):
+        outer,inner=ring*count,(ring+1)*count
+        for i in range(count):
+            j=(i+1)%count
+            faces.extend(((outer+i,outer+j,inner+j),(outer+i,inner+j,inner+i)))
+    inner=len(radii)*count
+    for i in range(count):
+        j=(i+1)%count
+        faces.append((inner+i,inner+j,tip))
+
+    # Exact combinatorial closure and opposing edge orientation first;
+    # the CAD kernel must then independently produce a valid single solid.
+    edge_count={}
+    oriented={}
+    for face in faces:
+        for a,b in zip(face,face[1:]+face[:1]):
+            key=(min(a,b),max(a,b))
+            edge_count[key]=edge_count.get(key,0)+1
+            oriented[key]=oriented.get(key,0)+(1 if a<b else -1)
+    if any(v!=2 or oriented[key]!=0 for key,v in edge_count.items()):
+        raise Misfit("Roman scenic varied surface has an open boundary")
+    arr=np.asarray(vertices,float)
+    local=arr-np.array([anchor[0],anchor[1],0.])
+    volume=0.
+    for face in faces:
+        for j in range(1,len(face)-1):
+            a,b,c=local[[face[0],face[j],face[j+1]]]
+            if np.linalg.norm(np.cross(b-a,c-a))<=1e-10:
+                raise Misfit("Roman scenic surface face degenerate")
+            volume+=float(a@np.cross(b,c))/6.
+    if not math.isfinite(volume) or volume<=0. or not np.isfinite(arr).all():
+        raise Misfit("Roman scenic varied surface has invalid volume")
+    # Require a real within-face variation, not just the difference
+    # between bottom and top. Final artistic judgment remains a real image.
+    zz=arr[2*count:,2]
+    if float(np.ptp(zz))<0.008:
+        raise Misfit("Roman scenic worn crown lacks local surface relief")
+    solid=make_solid([Face(Wire.make_polygon([vertices[i] for i in face],close=True))
+                      for face in faces])
+    if len(solid.solids())!=1:
+        raise Misfit("Roman scenic varied stone is not a single closed solid")
+    q=solid.solids()[0]
+    if not q.is_valid or not q.is_manifold or not math.isfinite(q.volume) or q.volume<=0.:
+        raise Misfit("Roman scenic varied stone failed closed CAD validation")
+    if abs(q.volume-volume)>max(1e-8,abs(volume)*0.005):
+        raise Misfit("Roman scenic varied stone volume changed during sewing")
+    return q
+
+
+def _roman_worn_stone(cell,area,median,rng,sculpt_seed=None):
     """Low asymmetric convex scenic stone crown, not a measured roadway."""
     p=np.asarray(cell,float)
     center=p.mean(0)
@@ -795,7 +890,10 @@ def _roman_worn_stone(cell,area,median,rng):
               _scenic_crown_profile(shoulder,anchor,width,shoulder_z,tilt*0.28),
               _scenic_crown_profile(mid,anchor,width,middle_z,tilt*0.75),
               _scenic_crown_profile(plateau,anchor,width,top_z,tilt)]
-    stone=loft(sections,ruled=True)
+    # A separate experiment replaces only four foreground crowns. All
+    # original RNG draws above are retained; the ordinary loft and colors
+    # of every surrounding stone are unaffected.
+    stone=loft(sections,ruled=True) if sculpt_seed is None else _roman_local_worn_face(p,anchor,width,sculpt_seed)
     if len(stone.solids())!=1:
         raise Misfit("Roman scenic worn stone disconnected")
     # Unchanged conservative visual floor clearance, not an engineering
@@ -851,13 +949,30 @@ def _roman_street_field(W,name,back,front,l0,r0,l1,r1,rows,k):
     if len(cells)<max(4,int(len(seeds)*0.8)):
         raise Misfit("Roman civic street lacked its continuous visual coverage")
     median=float(np.median([item[2] for item in cells]))
+    selected=set()
+    if name=="Roman foreground civic paving":
+        # Four existing modest/large source cells distributed in the
+        # foreground. Keep their identity, outer footprint and appearance
+        # palette; neighboring cells serve as a same-frame comparison.
+        centers=[(i,np.asarray(cell,float).mean(0)) for i,cell,area in cells if area>=0.55*median]
+        for u,v in ((.25,.62),(.63,.68),(.43,.84),(.76,.87)):
+            left,right=l0+(l1-l0)*v,r0+(r1-r0)*v
+            target=np.array([left+(right-left)*u,back+(front-back)*v])
+            choices=[(float(np.linalg.norm(center-target)),i) for i,center in centers if i not in selected]
+            if choices:
+                selected.add(min(choices)[1])
+        if len(selected)!=4:
+            raise Misfit("Roman scenic local art comparison lacked four stones")
     palette=("rome_road_dark","rome_road_middle","rome_road_light")
     for i,cell,area in cells:
         # Preserve per-stone color variety without coupling palette to
-        # local light or surface height.
-        stone=_roman_worn_stone(cell,area,median,rng)
+        # local light or surface height. An independent local geometry
+        # seed does not change the ordinary random stream.
+        sculpt_seed=(int(k["seed"])*2654435761+i*2179+314159)%2**32 if i in selected else None
+        stone=_roman_worn_stone(cell,area,median,rng,sculpt_seed)
         shade=palette[int(rng.choice(3,p=[0.15,0.70,0.15]))]
-        W.solid(f"{name} stone {i}",stone,(1,0,0),fine=0.26,
+        suffix=" local varied crown" if i in selected else ""
+        W.solid(f"{name} stone {i}{suffix}",stone,(1,0,0),fine=0.26,
                 worn=0.08+0.05*k["age"],role=shade)
 
 
