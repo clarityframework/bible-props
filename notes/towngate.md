@@ -150,3 +150,10 @@ This separate candidate changes only the four symmetric named Iron presentation-
 ### Actual V7 contact-trim result — technical NO-GO
 
 Root ran the exact contact-trim candidate `29364a16952c50ffc0b803d709455045cead3bd5`. It stopped in `_trim_neighboring_scenic_relief` before producing an image: `portal pier 0 upper facade: scenic edge trim exceeded its small surface limit`. This is a real rejection, not a successful visual repair. The small-removal limit, complete bench and main are unchanged. V7 and its contact-trim experiment remain unadopted, no actual V7 artwork or PR exists. Do not raise the limit to conceal the problem; a simpler purely visual scene method needs independent design and actual fit measurements. V6 remains the last measured technical baseline, still visual HOLD.
+
+
+### Independent forensic rejection of the scene-surface Boolean (25 December 2026 JST)
+
+The exact scenic candidate was rerun in a private diagnostic that called the original trim and stopped at the same original guard. Neither the bench nor any tolerance was changed. The original measured overlap was 3.66287493e-7 m³ (about 366.3 mm³). However, repeating the same failed Boolean for diagnosis returned one reportedly valid solid with an apparent **net volume increase** of 0.001912314 m³ (about 1.91 litres) despite subtracting the neighbor. The residual intersection reported zero, but the operation contradicted the required small-removal invariant. The original guard correctly rejected it. This run took 260.7 s to reach failure; no image or PR was produced. These numbers describe the CAD failure of a decorative scene, not a physical construction calculation.
+
+Do not accept the apparently zero overlap or raise either limit: the candidate is still technical NO-GO. The next safe visual approach would require independently simplified presentation solids whose separate boundaries are formed without this ill-conditioned Boolean, followed by the unchanged bench and actual visual comparison. V6 remains the last measured technical (not artistic) baseline; the private material-fragment research also remains visually HOLD.
