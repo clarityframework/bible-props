@@ -752,20 +752,90 @@ def _scenic_area(poly):
     return abs(sum(x0*y1-x1*y0 for (x0,y0),(x1,y1) in zip(poly,poly[1:]+poly[:1])))*0.5
 
 
+def _scenic_crown_profile(points,anchor,width,height,tilt):
+    """A genuinely tilted planar ring, bounded inside its visual stone cell."""
+    vertices=[(float(x),float(y),
+               float(height+tilt[0]*(x-anchor[0])/width[0]+tilt[1]*(y-anchor[1])/width[1]))
+              for x,y in points]
+    return make_face([Line(vertices[j],vertices[(j+1)%len(vertices)]) for j in range(len(vertices))])
+
+
+def _roman_worn_stone(cell,area,median,rng):
+    """Low asymmetric convex scenic stone crown, not a measured roadway."""
+    p=np.asarray(cell,float)
+    center=p.mean(0)
+    outline=center+(p-center)*float(rng.uniform(0.956,0.984))
+    p=np.asarray(_round_outline([tuple(v) for v in outline],float(rng.uniform(0.016,0.039))))
+    center=p.mean(0)
+    # A single off-center point strictly within the convex outline keeps
+    # all later rings nested; the composition varies per stone.
+    anchor=center+(p[int(rng.integers(0,len(p)))]-center)*float(rng.uniform(0.05,0.22))
+    width=np.maximum(np.ptp(p,axis=0),0.01)
+    small=area<0.67*median
+    # Smaller infill and a minority of other rounded stones have tighter,
+    # somewhat higher crowns; large worn faces retain broad uneven tops.
+    rounded=small or rng.random()<0.21
+    shoulder=anchor+(p-anchor)*float(rng.uniform(0.955,0.984))
+    if rounded:
+        mid=anchor+(p-anchor)*float(rng.uniform(0.63,0.79))
+        plateau=anchor+(p-anchor)*float(rng.uniform(0.25,0.47))
+        middle_z=float(rng.uniform(0.0145,0.0185))
+        top_z=float(rng.uniform(0.025,0.0295))
+    else:
+        mid=anchor+(p-anchor)*float(rng.uniform(0.80,0.91))
+        plateau=anchor+(p-anchor)*float(rng.uniform(0.46,0.72))
+        middle_z=float(rng.uniform(0.013,0.017))
+        top_z=float(rng.uniform(0.0215,0.027))
+    shoulder_z=float(rng.uniform(0.0060,0.0080))
+    tilt=rng.uniform(-0.0017,0.0017,2)
+    # The shallow surface has a genuinely sloping shoulder, middle and
+    # worn crown, rather than one flat tilted slab. Ruled profiles and
+    # nested outlines bound the entire stone in its original cell.
+    sections=[Polygon(*[tuple(v) for v in p],align=None),
+              _scenic_crown_profile(shoulder,anchor,width,shoulder_z,tilt*0.28),
+              _scenic_crown_profile(mid,anchor,width,middle_z,tilt*0.75),
+              _scenic_crown_profile(plateau,anchor,width,top_z,tilt)]
+    stone=loft(sections,ruled=True)
+    if len(stone.solids())!=1:
+        raise Misfit("Roman scenic worn stone disconnected")
+    # Unchanged conservative visual floor clearance, not an engineering
+    # performance criterion: never let a scenic crown reach the old actor
+    # placement height or leave its own neutral X/Y boundary.
+    bb=stone.bounding_box()
+    if bb.min.Z<-1e-6 or bb.max.Z>0.034+1e-6 or bb.min.X<p[:,0].min()-1e-5 or bb.max.X>p[:,0].max()+1e-5 or bb.min.Y<p[:,1].min()-1e-5 or bb.max.Y>p[:,1].max()+1e-5:
+        raise Misfit("Roman scenic worn stone exceeded its visual cell")
+    return stone
+
+
 def _roman_street_field(W,name,back,front,l0,r0,l1,r1,rows,k):
     """Nonfunctional worn stone appearance, no road or building specification."""
     rng=_named_rng(k,name,39)
     boundary=[(l0,back),(r0,back),(r1,front),(l1,front)]
     seeds=[]
+    # Irregular row lengths, strongly unequal allocation widths and a few
+    # neighboring infill pairs replace nearly uniform sites. Total visual
+    # object count remains bounded; this is not a copied paving pattern.
+    row_weights=rng.uniform(0.66,1.42,rows)
+    row_edges=np.r_[0.0,np.cumsum(row_weights)/row_weights.sum()]
     for j in range(rows):
-        v=(j+0.5+float(rng.uniform(-0.30,0.30)))/rows
+        v0,v1=float(row_edges[j]),float(row_edges[j+1])
+        span=v1-v0
+        v=(v0+v1)*0.5+float(rng.uniform(-0.18,0.18))*span
         left,right=l0+(l1-l0)*v,r0+(r1-r0)*v
-        cols=max(3,min(11,round((right-left)/0.86)))
+        cols=max(3,min(11,round((right-left)/0.96)))
+        weights=rng.uniform(0.47,1.72,cols)
+        lane=np.r_[0.0,np.cumsum(weights)/weights.sum()]
+        widest=int(np.argmax(weights))
         for i in range(cols):
-            u=np.clip((i+0.5+float(rng.uniform(-0.36,0.36))+(0.15 if j%2 else -0.15))/cols,0.025,0.975)
-            seeds.append(np.asarray([left+(right-left)*u,back+(front-back)*(v+float(rng.uniform(-0.16,0.16))/rows)]))
-    palette=("rome_road_dark","rome_road_middle","rome_road_light")
-    count=0
+            a,b=float(lane[i]),float(lane[i+1])
+            wide=(b-a)*(right-left)
+            fractions=(0.24,0.76) if j%2==1 and i==widest and wide>0.85 else (0.50,)
+            for u0 in fractions:
+                u=a+(b-a)*(u0+float(rng.uniform(-0.09,0.09)))
+                vy=v+float(rng.uniform(-0.17,0.17))*span
+                ll,rr=l0+(l1-l0)*vy,r0+(r1-r0)*vy
+                seeds.append(np.asarray([ll+(rr-ll)*u,back+(front-back)*vy]))
+    cells=[]
     for i,p in enumerate(seeds):
         cell=boundary[:]
         for j,q in enumerate(seeds):
@@ -777,29 +847,18 @@ def _roman_street_field(W,name,back,front,l0,r0,l1,r1,rows,k):
                 break
         if len(cell)<3 or _scenic_area(cell)<0.025:
             continue
-        outline=np.asarray(cell,float)
-        center=outline.mean(0)
-        outline=center+(outline-center)*float(rng.uniform(0.956,0.984))
-        p=np.asarray(_round_outline([tuple(v) for v in outline],0.026))
-        center=p.mean(0)
-        mid=center+(p-center)*0.985
-        top=center+(p-center)*float(rng.uniform(0.875,0.950))
-        w,h=np.maximum(np.ptp(top,axis=0),0.01)
-        height=float(rng.uniform(0.020,0.028))
-        slope=rng.uniform(-0.003,0.003,2)
-        pts=[(float(x),float(y),float(height+slope[0]*(x-center[0])/w+slope[1]*(y-center[1])/h)) for x,y in top]
-        # The inclined top is an actual planar face inside the convex
-        # source cell, rather than texture/shadow painted onto a plate.
-        upper=make_face([Line(pts[j],pts[(j+1)%len(pts)]) for j in range(len(pts))])
-        stone=loft([Polygon(*[tuple(v) for v in p],align=None),
-                    Pos(0,0,0.010)*Polygon(*[tuple(v) for v in mid],align=None),upper],ruled=True)
-        if len(stone.solids())!=1:
-            raise Misfit("Roman scenic ground face disconnected")
-        shade=palette[int(rng.choice(3,p=[0.15,0.70,0.15]))]
-        W.solid(f"{name} stone {i}",stone,(1,0,0),fine=0.26,worn=0.06,role=shade)
-        count+=1
-    if count<max(4,int(len(seeds)*0.8)):
+        cells.append((i,cell,_scenic_area(cell)))
+    if len(cells)<max(4,int(len(seeds)*0.8)):
         raise Misfit("Roman civic street lacked its continuous visual coverage")
+    median=float(np.median([item[2] for item in cells]))
+    palette=("rome_road_dark","rome_road_middle","rome_road_light")
+    for i,cell,area in cells:
+        # Preserve per-stone color variety without coupling palette to
+        # local light or surface height.
+        stone=_roman_worn_stone(cell,area,median,rng)
+        shade=palette[int(rng.choice(3,p=[0.15,0.70,0.15]))]
+        W.solid(f"{name} stone {i}",stone,(1,0,0),fine=0.26,
+                worn=0.08+0.05*k["age"],role=shade)
 
 
 def _roman_paving(W,k,opens,y0,y1):
