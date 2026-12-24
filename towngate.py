@@ -636,6 +636,33 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
     W.solid(name,ground,(1,0,0),fine=0.35,worn=0.15,role="civic_earth")
 
 
+def _rear_scenic_context(W,name,side,rr,extent,wing,rear_end,k):
+    """Low, irregular, nonfunctional earthen backdrop for civic scene depth.
+
+    The compact solid is a scenery mass only, no working building, room,
+    roof, defense or structural detail. All numerical choices ours. Keep
+    the existing virtual scene box and actual gateway itself unchanged.
+    """
+    rng=_named_rng(k,name,167)
+    # Use the existing bounded rear context strip, not a new layout or route.
+    a,b=sorted((side*(rr*.65),side*(extent+wing*.54)))
+    xs=np.linspace(a,b,7)
+    outline=[(a,0),(b,0),(b,1.45)]
+    height=np.linspace(2.38,2.02,len(xs))+rng.uniform(-.12,.12,len(xs))
+    if side<0: height=height[::-1]
+    outline.extend((float(x),float(z)) for x,z in zip(xs[-2:0:-1],height[-2:0:-1]))
+    outline.append((a,1.62))
+    center=(a+b)*.5
+    # Separate curved ornament silhouette inside a compact rear strip.
+    sections=[]
+    for y,f in ((rear_end-1.98,.90),(rear_end-1.84,1.),(rear_end-1.66,.95)):
+        pts=[(center+(x-center)*f,z*f) for x,z in outline]
+        sections.append(Pos(0,y,0)*Rot(90,0,0)*Polygon(*pts,align=None))
+    q=loft(sections,ruled=True)
+    if len(q.solids())!=1:raise Misfit("Irregular earthen scenery volume disconnected")
+    W.solid(name,q,(0,0,1),fine=.38,worn=.25,role="clay_plaster_warm" if side<0 else "clay_plaster_mellow")
+
+
 def form(**raw):
     k = _settings(raw)
     rng = np.random.default_rng(k["seed"])
@@ -750,10 +777,8 @@ def form(**raw):
         if k["rooms"]:
             # A modest invented public-side courtyard continuation beyond
             # the placement box, NOT a second gate or defensive structure.
-            q=_macro_core("rear civic courtyard side",rr*0.43,rr+1.65,
-                          rear_end-1.98,rear_end-1.66,0,2.32,k)
-            W.solid("rear civic courtyard side",q,(0,0,1),fine=0.38,
-                    worn=0.24,role="clay_plaster_mellow")
+            for side in (-1,1):
+                _rear_scenic_context(W,f"rear earthen visual context {side}",side,rr,extent,wing,rear_end,k)
     if k["doors"] is not None:
         _,r,spring,_=next(x for x in opens if x[0]==0)
         for side in (-1,1):
