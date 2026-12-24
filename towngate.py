@@ -21,8 +21,8 @@ actual security fittings, defensive performance, or construction plans.
 import math
 import numpy as np
 from base import Misfit
-from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, make_face, loft, extrude
-from work import Work, block, soft, main
+from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, make_face, loft, extrude, Torus
+from work import Work, block, soft, main, turned
 
 BIG = 8.0
 KNOBS = dict(
@@ -62,6 +62,8 @@ STUFF = dict(
     bench=("stone", "#a59680"),
     road=("stone", "#b4a18a"),
     road_muted=("stone", "#a39682"),
+    civic_pottery=("clay", "#ab7653"),
+    civic_pottery_stand=("clay", "#a98b65"),
 )
 PERIOD = {
     # Facade silhouette and scene-scale masonry relief, not block sizes
@@ -636,6 +638,37 @@ def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
     W.solid(name,ground,(1,0,0),fine=0.35,worn=0.15,role="civic_earth")
 
 
+def _civic_clay_vessel(W,name,x,y):
+    """Invented household pottery scenery beside public seating.
+    General Iron II shape/color cues: Jewish Museum 1982-23 (read 2026-12-25;
+    its 40 cm height is the reference, not a copied model) and Ashkelon
+    local pottery Fig 5.55 (read 2026-12-25). All details otherwise ours.
+    No painted lighting, imported image, or functional gate change.
+    """
+    # Rounded ovoid body, short mouth, continuous wall and true interior.
+    outer=turned([(0.018,0.0),(.051,.039),(.091,.104),(.116,.193),
+                  (.113,.263),(.094,.315),(.055,.346),(.047,.360),
+                  (.047,.381),(.055,.392),(.055,.400)])
+    inner=turned([(.014,.022),(.041,.056),(.083,.113),(.104,.192),
+                  (.102,.259),(.085,.310),(.045,.343),(.038,.361),
+                  (.038,.383),(.045,.395),(.045,.416)])
+    jar=outer-inner
+    for side in (-1,1):
+        # Joined clay loops, real apertures and rounded cross-sections.
+        loop=Pos(side*.120,0,.295)*Rot(90,0,0)*Torus(.027,.009)
+        jar=jar+loop
+    if len(jar.solids())!=1 or jar.volume<=0:raise Misfit("Civic jar not one hollow joined scenic solid")
+    jar=Pos(x,y,.022)*jar
+    # Small supporting pottery ring; exact subtract preserves the
+    # real contact surface without overlapping the rounded jar base.
+    stand=Pos(x,y,.032)*Cylinder(.074,.064)
+    stand=stand-(Pos(x,y,.022)*outer)
+    if len(stand.solids())!=1 or stand.volume<=0:raise Misfit("Civic pottery support disconnected")
+    if float((jar & stand).volume)>1e-10:raise Misfit("Scenic pottery overlap")
+    W.solid(name+" hollow jar",jar,(0,0,1),fine=.006,worn=.34,role="civic_pottery")
+    W.solid(name+" pottery support",stand,(0,0,1),fine=.006,worn=.30,role="civic_pottery_stand")
+
+
 def form(**raw):
     k = _settings(raw)
     rng = np.random.default_rng(k["seed"])
@@ -710,6 +743,8 @@ def form(**raw):
         r0 = k["passage"]/2
         x0,x1 = sorted((side*(extent+0.27),side*(extent+1.88)))
         _seat(W,f"street bench {side}",x0,x1,y1+0.20,y1+0.65,rng if k["period"]=="iron" else None)
+        if k["period"]=="iron" and side==-1:
+            _civic_clay_vessel(W,"civic household vessel",side*(extent+2.20),y1+.94)
         if k["period"]!="iron":
             road=soft(block(x0-0.08,x1+0.08,y1+0.73,y1+1.42,0,0.075),0.018)
             W.solid(f"street stone paving {side}",road,(1,0,0),fine=0.28,worn=0.28,role="road")
