@@ -45,9 +45,9 @@ STUFF = dict(
     wall_iron_warm=("brick", "#b39470"),
     wall_iron_mellow=("brick", "#ad9878"),
     clay_plaster=("plaster", "#b99f7e"),
-    clay_plaster_warm=("plaster", "#b39a78"),
-    clay_plaster_mellow=("plaster", "#b3a184"),
-    clay_exposed=("brick", "#a98b67"),
+    clay_plaster_warm=("plaster", "#b18f6b"),
+    clay_plaster_mellow=("plaster", "#b0a48a"),
+    clay_exposed=("brick", "#b09979"),
     civic_earth=("plaster", "#a8946f"),
     wall_bronze=("brick", "#ad825b"),
     wall_babylon=("brick", "#b58a5f"),
@@ -233,7 +233,7 @@ def _crest_trim(name,x0,x1,y0,y1,z1,k):
         return None
     rng=_named_rng(k,name,71)
     xs=np.linspace(x0-0.07,x1+0.07,7)
-    delta=rng.uniform(0.016,0.059,len(xs))
+    delta=rng.uniform(0.020,0.082,len(xs))
     delta[0]=delta[-1]=0.0
     pts=[(float(x),float(z1-d)) for x,d in zip(xs,delta)]
     pts.extend([(float(xs[-1]),z1+0.12),(float(xs[0]),z1+0.12)])
@@ -298,86 +298,106 @@ def _macro_core(name,x0,x1,y0,y1,z0,z1,k):
     return core
 
 
-def _erosion_outline(x0,x1,z0,z1,rng):
-    xs=np.linspace(x0,x1,8)
-    h=z1-z0
-    lower=z0+h*np.clip(0.08+np.convolve(rng.uniform(0.01,0.27,8),[0.22,0.56,0.22],mode="same"),0.03,0.37)
-    upper=z1-h*np.clip(0.08+np.convolve(rng.uniform(0.01,0.30,8),[0.22,0.56,0.22],mode="same"),0.03,0.37)
-    pts=[(float(x),float(z)) for x,z in zip(xs,lower)]
-    pts.extend((float(x),float(z)) for x,z in zip(xs[::-1],upper[::-1]))
-    return _round_outline(pts,min(0.085,0.085*h,0.06*(x1-x0)))
+def _open_round(points,passes=2):
+    """Round an open erosion contour, maintaining its grounded endpoints."""
+    for _ in range(passes):
+        smoothed=[points[0]]
+        for a,b in zip(points[:-1],points[1:]):
+            a=np.asarray(a,float); b=np.asarray(b,float)
+            smoothed.extend((tuple(0.75*a+0.25*b),tuple(0.25*a+0.75*b)))
+        smoothed.append(points[-1])
+        points=smoothed
+    return points
 
 
-def _exposed_substrate(W,name,core,pts,y,side,k,rng,turn=False):
-    """Local recessed brick on the scenic clay mass, true adjacent solids."""
-    back=y-side*0.066
-    cut=_polygon_face(pts,back,side,0.39,0.0,0.0)
-    field=_polygon_face(pts,back,side,0.023,0.0,0.0)
-    xmin=min(x for x,z in pts); xmax=max(x for x,z in pts)
-    zmin=min(z for x,z in pts); zmax=max(z for x,z in pts)
-    rows=max(1,round((zmax-zmin)/0.28))
+def _edge_erosion(name,x0,x1,z0,z1,k,rng):
+    """A broad, asymmetrical loss at the lower edge of the clay coating."""
+    age=k["age"]
+    if age<=0.0:
+        return None
+    w,h=x1-x0,z1-z0
+    # Neither the flat header nor the sides receive a decorative window.
+    # Two different lower-edge fields, the second only on an aged scene.
+    if name=="wing -1 upper wall":
+        xa=x0+0.008
+        xb=xa+w*(0.50+0.25*age)
+        scale=(0.52+0.48*age)
+        contour=np.array([0.28,0.34,0.26,0.30,0.19,0.20,0.11,0.08,0.018])
+    elif name=="wing 1 upper wall" and age>0.30:
+        xb=x1-0.008
+        xa=xb-w*(0.25+0.22*age)
+        scale=(0.50+0.40*age)
+        contour=np.array([0.018,0.08,0.11,0.16,0.24,0.18,0.25,0.30,0.24])
+    else:
+        return None
+    xs=np.linspace(xa,xb,len(contour))
+    jitter=np.convolve(rng.uniform(-0.035,0.035,len(contour)),[0.23,0.54,0.23],mode="same")
+    heights=h*scale*np.clip(contour+jitter,0.012,0.40)
+    upper=_open_round([(float(x),float(z0+d)) for x,d in zip(xs,heights)])
+    # This entire erosion outline meets the stone-foot/clay boundary.
+    # Expanding the upper edge only gives nested taper profiles with the
+    # same X values and the same bottom edge; there is no floating slot.
+    inside=[(float(xa),float(z0)),(float(xb),float(z0))]+upper[::-1]
+    def expanded(factor):
+        return [(x,z0+(z-z0)*factor) for x,z in inside]
+    return inside,expanded(1.18),expanded(1.38)
+
+
+def _shallow_exposed_substrate(W,name,core,region,y,side,k,rng):
+    """Shallow material transition with actual sloping torn-coating edge."""
+    inside,mid,outer=region
+    back=y-side*0.018
+    def section(pts,at):
+        return Pos(0,at,0)*Rot(90,0,0)*Polygon(*pts,align=None)
+    # A true sloped material boundary rather than a deep black rectangular
+    # recess. Contours expand toward the exterior only from the base edge.
+    cut=loft([section(inside,back),section(mid,y+side*0.027),
+              section(outer,y+side*0.32)],ruled=True)
+    if len(cut.solids())!=1:
+        raise Misfit(f"{name}: shallow erosion cutter disconnected")
+    field=_polygon_face(inside,back,side,0.012,0.0,0.0)
+    xmin=min(x for x,z in inside); xmax=max(x for x,z in inside)
+    zmin=min(z for x,z in inside); zmax=max(z for x,z in inside)
+    rows=max(1,round((zmax-zmin)/0.25))
     ze=_course_edges(zmin,zmax,rows,rng,False,False)
     faces=[]
     for j in range(rows):
-        n=max(1,round((xmax-xmin)/0.48))
+        n=max(1,round((xmax-xmin)/0.43))
         xe=_course_edges(xmin,xmax,n,rng,j%2,False)
         for i in range(n):
-            gap=float(rng.uniform(0.009,0.017))
+            gap=float(rng.uniform(0.007,0.014))
             xa,xb=xe[i]+gap/2,xe[i+1]-gap/2
             za,zb=ze[j]+gap/2,ze[j+1]-gap/2
-            # Only confidently fully internal cells become raised face
-            # geometry. Near a torn edge the clay substrate naturally
-            # remains continuous, unlike square omitted backing cells.
-            if xb<=xa or zb<=za or _plaster_relation(xa,xb,za,zb,pts)!="covered":
+            if xb<=xa or zb<=za or _plaster_relation(xa,xb,za,zb,inside)!="covered":
                 continue
-            outline=_angular_points(xa,xb,za,zb,rng,shape=0.40)
-            rise=float(rng.uniform(0.009,0.022))
-            faces.append(_polygon_face(outline,back+side*0.019,side,rise,0.010,0.006))
+            outline=_angular_points(xa,xb,za,zb,rng,shape=0.53)
+            rise=float(rng.uniform(0.005,0.009))
+            # The brick face remains near the surface. No geometric
+            # outline or unrelated decorative trench is added.
+            faces.append(_polygon_face(outline,back+side*0.008,side,rise,0.005,0.0035))
     if faces:
         field=field.fuse(*faces)
     if len(field.solids())!=1:
         raise Misfit(f"{name}: exposed clay region not connected")
-    if turn:
-        cut=Rot(0,0,90)*cut
-        field=Rot(0,0,90)*field
     core=core-cut
     if len(core.solids())!=1:
         raise Misfit(f"{name}: scenic plaster mass separated")
-    W.solid(name+" recessed earthen substrate",field,(0,0,1),fine=0.30,
-            worn=0.20,role="clay_exposed")
+    W.solid(name+" shallow eroded earthen layer",field,(0,0,1),fine=0.30,
+            worn=0.18,role="clay_exposed")
     return core
 
 
 def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
     core=_macro_core(name,x0,x1,y0,y1,z0,z1,k)
-    w,h=x1-x0,z1-z0
+    # A gently softened top on the actually exposed scenic masses; the
+    # optional decorative skyline keeps its exact adjacent contact.
+    if not k["battlements"]:
+        core=soft(core,0.047,lambda e: abs(e.center().Z-z1)<1e-5)
     rng=_named_rng(k,name,113)
-    # Broad *local* exposed zones with mud brick lower than the worn
-    # plaster surface. Side masses are substantially continuous clay;
-    # the wall is never covered in uniform raised toy blocks.
-    region=None
-    if name=="wing -1 upper wall":
-        region=(x0+0.16*w,x0+0.83*w,z0+0.09*h,z0+0.52*h)
-    elif name=="wing 1 upper wall":
-        region=(x0+0.27*w,x0+0.91*w,z0+0.37*h,z0+0.82*h)
-    elif name=="entrance upper scenic wall 0":
-        region=(x0+0.09*w,x0+0.52*w,z0+0.39*h,z0+0.84*h)
-    # Both massive piers remain continuous weathered clay; exposing
-    # the substrate near the decorative wooden face would complicate
-    # the clean material boundary without improving the historic look.
-    if region is not None:
-        pts=_erosion_outline(*region,rng)
-        core=_exposed_substrate(W,name,core,pts,y1,1,k,rng)
-    if name=="wing -1 upper wall":
-        # One side-face erosion region, continuing the same actual clay
-        # material through the small end rather than showing a blank slab.
-        # Local X becomes world Y, local Y becomes -world X.
-        pts=_erosion_outline(y0+0.12*(y1-y0),y1-0.12*(y1-y0),
-                             z0+0.21*h,z0+0.55*h,rng)
-        core=_exposed_substrate(W,name+" exposed end",core,pts,-x0,1,k,rng,turn=True)
+    edge=_edge_erosion(name,x0,x1,z0,z1,k,rng)
+    if edge is not None:
+        core=_shallow_exposed_substrate(W,name,core,edge,y1,1,k,rng)
     if beam_cut is not None:
-        # A real non-overlapping material boundary for the decorative
-        # wood face. It is not a joint or bed for a structural lintel.
         core=core-beam_cut
     crest=_crest_trim(name,x0,x1,y0,y1,z1,k)
     if crest is not None:
