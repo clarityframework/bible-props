@@ -754,6 +754,20 @@ def form(**raw):
                           rear_end-1.98,rear_end-1.66,0,2.32,k)
             W.solid("rear civic courtyard side",q,(0,0,1),fine=0.38,
                     worn=0.24,role="clay_plaster_mellow")
+            # Independently invented nonfunctional domestic scenery mass,
+            # outside the virtual pedestrian placement box and existing
+            # earth patch; no room, working roof, gate, or defensive feature.
+            # General civic depth reference: INPA Tel Beer Sheva guide p.2
+            # (read 2026-12-25 JST). Do not trace the map or mix strata.
+            # Dimensions, profile and placement are entirely ours.
+            xa,xb=-rr-2.85,-rr*.98
+            ya,yb=rear_end-1.91,rear_end-.42
+            zt=2.48
+            domestic=_macro_core("domestic civic background scenery",xa,xb,ya,yb,0,zt,k)
+            domestic=soft(domestic,.045,lambda e:abs(e.center().Z-zt)<1e-5)
+            if len(domestic.solids())!=1:raise Misfit("Domestic scenic volume disconnected")
+            W.solid("domestic civic background scenery",domestic,(0,0,1),
+                    fine=.38,worn=.24,role="clay_plaster_warm")
     if k["doors"] is not None:
         _,r,spring,_=next(x for x in opens if x[0]==0)
         for side in (-1,1):
