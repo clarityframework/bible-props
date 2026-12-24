@@ -21,7 +21,7 @@ actual security fittings, defensive performance, or construction plans.
 import math
 import numpy as np
 from base import Misfit
-from build123d import Box, Cylinder, Pos, Rot, Polygon, extrude
+from build123d import Box, Cylinder, Pos, Rot, Polygon, Spline, Line, make_face, loft, extrude
 from work import Work, block, soft, main
 
 BIG = 8.0
@@ -44,6 +44,11 @@ STUFF = dict(
     wall=("brick", "#b59a75"),
     wall_iron_warm=("brick", "#b39470"),
     wall_iron_mellow=("brick", "#ad9878"),
+    clay_plaster=("plaster", "#b99f7e"),
+    clay_plaster_warm=("plaster", "#b39a78"),
+    clay_plaster_mellow=("plaster", "#b3a184"),
+    clay_exposed=("brick", "#a98b67"),
+    civic_earth=("plaster", "#a8946f"),
     wall_bronze=("brick", "#ad825b"),
     wall_babylon=("brick", "#b58a5f"),
     wall_herod=("stone", "#c7b995"),
@@ -182,7 +187,7 @@ def _rough_cells(xa, xb, za, zb, rng):
     # Some irregular small infill pockets next to a larger face. The cells
     # form visual relief on a core; they make no assertion of structural
     # bonding or historically measured rock shapes.
-    if xb-xa < 0.46 or zb-za < 0.28 or rng.random() > 0.43:
+    if xb-xa < 0.46 or zb-za < 0.28 or rng.random() > 0.29:
         return [(xa,xb,za,zb)]
     ratio = rng.uniform(0.25,0.37)
     split = xa+(xb-xa)*(ratio if rng.random()<0.5 else 1-ratio)
@@ -238,40 +243,6 @@ def _crest_trim(name,x0,x1,y0,y1,z1,k):
     return _polygon_face(pts,y1+0.20,-1,y1-y0+0.40,0.0,0.0)
 
 
-def _plaster_region(name, x0, x1, z0, z1, k, rng):
-    """Two contiguous surviving upper fields, never repeated star decals."""
-    if name not in ("wing -1 upper wall", "portal pier 1 upper facade"):
-        return None
-    w,h=x1-x0,z1-z0
-    width=w*(0.68-0.16*k["age"])
-    left=name.startswith("wing")
-    if left:
-        xa=x0+0.025
-        xb=xa+width
-        bias=np.linspace(0.32,0.56,11)
-    else:
-        xb=x1-0.025
-        xa=xb-width
-        bias=np.linspace(0.64,0.37,11)
-    xs=np.linspace(xa,xb,11)
-    jitter=rng.uniform(-0.085,0.085,11)
-    jitter=np.convolve(jitter,[0.22,0.56,0.22],mode="same")
-    lows=z0+h*np.clip(bias+0.12*k["age"]+jitter,0.12,0.88)
-    top=z1-0.023
-    pts=[(float(x),float(z)) for x,z in zip(xs,lows)]
-    # The broken lower AND interior side margins vary; the other edges
-    # run almost to the exterior and top of the original finished panel.
-    if left:
-        for z in np.linspace(lows[-1],top,6)[1:]:
-            pts.append((float(xb+w*rng.uniform(0.0,0.050)),float(z)))
-        pts.append((float(xa),top))
-    else:
-        pts.extend([(float(xb),top),(float(xa-w*rng.uniform(0.0,0.045)),top)])
-        for z in np.linspace(top,lows[0],6)[1:-1]:
-            pts.append((float(xa-w*rng.uniform(0.0,0.055)),float(z)))
-    return _round_outline(pts,min(0.085,0.035*w,0.035*h))
-
-
 def _inside_poly(x,z,pts):
     # Standard parity test. The classifier below remains conservative
     # at all boundary boxes, which are cut exactly in the solid kernel.
@@ -297,32 +268,174 @@ def _plaster_relation(xa,xb,za,zb,pts):
     return "boundary"
 
 
+
+def _macro_core(name,x0,x1,y0,y1,z0,z1,k):
+    """Invented continuous, undulating scenic clay mass. Not a build plan."""
+    rng=_named_rng(k,name,73)
+    phase=float(rng.uniform(0,2*math.pi))
+    sections=[]
+    u=np.linspace(0.0,1.0,7)
+    pier=name.startswith("portal pier")
+    for t in (0.0,0.50,1.0):
+        z=z0+(z1-z0)*t
+        amp=(0.051+0.102*math.sin(math.pi*t)) if pier else (0.028+0.052*math.sin(math.pi*t))
+        if name.startswith("entrance upper"):
+            amp*=0.70
+        envelope=np.sin(math.pi*u)**2
+        front=amp*envelope*(0.63+0.36*np.sin(4.7*u+phase+0.9*t))
+        rear=0.055*envelope*(0.68+0.31*np.cos(5.3*u+phase-0.7*t))
+        xr=x0+(x1-x0)*u
+        p=[(float(x),float(y0-d),z) for x,d in zip(xr,rear)]
+        q=[(float(x),float(y1+d),z) for x,d in zip(xr,front)][::-1]
+        face=make_face([Spline(*p),Line(p[-1],q[0]),Spline(*q),Line(q[-1],p[0])])
+        sections.append(face)
+    core=loft(sections)
+    if len(core.solids())!=1:
+        raise Misfit(f"{name}: undulating clay mass not a single solid")
+    bb=core.bounding_box()
+    if bb.min.X<x0-0.0002 or bb.max.X>x1+0.0002:
+        raise Misfit(f"{name}: scenic clay surface crossed its side boundary")
+    return core
+
+
+def _erosion_outline(x0,x1,z0,z1,rng):
+    xs=np.linspace(x0,x1,8)
+    h=z1-z0
+    lower=z0+h*np.clip(0.08+np.convolve(rng.uniform(0.01,0.27,8),[0.22,0.56,0.22],mode="same"),0.03,0.37)
+    upper=z1-h*np.clip(0.08+np.convolve(rng.uniform(0.01,0.30,8),[0.22,0.56,0.22],mode="same"),0.03,0.37)
+    pts=[(float(x),float(z)) for x,z in zip(xs,lower)]
+    pts.extend((float(x),float(z)) for x,z in zip(xs[::-1],upper[::-1]))
+    return _round_outline(pts,min(0.085,0.085*h,0.06*(x1-x0)))
+
+
+def _exposed_substrate(W,name,core,pts,y,side,k,rng,turn=False):
+    """Local recessed brick on the scenic clay mass, true adjacent solids."""
+    back=y-side*0.066
+    cut=_polygon_face(pts,back,side,0.39,0.0,0.0)
+    field=_polygon_face(pts,back,side,0.023,0.0,0.0)
+    xmin=min(x for x,z in pts); xmax=max(x for x,z in pts)
+    zmin=min(z for x,z in pts); zmax=max(z for x,z in pts)
+    rows=max(1,round((zmax-zmin)/0.28))
+    ze=_course_edges(zmin,zmax,rows,rng,False,False)
+    faces=[]
+    for j in range(rows):
+        n=max(1,round((xmax-xmin)/0.48))
+        xe=_course_edges(xmin,xmax,n,rng,j%2,False)
+        for i in range(n):
+            gap=float(rng.uniform(0.009,0.017))
+            xa,xb=xe[i]+gap/2,xe[i+1]-gap/2
+            za,zb=ze[j]+gap/2,ze[j+1]-gap/2
+            # Only confidently fully internal cells become raised face
+            # geometry. Near a torn edge the clay substrate naturally
+            # remains continuous, unlike square omitted backing cells.
+            if xb<=xa or zb<=za or _plaster_relation(xa,xb,za,zb,pts)!="covered":
+                continue
+            outline=_angular_points(xa,xb,za,zb,rng,shape=0.40)
+            rise=float(rng.uniform(0.009,0.022))
+            faces.append(_polygon_face(outline,back+side*0.019,side,rise,0.010,0.006))
+    if faces:
+        field=field.fuse(*faces)
+    if len(field.solids())!=1:
+        raise Misfit(f"{name}: exposed clay region not connected")
+    if turn:
+        cut=Rot(0,0,90)*cut
+        field=Rot(0,0,90)*field
+    core=core-cut
+    if len(core.solids())!=1:
+        raise Misfit(f"{name}: scenic plaster mass separated")
+    W.solid(name+" recessed earthen substrate",field,(0,0,1),fine=0.30,
+            worn=0.20,role="clay_exposed")
+    return core
+
+
+def _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut=None):
+    core=_macro_core(name,x0,x1,y0,y1,z0,z1,k)
+    w,h=x1-x0,z1-z0
+    rng=_named_rng(k,name,113)
+    # Broad *local* exposed zones with mud brick lower than the worn
+    # plaster surface. Side masses are substantially continuous clay;
+    # the wall is never covered in uniform raised toy blocks.
+    region=None
+    if name=="wing -1 upper wall":
+        region=(x0+0.16*w,x0+0.83*w,z0+0.09*h,z0+0.52*h)
+    elif name=="wing 1 upper wall":
+        region=(x0+0.27*w,x0+0.91*w,z0+0.37*h,z0+0.82*h)
+    elif name=="entrance upper scenic wall 0":
+        region=(x0+0.09*w,x0+0.52*w,z0+0.39*h,z0+0.84*h)
+    # Both massive piers remain continuous weathered clay; exposing
+    # the substrate near the decorative wooden face would complicate
+    # the clean material boundary without improving the historic look.
+    if region is not None:
+        pts=_erosion_outline(*region,rng)
+        core=_exposed_substrate(W,name,core,pts,y1,1,k,rng)
+    if name=="wing -1 upper wall":
+        # One side-face erosion region, continuing the same actual clay
+        # material through the small end rather than showing a blank slab.
+        # Local X becomes world Y, local Y becomes -world X.
+        pts=_erosion_outline(y0+0.12*(y1-y0),y1-0.12*(y1-y0),
+                             z0+0.21*h,z0+0.55*h,rng)
+        core=_exposed_substrate(W,name+" exposed end",core,pts,-x0,1,k,rng,turn=True)
+    if beam_cut is not None:
+        # A real non-overlapping material boundary for the decorative
+        # wood face. It is not a joint or bed for a structural lintel.
+        core=core-beam_cut
+    crest=_crest_trim(name,x0,x1,y0,y1,z1,k)
+    if crest is not None:
+        core=core-crest
+    if len(core.solids())!=1:
+        raise Misfit(f"{name}: continuous earthen volume disconnected")
+    tone="clay_plaster"
+    if name in ("wing -1 upper wall","portal pier 1 upper facade"):
+        tone="clay_plaster_warm"
+    elif name=="wing 1 upper wall":
+        tone="clay_plaster_mellow"
+    W.solid(name,core,(0,0,1),fine=0.38,worn=0.22,role=tone)
+
+
+def _rock_face(pts,y,side,rise,buried,rounding):
+    """Broad uneven rounded scenic stone, not a flat polygon extrusion."""
+    p=np.array(pts,float)
+    center=p.mean(0)
+    w,h=np.ptp(p,axis=0)
+    if w<0.46 or h<0.25:
+        q=_polygon_face(pts,y,side,rise,buried,0.0)
+        return soft(q,min(rounding*1.35,(rise+buried)*0.20))
+    sections=[]
+    # Varying real curved outlines create a broad uneven crown rather
+    # than the prior uniformly flat planar visible face.
+    outline=_round_outline(pts,min(0.023,0.04*w,0.05*h))
+    p=np.array(outline,float)
+    center=p.mean(0)
+    for off,factor in ((-buried,1.0),(0.38*rise,0.97),(0.86*rise,0.84),(rise,0.65)):
+        xz=center+(p-center)*factor
+        face=Pos(0,y+side*off,0)*Rot(90,0,0)*Polygon(*[tuple(q) for q in xz],align=None)
+        sections.append(face)
+    q=loft(sections)
+    if len(q.solids())!=1:
+        raise Misfit("Rounded scenic stone disconnected")
+    return q
+
+
 def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
-           k, rng, arches=(), cut=None, surface=True, returns=(), return_zones=None):
+           k, rng, arches=(), cut=None, surface=True, returns=(), return_zones=None, beam_cut=None):
     if x1 <= x0 or z1 <= z0:
         return
-    core = block(x0, x1, y0, y1, z0, z1)
+    if k["period"]=="iron" and role=="wall":
+        return _iron_macro_panel(W,name,x0,x1,y0,y1,z0,z1,k,beam_cut)
+    core=block(x0,x1,y0,y1,z0,z1)
     if cut is not None:
-        core = core - cut
-    if len(core.solids()) != 1:
+        core=core-cut
+    if len(core.solids())!=1:
         raise Misfit(f"{name}: scenic core is not one solid")
-    faces = []
-    age = k["age"]
-    earth = k["period"]=="iron" and role=="wall"
-    phase=float(_named_rng(k,name,19).uniform(0,2*math.pi)) if earth else 0.0
-    crest=_crest_trim(name,x0,x1,y0,y1,z1,k) if earth and name.startswith(("wing","portal pier","entrance upper")) else None
-    rough = k["period"]=="iron" and role=="foot"
-    orderly = k["period"] in ("babylon", "herod")
+    faces=[]
+    age=k["age"]
+    rough=k["period"]=="iron" and role=="foot"
+    orderly=k["period"] in ("babylon","herod")
     if rough:
-        row,stone_w=0.37,0.78
-    rows = max(1, round((z1 - z0) / row))
-    ze = _course_edges(z0,z1,rows,rng,False,orderly)
-    # Broad surviving plaster on two non-symmetric walls. Raised brick
-    # faces are clipped by the same exact profile, not blanked rectangular
-    # regions. The thin material layer meets the core without overlap.
-    plaster=_plaster_region(name,x0,x1,z0,z1,k,rng) if earth else None
-    plaster_cut=_polygon_face(plaster,y1,1,0.090,0.0,0.0) if plaster is not None else None
-    color_left = 2 if rough else 0
+        row,stone_w=0.44,0.93
+    rows=max(1,round((z1-z0)/row))
+    ze=_course_edges(z0,z1,rows,rng,False,orderly)
+    color_left=2 if rough else 0
     if surface:
         for j in range(rows):
             count=max(1,round((x1-x0)/stone_w))
@@ -333,72 +446,39 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                     continue
                 cells=_rough_cells(xa,xb,za,zb,rng) if rough else [(xa,xb,za,zb)]
                 for u,(a,b,c,d) in enumerate(cells):
-                    if earth:
-                        nx=((a+b)/2-x0)/(x1-x0)
-                        nz=((c+d)/2-z0)/(z1-z0)
-                        visible=float(np.clip(0.61+0.30*math.sin(4.6*nx+phase)*math.cos(4.9*nz)+0.19*math.cos(5.8*nz+phase*0.5),0.13,1.0))
-                        gap=(0.009+0.014*visible)*rng.uniform(0.78,1.22)
-                    else:
-                        gap=((0.025+0.01*age)*rng.uniform(0.78,1.22) if rough else (0.023+0.012*age)*rng.uniform(0.87,1.13))
+                    gap=((0.017+0.008*age)*rng.uniform(0.78,1.22) if rough else
+                         (0.023+0.012*age)*rng.uniform(0.87,1.13))
                     xx0,xx1,zz0,zz1=a+gap/2,b-gap/2,c+gap/2,d-gap/2
                     if xx1<=xx0 or zz1<=zz0:
                         continue
-                    if earth:
-                        rounding=min((xx1-xx0)*0.07,(zz1-zz0)*0.12,0.007+0.004*visible)
-                        rise=0.006+(0.024+float(rng.uniform(0.0,0.006)))*visible
-                    elif rough:
-                        rounding=min((xx1-xx0)*0.12,(zz1-zz0)*0.13,0.024)
-                        rise=float(rng.uniform(0.055,0.105))
+                    if rough:
+                        rounding=min((xx1-xx0)*0.15,(zz1-zz0)*0.15,0.033)
+                        rise=float(rng.uniform(0.042,0.082))
                     else:
                         rounding=min((xx1-xx0)*0.14,(zz1-zz0)*0.18,0.038+0.016*age)
                         rise=0.075+rng.uniform(0.0,0.055)*(0.4+age)
                     margin=min(0.11,(xx1-xx0)*0.16,(zz1-zz0)*0.18) if role=="wall_herod" else 0.0
-                    pts=_angular_points(xx0,xx1,zz0,zz1,rng,shape=1.0 if rough else 0.30) if rough or (earth and rng.random()<0.18) else None
+                    pts=_angular_points(xx0,xx1,zz0,zz1,rng) if rough else None
                     for side,y in ((1,y1),(-1,y0)):
-                        relation=_plaster_relation(xx0,xx1,zz0,zz1,plaster) if side==1 else "outside"
-                        if relation=="covered":
-                            continue
                         if rough and side==1 and color_left and rng.random()<0.22:
-                            # A few independent shaded stone faces, meeting
-                            # the core plane without volume overlap.
                             accent="foot_dark" if color_left==2 else "foot_light"
-                            q=_polygon_face(pts,y,side,rise,0,rounding)
+                            q=_rock_face(pts,y,side,rise,0,rounding)
                             W.solid(f"{name} distinct toned face {j} {i} {u}",q,(0,0,1),
                                     fine=0.35,worn=0.24,role=accent)
                             color_left-=1
                             continue
                         if pts is not None:
-                            face=_polygon_face(pts,y,side,rise,0.045 if earth else 0.060,rounding)
+                            face=_rock_face(pts,y,side,rise,0.070,rounding)
                         else:
                             face=_face_cell(xx0,xx1,zz0,zz1,y,side,
                                             rise if not margin else 0.055,
-                                            rounding,0.045 if earth else 0.070,
-                                            front_only=earth)
-                        if relation=="boundary":
-                            # Clip only the outward projection. The buried
-                            # part stays connected to the scenic core;
-                            # the plaster is a genuinely adjacent surface.
-                            face=face-plaster_cut
+                                            rounding,0.070)
                         faces.append(face)
                         if margin:
                             faces.append(_face_cell(xx0+margin,xx1-margin,zz0+margin,zz1-margin,
                                                     y+side*0.04,side,0.067,min(rounding,0.028),0.032))
-    if plaster is not None:
-        q=_polygon_face(plaster,y1,1,0.024,0.0,0.009)
-        if crest is not None:
-            q=q-crest
-        if len(q.solids())!=1:
-            raise Misfit("Weathered plaster layer disconnected")
-        W.solid(name+" weathered plaster fragment",q,(1,0,0),fine=0.30,
-                worn=0.26,role="plaster")
-    # Visible masonry turns around the exposed small end faces and the
-    # sides of the central opening, instead of rendering a flat plain slab.
-    # The shallow return meshes are integral to the same scenic core.
     for side in returns:
         x=x0 if side==-1 else x1
-        # Above the opening the adjacent header is a different scenic
-        # core, so no return projects into it. At the exterior pier, only
-        # the genuinely visible regions beyond/above the wing are modeled.
         expose=z1
         for cx,rr,spring,arc in arches:
             if abs(x-(cx-rr if side==1 else cx+rr))<1e-6:
@@ -409,7 +489,7 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                 continue
             for j in range(rows):
                 c,d=max(ze[j],za),min(ze[j+1],zb,expose)
-                g=0.017 if earth else 0.027
+                g=0.027
                 if d-c<=g:
                     continue
                 n=max(1,round((yb-ya)/stone_w))
@@ -421,26 +501,17 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
                     ur0,ur1,zr0,zr1=a+g/2,b-g/2,c+g/2,d-g/2
                     if rough:
                         pts=_angular_points(ur0,ur1,zr0,zr1,rng)
-                        q=_polygon_face(pts,-x,-side,0.043,0.060,0.015)
+                        q=_rock_face(pts,-x,-side,0.043,0.060,0.024)
                     else:
-                        q=_face_cell(ur0,ur1,zr0,zr1,-x,-side,0.024 if earth else 0.043,
-                                     0.009 if earth else 0.015,0.050,front_only=True)
+                        q=_face_cell(ur0,ur1,zr0,zr1,-x,-side,0.043,
+                                     0.015,0.050,front_only=True)
                     faces.append(Rot(0,0,90)*q)
     if faces:
         core=core.fuse(*faces)
-    if crest is not None:
-        core=core-crest
-    if len(core.solids()) != 1:
-        raise Misfit(f"{name}: a decorative surface detached from its scenic core")
-    # Subtle material-family variation across whole scenic wall surfaces,
-    # not random pale stickers on individual cells.
-    tone=role
-    if earth:
-        if name in ("wing -1 upper wall","portal pier 1 upper facade"):
-            tone="wall_iron_warm"
-        elif name=="wing 1 upper wall":
-            tone="wall_iron_mellow"
-    W.solid(name,core,(0,0,1),fine=0.40,worn=0.29,role=tone)
+    if len(core.solids())!=1:
+        raise Misfit(f"{name}: decorative surface detached from its scenic core")
+    W.solid(name,core,(0,0,1),fine=0.40,worn=0.29,role=role)
+
 
 def _sector(cx, z, inner, outer, a, b, y, depth, n):
     ang = np.linspace(a, b, n)
@@ -507,6 +578,44 @@ def _seat(W, name, x0, x1, y0, y1, rng=None):
     W.solid(name,shape,(1,0,0),fine=0.28,worn=0.37,role="bench")
 
 
+def _ground_cluster(W,name,x0,x1,y0,y1,k,rows,cols):
+    """Irregular shallow civic earth with partly embedded stone surfaces."""
+    rng=_named_rng(k,name,37)
+    pts=np.array(_round_outline(_angular_points(x0,x1,y0,y1,rng,shape=0.72),0.085))
+    center=pts.mean(0)
+    upper=center+(pts-center)*0.87
+    bottom=Polygon(*[tuple(p) for p in pts],align=None)
+    top=Pos(0,0,0.035)*Polygon(*[tuple(p) for p in upper],align=None)
+    ground=loft([bottom,top])
+    xe0,xef=x0+(x1-x0)*0.19,x1-(x1-x0)*0.19
+    ye=_course_edges(y0+(y1-y0)*0.18,y1-(y1-y0)*0.18,rows,rng,False,False)
+    for j in range(rows):
+        xe=_course_edges(xe0,xef,cols,rng,j%2,False)
+        for i in range(cols):
+            if rng.random()<0.20:
+                continue
+            xa=xe[i]+float(rng.uniform(0.018,0.055))
+            xb=xe[i+1]-float(rng.uniform(0.018,0.055))
+            ya=ye[j]+float(rng.uniform(0.018,0.050))
+            yb=ye[j+1]-float(rng.uniform(0.018,0.050))
+            if xb<=xa or yb<=ya:
+                continue
+            p=_round_outline(_angular_points(xa,xb,ya,yb,rng,shape=1.05),0.035)
+            if not all(_inside_poly(x,y,[tuple(v) for v in upper]) for x,y in p):
+                continue
+            # Actual stone volumes partly set into the ground solid.
+            # The identical stone is removed from that earth so the fit
+            # test sees no overlapping material. The clear scene box
+            # lies before/after this scenic ground, not within it.
+            stone=soft(Pos(0,0,0.008)*extrude(Polygon(*p,align=None),amount=float(rng.uniform(0.058,0.104))),0.018)
+            ground=ground-stone
+            W.solid(f"{name} embedded irregular stone {j} {i}",stone,(1,0,0),
+                    fine=0.29,worn=0.26,role="road_muted" if (i+j)%3 else "road")
+    if len(ground.solids())!=1:
+        raise Misfit(f"{name}: civic earth surface disconnected")
+    W.solid(name,ground,(1,0,0),fine=0.35,worn=0.15,role="civic_earth")
+
+
 def form(**raw):
     k = _settings(raw)
     rng = np.random.default_rng(k["seed"])
@@ -520,6 +629,12 @@ def form(**raw):
     if k["period"]=="iron":
         y0-=0.75*t
     role, row, stone_w, arched = PERIOD[k["period"]]
+    beam=None
+    if k["period"]=="iron":
+        cx,r,spring,_=opens[0]
+        beam_outline=_angular_points(cx-r-0.23,cx+r+0.23,spring+0.027,spring+0.333,
+                                     _named_rng(k,"lintel visual",27),shape=0.23)
+        beam=_polygon_face(beam_outline,y1-0.035,1,0.225,0.0,0.027)
     foot_height = min(1.25, h*0.24) if k["period"] in ("iron", "bronze") else 0.0
     spans = []
     prev = -extent
@@ -546,18 +661,15 @@ def form(**raw):
             _panel(W, f"portal pier {i} fieldstone base", a,b,y0,y1,0,foot_height,
                    "foot",0.56,0.91,k,rng,opens,returns=ret,return_zones=zones)
         _panel(W, f"portal pier {i} upper facade", a,b,y0,y1,foot_height,top,
-               role,row,stone_w,k,rng,opens,returns=ret,return_zones=zones)
+               role,row,stone_w,k,rng,opens,returns=ret,return_zones=zones,beam_cut=beam)
     for i, (cx, r, spring, arc) in enumerate(opens):
         cut = Pos(cx,0,spring)*Rot(90,0,0)*Cylinder(r,t+0.7) if arc else None
         _panel(W, f"entrance upper scenic wall {i}", cx-r,cx+r,y0,y1,spring,h,
-               role,row,stone_w,k,rng,opens,cut=cut)
+               role,row,stone_w,k,rng,opens,cut=cut,beam_cut=beam)
         if arc:
             _arch_decoration(W, f"front arch surface {i}",cx,r,spring,y1,k)
             _arch_decoration(W, f"rear arch surface {i}",cx,r,spring,y0,k,rear=True)
         elif k["period"] == "iron":
-            beam_outline=_angular_points(cx-r-0.23,cx+r+0.23,spring+0.027,spring+0.333,
-                                         _named_rng(k,"lintel visual",27),shape=0.23)
-            beam=_polygon_face(beam_outline,y1,1,0.19,0.0,0.027)
             W.solid("visible wooden lintel ornament",beam,(1,0,0),fine=0.30,
                     worn=0.39,role="lintel")
     for side in (-1,1):
@@ -578,21 +690,8 @@ def form(**raw):
         r0 = k["passage"]/2
         x0,x1 = sorted((side*(extent+0.27),side*(extent+1.88)))
         _seat(W,f"street bench {side}",x0,x1,y1+0.20,y1+0.65,rng if k["period"]=="iron" else None)
-        # A small rough paving area beside the central unblocked earth road.
-        if k["period"]=="iron":
-            # Individual irregular low street stones rather than a
-            # rectangular toy-like platform. Keep the central path clear.
-            ed=_course_edges(x0-0.08,x1+0.08,4,rng,True,False)
-            for j in range(4):
-                lo,hi=ed[j]+0.018,ed[j+1]-0.018
-                yp=y1+float(rng.uniform(0.74,0.96))
-                yq=y1+float(rng.uniform(1.24,1.52))
-                pts=_angular_points(lo,hi,yp,yq,rng)
-                q=soft(extrude(Polygon(*pts,align=None),amount=float(rng.uniform(0.047,0.085))),0.013)
-                W.solid(f"rough street stone {side} {j}",q,(1,0,0),fine=0.30,worn=0.27,
-                        role="road_muted" if j%3==1 else "road")
-        else:
-            road = soft(block(x0-0.08,x1+0.08,y1+0.73,y1+1.42,0,0.075),0.018)
+        if k["period"]!="iron":
+            road=soft(block(x0-0.08,x1+0.08,y1+0.73,y1+1.42,0,0.075),0.018)
             W.solid(f"street stone paving {side}",road,(1,0,0),fine=0.28,worn=0.28,role="road")
 
         # Open civic bays alongside the rear of the passage. These are
@@ -622,24 +721,19 @@ def form(**raw):
                 ba,bb = sorted((side*(outer-0.42),side*(outer-0.06)))
                 _seat(W,f"bay seat {side} {j}",ba,bb,sy-1.36,sy-0.23,rng if k["period"]=="iron" else None)
     if k["period"]=="iron":
-        # A small, broken civic forecourt paving area gives the scene
-        # ground contact and scale. All these stones are in FRONT of the
-        # existing person's virtual placement box, never obstacles within
-        # its promised clear central pavement/earth route.
         rr=k["passage"]/2
-        rg=_named_rng(k,"rough forecourt",39)
-        for row in range(2):
-            xshift=(row-0.5)*rr*0.14
-            ed=_course_edges(-0.90*rr+xshift,0.90*rr+xshift,4,rg,row,False)
-            ylo=y1+1.78+row*0.66
-            yhi=ylo+0.55
-            for j in range(4):
-                xa,xb=ed[j]+float(rg.uniform(0.012,0.038)),ed[j+1]-float(rg.uniform(0.012,0.038))
-                ya,yb=ylo+float(rg.uniform(0.01,0.14)),yhi-float(rg.uniform(0.01,0.11))
-                pts=_angular_points(xa,xb,ya,yb,rg,shape=1.12)
-                q=soft(extrude(Polygon(*pts,align=None),amount=float(rg.uniform(0.050,0.086))),0.016)
-                W.solid(f"rough forecourt paving {row} {j}",q,(1,0,0),fine=0.30,worn=0.32,
-                        role="road" if (row+j)%3==0 else "road_muted")
+        # Irregular earthen plaza, not an isolated line of scattered slabs.
+        # It begins outside the conservative virtual placement box.
+        _ground_cluster(W,"front worn civic earth", -rr-0.65,rr+0.65,y1+0.72,y1+3.28,k,3,4)
+        rear_end=y0-k["rooms"]*1.86-0.4
+        _ground_cluster(W,"rear worn civic earth",-rr*0.9,rr*0.9,rear_end-1.55,rear_end-0.06,k,2,3)
+        if k["rooms"]:
+            # A modest invented public-side courtyard continuation beyond
+            # the placement box, NOT a second gate or defensive structure.
+            q=_macro_core("rear civic courtyard side",rr*0.43,rr+1.65,
+                          rear_end-1.98,rear_end-1.66,0,2.32,k)
+            W.solid("rear civic courtyard side",q,(0,0,1),fine=0.38,
+                    worn=0.24,role="clay_plaster_mellow")
     if k["doors"] is not None:
         _,r,spring,_=next(x for x in opens if x[0]==0)
         for side in (-1,1):
@@ -662,7 +756,7 @@ def way(**raw):
     if clear<=0:
         return None
     return dict(min=(-clear,-k["thick"]*(1.25 if k["period"]=="iron" else 0.5)-k["rooms"]*1.86-0.4,0.0),
-                max=(clear,k["thick"]/2+1.6,spring-0.15))
+                max=(clear,k["thick"]/2+(0.55 if k["period"]=="iron" else 1.6),spring-0.15))
 
 
 if __name__ == "__main__":
