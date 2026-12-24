@@ -812,10 +812,62 @@ def _roman_paving(W,k,opens,y0,y1):
     # The two touching polygons represent only the appearance of a
     # public paved ground surface in the scene. Individual irregular
     # stones directly contact the earth plane, without a pale stage base.
-    _roman_street_field(W,"Roman inner civic paving",y0-1.55,threshold,
-                        -narrow,narrow,-narrow,narrow,3,k)
+    _roman_street_field(W,"Roman inner civic paving",y0-4.45,threshold,
+                        -narrow,narrow,-narrow,narrow,5,k)
     _roman_street_field(W,"Roman foreground civic paving",threshold,y1+5.75,
                         -narrow,narrow,-broad-0.11,broad+0.23,6,k)
+
+
+def _roman_civic_lane_frontage(W,k,opens,y0):
+    """A low, one-sided civic scene backdrop outside the virtual actor area.
+
+    This continuous visual frontage is solely for street depth and
+    material coherence. It is not an interior, building system, defensive
+    feature, access plan, or reconstruction of a particular ancient site.
+    """
+    r=k["passage"]/2
+    extent=max(abs(c)+rr for c,rr,_,_ in opens)
+    xs=-r-0.34
+    xe=-min(extent-0.25,r+1.95)
+    yf=y0-0.37
+    yb=y0-4.13
+    zstone=0.73
+    top=2.14
+    # One simple chamfered scenic outline. The two material volumes have
+    # exactly the same footprint and a common, non-overlapping boundary.
+    outline=[(xe+0.13,yb),(xs-0.16,yb),(xs,yb+0.17),
+             (xs,yf-0.15),(xs-0.14,yf),(xe+0.12,yf),
+             (xe,yf-0.15),(xe,yb+0.16)]
+    outline=_round_outline(outline,0.045)
+    profile=Polygon(*outline,align=None)
+    core=extrude(profile,amount=zstone)
+    warm=Pos(0,0,zstone)*extrude(profile,amount=top-zstone)
+    warm=soft(warm,0.032,lambda edge: abs(edge.center().Z-top)<1e-5)
+    rng=_named_rng(k,"Roman low civic lane material",88)
+    faces=[]
+    # The existing earth-stone visual treatment continues along the
+    # street-facing face and its visible end, not a structural stone model.
+    for start,end,at,turned in ((yb+0.24,yf-0.23,-xs,True),(xe+0.20,xs-0.21,yf,False)):
+        ze=_course_edges(0,zstone,2,rng,False,False)
+        for j in range(2):
+            xe2=_course_edges(start,end,max(1,round((end-start)/0.61)),rng,j%2,False)
+            for i in range(len(xe2)-1):
+                a,b=xe2[i]+0.008,xe2[i+1]-0.008
+                c,d=ze[j]+0.008,ze[j+1]-0.008
+                if b<=a or d<=c:
+                    continue
+                p=_round_outline(_angular_points(a,b,c,d,rng,shape=0.64),0.022)
+                q=_polygon_face(p,at,-1 if turned else 1,
+                                float(rng.uniform(0.026,0.047)),0.040,0.0)
+                faces.append(Rot(0,0,90)*q if turned else q)
+    if faces:
+        core=core.fuse(*faces)
+    if len(core.solids())!=1 or len(warm.solids())!=1:
+        raise Misfit("Roman scenic civic frontage material disconnected")
+    W.solid("Roman rear civic frontage rough base",core,(0,0,1),
+            fine=0.38,worn=0.22,role="rome_rubble")
+    W.solid("Roman rear civic frontage warm surface",warm,(0,0,1),
+            fine=0.38,worn=0.17,role="rome_plaster_ochre")
 
 
 def form(**raw):
@@ -926,6 +978,7 @@ def form(**raw):
                 ba,bb = sorted((side*(outer-0.42),side*(outer-0.06)))
                 _seat(W,f"bay seat {side} {j}",ba,bb,sy-1.36,sy-0.23,rng if k["period"]=="iron" else None)
     if k["period"]=="rome":
+        _roman_civic_lane_frontage(W,k,opens,y0)
         _roman_paving(W,k,opens,y0,y1)
     if k["period"]=="iron":
         rr=k["passage"]/2
