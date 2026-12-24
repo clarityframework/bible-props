@@ -447,6 +447,44 @@ def _rock_face(pts,y,side,rise,buried,rounding):
     return q
 
 
+def _worn_decorative_cap(original,cx,width,y,z0,z1):
+    """One cosmetic loss on the exposed corner of a nonfunctional relief.
+
+    A single shallow, asymmetrical scenic subtraction inside the old
+    ornament's volume. No opening, facade core, structural shape, or
+    functional building feature is altered.
+    """
+    before=original.solids()
+    if len(before)!=1:
+        raise Misfit("Original scenic cap not one solid")
+    before=before[0]
+    h=z1-z0
+    outline=np.asarray([(0.16,-0.30),(0.70,-0.30),(0.70,0.72),
+                        (0.51,0.60),(0.35,0.30),(0.17,0.10)],float)
+    # Only the exposed lower corner; one slanted, irregular chip face.
+    # Values are invented proportions for a film appearance, not measured
+    # historic or practical architectural details.
+    anchor=np.array([0.65,-0.14])
+    inner=anchor+(outline-anchor)*0.34
+    profiles=[]
+    front=y+0.055
+    for points,depth in ((inner,front-0.0275),(outline,front+0.008)):
+        xz=[(float(cx+width*u),float(z0+h*v)) for u,v in points]
+        profiles.append(Pos(0,depth,0)*Rot(90,0,0)*Polygon(*xz,align=None))
+    loss=loft(profiles,ruled=True)
+    if len(loss.solids())!=1:
+        raise Misfit("Scenic cap chip cutter disconnected")
+    worn=(before-loss).solids()
+    if len(worn)!=1:
+        raise Misfit("Scenic cap chip detached visible relief")
+    worn=worn[0]
+    removed=before.volume-worn.volume
+    if (not worn.is_valid or not worn.is_manifold or
+        not math.isfinite(removed) or removed<=0 or removed>before.volume*0.12):
+        raise Misfit("Scenic cap chip exceeds its local appearance trial")
+    return worn
+
+
 def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
            k, rng, arches=(), cut=None, surface=True, returns=(), return_zones=None, beam_cut=None):
     if x1 <= x0 or z1 <= z0:
@@ -558,11 +596,12 @@ def _panel(W, name, x0, x1, y0, y1, z0, z1, role, row, stone_w,
         cap=min((x1-x0)*0.35,0.44)
         a,b=z0+0.24,z1-0.31
         if b-a>0.64:
-            faces.extend((
-                soft(block(cx-w/2,cx+w/2,y1-0.035,y1+0.045,a+0.10,b-0.10),0.020),
-                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,a,a+0.17),0.018),
-                soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,b-0.17,b),0.018),
-            ))
+            strip=soft(block(cx-w/2,cx+w/2,y1-0.035,y1+0.045,a+0.10,b-0.10),0.020)
+            lower=soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,a,a+0.17),0.018)
+            upper=soft(block(cx-cap/2,cx+cap/2,y1-0.035,y1+0.055,b-0.17,b),0.018)
+            if name=="portal pier 2 upper facade":
+                lower=_worn_decorative_cap(lower,cx,cap,y1,a,a+0.17)
+            faces.extend((strip,lower,upper))
     if faces:
         core=core.fuse(*faces)
     if len(core.solids())!=1:
