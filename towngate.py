@@ -140,10 +140,11 @@ def form(**raw):
  # Same continuous earth material on either side of the former seam.
  # Broad principal stones with smaller packed scenic faces below, using
  # weighted cells rather than an evenly spaced stone grid.
- pts=np.array([[-.83,.36],[-.43,.32],[-.03,.39],[.35,.29],[.79,.40],[-.93,.10],[-.66,.09],[-.31,.10],[.13,.09],[.57,.09],[.92,.10]])
+ pts=np.array([[-.83,.33],[-.43,.37],[-.03,.29],[.35,.39],[.79,.34],[-.93,.10],[-.72,.07],[-.51,.12],[-.18,.06],[.00,.08],[.62,.10],[.85,.07],[-.65,.51],[.12,.51],[.62,.51]])
  pts+=rng.uniform(-.013,.013,pts.shape)
- weights=np.array([.020,.014,.027,.023,.026,-.008,-.012,-.010,-.012,-.010,-.009])
+ weights=np.array([.020,.014,.027,.023,.026,-.008,-.012,-.010,-.012,-.010,-.009,-.010,.002,.008,.000])
  for i,site in enumerate(pts):
+  if i>=12:continue # local earth pocket, not a regular stone row
   p=clipped_cell(site,pts,weights[i],weights)
   corner=cell_rock(p,rng);foot=single(foot-corner,'matrix after face partition')
   W.solid('irregular stone '+str(i),corner,fine=.080,worn=.12,role=['stone_gray','stone_warm','stone_cool','stone_gray','stone_pale'][i%5])
