@@ -43,16 +43,16 @@ def rock(x0,x1,z0,z1,rng):
  h=float(rng.uniform(.012,.034))
  # The sections taper to a broad, irregular visible face; shallow relief only.
  return single(loft([profile(c+(p-c)*.92,-.045),profile(p,-.008),profile(c+d*.4+(p-c)*.88,h)],ruled=True),'stone')
-def clipped_cell(site,others):
+def clipped_cell(site,others,weight,weights):
  # Exact 2D half-plane clipping of a scenic bounded face against other sites.
  # Site positions are ours; no traced stone geometry.
  pts=np.array([[-1,.02],[1,.02],[1,.52],[-1,.52]],float)
- for other in others:
+ for other,other_weight in zip(others,weights):
   d=other-site
   if np.linalg.norm(d)<1e-10:continue
   mid=(other+site)*.5;out=[]
   for a,b in zip(pts,np.roll(pts,-1,axis=0)):
-   da=float((a-mid)@d);db=float((b-mid)@d)
+   da=float((a-mid)@d)-(weight-other_weight)/2;db=float((b-mid)@d)-(weight-other_weight)/2
    ia=da<=0.;ib=db<=0.
    if ia:out.append(a)
    if ia!=ib:out.append(a+(b-a)*(da/(da-db)))
@@ -64,8 +64,8 @@ def cell_rock(p,rng):
  # One corner chamfer without making round marbles. Inset remains in convex cell.
  q=[]
  for a,b in zip(p,np.roll(p,-1,axis=0)):
-  q.extend([a+.12*(b-a),a+.88*(b-a)])
- p=np.array(q);p=c+(p-c)*float(rng.uniform(.90,.965))
+  q.extend([a+.085*(b-a),a+.915*(b-a)])
+ p=np.array(q);p=c+(p-c)*float(rng.uniform(.95,.978))
  n=len(p);dr=r*rng.uniform(-.028,.028,2);phase=rng.uniform(0,2*math.pi,4)
  def depth(P,rr):
   z=(P-c)/r
@@ -137,15 +137,17 @@ def form(**raw):
  W.solid('immediate ground contact',block(-1,1,0,.26,0,.019),grain=(0,1,0),fine=.11,worn=.10,role='earth')
  # Bounded irregular cells rather than isolated stones in parallel rows.
  # Several broadly spaced principal sites, packed smaller regions, plus a few earth gaps.
- pts=np.array([[-.84,.16],[-.54,.20],[-.19,.17],[.19,.19],[.61,.14],[.91,.17],[-.94,.41],[-.65,.39],[-.36,.44],[-.13,.37],[.09,.45],[.42,.42],[.76,.39],[.96,.45]])
- pts+=rng.uniform(-.018,.018,pts.shape)
+ # Same continuous earth material on either side of the former seam.
+ # Broad principal stones with smaller packed scenic faces below, using
+ # weighted cells rather than an evenly spaced stone grid.
+ pts=np.array([[-.83,.36],[-.43,.32],[-.03,.39],[.35,.29],[.79,.40],[-.93,.10],[-.66,.09],[-.31,.10],[.13,.09],[.57,.09],[.92,.10]])
+ pts+=rng.uniform(-.013,.013,pts.shape)
+ weights=np.array([.020,.014,.027,.023,.026,-.008,-.012,-.010,-.012,-.010,-.009])
  for i,site in enumerate(pts):
-  if i in (7,10,13):continue # soil remains visible, not an unfilled structural cavity
-  p=clipped_cell(site,pts)
+  p=clipped_cell(site,pts,weights[i],weights)
   corner=cell_rock(p,rng);foot=single(foot-corner,'matrix after face partition')
   W.solid('irregular stone '+str(i),corner,fine=.080,worn=.12,role=['stone_gray','stone_warm','stone_cool','stone_gray','stone_pale'][i%5])
- W.solid('earthen field at foot',foot,fine=.13,worn=.10,role='matrix')
- W.solid('coherent irregular mudbrick surface',upper_core,fine=.12,worn=.12,role='mud')
+ W.solid('coherent earth and mudbrick surface',single(foot+upper_core,'continuous earth backing'),fine=.12,worn=.12,role='mud')
  # One contiguous plaster field with softly uneven non-rectangular base.
  # Bottom contour stays beyond the exposed brick hints; no overlapping solids.
  # Taper at the irregular exposed edge: the coating reaches the real clay
