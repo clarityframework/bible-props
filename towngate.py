@@ -18,7 +18,7 @@ TRY=[dict(seed=20261226),dict(seed=20261227),dict(seed=20261228)]
 STUFF={
  'earth':('plaster','#907a68'),
  'matrix':('clay','#937b69'),
- 'mud':('clay','#a18a74'),
+ 'mud':('brick','#a18a74'),
  'mud_alt':('clay','#a58b75'),
  'plaster':('plaster','#b3a38c'),
  'stone_gray':('stone','#9d9a90'),
@@ -83,14 +83,45 @@ def cell_rock(p,rng):
   tris.append((count*n+1,(count-1)*n+j,(count-1)*n+i))
  faces=[Face(Wire.make_polygon([vertices[v] for v in t],close=True)) for t in tris]
  return single(Solid(Shell(faces)),'cell fieldstone')
-def brick(x0,x1,z0,z1,rng):
- w=x1-x0;h=z1-z0
- # Material remnants are shallow and irregular; diffuse mortar is the same
- # connected earthen solid, rather than black outlined separate blocks.
- pp=np.array([[.05,.04],[.75,.015],[.96,.10],[.98,.68],[.91,.94],[.42,.98],[.07,.90],[.015,.35]])
- pp=np.clip(pp+rng.uniform(-.04,.04,pp.shape),.006,.994)
- p=np.array([x0,z0])+pp*np.array([w,h]);c=p.mean(0)
- return single(loft([profile(p,-.004),profile(c+(p-c)*.965,float(rng.uniform(.002,.008)))],ruled=True),'connected brick trace')
+def earthen_surface(seed):
+ # One closed clay solid with a continuous shallow irregular front. Relief
+ # is geometry, not an image or painted light. All amplitudes are ours.
+ rr=np.random.default_rng(seed+271);ph=rr.uniform(-math.pi,math.pi,8)
+ xs=np.linspace(-1.,1.,53);zs=np.r_[np.linspace(.52,1.17,30),2.]
+ nx=len(xs);nz=len(zs);X,Z=np.meshgrid(xs,zs)
+ # Real geometric grain: correlated coarse variation, then modest irregular
+ # small facets. Do not import or reproduce photographed texture.
+ noise=rr.uniform(-1.,1.,X.shape)
+ smooth=(noise+np.roll(noise,1,0)+np.roll(noise,-1,0)+np.roll(noise,1,1)+np.roll(noise,-1,1))/5.
+ g=.009*np.sin(5.1*X+7.1*Z+ph[0])+.006*np.sin(13.1*X-11.3*Z+ph[1])+.004*np.sin(27*X+19*Z+ph[2])+.006*smooth+.003*noise
+ cells=np.zeros_like(g)
+ def ease(a):a=np.clip(a,0.,1.);return a*a*(3-2*a)
+ for row in range(4):
+  z0=.54+.149*row;z1=z0+.145
+  edge=np.linspace(-1,1,6+(row%2));edge[1:-1]+=rr.uniform(-.062,.062,len(edge)-2)
+  for i,(xa,xb) in enumerate(zip(edge,edge[1:])):
+   u=(X-xa-.010*np.sin(8*Z+ph[row]))/(xb-xa);v=(Z-z0-.006*np.sin(7*X+ph[i%8]))/(z1-z0)
+   env=ease(u/.13)*ease((1-u)/.13)*ease(v/.24)*ease((1-v)/.24)
+   # Some fields erode below neighboring earth, others remain proud; broad
+   # interiors avoid soft pillow profiles and varying depth hides old joins.
+   cells+=float(rr.uniform(-.016,.023))*env
+ fade=np.clip((Z-.52)/.045,0,1)*np.clip((1.17-Z)/.04,0,1)
+ Y=fade*(g+cells-.001)
+ front=[(float(x),float(y),float(z)) for x,y,z in zip(X.ravel(),Y.ravel(),Z.ravel())]
+ faces=[]
+ def f(ids):return Face(Wire.make_polygon([front[i] for i in ids],close=True))
+ for j in range(nz-1):
+  for i in range(nx-1):
+   a=j*nx+i;b=a+1;c=a+nx;d=c+1
+   faces.extend((f((a,c,b)),f((b,c,d))))
+ # Back face and four planar edge surfaces share the exact front boundary edges.
+ ids=list(range(nx))+[j*nx+nx-1 for j in range(1,nz)]+list(range((nz-1)*nx+nx-2,(nz-1)*nx-1,-1))+[j*nx for j in range(nz-2,0,-1)]
+ back=[(front[i][0],-.14,front[i][2]) for i in ids]
+ faces.append(Face(Wire.make_polygon(back,close=True)))
+ for k,i in enumerate(ids):
+  j=ids[(k+1)%len(ids)]
+  faces.append(Face(Wire.make_polygon([front[i],front[j],back[(k+1)%len(ids)],back[k]],close=True)))
+ return single(Solid(Shell(faces)),'continuous rough clay face')
 def form(**raw):
  if set(raw)-set(KNOBS):raise Misfit('unknown sample knob')
  k={**KNOBS,**raw}
@@ -102,7 +133,7 @@ def form(**raw):
  rng=np.random.default_rng(k['seed']);W=Work()
  # Render sample backings, not wall engineering dimensions.
  foot=block(-1,1,-.14,0,0,.52)
- upper_core=block(-1,1,-.14,0,.52,2.)
+ upper_core=earthen_surface(k['seed'])
  W.solid('immediate ground contact',block(-1,1,0,.26,0,.019),grain=(0,1,0),fine=.11,worn=.10,role='earth')
  # Bounded irregular cells rather than isolated stones in parallel rows.
  # Several broadly spaced principal sites, packed smaller regions, plus a few earth gaps.
@@ -114,19 +145,7 @@ def form(**raw):
   corner=cell_rock(p,rng);foot=single(foot-corner,'matrix after face partition')
   W.solid('irregular stone '+str(i),corner,fine=.080,worn=.12,role=['stone_gray','stone_warm','stone_cool','stone_gray','stone_pale'][i%5])
  W.solid('earthen field at foot',foot,fine=.13,worn=.10,role='matrix')
- # Irregular remnants of mudbrick faces embedded in the same coherent mud surface.
- # The sample's real geometry has slight relief, but no separate shaded outline.
- traces=[]
- rr=np.random.default_rng(k['seed']+271)
- for row in range(4):
-  z0=.54+.155*row
-  z1=z0+.143
-  edges=np.linspace(-1,1,6+(row%2));edges[1:-1]+=rr.uniform(-.044,.044,len(edges)-2)
-  for i,(x0,x1) in enumerate(zip(edges,edges[1:])):
-   if (row==3 and i in (0,len(edges)-2)) or rr.random()<.24:continue
-   traces.append(brick(x0+.004,x1-.004,z0+rr.uniform(0,.006),z1-rr.uniform(0,.006),rr))
- upper_core=single(upper_core.fuse(*traces),'coherent earthen brick face')
- W.solid('upper earthen field with connected traces',upper_core,fine=.12,worn=.12,role='mud')
+ W.solid('coherent irregular mudbrick surface',upper_core,fine=.12,worn=.12,role='mud')
  # One contiguous plaster field with softly uneven non-rectangular base.
  # Bottom contour stays beyond the exposed brick hints; no overlapping solids.
  # Taper at the irregular exposed edge: the coating reaches the real clay
