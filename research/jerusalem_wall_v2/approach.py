@@ -157,13 +157,59 @@ def foliage():
     thinning = np.random.default_rng(130)
     leaves = [Batch() for _ in range(5)]
     branches = Batch()
-    def spray(pt, length, width, sign, caper_leaf=False):
+    # Keep the tree draws untouched. Only the trailing shrubs need close detail.
+    shape = np.random.default_rng(7132)
+    blades = [Batch() for _ in range(7)]
+    petioles = Batch()
+
+    def caper_blade(anchor,pt,f,length,width):
+        # A stalk meets the midrib of a cupped, nearly round leaf. Vary its
+        # outline, side-to-side curl, twist and tip length independently.
+        length *= shape.uniform(.75,.95)
+        width = min(width,length*.51)*shape.uniform(.83,1.12)
+        up = Vector((0,0,1))
+        across = up.cross(f).normalized()
+        lift = f.cross(across).normalized()
+        tilt = shape.uniform(-1.,1.)
+        span = across*cos(tilt)+lift*sin(tilt)
+        normal = f.cross(span)
+        arch = shape.uniform(-.13,.18)
+        curl = shape.uniform(.035,.28)
+        tip = shape.uniform(-.37,.13)
+        twist = shape.uniform(-.54,.54)
+        skew = shape.uniform(-.24,.28)
+        lower,upper = shape.uniform(.41,.86,2)
+        wave = shape.uniform(0,pi)
+        blade = blades[shape.integers(len(blades))]
+        start = len(blade.v)
+        petioles.rod(anchor,pt,.00134,.00089,5)
+        previous = pt
+        for i in range(10):
+            t = .5*(1-cos(pi*i/9))
+            radius = width*(.009+(2*t)**lower*(2-2*t)**upper)
+            spine = pt+f*(length*t)+normal*(length*(arch*sin(pi*t)+tip*t**3))
+            spine += span*(width*skew*sin(pi*t))
+            if 0 < i < 7:
+                petioles.rod(previous,spine,.00074-.000086*i,.00061-.00008*i,4)
+            previous = spine
+            for j,q in enumerate((-1.,-.55,-.09,0.,.09,.55,1.)):
+                r = radius*q*(1.+.063*sin(15*t+wave+q)+skew*q*.43)
+                bow = curl*abs(r)+twist*r*(t-.45)-.11*r*q*q*q
+                vein = .00041*sin(pi*t) if j==3 else 0.
+                blade.v.append(tuple(spine+span*r+normal*(bow+vein)))
+                if i and j:
+                    index = start+7*i+j
+                    blade.f.append((index-8,index-1,index,index-7))
+
+    def spray(pt, length, width, sign, anchor=None):
         a = random(0,2*pi)
         f = Vector((cos(a),sin(a),random(-.57,1.14))).normalized()
         w = Vector((-sin(a),cos(a),random(-.95,.95))).normalized()*width
         mid = pt+length*f*.48
         tip = pt+length*f+Vector((0,0,-length*.18))
-        if caper_leaf and thinning.random() < .5:
+        if anchor is not None:
+            if thinning.random() >= .5:
+                caper_blade(anchor,pt,f,length,width)
             return
         mesh = leaves[sign]
         i = len(mesh.v)
@@ -184,13 +230,19 @@ def foliage():
                 prev = p
                 for _ in range(4):
                     pt = p+Vector(random(-.053,.053,3))
-                    spray(pt,random(.046,.124),random(.022,.048),int(rng.integers(4)),caper_leaf=True)
+                    spray(pt,random(.046,.124),random(.022,.048),int(rng.integers(4)),anchor=p)
     for xyz in [(3.66,.003,2.35,.57),(-4.41,.017,6.08,.34),(-6.96,1.2,1.73,.78),
                 (-6.34,1.23,1.73,.39),(6.92,1.21,5.11,.55),(1.94,.018,6.81,.26),
                 (-2.88,.004,.66,.29),(5.69,1.25,.52,.52),(-4.1,.023,.66,.18)]:
         caper(*xyz)
     for x,y in [(5.12,2.),(-5.63,2.21),(-3.62,.71),(4.87,.97),(-6.3,3.8),(6.04,1.77)]:
         caper(x,y,floor(x,y)[0]+.061,random(.46,.76))
+
+    shades = [(.091,.128,.046),(.104,.148,.054),(.073,.103,.043),
+              (.161,.179,.081),(.074,.107,.029),(.146,.167,.060),(.18,.166,.062)]
+    for i,col in enumerate(shades):
+        blades[i].finish('Caper leaves',PLANT,paint('Caper '+str(i),col,rough=.57))
+    petioles.finish('Leaf stems',PLANT,paint('Petioles',(.15,.15,.046)))
 
     def olive(pt,axis,r,depth):
         p = pt+axis
