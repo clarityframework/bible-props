@@ -13,10 +13,45 @@ def timber(i):
     return paint('Cedar '+str(i%7),(.203*a,.086*a,.032*a),'wood',.67)
 
 
+def door_board(i):
+    tone = [.78,1.05,.87,1.12,.88,.74,1.07][i%7]
+    return paint('Sun-bleached cedar '+str(i%7),(.202*tone,.157*tone,.113*tone),'cedar',.83)
+
+
+def stave(col,at,l,r,top,side):
+    # Build the split ends into the profile before extruding the plank.
+    f = random(-.006,.006)
+    l,r = l+random(.003,.009),r-random(.003,.007)
+    heel = random(.124,.164)
+    edge = [(l,heel)]
+    count = rng.integers(0,3)
+    for i in range(count):
+        x = l+(r-l)*(i+random(.28,.72))/count
+        reach = random(.21,1.29)
+        w = random(.004,.013)
+        start = len(edge)
+        for t in [0,.26,.54,.61,.87]:
+            u = x+random(-.005,.005)+t*.011
+            edge.append((u-w*(1-t),heel+t*reach))
+        edge.append((x+.011,heel+reach))
+        for a,h in edge[start:-1][::-1]:
+            edge.append((a+2*w*(1-(h-heel)/reach),h))
+    edge.extend([(r,heel+random(-.016,.024)), (r,top(r)),(l,top(l))])
+    n = len(edge)
+    points = [at(u,f+b,h) for b in (-.076,.076) for u,h in edge]
+    faces = [tuple(range(n)),tuple(reversed(range(n,2*n)))]
+    for i in range(n):
+        j = (i+1)%n
+        faces.append((i,i+n,j+n,j))
+    if side==1:
+        faces = [face[::-1] for face in faces]
+    solid('Cleft stave',col,points,faces,door_board(int(rng.integers(7))),.004)
+
+
 def leaf(side, angle):
     col = 'West door' if side < 0 else 'East door'
-    metal = paint('Forged iron',(.096,.075,.058),'metal',.52,.72)
-    stud = paint('Burnished bronze',(.275,.137,.049),'metal',.42,.74)
+    metal = paint('Forged iron',(.039,.033,.028),'iron',.63,.67)
+    stud = paint('Burnished bronze',(.139,.086,.047),'metal',.57,.71)
     axis = Batch()
     nails = Batch()
     hinge = np.array((side*1.947,-.555,0.))
@@ -36,26 +71,15 @@ def leaf(side, angle):
 
     joints = np.array([.016,.235,.435,.703,.898,1.115,1.36,1.563,1.765,1.935])
     for i,(l,r) in enumerate(zip(joints,joints[1:])):
-        l,r = l+.003,r-.003
-        f = random(-.005,.005)
-        points = [at(u,f+b,h) for b in (-.076,.076)
-                  for u,h in [(l,.126),(r,.126),(r,top(r)),(l,top(l))]]
-        faces = [(0,1,2,3),(7,6,5,4),(0,4,5,1),(1,5,6,2),(2,6,7,3),(3,7,4,0)]
-        if side==1:
-            faces = [q[::-1] for q in faces]
-        solid('Adzed stave',col,points,faces,timber(int(rng.integers(7))),.009)
-        # Fine splits follow the fibres at the foot.
-        for _ in range(rng.integers(2,6)):
-            u = random(l+.02,r-.015)
-            axis.rod(at(u,f+.074,.14),at(u+.005,f+.076,random(.21,.76)),.0045,.0004,5)
+        stave(col,at,l,r,top,side)
     for x in (.14,1.828):
         h = top(x-.095)-.18
-        beam('Stile',x,.10,.14+h/2,.152,.086,h,timber(4),.011)
+        beam('Stile',x,.10,.14+h/2,.152,.086,h,door_board(4),.011)
     for k,z in enumerate((.325,1.03,2.115,3.176,4.016,4.752)):
         left = .02 if k<4 else (.144 if k==4 else .55)
         mid = (1.931+left)*.5
         length = 1.931-left
-        beam('Rail',mid,.102,z,length,.108,.198,timber(k),.013)
+        beam('Rail',mid,.102,z,length,.108,.198,door_board(k),.013)
         beam('Clasp',mid,.168,z,length+.015,.034,.116,metal,.011)
         for u in np.linspace(left+.065,1.846,max(2,round(length/.229))):
             nails.rod(at(u,.183,z),at(u,.205,z),.035,.022,10)

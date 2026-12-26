@@ -173,8 +173,8 @@ def paint(name, base=None, kind="plain", rough=.8, metallic=0.):
     else:
         color = (*base,1)
     vec = node("TexCoord").outputs['Object']
-    if kind in ('ashlar','rock','dust','metal','wood','plaster'):
-        if kind == 'wood':
+    if kind in ('ashlar','rock','dust','metal','wood','plaster','cedar','iron'):
+        if kind in ('wood','cedar'):
             mapping = node('VectorMath',operation='MULTIPLY')
             plug(vec,mapping.inputs[0])
             mapping.inputs[1].default_value = (23,19,1.4)
@@ -188,9 +188,24 @@ def paint(name, base=None, kind="plain", rough=.8, metallic=0.):
         broad = calc('SUBTRACT',wash,.5)
         factor = calc("ADD",.5,calc('MULTIPLY',broad,3.3))
         pale,deep = (1.32,1.28,1.22,1), (.64,.59,.54,1)
-        if kind == 'wood':
+        if kind in ('wood','cedar'):
             pale,deep = (1.72,1.63,1.52,1),(.28,.23,.18,1)
         color = mix(color,mix(deep,pale,factor),1.,'MULTIPLY')
+        if kind == 'cedar':
+            # Soil on the lower boards, silvered fibres higher up. Use world
+            # height so differently oriented joinery weathers consistently.
+            xyz = node('SeparateXYZ')
+            pos = node('NewGeometry').outputs['Position']
+            plug(pos,xyz.inputs[0])
+            earth = calc('ADD',calc('MULTIPLY',noise(pos,3.9,4),.71),.56)
+            mud = calc('MULTIPLY',calc('SUBTRACT',earth,xyz.outputs['Z']),1.63)
+            color = mix(color,(.103,.062,.032,1),mud)
+            weather = calc('MULTIPLY',calc('SUBTRACT',wash,.44),2.8)
+            color = mix(color,(.265,.235,.196,1),weather)
+        if kind == 'iron':
+            rust = calc('MULTIPLY',calc('SUBTRACT',wash,.56),6.4)
+            color = mix(color,(.146,.053,.017,1),rust)
+            plug(calc('SUBTRACT',.69,calc('MINIMUM',.57,calc('MAXIMUM',0.,rust))),inputs['Metallic'])
         cavities = calc("MAXIMUM",0.,calc('SUBTRACT',.405,tooth))
         freckle = calc('ADD',calc('MULTIPLY',tooth,1.35),.34)
         color = mix(color,freckle,1.,'MULTIPLY')
@@ -204,11 +219,14 @@ def paint(name, base=None, kind="plain", rough=.8, metallic=0.):
         else:
             bump.inputs['Strength'].default_value = .74
         bump.inputs['Distance'].default_value = dict(ashlar=.0075,rock=.008,dust=.009,metal=.0025,
-                                                     wood=.003,plaster=.004)[kind]
+                                                     wood=.003,cedar=.004,iron=.002,plaster=.004)[kind]
         plug(bump.outputs[0],inputs['Normal'])
     plug(color,inputs['Base Color'])
     plug(rough,inputs['Roughness'])
     return mat
+
+
+atmosphere = {}
 
 
 def morning():
@@ -224,12 +242,14 @@ def morning():
     sky = mix((.46,.54,.67,1),(.20,.32,.57,1),z)
     gradient = calc('MULTIPLY',z,1.52)
     horizon = mix((2.9,2.45,1.87,1),(.30,.68,1.28,1),gradient)
+    atmosphere['sky'],atmosphere['haze'] = sky.node,horizon.node
     wind = node('VectorMath',operation='MULTIPLY')
     plug(direction,wind.inputs[0])
     wind.inputs[1].default_value = (2,3,11)
     mist = noise(wind.outputs[0],2.3,7,.56,.23)
     cloud = calc("MULTIPLY",calc("SUBTRACT",mist,.49),3.35)
     horizon = mix(horizon,(2.65,2.32,2.01,1),cloud)
+    atmosphere['clouds'] = horizon.node
     bg = tree.nodes.get('Background')
     plug(mix(sky,horizon,node('LightPath').outputs['Is Camera Ray']),bg.inputs[0])
     sun = bpy.data.lights.new("Raking sun","SUN")
@@ -248,9 +268,50 @@ def morning():
     camera.rotation_euler = Vector((sin(a)*cos(b),-cos(a)*cos(b),sin(b))).to_track_quat('-Z','Y').to_euler()
 
 
+def light(hour):
+    """Select a time of day without moving the set or camera."""
+    direction, energy, colour, fill, sky, clouds = {
+        'morning': ((.84,.37,.395),7.25,(1.,.746,.505),(.46,.54,.67),(.30,.68,1.28,1),(2.65,2.32,2.01,1)),
+        'noon': ((.265,.416,.87),8.55,(1.,.957,.879),(.57,.70,.92),(.147,.458,1.04,1),
+                 (2.88,2.89,3.07,1)),
+        'evening': ((-.927,.316,.185),5.52,(1.,.503,.212),(.31,.367,.57),
+                    (.37,.348,.63,1),(1.88,.91,.45,1))
+    }[hour]
+    sun = bpy.data.objects['Sun']
+    sun.rotation_euler = Vector(direction).to_track_quat('Z','Y').to_euler()
+    sun.data.color,sun.data.energy = colour,energy
+    sun.data.angle = .018 if hour=='evening' else (.012 if hour=='morning' else .0095)
+    atmosphere['sky'].inputs[1].default_value = (*fill,1)
+    atmosphere['sky'].inputs[2].default_value = ((.20,.32,.57,1) if hour=='morning' else tuple(x*.64 for x in fill)+(1,))
+    atmosphere['haze'].inputs[2].default_value = sky
+    atmosphere['clouds'].inputs[2].default_value = clouds
+    atmosphere['haze'].inputs[1].default_value = (2.9,2.45,1.87,1)
+    if hour=='evening':
+        atmosphere['haze'].inputs[1].default_value = (2.59,1.15,.47,1)
+
+
+def close_wall():
+    """Keep the eye 1.7 m up, 3 m in front of the nearest right-hand ashlar."""
+    camera = scene.camera
+    wall = groups['Wall'].objects.get('Flanking wall')
+    vertices = np.empty(3*len(wall.data.vertices),dtype='f')
+    wall.data.vertices.foreach_get('co',vertices)
+    xyz = vertices.reshape(-1,3).astype(float)
+    x,z = -6.19,1.7
+    r2 = (xyz[:,0]-x)**2+(xyz[:,2]-z)**2
+    near = r2 < 9.
+    y = np.max(xyz[near,1]+np.sqrt(9.-r2[near]))
+    camera.location = (x,y,z)
+    camera.rotation_euler = Vector((.344,-1.,-.048)).to_track_quat('-Z','Y').to_euler()
+    distance = np.sqrt(np.min(r2+(xyz[:,1]-y)**2))
+    print('Nearest right wall vertex',distance,'m. Camera',tuple(camera.location))
+    assert abs(distance-3.) < .0001
+
+
 def render(path):
     r, c = scene.render, scene.cycles
     r.engine = 'CYCLES'
+    r.use_persistent_data = True
     c.device = 'CPU'
     r.threads_mode, r.threads = 'FIXED',4
     c.samples = 40

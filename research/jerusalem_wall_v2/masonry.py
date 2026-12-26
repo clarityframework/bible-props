@@ -5,6 +5,7 @@ bond, arch and proportions are ours. This is film scenery, not a survey.
 from math import pi
 import numpy as np
 from ashlar import dress
+from crowns import crest
 from studio import field, smooth, surface, box, paint
 
 CUBIT = .45
@@ -183,29 +184,17 @@ def wall_faces():
     for side in (-1,1):
         box('Pier mass',WALL,(side*3.91,-THICK/2-.2,4.05),(2.62,THICK,8.9),trim(2),.02)
     box('Above tunnel',WALL,(0,-THICK/2-.2,7.4),(5.35,THICK,2.2),trim(1),.017)
-    parapet(-SHOULDER,SHOULDER,0,h,6)
+    crest(-SHOULDER,SHOULDER,0,h,6)
     for side in (-1,1):
-        parapet(*sorted([side*SHOULDER,side*12.45]),REACH,HEIGHT,5)
-
-
-def parapet(start,end,y,z,n):
-    # Moulded coping, with irregular three-dimensional crowns.
-    width = (end-start)/n
-    for i in range(n):
-        x = start+width*(i+.5)
-        box('Drip course',WALL,(x,y-.41,z-.165),(width-.003,1.05,.26),trim(i),.025)
-        box('Coping',WALL,(x,y-.41,z-.012),(width-.004,1.18,.133),trim(i+2),.019)
-        w = width*random(.62,.76)
-        high = .9+random(-.045,.025)
-        # Each merlon has a milled face, two actual courses, solid sides and a cap.
-        u,v = grid(-w/2,w/2,.02,high-.045,.012)
-        d,color = carve(u,v,[.02,.46,high-.045],style='trim')
-        surface('Parapet blocks',WALL,np.stack((x+u,y-.076+d,z+v),-1),stone(),color)
-        box('Parapet return',WALL,(x,y-.55,z+high*.5),(w,.995,high-.04),trim(i+3),.036)
-        box('Parapet cap',WALL,(x,y-.55,z+high),(w+.073,1.095,.144),trim(i+1),.025,random(-.012,.012))
+        crest(*sorted([side*SHOULDER,side*12.45]),REACH,HEIGHT,5)
 
 
 def gate():
+    # Resume the original PCG64 stream at the gate, independent of crenellation edits.
+    checkpoint = rng.bit_generator.state
+    checkpoint["state"]["state"] = 54466893125227555947042057559475391791
+    checkpoint.update(has_uint32=1,uinteger=2525531663)
+    rng.bit_generator.state = checkpoint
     # Semicircular head with 17 tapered voussoirs. The vault turns into the jambs.
     r = RADIUS
     mid = r+ARCH/2

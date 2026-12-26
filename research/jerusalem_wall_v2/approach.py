@@ -21,25 +21,35 @@ def road():
     g = field(rng,u,v,.061,.05)
     dust = field(rng,u,v,.019)
     axis = u+.18*v-.6*np.sin(.51*v)
-    # Compacted wheel tracks waver in the dust, with fainter parallel older tracks.
-    distance = np.abs(axis+.027*b+.014*c)
-    rut = np.exp(-((distance-.79)/.145)**2)
-    rut += .42*np.exp(-((np.abs(axis-.32+.039*b)-.72)/.085)**2)
+    # Compaction is broad underfoot. Two narrower, slightly wandering hollows
+    # have pushed ridges out to either side, broken up by more recent traffic.
+    centre = axis+.033*b+.016*c+.008*g
+    distance = np.abs(centre)
+    path = smooth((2.12-distance+.13*b+.08*c)/.9)
+    spacing = .77+.016*v+.022*np.sin(v*2.2)
+    width = .118+.013*b+.019*path
+    from_track = (distance-spacing)/np.clip(width,.091,.191)
+    rut = np.exp(-from_track**2)*np.clip(.99+.19*b+.1*c,.5,1.29)
+    rim = np.exp(-((np.abs(from_track)-1.64)/.92)**2)
+    old = np.exp(-((np.abs(centre-.13-.053*v)-.85)/.155)**2)
+    walking = np.exp(-((centre-.23*b)/.58)**2)
     shoulder = smooth((distance-1.47+.22*b+.14*c)/1.76)
     foot = v-REACH*smooth((np.abs(u)-SHOULDER+.16)/.32)
     bank = smooth((np.abs(u)-1.9)/1.09)*np.exp(-np.maximum(0,foot-.12)/.784)
-    bed = .046+.015*b+.009*c+.005*g+.003*dust-.034*rut
+    loose = .015*b+.009*c+.005*g+.003*dust
+    bed = .046+loose*(1-.64*path)
+    bed += smooth((v-.17)/.83)*(.019*rim-.057*rut-.014*old-.038*walking-.012*path)
     bed += shoulder*(.053+.039*b+.019*c+.009*g+.006*dust)
     bed += bank*(.28+.061*b+.036*c)
     bed *= 1.-smooth((v-10.)/4.)
     track = bed
     sandstone = paint('Terra rossa and lime dust',kind='dust')
-    # Small-scale shifts in sand and silt across the road.
     loam = field(rng,u,v,.092,.341)
     iron = smooth(.32+.31*b+.16*c+.15*loam)
-    val = 1+.12*b+.086*c+.093*g+.095*dust+.092*loam-.14*rut-.20*shoulder
+    val = 1+(.116*b+.086*c+.093*g+.085*dust+.092*loam)*(1-.48*path)
+    val *= 1-.11*rut-.20*shoulder+.09*path-.05*walking
     color = np.stack((.421*val,.299*val*(1-.19*iron),.187*val*(1-.35*iron),
-                      np.clip(.89-.11*rut-.03*dust,.69,.98)),-1)
+                      np.clip(.89-.15*path-.06*rut-.03*dust,.65,.98)),-1)
     surface('Dirt road',SOIL,np.stack((u,v,bed),-1),sandstone,color,flip=True)
     gravel()
 
@@ -52,49 +62,57 @@ def floor(x,y):
 
 
 def gravel():
-    # Batch thousands of individually broken stones, partially embedded.
-    n = 23000
-    x = random(-11,11,n)
-    y = random(.04,10.5,n)
-    dist = np.abs(x+.18*y-.6*np.sin(.51*y))
-    edge = smooth((dist-1.39)/1.85)
-    base = np.exp(-np.abs(y-(np.abs(x)>SHOULDER)*REACH)/1.37)
-    size = (.005+.038*rng.random(n)**3)*(1+.85*edge)
-    size += (rng.random(n)**16)*edge*(.08+.37*base)
-    keep = rng.random(n)<(.18+.44*edge+.54*base)
-    keep &= (y>.57)|(dist>2.16)
-    x,y,size = x[keep],y[keep],size[keep]
-    z = floor(x,y)
-    n = len(x)
-    theta = np.linspace(0,2*pi,7,endpoint=False)[None,None,:]+random(0,pi,(n,1,1))
-    theta = theta+random(-.21,.21,(n,3,7))
-    r = size[:,None,None]*np.array([.96,1.,.56])[None,:,None]*random(.61,1.24,(n,3,7))
-    yaw = random(0,pi,(n,1,1))
-    px = r*np.cos(theta)
-    py = r*np.sin(theta)*random(.44,1.,(n,1,1))
-    h = (np.array([-.53,.22,.76])[None,:,None]+random(-.22,.22,(n,3,7)))
-    xyz = np.stack((x[:,None,None]+px*np.cos(yaw)-py*np.sin(yaw),
-                    y[:,None,None]+px*np.sin(yaw)+py*np.cos(yaw),
-                    z[:,None,None]+h*size[:,None,None]*random(.39,1.06,(n,1,1))),-1)
-    faces = []
-    for i in range(7):
-        j = (i+1)%7
-        for k in [0,7]:
-            faces.extend([(k+i,k+j,k+j+7),(k+i,k+j+7,k+i+7)])
-        if i not in (0,6):
-            faces.append((14,i+14,j+14))
-    tris = np.array(faces)[None,:,:]+np.arange(n)[:,None,None]*21
-    tan = np.stack((random(.76,1.05,n),random(.57,.81,n),random(.39,.62,n)),-1)
-    tone = tan*random(.21,.68,(n,1))
-    rgba = np.repeat(np.column_stack((tone,np.full(n,.85))),21,axis=0)
-    make_mesh('Roadstone',SOIL,xyz,tris.reshape(-1,3),paint('Gravel',kind='rock'),rgba,True)
+    """Fresh angular fragments below the faces, sparse grit on the walked line."""
+    for batch, sides in enumerate((4,5,6)):
+        n = 7800
+        x = random(-11,11,n)
+        wall = np.where(np.abs(x)>SHOULDER,REACH,0.)
+        y = wall+np.where(rng.random(n)<.54,random(.14,9.7,n),rng.exponential(.87,n)+.17)
+        dist = np.abs(x+.18*y-.6*np.sin(.51*y))
+        shoulder = smooth((dist-1.33)/1.76)
+        foot = smooth((np.abs(x)-2.05)/.83)*np.exp(-(y-wall)/1.33)
+        keep = rng.random(n)<(.041+.27*shoulder+.93*foot)
+        keep &= (y>.6)|(np.abs(x)>2.18)
+        x,y,foot,shoulder = [arr[keep] for arr in (x,y,foot,shoulder)]
+        n = len(x)
+        r = .006+(.011+.046*shoulder+.064*foot)*rng.random(n)**3
+        r += .284*foot*rng.random(n)**14
+        # Planar, tilted fracture facets with a narrower arris at the top.
+        theta = np.linspace(0,2*pi,sides,endpoint=False)[None,:]+random(-.34,.34,(n,sides))
+        radius = r[:,None]*random(.77,1.24,(n,sides))
+        px = radius*np.cos(theta)
+        py = radius*np.sin(theta)*random(.33,.91,(n,1))
+        yaw = random(0,pi,(n,1))
+        dx,dy = px*np.cos(yaw)-py*np.sin(yaw), px*np.sin(yaw)+py*np.cos(yaw)
+        top = r[:,None]*random(.31,.96,(n,1))+dx*random(-.31,.31,(n,1))+dy*random(-.26,.26,(n,1))
+        top = np.maximum(.13*r[:,None],top)
+        bottom = -.62*r[:,None]*np.ones_like(top)
+        z = floor(x,y)-r*.065
+        p = []
+        for scale,h in ((random(.74,1.1,(n,sides)),bottom),(1,.19*top),
+                        (random(.49,.98,(n,sides)),top)):
+            p.append(np.stack((x[:,None]+scale*dx,y[:,None]+scale*dy,z[:,None]+h),-1))
+        faces = []
+        for i in range(sides):
+            j = (i+1)%sides
+            for k in [0,sides]:
+                faces.extend([(k+i,k+j,k+j+sides),(k+i,k+j+sides,k+i+sides)])
+            if i not in (0,sides-1):
+                faces.append((2*sides,i+2*sides,j+2*sides))
+                faces.append((0,j,i))
+        tris = np.array(faces)[None,:,:]+np.arange(n)[:,None,None]*3*sides
+        palette = np.array([[.518,.418,.294],[.468,.424,.354],[.55,.481,.39]])
+        tone = palette[rng.integers(3,size=n)]*random(.49,1.12,(n,1))
+        rgba = np.repeat(np.column_stack((tone,np.full(n,.85))),3*sides,axis=0)
+        make_mesh('Broken limestone '+str(batch),SOIL,np.stack(p,axis=1),tris.reshape(-1,3),
+                  paint('Gravel',kind='rock'),rgba)
 
 
 def grasses():
     # Fine bowed blades and seed heads grouped in tussocks.
     blades = [Batch() for _ in range(4)]
     spikes = Batch()
-    for _ in range(470):
+    for _ in range(235):
         x = random(2.78,10.35)*rng.choice([-1,1])
         y = (REACH if abs(x)>SHOULDER else .17)+min(7.,rng.exponential(1.29))
         if y>3 and abs(x)<3.58:
@@ -130,14 +148,23 @@ def grasses():
 
 def foliage():
     from mathutils import Vector
+    # Original foliage checkpoint. Changes to the road and grass must not
+    # move the olive branches or the shadows they cast in the first view.
+    checkpoint = rng.bit_generator.state
+    checkpoint["state"]["state"] = 112730773498881105680346891434319897370
+    checkpoint.update(has_uint32=0,uinteger=1619150722)
+    rng.bit_generator.state = checkpoint
+    thinning = np.random.default_rng(130)
     leaves = [Batch() for _ in range(5)]
     branches = Batch()
-    def spray(pt, length, width, sign):
+    def spray(pt, length, width, sign, caper_leaf=False):
         a = random(0,2*pi)
         f = Vector((cos(a),sin(a),random(-.57,1.14))).normalized()
         w = Vector((-sin(a),cos(a),random(-.95,.95))).normalized()*width
         mid = pt+length*f*.48
         tip = pt+length*f+Vector((0,0,-length*.18))
+        if caper_leaf and thinning.random() < .5:
+            return
         mesh = leaves[sign]
         i = len(mesh.v)
         mesh.v.extend(map(tuple,(pt,mid+w,tip,mid-w,mid+Vector((0,0,.36*width)))))
@@ -157,7 +184,7 @@ def foliage():
                 prev = p
                 for _ in range(4):
                     pt = p+Vector(random(-.053,.053,3))
-                    spray(pt,random(.046,.124),random(.022,.048),int(rng.integers(4)))
+                    spray(pt,random(.046,.124),random(.022,.048),int(rng.integers(4)),caper_leaf=True)
     for xyz in [(3.66,.003,2.35,.57),(-4.41,.017,6.08,.34),(-6.96,1.2,1.73,.78),
                 (-6.34,1.23,1.73,.39),(6.92,1.21,5.11,.55),(1.94,.018,6.81,.26),
                 (-2.88,.004,.66,.29),(5.69,1.25,.52,.52),(-4.1,.023,.66,.18)]:
