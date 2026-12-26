@@ -1,4 +1,4 @@
-"""First whole view, outside Jerusalem c. AD 30. Run with the README's bpy venv:
+"""Second whole view, outside Jerusalem c. AD 30. Run with the README's bpy venv:
 venv/bin/python research/jerusalem_wall_v2/morning.py
 """
 from pathlib import Path
@@ -27,4 +27,4 @@ def build():
 
 if __name__ == '__main__':
     build()
-    render(Path(__file__).with_name('01-morning.png'))
+    render(Path(__file__).with_name('02-morning.png'))

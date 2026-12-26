@@ -4,6 +4,7 @@ bond, arch and proportions are ours. This is film scenery, not a survey.
 """
 from math import pi
 import numpy as np
+from ashlar import dress
 from studio import field, smooth, surface, box, paint
 
 CUBIT = .45
@@ -64,7 +65,9 @@ def courses(u,v,levels,ends=None,scale=1.):
         du[k] = np.minimum(x-line[col],line[col+1]-x)
         shift += len(line)-1
     dv = np.minimum(av-levels[row],levels[row+1]-av)
-    return du,dv,index,shift
+    bounds = [(a,b,lo,hi) for line,lo,hi in zip(sections,levels,levels[1:])
+              for a,b in zip(line,line[1:])]
+    return du,dv,index,bounds
 
 
 def scars(u,v,rate):
@@ -94,7 +97,8 @@ def scars(u,v,rate):
 
 def carve(u,v,levels,ends=None,scale=1.,style='wall'):
     # Distances are evaluated before displaced relief. No shading is stored.
-    du,dv,idx,count = courses(u,v,np.asarray(levels,'f'),ends,scale)
+    du,dv,idx,bounds = courses(u,v,np.asarray(levels,'f'),ends,scale)
+    count = len(bounds)
     def per(lo,hi):
         return random(lo,hi,count).astype('f')[idx]
     dist = np.minimum(du,dv)
@@ -108,12 +112,21 @@ def carve(u,v,levels,ends=None,scale=1.,style='wall'):
     margin = per(.08,.10)
     if style == 'vault':
         margin *= .62
+    datum = per(-.009,.014)
+    depth = per(.016,.061) if style == 'wall' else per(.009,.037)
+    damage = scars(u,v,2.7 if style == 'wall' else 1.5)
+    marks = np.sin(262*(u+.42*v+v*per(-.48,.48))+.42*grain)
+    tone = per(.78,1.16)
+    iron = per(-.08,.1)+.039*layer+.036*chips
+    fossil = field(rng,u,v,.136,.122)
+    if style == 'wall':
+        wash = field(rng,u,v,.085,.57)
+        return dress(u,v,bounds,idx,du,dv,margin,old,datum,depth,marks,damage,
+                     broad,layer,chips,grain,grit,fossil,wash,tone,iron,per(.65,.92))
+
     inner = dist-margin-(.007+.020*old)*chips-.009*grain
     boss = smooth(.46+inner/(.033+.124*old))
-    slope = per(-.009,.014)+.005*broad
-    depth = per(.016,.061) if style == 'wall' else per(.009,.037)
-    relief = slope+boss*(depth*(1-.48*old)+.010*broad+.005*layer)
-    # Under-cut only a few mm at the dry seam. Larger losses are local to chips.
+    relief = datum+.005*broad+boss*(depth*(1-.48*old)+.010*broad+.005*layer)
     rim = np.maximum(0,dist+.003*grain+.0025*grit)
     fracture = smooth((chips+.48*grain+.38*layer-.37)*.83)
     edge = (1-smooth(rim/(.014+.062*fracture+.021*old)))
@@ -121,30 +134,22 @@ def carve(u,v,levels,ends=None,scale=1.,style='wall'):
     relief -= .012*(1-smooth(np.maximum(dist,0)/.008))
     relief += (.0016+.0023*boss+.003*old)*(chips+.66*grain+.38*grit)
     relief -= np.maximum(0,grain+.73*grit+chips*.28-1.74)**1.32*.008
-    relief -= scars(u,v,2.7 if style == 'wall' else 1.5)
-    # Partially intact chisel furrows, with direction changing from block to block.
-    marks = np.sin(262*(u+.42*v+v*per(-.48,.48))+.42*grain)
+    relief -= damage
     relief += marks*.0016*(1-boss)*(1-old)
     if style == 'arch':
         relief += (idx == count//2)*.043
     if style == 'vault':
         relief *= .48
-    # A few distinct limestone beds and patchy ferric staining. Roughness in alpha.
-    tone = per(.78,1.16)
-    iron = per(-.08,.1)+.039*layer+.036*chips
-    fossil = field(rng,u,v,.136,.122)
     scale_colour = tone*(1+.076*fossil+.045*grain+.056*broad+.046*layer+.034*grit)
     patina = smooth(.58*broad+.37*fossil+.27*chips-.26)
     scale_colour *= (1-.24*patina)
-    if style == 'wall':
-        wash = field(rng,u,v,.085,.57)
-        soil = smooth((.94-v+.12*chips+.16*broad)/1.02)
-        scale_colour *= 1-.35*soil
-        iron += .14*soil
-        scale_colour *= 1-.10*smooth(.55*wash+.31*fossil+.31*broad-.26)
     color = np.stack((.54*scale_colour*(1+.33*iron),.433*scale_colour*(1-.46*iron),
                       .313*scale_colour*(1-1.52*iron),per(.65,.92)),axis=-1)
     return relief,color
+
+
+def dressed():
+    return paint("Drafted limestone",kind="ashlar")
 
 
 def stone():
@@ -163,7 +168,7 @@ def wall_faces():
     u,v = grid(-SHOULDER-.18,SHOULDER+.18,beds[0],beds[-1],.008)
     d,color = carve(u,v,beds)
     keep = u*u+np.maximum(v-SPRING,0)**2 > (RADIUS+ARCH-.18)**2
-    surface('Bonded curtain',WALL,np.stack((u,d-v*.009,v),-1),stone(),color,keep)
+    surface('Bonded curtain',WALL,np.stack((u,d-v*.009,v),-1),dressed(),color,keep)
     for side in (-1,1):
         beds = [-.45,.52,1.73,2.56,3.31,4.32,5.11,5.98,6.95,7.59,8.18,8.72,HEIGHT]
         u,v = grid(-.27,9,beds[0],beds[-1],.0085)
@@ -172,7 +177,7 @@ def wall_faces():
         t = smooth((u-REACH+.085)/.17)
         x = SHOULDER+np.maximum(0,u-REACH)-d*(1-t)
         y = np.minimum(u,REACH)+d*t-v*.009
-        surface('Flanking wall',WALL,np.stack((side*x,y,v),-1),stone(),color,flip=side<0)
+        surface('Flanking wall',WALL,np.stack((side*x,y,v),-1),dressed(),color,flip=side<0)
         box('Flank mass',WALL,(side*(SHOULDER+3.85),REACH-THICK/2-.19,HEIGHT/2-.19),
             (7.36,THICK,HEIGHT+.36),trim(2),.035)
     for side in (-1,1):

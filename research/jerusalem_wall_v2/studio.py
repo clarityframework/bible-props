@@ -173,7 +173,7 @@ def paint(name, base=None, kind="plain", rough=.8, metallic=0.):
     else:
         color = (*base,1)
     vec = node("TexCoord").outputs['Object']
-    if kind in ('rock','dust','metal','wood','plaster'):
+    if kind in ('ashlar','rock','dust','metal','wood','plaster'):
         if kind == 'wood':
             mapping = node('VectorMath',operation='MULTIPLY')
             plug(vec,mapping.inputs[0])
@@ -199,8 +199,11 @@ def paint(name, base=None, kind="plain", rough=.8, metallic=0.):
         h = calc('ADD',h,calc('MULTIPLY',wash,2.1))
         bump = node("Bump")
         plug(h,bump.inputs['Height'])
-        bump.inputs['Strength'].default_value = .74
-        bump.inputs['Distance'].default_value = dict(rock=.008,dust=.009,metal=.0025,
+        if kind == 'ashlar':
+            plug(calc('MULTIPLY',calc('SUBTRACT',rough,.395),1.71),bump.inputs['Strength'])
+        else:
+            bump.inputs['Strength'].default_value = .74
+        bump.inputs['Distance'].default_value = dict(ashlar=.0075,rock=.008,dust=.009,metal=.0025,
                                                      wood=.003,plaster=.004)[kind]
         plug(bump.outputs[0],inputs['Normal'])
     plug(color,inputs['Base Color'])
