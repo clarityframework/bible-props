@@ -1,0 +1,9 @@
+file,bytes,mesh_count,nodes,gltf_errors,gltf_warnings,blender_objects
+ashes.glb,5320592,6,14,0,0,14
+flight.glb,7706396,19,76,0,0,76
+march.glb,5003104,27,527,0,0,527
+ranks.glb,3478316,22,26,0,0,26
+runners.glb,2694080,17,26,0,0,26
+siege.glb,5495476,46,724,0,0,724
+square.glb,5156232,5,13,0,0,13
+street.glb,4201852,6,6,0,0,6
