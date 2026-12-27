@@ -1,0 +1,16 @@
+場面,配布先,枝,版,ファイル,選択した部分
+well,clarityframework/bible-props,delivery-joseph-story-v1,7030e26bc1bd8dbfaeaa5894f1be3feb6383aabc,models/camp.glb,石縁と穴および周囲の石と草
+well,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,models/crook.glb,見下ろす人の服
+well,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,src/assemble.py,crook の試着体
+cell,clarityframework/bible-props,delivery-joseph-story-v1,7030e26bc1bd8dbfaeaa5894f1be3feb6383aabc,models/cell.glb,高窓と木戸の牢および室内の物
+cell,clarityframework/bible-props,delivery-joseph-story-v1,7030e26bc1bd8dbfaeaa5894f1be3feb6383aabc,models/house.glb,木台 Sideboard を低い腰掛けに調整
+cell,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,src/assemble.py,wool の座った試着体と衣装を既存の sit で出力
+yard,clarityframework/bible-props,delivery-joseph-story-v1,7030e26bc1bd8dbfaeaa5894f1be3feb6383aabc,models/famine.glb,穀倉と前庭および計量台
+yard,clarityframework/bible-props,delivery-joseph-story-v1,7030e26bc1bd8dbfaeaa5894f1be3feb6383aabc,models/plenty.glb,穀物を入れた升 Measure
+yard,clarityframework/bible-props,delivery-ot-places-v2,68bd43a43b9cb3e187c8a8993abf86d236765b43,assets/egypt1450.glb,magazines のうち円筒形の倉のみ
+yard,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,models/linen.glb,量り手の亜麻布
+yard,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,models/caravan.glb,列の先頭の外衣
+yard,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,models/pasture.glb,列の2人目のしまの腰巻き
+yard,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,models/crook.glb,列の3人目の短衣と肩掛け
+yard,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,src/assemble.py,4人の試着体
+well+cell,proofgauge/morphstage,delivery-motion-people-v4,94acdb0a1a26249dee9663269b0b294f056fb095,curves.npz,22_04 の頭と首の動き
