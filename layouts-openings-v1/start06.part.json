@@ -1,0 +1,59 @@
+{
+  "name": "start06",
+  "kind": "place",
+  "ja": "三つ目の椅子",
+  "words": [
+    "三つ目の椅子",
+    "start06",
+    "空いた三つ目の椅子"
+  ],
+  "module": "reader.py",
+  "call": "read('start06')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.35779
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.095185,
+        -5.151253,
+        1.516
+      ],
+      "look": [
+        0.321643,
+        0.193262,
+        0.712
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "三つ目の椅子"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

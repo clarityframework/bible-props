@@ -1,0 +1,59 @@
+{
+  "name": "start04",
+  "kind": "place",
+  "ja": "門から駆けて来る",
+  "words": [
+    "門から駆けて来る",
+    "start04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('start04')",
+  "size_m": [
+    184.0,
+    180.0,
+    7.175541
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -3.808787,
+        -5.354025,
+        0.42
+      ],
+      "look": [
+        -0.728433,
+        0.090114,
+        1.078
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "門から駆けて来る"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.453612,
+      0.662162,
+      0.596471
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

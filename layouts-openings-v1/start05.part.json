@@ -1,0 +1,59 @@
+{
+  "name": "start05",
+  "kind": "place",
+  "ja": "戸の裏の声",
+  "words": [
+    "戸の裏の声",
+    "start05",
+    "閉じた戸"
+  ],
+  "module": "reader.py",
+  "call": "read('start05')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.1714
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.138303,
+        -10.944564,
+        2.683
+      ],
+      "look": [
+        -0.675939,
+        -0.193823,
+        1.113
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "戸の裏の声"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

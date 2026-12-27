@@ -1,0 +1,59 @@
+{
+  "name": "start11",
+  "kind": "place",
+  "ja": "卓の向こう",
+  "words": [
+    "卓の向こう",
+    "start11",
+    "卓のパン"
+  ],
+  "module": "reader.py",
+  "call": "read('start11')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.35779
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.262424,
+        -4.192521,
+        1.325
+      ],
+      "look": [
+        -0.20915,
+        -0.226934,
+        0.762
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "卓の向こう"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.471892,
+      0.798053,
+      0.374738
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

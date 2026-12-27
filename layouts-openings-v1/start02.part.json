@@ -1,0 +1,59 @@
+{
+  "name": "start02",
+  "kind": "place",
+  "ja": "暗がりの壺",
+  "words": [
+    "暗がりの壺",
+    "start02",
+    "ひとつの壺"
+  ],
+  "module": "reader.py",
+  "call": "read('start02')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.205
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.276028,
+        -1.298612,
+        0.795
+      ],
+      "look": [
+        -0.168066,
+        0.035724,
+        0.381
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "暗がりの壺"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

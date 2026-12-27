@@ -1,0 +1,65 @@
+{
+  "name": "start03",
+  "kind": "place",
+  "ja": "荒れ地の一点",
+  "words": [
+    "荒れ地の一点",
+    "start03",
+    "灯の点"
+  ],
+  "module": "reader.py",
+  "call": "read('start03')",
+  "size_m": [
+    234.360001,
+    180.949997,
+    9.4329
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        8.412802,
+        -12.954578,
+        2.683
+      ],
+      "look": [
+        -1.935719,
+        -1.25707,
+        1.038
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "荒れ地の一点"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": [
+      [
+        0.0,
+        0.0,
+        0.433
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

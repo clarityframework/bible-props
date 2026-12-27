@@ -1,0 +1,59 @@
+{
+  "name": "start12",
+  "kind": "place",
+  "ja": "気づかれない視線",
+  "words": [
+    "気づかれない視線",
+    "start12",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('start12')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.811
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.196825,
+        -8.198661,
+        1.516
+      ],
+      "look": [
+        0.854178,
+        0.228876,
+        1.021
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "気づかれない視線"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

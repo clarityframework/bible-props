@@ -1,0 +1,59 @@
+{
+  "name": "start09",
+  "kind": "place",
+  "ja": "違う道へ",
+  "words": [
+    "違う道へ",
+    "start09",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('start09')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.856433
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.490703,
+        -3.191766,
+        1.516
+      ],
+      "look": [
+        0.724858,
+        2.480417,
+        1.13
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "違う道へ"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.089058,
+      0.453372,
+      0.886861
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

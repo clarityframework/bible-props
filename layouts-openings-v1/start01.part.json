@@ -1,0 +1,59 @@
+{
+  "name": "start01",
+  "kind": "place",
+  "ja": "紙を見つける",
+  "words": [
+    "紙を見つける",
+    "start01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('start01')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.35779
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.899021,
+        -4.4641,
+        2.683
+      ],
+      "look": [
+        0.294608,
+        -0.191321,
+        0.712
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "紙を見つける"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

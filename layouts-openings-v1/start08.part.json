@@ -1,0 +1,59 @@
+{
+  "name": "start08",
+  "kind": "place",
+  "ja": "元は一つ",
+  "words": [
+    "元は一つ",
+    "start08",
+    "壺の左側"
+  ],
+  "module": "reader.py",
+  "call": "read('start08')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.384
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.125885,
+        -1.250422,
+        1.479
+      ],
+      "look": [
+        0.190829,
+        0.171823,
+        0.259
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "元は一つ"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

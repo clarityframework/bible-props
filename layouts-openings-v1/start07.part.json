@@ -1,0 +1,59 @@
+{
+  "name": "start07",
+  "kind": "place",
+  "ja": "同じ門の二つの時",
+  "words": [
+    "同じ門の二つの時",
+    "start07",
+    "門柱"
+  ],
+  "module": "reader.py",
+  "call": "read('start07')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.737502
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -9.849528,
+        -20.194526,
+        0.42
+      ],
+      "look": [
+        1.251473,
+        -0.610384,
+        1.581
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "同じ門の二つの時"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.815599,
+      -0.417746,
+      0.400359
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
