@@ -91,9 +91,11 @@ class Model:
         author="Actor_"+{"wool":"seated","linen":"meter"}.get(style,style)+"_"
         def edit(name,p,n,rgb):
             if style=="linen" and name in ("Body.arm","Body.hand","Sleeves"):
-                pitch(p,[0,-.011626,1.36983],(-.827 if self.r>=2 else np.where(p[:,0]<0,-.6929,-.32)),n)
+                blend=np.clip((1.375-p[:,2])/.197,0,1) if self.r>=3 else 1
+                blend=blend*blend*(3-2*blend)
+                pitch(p,[0,-.011626,1.36983],(-.827*blend if self.r>=2 else np.where(p[:,0]<0,-.6929,-.32)),n)
                 if self.r>=2:
-                    p[:,0]+=np.sign(p[:,0])*.031
+                    p[:,0]+=np.sign(p[:,0])*.031*blend
                 else:p[:,0]-=np.where(p[:,0]<0,.028,0)
             if self.r>=2 and name=="Body.hair":
                 w=np.clip((p[:,2]-1.658)/.025,0.,1.)
@@ -102,6 +104,11 @@ class Model:
                 rgb*=np.array([.5,.43,.393])
             if "Fillet" in form and name in ("Fillet","Cord"):
                 p[:,:2]=(p[:,:2]-[0,-.039])*.891+[0,-.032]
+            if self.r>=3 and name=="Body.head" and "Body.hair" in form:
+                q=np.clip((p[:,2] - 1.626)*49,0,1)
+                rgb[:]=rgb*(1-q[:,None])+q[:,None]*[.035,.016,.008]
+            if self.r>=3 and name=="Body.hair":
+                rgb[:]*=(.81+.16*np.cos(34*np.arctan2(p[:,1]+.039,p[:,0])+p[:,2]*71))[:,None]
             if name in ("Chevron","Selvedge"):
                 rgb[:]=rgb*.59+np.mean(rgb,axis=1,keepdims=True)*[.31,.205,.121]
             if name.startswith("Body.") and name not in ("Body.hair","Body.beard"):
@@ -126,6 +133,18 @@ class Model:
                 # Distance below the throat limits the solid angle of the sky.
                 d=np.maximum(-p[:,2],0)
                 rgb[:]*=(.27+.73/(1+1.36*d))[:,None]
+            if self.r>=3 and name=="Rim":
+                rng=np.random.default_rng(3756)
+                for j,block in enumerate(p.reshape(-1,54,3)):
+                    if j in (0,1):continue
+                    c=block.mean(0)
+                    dr=unit(c[:2]);a=(block[:,:2]-c[:2])@dr
+                    block[:,:2]+=np.outer(a*rng.uniform(-.184,.071)+rng.uniform(-.016,.021),dr)
+                    block[:,2]*=rng.uniform(.69,1.22)
+                    block[:,2]+=np.where(block[:,2]>.048,a*rng.uniform(-.146,.127),0)
+                    rgb.reshape(-1,54,3)[j]*=rng.uniform(.64,1.14)
+                for j in (0,1):
+                    rgb.reshape(-1,54,3)[j]*=.867
             if name in ("Rim","Loose"):
                 w=.77+.14*np.sin(21*p[:,0]+7*p[:,1])+.065*np.cos(6*p[:,1])
                 rgb[:]*=w[:,None]
@@ -140,6 +159,8 @@ class Model:
                 if name=="Jar":p[:,:2]+=[-.61,.259]
                 if name=="Bowl":p[:,:2]+=[-.457,.258]
                 if name=="Ground":rgb*=[.63,.519,.467]
+                if self.r>=3 and name in ("Sides","Wall","Cell","South","Ceiling"):
+                    rgb*=[.817,.763,.742]
         self.place("cell",take("GRAIN","cell"),edit=adjust)
         self.place("house",take("GRAIN","house",["Sideboard"]),[.339,.69,0],-90,[.39,.538,.711],[2.038,4.041,0])
         self.actor("wool",.21,.69,-90,animate=True)
@@ -159,8 +180,14 @@ class Model:
             p[:,1]-=.13551
         if self.r>=2:
             strip={"Strike":base.pop("Strike")}
+            if self.r>=3:strip["Strike"]["Timber"][0][:,-3:]*=[.673,.594,.533]
             self.place("famine",strip,[-.147,-2.286,.98452],-9.54,[1.201,1,1],[-1.01,-2.618,.691])
-        self.place("famine",base)
+        def tint(n,p,norm,rgb):
+            if self.r>=3:
+                if n=="Ground":rgb*=[.896,.669,.531]
+                if n.startswith("Dome"):rgb[:]*=np.array([.824,.718,.612])*(.84+int(n[-1])*.039)
+                if n=="Strike":rgb*=[.648,.516,.463]
+        self.place("famine",base,edit=tint)
         cup=take("GRAIN","plenty",["Measure"])
         for mat,rows,count in (("Timber",8,47),("Seed",4,36)):
             v,f=cup["Measure"][mat]
@@ -180,7 +207,7 @@ class Model:
             group["magazines"][name]=(v[idx],np.int32(back.reshape(-1,3)))
         self.place("egypt1450",group,[0,13.85,0],center=[24.055,-13.51,0],color=(.736,.873,1.))
         self.actor("linen",-.147,-1.709,0)
-        self.actor("caravan",-1.95,-2.52,92,1.042)
+        self.actor("caravan",-1.95,-2.52,92,.952 if self.r>=3 else 1.042)
         self.actor("pasture",-2.751,-3.066,120,.979)
         self.actor("crook",-3.436,-3.758,121,.952)
         self.stand=[[.618,-3.427,-132]]
@@ -192,6 +219,8 @@ class Model:
         bb=np.vstack([a[0] for node in parts.values() for g in node.values() for a in g])
         meta=dict(name=k,version=self.r,unit="m",up="Z",yaw="about +Z from -Y",size_m=np.ptp(bb,axis=0).tolist(),stand=self.stand,groups=self.groups,lamps=[],camera=dict(eye=e,look=t,lens=f,hour="day",says=CAP[k]),sun=l[0],key=l[1],fill=l[2],sky=l[3],exposure=l[7],haze=l[8])
         for sub in ['models','layouts']:(self.dst/sub).mkdir(exist_ok=True,parents=True)
+        if k in ("well","cell"):
+            meta["light_24fps"]=[dict(t=i/24,key=l[1],fill=l[2]) for i in range(121) for l in [lights(k,self.r,i/24)]]
         (self.dst/"layouts"/(k+".json")).write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\n')
         file=self.dst/"models"/(k+".glb")
         save(file,[])
