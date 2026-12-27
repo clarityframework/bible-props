@@ -1,7 +1,8 @@
 """Measure both source frames and decoded movies. 8-bit display luma."""
 
 from pathlib import Path
-import csv, cv2
+import csv
+import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent

@@ -1,7 +1,5 @@
-"""Route stations, uncertainty, wind drift and an invertible journey clock."""
+"""Inherited geographic controls for the two overland journeys."""
 
-
-import numpy as np
 from .legacy import TOWNS
 
 places = {

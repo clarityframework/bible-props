@@ -263,9 +263,7 @@ for u, v, r in [
     (25.93, 36.58, 0.061),
     (9.02, 40.05, 0.99),
 ]:
-    isles.append(
-        [(u + r * 0.7 * math.cos(a), v + r * math.sin(a)) for a in np.arange(0, 6.28, 0.37)]
-    )
+    isles.append([(u + r * 0.7 * math.cos(a), v + r * math.sin(a)) for a in np.arange(0, 6.28, 0.37)])
 
 # Ridge crests and foothills in geographical coordinates. Elevations are scenarios.
 ridges = [
@@ -377,9 +375,7 @@ def paint(g):
             count = int(np.clip(np.linalg.norm(a - b) / 4, 3, 250))
             t = np.arange(count) / count
             pts.extend(
-                a
-                + (b - a) * t[:, None]
-                + np.sin(np.pi * t[:, None]) * rng.normal(0, 0.95, (count, 2))
+                a + (b - a) * t[:, None] + np.sin(np.pi * t[:, None]) * rng.normal(0, 0.95, (count, 2))
             )
         cv2.polylines(river, [np.rint(pts).astype("i")], False, 255, 5 if g.span < 4 else 3)
     distance = cv2.distanceTransform(255 - river, cv2.DIST_L2, 5)

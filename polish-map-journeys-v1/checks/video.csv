@@ -1,0 +1,5 @@
+set,source,frames,fps,max_mean_change,max_pixel_mae,max_return,max_reversal_area,flashes,jumps
+sea,png,120,24,0.04509,0.17931,0.10136,0.000382,0,0
+ascent,png,120,24,0.01745,0.1496,0.14168,0.000773,0,0
+sea,mp4,120,24,0.04889,0.18814,0.11615,0.000385,0,0
+ascent,mp4,120,24,0.01817,0.17756,0.15626,0.000736,0,0
