@@ -1,9 +1,9 @@
 """Time -> lamp, sky and shadow colour, with a separate single scattering reference."""
 
-import csv, math, json
-from pathlib import Path
+import math
 from datetime import date
-from functools import lru_cache
+from pathlib import Path
+
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,7 +84,7 @@ def yscale(a, y):
 
 def look(time):
     # Artwork control points. Independent of the reference integrator below.
-    az, h = usno(time)
+    _, h = usno(time)
     k = sat((usno(15.0)[1] - h) / (usno(15.0)[1] + 0.833))
     gold = sat((27.0 - h) / 23.0)
     late = sat((11.0 - h) / 11.833)

@@ -51,7 +51,7 @@ struct Scene {
   V col=sky.sky(d);
   float angle=atan2f(d.x,d.y);
   for(int i=0;i<4;i++){
-   float top=.18f-.040f*i-.155f*fb(angle*3.2f,21+i*7.22f,6)+.016f*noise(angle*64,i);
+   float top=.148f-.029f*i-.117f*fb(angle*3.2f,21+i*7.22f,6)+.036f*ridge(angle*18,33*i,5);
    if(d.z<top){
      float cl=fb(40*angle,d.z*47,4);
      col=mix(V{.81,.695,.477},V{.083,.128,.143},.335f+.145f*i)*(.82f+.25f*cl);
@@ -89,7 +89,7 @@ struct Scene {
    V tint=mix(V{.117,.157,.104},V{.028,.192,.213},ramp(0,.53,t))*(.82f+.373f*u);
    float f=(.089f+.082f*ramp(.08f,.44f,t))+.786f*powf(1-sat(-dot(n,d)),3.25f);
    ambient=mix(tint*.492f,refl,f);
-   if(mode==0)ambient=ambient+V{.63,.264,.058}*(.72f*ramp(-5,11,p.y)*(.367f+.76f*u));
+   if(mode==0)ambient=ambient+V{.661,.297,.112}*(.53f*ramp(-6,11,p.y)*(.367f+.76f*u));
    direct=tint*((1-f)*.418f*lit);
    spec=lit*powf(sat(dot(ray,sun)),348)*.517f;
   }else{
@@ -140,8 +140,15 @@ struct Scene {
   float phi=powf(forward,8);
   V fog=mix(V{.355,.423,.515},V{.915,.742,.447},phi);
   if(mode==2)fog=mix(fog,V{.382,.378,.312},ramp(16,23,m.t));
-  if(mode==1 && m.t>32)haze=mix(haze,.411f,ramp(32,48,m.t));
+  if(mode==1 && m.t>19){
+   haze=mix(haze,.71f,ramp(22,39,m.t));
+   fog=mix(fog,V{.399,.449,.471},ramp(17,32,m.t)*.668f);
+  }
   ambient=mix(ambient,fog,haze);direct=(direct+W*spec)*(1-haze);
+  if(m.k==8||m.k==0){
+   float lichen=fb(p.x*13+p.z*18,p.y*18,4);
+   ambient=mix(ambient,ambient*V{1.05,1.35,.88},.784f*ramp(.49f,.711f,lichen));
+  }
   float path=0;
   if(mode!=0&&forward>.4f){
    float span=min(17.f,m.t);
@@ -150,7 +157,7 @@ struct Scene {
      if(clear(eye+d*t,sun))path+=expf(-.073f*t)*span/3;
    }
   }
-  V shaft=V{1,.861,.653}*((mode==2?.0131f:.0086f)*path*phi);
+  V shaft=V{1,.861,.653}*((mode==2?.0145f:.0086f)*path*phi);
   return {p,ambient,direct,shaft,m.k==10?1.f:0.f};
  }
  void setup(int width,int aa,float* opt){
@@ -180,10 +187,23 @@ struct Scene {
   for(int i=0;i<w*h;i++){
    Layer s=film[i];V p=s.p;
    float edge=p.y*.76f+.47f*p.x+1.21f*p.z+.53f*sinf(.756f*p.x+.37f*p.y);
+   float drift=.67f*noise(.29f*p.x+.17f*t,.34f*p.y)+.33f*noise(p.x+2*p.z,p.y+.24f*t);
+   edge+=(drift-.5f)*3.6f;
    float lit=ramp(front-width,front+width,edge);
    float power=mode==0?.571f+.429f*lit:mode==2?.674f+.326f*lit:1;
    float air=.89f+.18f*sinf(p.x*3.2f+p.y*1.7f-t*.34f)+.11f*sinf(p.y*3.72f-p.x*2.8f+t*.49f);
-   V c=s.ambient+(s.direct+s.rays*(air+.131f))*key*power;
+   V c=s.ambient+(s.direct+s.rays*(air+.11f))*key*power;
+   if(mode==0 && s.water>0){
+    float swell=fb(3.27f*p.x+.4f*sinf(.76f*p.y-t),7.73f*p.y+1.82f*t,3);
+    float ripple=noise(9.78f*p.x+2.31f*swell,13.59f*p.y+.98f*t);
+    float shine=ramp(.47f,.83f,.38f*ripple+.62f*swell);
+    c=c*(1+s.water*.258f*(swell-.47f))+V{.104,.075,.043}*(s.water*shine*(.72f+lit));
+   }
+   if(mode==2){
+    float fleck=fb(2.44f*p.x+1.33f*p.z+.153f*t,2.74f*p.y+.11f*t,3);
+    float open=ramp(.33f,.59f,fleck);
+    c=c+s.rays*key*((.2f+.48f*open)*power)-s.direct*key*((1-open)*.174f*power);
+   }
    float r=1-.19f*(sq(float(i%w)/w-.5f)+sq(float(i/w)/h-.5f));
    c=c*(r*(mode==0?1.118f:mode==1?.726f:.779f));
    int j=3*i;for(float q:{c.x,c.y,c.z}){
