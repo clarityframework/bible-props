@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>どの場所に見えますか</title>
+<style>
+body{margin:0 auto;max-width:1080px;background:#201c1b;color:#fff6eb;font:17px/1.6 system-ui;padding:2vw}
+h1{font-size:1.3rem}img{display:block;width:100%}
+button{font:inherit;color:#28211a;background:#f4dfba;border:none;border-radius:.28rem;padding:.45em 1em;margin:.25rem;cursor:pointer}
+button:focus-visible{outline:3px solid #88cedb}small{color:#e5d6ca}
+</style>
+<h1 id="label">どの場所に見えますか</h1>
+<img id="view" alt="判別用の室内図">
+<p id="choices"></p>
+<p aria-live="polite" id="result"></p>
+<small>画像だけで選んでください。回答は端末の外に送られません。</small>
+<script>
+const data=[['01b',0],['02b',1],['03b',2],['01c',0],['04a',1],['03c',2]]
+const labels=['地下の墓','家','大きな会堂','分からない']
+const box=document.querySelector('#choices'),img=document.querySelector('#view'),out=document.querySelector('#result')
+let i=0,answers=[]
+function show(){
+  img.src=data[i][0]+'.jpg'
+  document.querySelector('#label').textContent=(i+1)+' / '+data.length+'　どの場所に見えますか'
+  box.replaceChildren()
+  labels.forEach((text,n)=>{
+    const b=document.createElement('button')
+    b.textContent=text
+    b.onclick=()=>{
+      answers.push(n)
+      if(++i<data.length)show()
+      else{
+        box.replaceChildren()
+        const score=data.filter((q,k)=>q[1]===answers[k]).length
+        out.textContent=score+' / '+data.length+' 問一致'
+        data.forEach((q,k)=>{
+          const p=document.createElement('p')
+          p.textContent=(k+1)+'　回答「'+labels[answers[k]]+'」　設定「'+labels[q[1]]+'」'
+          out.append(p)
+        })
+        const again=document.createElement('button')
+        again.textContent='もう一度見る'
+        again.onclick=()=>location.reload()
+        box.append(again)
+      }
+    }
+    box.append(b)
+  })
+}
+for(let j=data.length-1;j>0;--j){
+  const k=Math.floor(Math.random()*(j+1))
+  ;[data[j],data[k]]=[data[k],data[j]]
+}
+show()
+</script>
+</html>

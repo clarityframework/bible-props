@@ -1,0 +1,9 @@
+__pycache__/
+*.so
+.venv/
+node_modules/
+out/
+prev/
+final/
+*.log
+*.sha

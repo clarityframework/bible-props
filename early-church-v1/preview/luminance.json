@@ -1,0 +1,392 @@
+{
+  "01a": {
+    "model": "Gallery",
+    "lighting": "sun",
+    "under16_percent": 0.868,
+    "y10_50_90": [
+      49.0,
+      160.0,
+      232.0
+    ]
+  },
+  "01b": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 0.985,
+    "y10_50_90": [
+      37.0,
+      86.0,
+      170.0
+    ]
+  },
+  "01c": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 0.744,
+    "y10_50_90": [
+      42.0,
+      86.0,
+      166.0
+    ]
+  },
+  "01d": {
+    "model": "Gallery",
+    "lighting": "inside",
+    "under16_percent": 0.013,
+    "y10_50_90": [
+      69.0,
+      106.0,
+      153.0
+    ]
+  },
+  "l1": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 15.073,
+    "y10_50_90": [
+      11.0,
+      65.0,
+      153.0
+    ]
+  },
+  "z1": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 0.874,
+    "y10_50_90": [
+      53.0,
+      117.0,
+      176.0
+    ]
+  },
+  "z1b": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 1.9,
+    "y10_50_90": [
+      42.0,
+      90.0,
+      149.0
+    ]
+  },
+  "z1c": {
+    "model": "Gallery",
+    "lighting": "lamp",
+    "under16_percent": 0.504,
+    "y10_50_90": [
+      55.0,
+      111.0,
+      178.0
+    ]
+  },
+  "02a": {
+    "model": "House",
+    "lighting": "sun",
+    "under16_percent": 1.966,
+    "y10_50_90": [
+      44.0,
+      100.0,
+      217.0
+    ]
+  },
+  "02b": {
+    "model": "House",
+    "lighting": "court",
+    "under16_percent": 1.348,
+    "y10_50_90": [
+      57.0,
+      119.0,
+      162.0
+    ]
+  },
+  "02c": {
+    "model": "House",
+    "lighting": "inside",
+    "under16_percent": 1.572,
+    "y10_50_90": [
+      56.0,
+      145.0,
+      204.0
+    ]
+  },
+  "02d": {
+    "model": "House",
+    "lighting": "dust",
+    "under16_percent": 1.856,
+    "y10_50_90": [
+      37.0,
+      71.0,
+      226.0
+    ]
+  },
+  "z2": {
+    "model": "House",
+    "lighting": "inside",
+    "under16_percent": 0.093,
+    "y10_50_90": [
+      71.0,
+      139.0,
+      176.0
+    ]
+  },
+  "l2": {
+    "model": "House",
+    "lighting": "lamp",
+    "under16_percent": 13.144,
+    "y10_50_90": [
+      12.0,
+      63.0,
+      140.0
+    ]
+  },
+  "03a": {
+    "model": "Basilica",
+    "lighting": "sun",
+    "under16_percent": 0.935,
+    "y10_50_90": [
+      56.0,
+      167.0,
+      231.0
+    ]
+  },
+  "03b": {
+    "model": "Basilica",
+    "lighting": "windows",
+    "under16_percent": 1.732,
+    "y10_50_90": [
+      32.0,
+      102.0,
+      141.0
+    ]
+  },
+  "03c": {
+    "model": "Basilica",
+    "lighting": "windows",
+    "under16_percent": 1.658,
+    "y10_50_90": [
+      36.0,
+      101.0,
+      143.0
+    ]
+  },
+  "03d": {
+    "model": "Basilica",
+    "lighting": "windows",
+    "under16_percent": 0.788,
+    "y10_50_90": [
+      30.0,
+      94.0,
+      139.0
+    ]
+  },
+  "z3": {
+    "model": "Basilica",
+    "lighting": "windows",
+    "under16_percent": 2.201,
+    "y10_50_90": [
+      21.0,
+      35.0,
+      140.0
+    ]
+  },
+  "z3b": {
+    "model": "Basilica",
+    "lighting": "windows",
+    "under16_percent": 0.273,
+    "y10_50_90": [
+      58.0,
+      112.0,
+      145.0
+    ]
+  },
+  "04a": {
+    "model": "Domus",
+    "lighting": "court",
+    "under16_percent": 3.466,
+    "y10_50_90": [
+      27.0,
+      95.0,
+      212.0
+    ]
+  },
+  "04b": {
+    "model": "Domus",
+    "lighting": "windows",
+    "under16_percent": 3.732,
+    "y10_50_90": [
+      36.0,
+      110.0,
+      157.0
+    ]
+  },
+  "04c": {
+    "model": "Domus",
+    "lighting": "sun",
+    "under16_percent": 1.943,
+    "y10_50_90": [
+      62.0,
+      146.0,
+      227.0
+    ]
+  },
+  "z4": {
+    "model": "Domus",
+    "lighting": "windows",
+    "under16_percent": 1.107,
+    "y10_50_90": [
+      57.0,
+      101.0,
+      179.0
+    ]
+  },
+  "l3": {
+    "model": "Domus",
+    "lighting": "lamp",
+    "under16_percent": 8.644,
+    "y10_50_90": [
+      17.0,
+      62.0,
+      132.0
+    ]
+  },
+  "05a": {
+    "model": "Civic",
+    "lighting": "sun",
+    "under16_percent": 0.144,
+    "y10_50_90": [
+      65.0,
+      174.0,
+      227.0
+    ]
+  },
+  "05b": {
+    "model": "Civic",
+    "lighting": "sun",
+    "under16_percent": 1.001,
+    "y10_50_90": [
+      42.0,
+      71.0,
+      154.0
+    ]
+  },
+  "05c": {
+    "model": "Civic",
+    "lighting": "windows",
+    "under16_percent": 0.826,
+    "y10_50_90": [
+      36.0,
+      96.0,
+      142.0
+    ]
+  },
+  "05d": {
+    "model": "Civic",
+    "lighting": "dust",
+    "under16_percent": 0.207,
+    "y10_50_90": [
+      78.0,
+      162.0,
+      229.0
+    ]
+  },
+  "05e": {
+    "model": "Civic",
+    "lighting": "court",
+    "under16_percent": 3.109,
+    "y10_50_90": [
+      31.0,
+      66.0,
+      105.0
+    ]
+  },
+  "05f": {
+    "model": "Civic",
+    "lighting": "dust",
+    "under16_percent": 1.655,
+    "y10_50_90": [
+      54.0,
+      132.0,
+      203.0
+    ]
+  },
+  "z5": {
+    "model": "Civic",
+    "lighting": "inside",
+    "under16_percent": 1.874,
+    "y10_50_90": [
+      42.0,
+      87.0,
+      185.0
+    ]
+  },
+  "z5b": {
+    "model": "Civic",
+    "lighting": "sun",
+    "under16_percent": 2.148,
+    "y10_50_90": [
+      33.0,
+      60.0,
+      134.0
+    ]
+  },
+  "06a": {
+    "model": "Cell",
+    "lighting": "sun",
+    "under16_percent": 0.452,
+    "y10_50_90": [
+      76.0,
+      167.0,
+      227.0
+    ]
+  },
+  "06b": {
+    "model": "Cell",
+    "lighting": "inside",
+    "under16_percent": 1.049,
+    "y10_50_90": [
+      54.0,
+      110.0,
+      144.0
+    ]
+  },
+  "06c": {
+    "model": "Cell",
+    "lighting": "sun",
+    "under16_percent": 0.407,
+    "y10_50_90": [
+      46.0,
+      96.0,
+      192.0
+    ]
+  },
+  "06d": {
+    "model": "Cell",
+    "lighting": "inside",
+    "under16_percent": 0.343,
+    "y10_50_90": [
+      77.0,
+      116.0,
+      195.0
+    ]
+  },
+  "z6": {
+    "model": "Cell",
+    "lighting": "inside",
+    "under16_percent": 3.096,
+    "y10_50_90": [
+      35.0,
+      82.0,
+      121.0
+    ]
+  },
+  "z6b": {
+    "model": "Cell",
+    "lighting": "lamp",
+    "under16_percent": 10.803,
+    "y10_50_90": [
+      15.0,
+      87.0,
+      175.0
+    ]
+  }
+}
