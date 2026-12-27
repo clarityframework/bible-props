@@ -1,0 +1,53 @@
+{
+  "name": "travel-ascent",
+  "kind": "act",
+  "ja": "エルサレムへの上り",
+  "words": [
+    "上り",
+    "湖",
+    "エルサレム",
+    "elevation",
+    "ascent"
+  ],
+  "module": "stage.py",
+  "call": "make('ascent')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6000.0,
+    5848.18212890625,
+    397.68255615234375
+  ],
+  "views": [
+    {
+      "eye": [
+        2,
+        -8.4,
+        1.91
+      ],
+      "look": [
+        3.4,
+        0.5,
+        0.99
+      ],
+      "lens": 23.5,
+      "hour": "day",
+      "says": "エルサレムへの上りの地図と行程中の風景"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.8321246301730996,
+      0.4210751140634962,
+      0.3609215263401396
+    ],
+    "lamps": []
+  },
+  "never": [
+    "測量、航行、旅程の日付の根拠",
+    "追加人物の足場"
+  ],
+  "from": "使った部品.csv and 資料.md. Original code MIT. Base assets under source permissions."
+}

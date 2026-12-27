@@ -140,6 +140,7 @@ V shade(V o,V d,int seed,int bounce=0){
   base=base*(.57f+grit*.53f+beds*.44f);
   if(pass>=2){
    float marks=fBm(x*2.55f+grit*1.6f,y*3.95f);
+   if(pass>=3 && world==2)base=base*V{.94f,1.12f,1.31f};
    float path=world==1 ? (x-(.86f+.157f*y+1.53f*sinf(.33f*y))) : (x+1.06f+.093f*y-1.6f*sinf(.224f*y));
    float width=.73f+marks*.55f;
    float wear=ease(1.22f-abs(path)/width);
@@ -150,7 +151,8 @@ V shade(V o,V d,int seed,int bounce=0){
    if(world==1)base=mix(base*V{.54f,.4f,.61f},V{.255f,.15f,.061f},foot*.63f);
    if(world==2)base=base*V{.73f,.72f,.76f};
    float strata=fBm(.083f*x+marks*.27f,.11f*y+.6f*z);
-   base=mix(base,stones*(.45f+1.2f*tone),sat((marks*.58f+tone-.95f)*3.4f)*.8f);
+   base=mix(base,stones*(.45f+1.2f*tone),sat((marks*.58f+tone-.95f)*3.4f)*(pass>=3?.35f:.8f));
+   if(pass>=3 && world==2)stones={.54f,.38f,.18f};
    base=mix(base,stones*1.19f,wear*.87f)*( .48f+.22f*tiny+.45f*grit+.35f*marks);
    base=base*(.45f+strata*.88f+.21f*sat((tone-.66f)*6.4f));
    n=unit(n+V{tone-.5f,grit-.5f,.0f}*(.72f*sat(1.f-t/62)));
@@ -168,12 +170,13 @@ V shade(V o,V d,int seed,int bounce=0){
   ao=block(h,dir,.51f)?.25f:1.f;
  }
  V color=base*(amb*((.69f+.31f*n.z)*ao)+lit*light);
+ if(pass>=3&&q.k==4)color=color*(.57f+.88f*fBm(x*52+z*57,y*47));
  float dist=max(0.f,t-9.f);float fog=1-expf(-dist*(world==0?.0013f:world==1?.00115f:.0017f));
  if(pass>=2){
    if(world==0){fog=1-expf(-dist*.00029f);if(t>80)color=color*1.27f;}
    else{
     fog=1-expf(-dist*(world==1?.00045f:.00043f));
-    return mix(color,world==1?V{.42f,.46f,.48f}:V{.66f,.365f,.21f},fog);
+    return mix(color,world==1?V{.42f,.46f,.48f}:(pass>=3?V{.53f,.363f,.285f}:V{.66f,.365f,.21f}),fog);
    }
  }
  return mix(color,air(d)*.83f,fog);
@@ -194,5 +197,17 @@ extern "C" void paint(int w,int h,int spp,V *camera,int version,unsigned char*ou
    c=c+shade(o,r,off*117+k*693);
   }
   c=c*(1.16f/spp);out[3*off]=roundf(255*rgb(c.x));out[3*off+1]=roundf(255*rgb(c.y));out[3*off+2]=roundf(255*rgb(c.z));
+ }
+}
+// First surface only. Keep the sky out of the inventory of objects.
+extern "C" void coverage(int w,int h,V*camera,int32_t *ids){
+ V o=camera[0],d=unit(camera[1]-o),side=unit(cross(d,{0,0,1})),up=cross(side,d);
+ float focal=w*camera[3].x/36;
+ #pragma omp parallel for
+ for(int y=0;y<h;y++)for(int x=0;x<w;x++){
+  V dir=unit(d*focal+side*(x+.5f-w*.5f)+up*(h*.5f-y-.5f));
+  RTCRayHit a{};a.ray=ray(o,dir);a.hit.geomID=RTC_INVALID_GEOMETRY_ID;
+  rtcIntersect1(scene,&a);
+  ids[y*w+x]=a.hit.geomID==RTC_INVALID_GEOMETRY_ID?-1:int(a.hit.geomID);
  }
 }

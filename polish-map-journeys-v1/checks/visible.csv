@@ -1,0 +1,188 @@
+scene,node,source,visible_pixels
+sea,wharf.quay.000,quay.glb,1095
+sea,wharf.mooring-stones.001,quay.glb,5173
+sea,wharf.round-turn.002,quay.glb,1102
+sea,wharf.hawser.003,quay.glb,2858
+sea,wharf.end-of-rope.004,quay.glb,522
+sea,wharf.amphorae.005,quay.glb,35583
+sea,wharf.handles.006,quay.glb,3550
+sea,wharf.sacks.007,quay.glb,5373
+sea,wharf.pier.008,quay.glb,0
+sea,wharf.paving.009,quay.glb,40915
+sea,wharf.bench.010,quay.glb,3843
+sea,vessel.lining.011,grain.glb day 2s,127
+sea,vessel.strakes.012,grain.glb day 2s,226
+sea,vessel.strakes.013,grain.glb day 2s,1020
+sea,vessel.wale.014,grain.glb day 2s,274
+sea,vessel.stem.015,grain.glb day 2s,44
+sea,vessel.keel.016,grain.glb day 2s,0
+sea,vessel.sternpost.017,grain.glb day 2s,35
+sea,vessel.stern-fan.018,grain.glb day 2s,10
+sea,vessel.stock-anchor-1.019,grain.glb day 2s,0
+sea,vessel.anchor-rodes.020,grain.glb day 2s,1
+sea,vessel.stock-anchor-2.021,grain.glb day 2s,0
+sea,vessel.stock-anchor-3.022,grain.glb day 2s,18
+sea,vessel.stock-anchor-4.023,grain.glb day 2s,16
+sea,vessel.steering-sweep.024,grain.glb day 2s,62
+sea,vessel.tiller.025,grain.glb day 2s,8
+sea,vessel.mast.026,grain.glb day 2s,265
+sea,vessel.mast.027,grain.glb day 2s,0
+sea,vessel.shrouds.028,grain.glb day 2s,133
+sea,vessel.deadeyes.029,grain.glb day 2s,5
+sea,vessel.stay.030,grain.glb day 2s,82
+sea,vessel.yard.031,grain.glb day 2s,194
+sea,vessel.yard.032,grain.glb day 2s,1
+sea,vessel.lifts.033,grain.glb day 2s,29
+sea,vessel.binding.034,grain.glb day 2s,7
+sea,vessel.bowsprit.035,grain.glb day 2s,17
+sea,vessel.bowsprit.036,grain.glb day 2s,0
+sea,vessel.bobstay.037,grain.glb day 2s,2
+sea,vessel.hawser.038,grain.glb day 2s,0
+sea,vessel.sail.039,grain.glb day 2s,5939
+sea,vessel.brails.040,grain.glb day 2s,67
+sea,vessel.reef-points.041,grain.glb day 2s,0
+sea,vessel.sheet.042,grain.glb day 2s,23
+sea,vessel.edge.043,grain.glb day 2s,82
+sea,vessel.lower-rope.044,grain.glb day 2s,50
+sea,vessel.deck.045,grain.glb day 2s,0
+sea,vessel.locker.046,grain.glb day 2s,0
+sea,vessel.coaming.047,grain.glb day 2s,0
+sea,vessel.hold-floor.048,grain.glb day 2s,0
+sea,vessel.hatch-covers.049,grain.glb day 2s,0
+sea,vessel.stock-anchor-1.050,grain.glb day 2s,0
+sea,vessel.stock-anchor-2.051,grain.glb day 2s,0
+sea,vessel.stock-anchor-3.052,grain.glb day 2s,5
+sea,vessel.stock-anchor-4.053,grain.glb day 2s,4
+sea,vessel.companionway.054,grain.glb day 2s,7
+sea,vessel.aperture.055,grain.glb day 2s,0
+sea,vessel.grille.056,grain.glb day 2s,0
+sea,vessel.laths.057,grain.glb day 2s,7
+sea,vessel.roof.058,grain.glb day 2s,11
+sea,vessel.rowlocks.059,grain.glb day 2s,12
+sea,vessel.paddle.060,grain.glb day 2s,21
+sea,vessel.frames.061,grain.glb day 2s,26
+sea,vessel.grain-sacks.062,grain.glb day 2s,0
+sea,vessel.grain-sacks-tie.063,grain.glb day 2s,0
+sea,vessel.grain-sacks-seam.064,grain.glb day 2s,0
+sea,water.065,water plane,79247
+sea,robe.Tunic.066,linen.glb,1049
+sea,robe.Neckline.067,linen.glb,2
+sea,robe.Turn.068,linen.glb,9
+sea,robe.Turn.069,linen.glb,2
+sea,robe.Soles.070,linen.glb,69
+sea,robe.Straps.071,linen.glb,20
+sea,robe.Sleeves.072,linen.glb,1558
+sea,robe.Kilt.073,linen.glb,1911
+sea,robe.Pleats.074,linen.glb,2
+sea,robe.Binding.075,linen.glb,159
+sea,robe.Join.076,linen.glb,0
+sea,robe.Cap.077,linen.glb,101
+sea,robe.Kerchief.078,linen.glb,321
+sea,robe.RolledHem.079,linen.glb,35
+sea,robe.Cord.080,linen.glb,77
+sea,Body.torso.081,assemble.build linen,0
+sea,Body.leg.082,assemble.build linen,881
+sea,Body.foot.083,assemble.build linen,94
+sea,Body.head.084,assemble.build linen,1
+sea,Body.neck.085,assemble.build linen,21
+sea,Body.arm.086,assemble.build linen,0
+sea,Body.hand.087,assemble.build linen,65
+ascent,north.000,samaria.glb,231804
+ascent,south.001,samaria.glb,27525
+ascent,west.002,samaria.glb,8339
+ascent,east.003,samaria.glb,20442
+ascent,ground.004,samaria.glb,9344
+ascent,Clods.005,samaria.glb,31
+ascent,gravel.006,samaria.glb,23089
+ascent,impressions.007,samaria.glb,0
+ascent,Hamlet.008,samaria.glb,516
+ascent,talus.009,basalt/hand.glb,194
+ascent,talus.010,basalt/hand.glb,49
+ascent,talus.011,basalt/hand.glb,4
+ascent,talus.012,basalt/hand.glb,54
+ascent,talus.013,basalt/hand.glb,54
+ascent,talus.014,basalt/hand.glb,250
+ascent,talus.015,basalt/hand.glb,28
+ascent,talus.016,basalt/hand.glb,24
+ascent,talus.017,basalt/hand.glb,47
+ascent,talus.018,basalt/hand.glb,75
+ascent,talus.019,basalt/hand.glb,127
+ascent,talus.020,basalt/hand.glb,25
+ascent,talus.021,basalt/hand.glb,2
+ascent,talus.022,basalt/hand.glb,34
+ascent,talus.023,basalt/hand.glb,43
+ascent,talus.024,basalt/hand.glb,0
+ascent,talus.025,basalt/hand.glb,0
+ascent,talus.026,basalt/hand.glb,240
+ascent,talus.027,basalt/hand.glb,276
+ascent,robe.Tunic.028,wool.glb,2475
+ascent,robe.Neckline.029,wool.glb,19
+ascent,robe.Turn.030,wool.glb,26
+ascent,robe.Belt.031,wool.glb,43
+ascent,robe.Soles.032,wool.glb,102
+ascent,robe.Straps.033,wool.glb,38
+ascent,robe.Sleeves.034,wool.glb,1486
+ascent,robe.FoldedWool.035,wool.glb,2842
+ascent,robe.Tufts.036,wool.glb,44
+ascent,robe.Tassels.037,wool.glb,6
+ascent,robe.Knot.038,wool.glb,2
+ascent,robe.Cap.039,wool.glb,151
+ascent,robe.Kerchief.040,wool.glb,406
+ascent,robe.RolledHem.041,wool.glb,45
+ascent,robe.Cord.042,wool.glb,91
+ascent,Body.torso.043,assemble.build wool,0
+ascent,Body.leg.044,assemble.build wool,159
+ascent,Body.foot.045,assemble.build wool,134
+ascent,Body.head.046,assemble.build wool,8
+ascent,Body.neck.047,assemble.build wool,23
+ascent,Body.arm.048,assemble.build wool,0
+ascent,Body.hand.049,assemble.build wool,79
+ascent,Body.beard.050,assemble.build wool,13
+exile,north.000,judean_desert.glb,249091
+exile,south.001,judean_desert.glb,34075
+exile,west.002,judean_desert.glb,34827
+exile,east.003,judean_desert.glb,12388
+exile,ground.004,judean_desert.glb,7883
+exile,Clods.005,judean_desert.glb,5
+exile,gravel.006,judean_desert.glb,2834
+exile,impressions.007,judean_desert.glb,0
+exile,Hamlet.008,judean_desert.glb,0
+exile,talus.009,chalk/hand.glb,108
+exile,talus.010,chalk/hand.glb,16
+exile,talus.011,chalk/hand.glb,25
+exile,talus.012,chalk/hand.glb,41
+exile,talus.013,chalk/hand.glb,31
+exile,talus.014,chalk/hand.glb,223
+exile,talus.015,chalk/hand.glb,26
+exile,talus.016,chalk/hand.glb,1
+exile,talus.017,chalk/hand.glb,58
+exile,talus.018,chalk/hand.glb,88
+exile,talus.019,chalk/hand.glb,63
+exile,talus.020,chalk/hand.glb,4
+exile,talus.021,chalk/hand.glb,0
+exile,talus.022,chalk/hand.glb,11
+exile,talus.023,chalk/hand.glb,4
+exile,talus.024,chalk/hand.glb,299
+exile,talus.025,chalk/hand.glb,54
+exile,talus.026,chalk/hand.glb,109
+exile,talus.027,chalk/hand.glb,123
+exile,robe.Tunic.028,caravan.glb,375
+exile,robe.Neckline.029,caravan.glb,14
+exile,robe.Turn.030,caravan.glb,21
+exile,robe.Soles.031,caravan.glb,69
+exile,robe.Straps.032,caravan.glb,30
+exile,robe.Sleeves.033,caravan.glb,1063
+exile,robe.Chevron.034,caravan.glb,2670
+exile,robe.Selvedge.035,caravan.glb,52
+exile,robe.Cord.036,caravan.glb,51
+exile,robe.Toggle.037,caravan.glb,0
+exile,robe.Fillet.038,caravan.glb,50
+exile,Body.torso.039,assemble.build caravan,0
+exile,Body.leg.040,assemble.build caravan,488
+exile,Body.foot.041,assemble.build caravan,114
+exile,Body.head.042,assemble.build caravan,90
+exile,Body.hair.043,assemble.build caravan,241
+exile,Body.neck.044,assemble.build caravan,31
+exile,Body.arm.045,assemble.build caravan,0
+exile,Body.hand.046,assemble.build caravan,84
+exile,Body.beard.047,assemble.build caravan,34

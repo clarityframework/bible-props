@@ -13,6 +13,9 @@ shapes.update({
 '上':'4048/4484/0999','良':'4051/221219/12828515/1383/191948/457899/9667',
 '港':'0012/0314/1709/3292/4055/7075/2595/4627/7597/46767747/4748599988',
 '旅':'1022/0232/121509/14343829/6053/5292/753539/557899/9577',
+'陸':'0109/013113353617/4191/6063/3393/5345/738595/4696/6669/3999',
+'路':'0131330301/2328/0509/2535/0938/6053/51917546/5496/5759/57979959',
+'漂':'0011/0324/072509/4191/5254/7274/42949444/4454/5696/4797/777989/5949/8899',
 '船':'020719/12424939/2022/2334/0525/2637/605245/708295/5659/56969959',
 '面':'0191/5133/1319/13939919/3339/7379/3575/3777',
 '高':'4051/0292/23838424/2324/1619/16969989/3738/37787838',
@@ -59,7 +62,7 @@ def background(key,rev):
 
 def sample(points,d,target):
  return np.column_stack([np.interp(target,d,c) for c in points.T])
-def draw_line(im,p,d,end,col,rev,delta=0):
+def draw_line(im,p,d,end,col,rev,delta=0,land=None):
  # Measured arc position in km, offset the two directions normal to the trail.
  t=np.linspace(0,d[-1],1100);curve=sample(p,d,t)
  if delta:
@@ -69,8 +72,10 @@ def draw_line(im,p,d,end,col,rev,delta=0):
  limit=np.interp(end,t,dist)
  rr=np.arange(0,dist[-1],11)
  for x,q in zip(rr,sample(curve,dist,rr)):
-  disk(im,q,4,warm);disk(im,q,3,col if x<=limit else (130,110,77))
- for u in (.19,.53,.81):
+  color=col
+  if rev>=3 and land is not None and x>np.interp(land,t,dist):color=blue
+  disk(im,q,4,warm);disk(im,q,3,color if x<=limit else (130,110,77))
+ for u in ((.16,.5,.77) if rev>=3 and delta<0 else (.22,.58,.84)):
   if u*t[-1]>end:continue
   j=int(u*(len(t)-1))
   dv=curve[j+2]-curve[j-2];dv=dv/np.linalg.norm(dv)
@@ -80,7 +85,17 @@ def draw_line(im,p,d,end,col,rev,delta=0):
   line(im,np.vstack([pts,pts[0]]),warm,3);cv2.fillConvexPoly(im,np.rint(pts).astype('i'),col,aa)
  return sample(curve,t,[end])[0]
 
-def register(a,key,d,frac,rev):
+def progress(key,d,f,rev):
+ if key=='sea' and rev>=3:
+  marks=[d[routes[key].index(n)] for n in ports]
+  return float(np.interp(f,6+np.arange(9)*13,marks)/d[-1])
+ return float(np.clip((f-4)/104,0,1))
+
+def reveal(idx,f):
+ if not idx:return 1.
+ return float(ease((f-13*idx+1)/7.))
+
+def register(a,key,d,frac,rev,f):
  x=942
  words(a,era[key],x,29,21,gold,1,align='left')
  words(a,title[key],x,75,30,warm,1,align='left')
@@ -90,8 +105,13 @@ def register(a,key,d,frac,rev):
    idx=routes[key].index(port);t=d[idx]/d[-1];y=136+j*35
    active=frac>=t-1e-6
    latin(a,'%02d'%(j+1),x,y+6,.5,gold if active else mint)
-   words(a,place_text[port],x+46,y,21,warm,align="left",fade=float(ease((frac-t)*17+1)) if j else 1.)
-   disk(a,[1247,y],4,gold if active else mint,-1 if active else 1)
+   words(a,place_text[port],x+46,y,21,warm,align="left",fade=reveal(j,f))
+   if rev>=3:
+    mode={0:'出発',4:'漂着',7:'上陸',8:'陸路'}.get(j)
+    if mode:
+     words(a,mode,1250,y,22,mint if j!=4 else gold,.74,align='right',fade=reveal(j,f))
+    line(a,[(974,y+16),(1252,y+16)],(26,57,61))
+   else:disk(a,[1247,y],4,gold if active else mint,-1 if active else 1)
  elif key=='ascent':
   words(a,'ガリラヤ湖',x,144,21,warm,align='left')
   latin(a,'-210 m',1156,151,.64,mint)
@@ -101,28 +121,43 @@ def register(a,key,d,frac,rev):
   cv2.fillPoly(a,[np.vstack([poly,[1247,378],[x,378]]).astype('i')],(31,73,73),aa)
   line(a,[(x,344),(1248,344)],mint)
   line(a,poly,gold,2);disk(a,[x+305*frac,344-np.interp(frac,dx,meters)*.12],6,warm)
+  if rev>=3:
+   current=np.interp(frac,dx,meters)
+   xx=round(x+305*frac);yy=round(344-current*.12)
+   line(a,[(xx,yy+8),(xx,379)],mint)
+   latin(a,'%+d m'%round(current),1164,221,.53,warm)
+   latin(a,'0 m',1200,337,.46,mint)
+   for k in (4,7):disk(a,poly[k],3,warm)
   latin(a,'0',x,401,.46,warm);latin(a,'~ %d km'%round(d[-1]),1155,401,.53,warm)
  else:
   for i,(msg,text,c) in enumerate([('行き','エルサレム → バビロン',red),('帰り','バビロン → エルサレム',blue)]):
    y=157+i*114
    words(a,msg,x+43,y,23,gold,align='left');disk(a,(x+14,y),11,warm);disk(a,(x+14,y),8,c)
    words(a,text,x,y+47,21,warm,align='left')
-  latin(a,'~ %d km'%round(d[-1]),x,402,.72,mint)
+  latin(a,'~ %d km'%round(d[-1]),x+(118 if rev>=3 else 0),402,.72,mint)
+  if rev>=3:
+   words(a,'行き',x,394,21,mint,align='left')
+   line(a,[(x,359),(1254,359)],(66,96,95))
 def chart(key,rev=1,f=119,stats=None):
  im=background(key,rev).copy();a=im[:,:918]
  xy,d=path(key);g=grid(key);p=g.xy(xy);end=d[-1]
- frac=float(np.clip((f-4)/104,0,1))
- tip=draw_line(a,p,d,end*frac,red if key!='exile' else blue,rev,8 if key=='exile' else 0)
+ frac=progress(key,d,f,rev)
+ tip=draw_line(a,p,d,end*frac,red if key!='exile' else blue,rev,8 if key=='exile' else 0,land=d[-4] if key=='sea' else None)
  if key=='exile':
   draw_line(a,p,d,end,red,rev,-8)
  for name,ofs in offsets[key].items():
   idx=routes[key].index(name);q=p[idx]
   alpha=float(ease((frac-d[idx]/end)*12+1)) if key=='sea' and idx else 1
+  if key=='sea':alpha=reveal(list(ports).index(name),f)
   if alpha:
    disk(a,q,8,ink);disk(a,q,6,warm);disk(a,q,4,red if key!='exile' else blue)
    label(a,place_text[name],*np.rint(q+ofs).astype(int),24 if key=='sea' else 27,alpha,stats)
- disk(a,tip,11,ink);disk(a,tip,9,gold);disk(a,tip,5,red if key!='exile' else blue)
- register(im,key,d,frac,rev)
+ if rev>=3 and key=='sea':
+  ix=routes[key].index('Malta');q=p[ix]
+  if frac>=d[ix]/end:
+   for sx in [-1,1]:line(a,[q+[-6,-sx*6],q+[6,sx*6]],gold,2)
+ disk(a,tip,11,ink);disk(a,tip,9,gold);disk(a,tip,5,blue if key=='exile' or (rev>=3 and key=='sea' and end*frac>d[-4]) else red)
+ register(im,key,d,frac,rev,f)
  scale={'sea':300,'ascent':30,'exile':200}[key];span=round(scale/g.km*918)
  square(a,(16,360 if key!='exile' else 128),(max(119,32+span),431 if key!='exile' else 199),ink)
  sy=372 if key!='exile' else 140

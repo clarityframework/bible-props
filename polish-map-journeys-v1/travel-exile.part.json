@@ -1,0 +1,53 @@
+{
+  "name": "travel-exile",
+  "kind": "act",
+  "ja": "バビロンへの道",
+  "words": [
+    "バビロン",
+    "帰還",
+    "捕囚",
+    "exile",
+    "return"
+  ],
+  "module": "stage.py",
+  "call": "make('exile')",
+  "world": "bible",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    6000.0,
+    5848.18212890625,
+    411.78436279296875
+  ],
+  "views": [
+    {
+      "eye": [
+        -4.1,
+        -7.25,
+        1.84
+      ],
+      "look": [
+        -3.3,
+        0.5,
+        0.79
+      ],
+      "lens": 20.4,
+      "hour": "dusk",
+      "says": "バビロンへの道の地図と行程中の風景"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.8258401390153339,
+      0.5161500868845836,
+      0.22710603822921682
+    ],
+    "lamps": []
+  },
+  "never": [
+    "測量、航行、旅程の日付の根拠",
+    "追加人物の足場"
+  ],
+  "from": "使った部品.csv and 資料.md. Original code MIT. Base assets under source permissions."
+}

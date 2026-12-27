@@ -13,7 +13,7 @@ def height(v,f,x,y):
  det=u[:,0]*w[:,1]-u[:,1]*w[:,0]
  with np.errstate(divide='ignore',invalid='ignore'):
   s=(d[:,0]*w[:,1]-d[:,1]*w[:,0])/det;t=(u[:,0]*d[:,1]-u[:,1]*d[:,0])/det
- ok=(s>=-1e-6)&(t>=-1e-6)&(s+t<=1.000001)
+  ok=(s>=-1e-6)&(t>=-1e-6)&(s+t<=1.000001)
  return (a[ok,0,2]+s[ok]*u[ok,2]+t[ok]*w[ok,2]).max().item()
 
 def rebuild(key,base):
@@ -33,11 +33,11 @@ def rebuild(key,base):
    put('wharf.'+n,m,v,f,quay.name)
   for n,m,v,f in decode(path('ships-v2','models/grain.glb'),2):
    if n=='laths': v[:,0]+=.004
-   put('vessel.'+{'foot':'lower-rope','sole':'hold-floor','light':'aperture'}.get(n,n),m,v,f,'grain.glb day 2s',(81,-127,0),-30)
+   put('vessel.'+{'foot':'lower-rope','sole':'hold-floor','light':'aperture'}.get(n,n),m,v,f,'grain.glb day 2s',(87,-139,0),-30)
   v=np.zeros((4,9),'f');v[:,:3]=[[-750,-1600,0],[750,-1600,0],[750,1.54,0],[-750,1.54,0]]
   v[:,5]=1; v[:,6:]=[.018,.13,.16]
   put('water','waves',v,np.array([[0,1,2],[2,3,0]]),'water plane')
-  pos=(-2.05,2.62,1.409);yaw=-32
+  pos=(-2.05,2.945,1.409001);yaw=-32
   eye=[-1.05,10.5,2.68];look=[.08,2.3,2.61];lens=19.8;sun=[-.78,-.42,.39]
  else:
   land=['','samaria','judean_desert'][ix];terrain=path('terrain-v1','examples/'+land+'.glb')
@@ -60,6 +60,15 @@ def rebuild(key,base):
     np.minimum.at(lo,group,v[:,:3]);np.maximum.at(hi,group,v[:,:3])
     middle=(lo+hi)/2-center
     valid=(middle[:,1]>-5)&(middle[:,1]<60)&(abs(middle[:,0])<20)&(np.linalg.norm(middle[:,:2],axis=1)>.64)
+    # Keep the cut of each stone and its bed. Chip the exposed box-like corners.
+    top=np.clip((v[:,2]-lo[group,2])/np.maximum(1e-6,hi[group,2]-lo[group,2]),0,1)
+    phase=v[:,:3]@[16.3,6.42,10.5]
+    size=(hi-lo)[group]; delta=v[:,:3]-(hi+lo)[group]*.5
+    v[:,0]+=top*size[:,0]*(.15*np.sin(phase)+.064*np.sin(phase*2.45))
+    v[:,1]+=top*size[:,1]*(.091*np.cos(phase*1.35))
+    v[:,2]-=top*size[:,2]*(.13+.109*np.sin(phase*1.85))
+    v[:,3:6]=unit(.5*v[:,3:6]+.5*unit(delta))
+    v[:,6:]*=(.82+.155*np.sin(phase*2.3))[:,None]
     put('gravel',m,*sub(v,f,valid[group[f[:,0]]]),terrain.name,-center)
    elif n in ['Clods','Footprints','Hamlet']:
     put(n if n!='Footprints' else 'impressions',m,v,f,terrain.name,-center)

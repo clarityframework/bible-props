@@ -1,0 +1,54 @@
+{
+  "name": "travel-sea",
+  "kind": "act",
+  "ja": "ローマへの船旅",
+  "words": [
+    "船旅",
+    "寄港",
+    "ローマ",
+    "ship",
+    "Rome",
+    "voyage"
+  ],
+  "module": "stage.py",
+  "call": "make('sea')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    1500.0,
+    1610.1839599609375,
+    29.1077938079834
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.05,
+        10.5,
+        2.68
+      ],
+      "look": [
+        0.08,
+        2.3,
+        2.61
+      ],
+      "lens": 19.8,
+      "hour": "day",
+      "says": "ローマへの船旅の地図と行程中の風景"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.8058384455858667,
+      -0.4339130091616205,
+      0.40291922279293335
+    ],
+    "lamps": []
+  },
+  "never": [
+    "測量、航行、旅程の日付の根拠",
+    "追加人物の足場"
+  ],
+  "from": "使った部品.csv and 資料.md. Original code MIT. Base assets under source permissions."
+}
