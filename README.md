@@ -14,6 +14,18 @@
 - `maps/` には色8枚、接空間法線8枚、炭の発光1枚がある。色と発光はsRGB、法線は非カラーとして読む。色には頂点色 `COLOR_0` を乗算。発光には `KHR_materials_emissive_strength` を使う。
 - GLB単体は夜の炭と灯芯を含む。空、月、日光、点光源、カメラは次のスクリプトで付ける。灯の位置は `lamps.json`、4つの照明設定とカメラは `src/views.py` にある。
 
+## 時刻や断面を指定してGLBを取り出す
+
+標準のPython 3だけでも、固定カメラ1台と光源を付けたGLBを作れる。リポジトリのルートから実行する。
+
+```sh
+python3 src/export.py court_night stone_grey stone_0630 section_0800
+```
+
+`out/` に視点と時間の名前で1ファイルずつ保存する。例えば `section_0800.glb` は遮る壁と屋根をファイルから省いた朝の断面になる。元の `House.glb` は変わらない。
+
+光源は `KHR_lights_punctual` を使う。影を表示するには読み込み先の影の設定を有効にする。空の色、環境光、露出倍率はglTFシーンの `extras` に `skyLinearRGB`、`ambientLinearRGB`、`exposureScale` として残す。読み込み先が独自の環境照明を使う場合は明るさや色が変わる。強度は画づくり用の相対値。表示用の人型は含まない。
+
 ## Blenderで照明とカメラを付ける
 
 Blender 4.3.2で確認。リポジトリのルートから1行ずつ実行すると、指定の視点と時間を設定したファイルを `out/` に作る。Blender付属のPythonで動く。既存の編集画面は使わない。
@@ -63,6 +75,10 @@ python src/render.py --samples 7 --ao 10 stone_night stone_grey stone_0630 stone
 ```sh
 npm install --no-save --no-package-lock gltf-validator@2.0.0-dev.3.10
 node validate.cjs
+# 時刻別のGLBも書き出した場合
+node validate.cjs out/*.glb
+# 上記の4例をまとめてBlenderで読み込み検査
+blender -b --factory-startup --python-exit-code 1 --python src/check_blender.py
 ```
 
 上階の使い方や寸法には推定が含まれる。脇の建物と向かいの家は外観用で、室内は作っていない。炭の変化は時刻別の材質切り替え。連続した燃焼の計算は含まない。

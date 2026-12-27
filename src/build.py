@@ -360,8 +360,24 @@ def lump(part,mat,p,r,col):
     for i in range(5):
         j=(i+1)%5
         f.extend([(i,j,j+5),(i,j+5,i+5),(i+5,j+5,10),(j,i,11)])
-    uv=poly[:,[0,1]]+poly[:,2,None]*[.17,.52]
-    add(part,mat,poly,f,uv,col,rot=spin(angle)@frame([R(-.6,.6),R(-.5,.5),1.]),pos=p)
+    rotation=spin(angle)@frame([R(-.6,.6),R(-.5,.5),1.])
+    if part in ('Coals','Hod'):
+        # Project each fracture onto its most face-on plane. A single
+        # projection collapses near-vertical faces into streaks.
+        tri=poly[V(f)]
+        normal=unit(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]))
+        axis=np.abs(normal).argmax(axis=1)
+        u=np.take_along_axis(tri,((axis+1)%3)[:,None,None],axis=2)
+        v=np.take_along_axis(tri,((axis+2)%3)[:,None,None],axis=2)
+        uv=np.concatenate([u,v],axis=2)
+        averaged=np.zeros_like(poly)
+        for j in range(3):
+            np.add.at(averaged,V(f)[:,j],normal)
+        n=unit(unit(averaged)[V(f)]+normal[:,None,:]*1.48)
+        add(part,mat,tri,np.arange(tri.shape[0]*3).reshape(-1,3),uv,col,n.reshape(-1,3),rotation,p)
+    else:
+        uv=poly[:,[0,1]]+poly[:,2,None]*[.17,.52]
+        add(part,mat,poly,f,uv,col,rot=rotation,pos=p)
 
 def fuel():
     # Charcoal hamper with alternating over-under cane and a bound lip.
