@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>7世紀のコンスタンティノープル　撮影見本</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#141414;color:#f4ede0;font:15px/1.55 system-ui,sans-serif}
+main{margin:auto;max-width:1680px;padding:20px 3vw 30px}
+header,nav,footer{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{font-weight:500;font-size:18px;letter-spacing:.1em;margin:0}
+a,footer{color:#c9beac;font-size:13px}
+button{cursor:pointer;display:inline-block;font:inherit;color:#d8ccbb;border:1px solid #433e38;background:transparent;border-radius:3px;padding:6px 12px}
+button:hover,button:focus-visible{border-color:#dfbc89}
+button[aria-pressed=true]{background:#e6d7b9;color:#221b12}
+#viewer{margin:15px 0;overflow:auto;background:#090909;display:grid;place-items:center}
+img,video{width:100%;max-height:71vh;object-fit:contain;display:block}
+img{cursor:zoom-in}
+#viewer.big{display:block;height:71vh}
+.big img{width:3840px;max-height:none;cursor:zoom-out}
+#buttons{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap}
+nav{padding:4px 0}
+#details{margin:7px 0 20px;padding-top:12px;border-top:1px solid #3b3833}
+#details button{font-size:14px}
+footer{gap:15px}
+#caption{color:#eedab8}
+</style>
+<main>
+<header><h1>7世紀のコンスタンティノープル</h1><nav id="rooms" aria-label="部屋"></nav></header>
+<section id="viewer" tabindex="0"></section>
+<section id="buttons"><nav id="cameras" aria-label="視点"></nav><nav id="times" aria-label="光"></nav></section>
+<nav id="details" aria-label="接写と検査"></nav>
+<footer><span id="caption" aria-live="polite"></span><span>画像を押すと原寸の2倍で確認できます。矢印キーで視点を移動できます。</span><a id="source">資料と寸法</a><a id="notes">検査と課題</a></footer>
+</main>
+<script>
+const sets={
+cell:{label:"修道士の書く部屋",cameras:{shoulder:"肩越し",side:"机の横",page:"ページ",door:"戸口"},
+times:{morning:"朝",noon:"昼",moon:"月夜"},details:{grain:"葦ペン",folio:"筆画",lamp:"土灯",sill:"木戸",wood:"戸棚",scale:"身長 1.70 m",movie:"葉影の4秒"}}
+}
+const el=id=>document.getElementById(id)
+let room="cell", view="shoulder", light="morning"
+function options(id,items,chosen,fn){
+ const node=el(id)
+ node.replaceChildren()
+ for(const [value,title] of Object.entries(items)){
+  const b=document.createElement('button')
+  b.textContent=title
+  b.setAttribute('aria-pressed',chosen===value)
+  b.onclick=()=>{fn(value);paint()}
+  node.append(b)
+ }
+}
+function paint(){
+ const r=sets[room],detail=view in r.details
+ options('rooms',Object.fromEntries(Object.entries(sets).map(([k,v])=>[k,v.label])),room,k=>{
+  room=k;view=Object.keys(sets[k].cameras)[0];light=Object.keys(sets[k].times)[0]
+ })
+ options('cameras',r.cameras,view,k=>view=k)
+ options('times',detail?{}:r.times,light,k=>light=k)
+ options('details',r.details,view,k=>view=k)
+ const box=el('viewer')
+ box.className=''
+ box.replaceChildren()
+ const title=[r.label,detail?r.details[view]:r.cameras[view]+'　'+r.times[light]].join('　／　')
+ el('caption').textContent=title
+ el('source').href=room+'/SOURCES.md'
+ el('notes').href=room+'/CHECKS.md'
+ if(view==='movie'){
+  const vid=document.createElement('video')
+  vid.controls=true;vid.loop=true;vid.muted=true;vid.autoplay=true;vid.playsInline=true
+  vid.src='cell/olive.mp4';box.append(vid)
+ }else{
+  const img=new Image()
+  img.alt=title
+  img.src=room+'/views/'+(view==='scale'?'scale_170cm':view+'_'+(detail?Object.keys(r.times)[0]:light))+'.jpg'
+  img.onclick=e=>{
+    let rect=img.getBoundingClientRect()
+    const w=Math.min(rect.width,rect.height*16/9)
+    const x=(e.clientX-rect.x-(rect.width-w)/2)/w,y=(e.clientY-rect.y)/rect.height
+    if(box.classList.toggle('big')){
+     box.scrollLeft=x*3840-box.clientWidth/2;box.scrollTop=y*2160-box.clientHeight/2
+    }
+  }
+  box.append(img)
+ }
+}
+document.addEventListener('keydown',e=>{
+ if(el('viewer').className||view==='movie'||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ const keys=Object.keys(sets[room].cameras)
+ view=keys[(keys.indexOf(view)+(e.key==='ArrowLeft'?-1:1)+keys.length)%keys.length];paint()
+})
+paint()
+</script></html>

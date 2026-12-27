@@ -1,3 +1,9 @@
+# 7世紀のコンスタンティノープル
+
+[部屋のモデル・使い方・資料](constantinople/README.md) ・ [修道士の書く部屋](constantinople/cell/Cell.glb)
+
+---
+
 # 紀元30年ごろのエルサレム城門
 - 単位はm。壁は幅25.32、基本厚4.50、胸壁を含む最高点10.13。門の開口は幅4.20、頂部まで5.66。[資料](https://github.com/clarityframework/bible-props/blob/3e5f7c58a73e2cc7b18207d894e499ba700982c3/orders/02_town_wall_and_gate.md)にない寸法は映像用に設定しました。
 - Blenderで「ファイル → インポート → glTF 2.0」から `Jerusalem.glb` を開きます。壁・門枠・左右の扉・奥の建物と階段・地面・石・木と草の8部品です。内蔵の色画像と法線マップは `maps/` にもあります。

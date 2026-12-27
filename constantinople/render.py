@@ -16,7 +16,7 @@ CELL={'shoulder':((.20,-.43,1.43),(-.20,1.02,1.028),27),
       'door':((.55,-2.28,1.61),(-.115,.756,.972),20.4),
       'grain':((.326,.50,1.045),(.125,.766,.766),56),
       'folio':((-.21,.637,1.07),(-.17,.822,.796),77),
-      'lamp':((-.330,.861,.932),(-.533,1.010,.776),68),
+      'lamp':((-.494,.704,.940),(-.529,1.004,.775),65),
       'sill':((.781,.622,1.55),(.586,1.528,1.54),47),
       'wood':((-.522,-.26,1.47),(-1.59,.32,1.139),42)}
 def area(name,p,target,w,h,power,col):
@@ -103,9 +103,10 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('room',choices=['cell','hall'])
     parser.add_argument('--width',type=int,default=1920)
-    parser.add_argument('--samples',type=int,default=6)
+    parser.add_argument('--samples',type=int,default=4)
     parser.add_argument('--bounces',type=int,default=1)
     parser.add_argument('--out',type=Path,default=ROOT/'output')
+    parser.add_argument('--save',type=Path,help='Write an editable .blend with the first requested view set up and exit')
     parser.add_argument('--shots',nargs='+')
     args=parser.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
@@ -120,4 +121,8 @@ if __name__=='__main__':
         v,light=job.split('_')
         hour(light)
         pose(views[v])
+        if args.save:
+            bpy.ops.file.pack_all()
+            bpy.ops.wm.save_as_mainfile(filepath=str(args.save.resolve()),compress=True)
+            break
         shot(args.out/(job+'.png'))
