@@ -1,0 +1,279 @@
+{
+  "name": "book",
+  "version": 3,
+  "metre": 1,
+  "up": "Z",
+  "parts": [
+    {
+      "group": "Desk",
+      "source": "HAND/props.py",
+      "nodes": [
+        "Desk"
+      ],
+      "anchor_m": [
+        -0.134,
+        0.078,
+        0.063
+      ],
+      "yaw_deg": 180,
+      "scale": 1,
+      "bounds_m": [
+        [
+          -0.70550001,
+          -0.21725999,
+          0.0
+        ],
+        [
+          0.4375,
+          0.37325999,
+          0.063
+        ]
+      ],
+      "size_m": [
+        1.14300001,
+        0.59051998,
+        0.063
+      ],
+      "note": "5 top boards, reduced gaps"
+    },
+    {
+      "group": "Cloth",
+      "source": "WEAVE/drape.py",
+      "nodes": [
+        "Cloth"
+      ],
+      "anchor_m": [
+        -0.006,
+        0.151,
+        0.06305
+      ],
+      "yaw_deg": -4,
+      "scale": [
+        0.124,
+        0.08679999999999999,
+        0.06324
+      ],
+      "bounds_m": [
+        [
+          -0.11720346,
+          0.14130658,
+          0.06305
+        ],
+        [
+          0.11716749,
+          0.24139535,
+          0.0679028
+        ]
+      ],
+      "size_m": [
+        0.23437095,
+        0.10008878,
+        0.0048528
+      ],
+      "note": "flax rest grid in X depth height order"
+    },
+    {
+      "group": "Wrist",
+      "source": "HAND/motion/write.npz",
+      "nodes": [
+        "Actor_L_Body_34",
+        "Actor_L_Robe_edge_34",
+        "Actor_L_Robe_sleeve_34",
+        "Actor_L_Body_35",
+        "Actor_L_Body_36",
+        "Actor_L_Body_37",
+        "Actor_L_Body_38",
+        "Actor_L_Body_39",
+        "Actor_L_Body_40",
+        "Actor_L_Body_41",
+        "Actor_L_Body_42",
+        "Actor_L_Body_43",
+        "Actor_L_Body_44",
+        "Actor_L_Body_45",
+        "Actor_L_Body_46",
+        "Actor_L_Body_47",
+        "Actor_L_Body_48",
+        "Actor_L_Body_49",
+        "Actor_L_Body_50",
+        "Actor_L_Body_51",
+        "Actor_L_Body_52",
+        "Actor_L_Body_53",
+        "Actor_L_Body_54",
+        "Actor_L_Body_55"
+      ],
+      "anchor_m": [
+        -0.219,
+        -0.086,
+        0.063075
+      ],
+      "yaw_deg": -63,
+      "scale": 1,
+      "bounds_m": [
+        [
+          -0.69586176,
+          -0.24979116,
+          0.063075
+        ],
+        [
+          -0.219,
+          -0.05974857,
+          0.23900689
+        ]
+      ],
+      "size_m": [
+        0.47686176,
+        0.19004259,
+        0.17593189
+      ],
+      "note": "frame 34. Joints 34..55, local tilt -0.168 radians about X. Origin = max X, middle fingertip Y, min Z."
+    },
+    {
+      "group": "Codex",
+      "source": "SCRIBE/assets/codex.glb",
+      "nodes": [
+        "Codex_Cover",
+        "Codex_Lining",
+        "Codex_Clasp",
+        "Codex_Stud",
+        "Codex_Hook",
+        "Codex_Gatherings",
+        "Codex_Spine",
+        "Codex_Raised_bands",
+        "Codex_Left",
+        "Codex_Right",
+        "Codex_Turning_leaf"
+      ],
+      "anchor_m": [
+        0,
+        0,
+        0.063014
+      ],
+      "yaw_deg": -3,
+      "scale": 1.25,
+      "bounds_m": [
+        [
+          -0.21759816,
+          -0.13736175,
+          0.063014
+        ],
+        [
+          0.21759816,
+          0.13736175,
+          0.24809735
+        ]
+      ],
+      "size_m": [
+        0.43519631,
+        0.2747235,
+        0.18508334
+      ],
+      "note": "local XY box centre, min Z. Codex uses the turned leaf exported at 0.31."
+    },
+    {
+      "group": "Reed",
+      "source": "SCRIBE/assets/tools.glb",
+      "nodes": [
+        "Reed_Calamus",
+        "Reed_Wet_nib",
+        "Reed_Bands"
+      ],
+      "anchor_m": [
+        0.226,
+        -0.037,
+        0.063014
+      ],
+      "yaw_deg": 73,
+      "scale": 1,
+      "bounds_m": [
+        [
+          0.21202046,
+          -0.11930821,
+          0.063014
+        ],
+        [
+          0.24365418,
+          0.04494651,
+          0.07065932
+        ]
+      ],
+      "size_m": [
+        0.03163372,
+        0.16425472,
+        0.00764532
+      ],
+      "note": "local XY box centre, min Z. Codex uses the turned leaf exported at 0.31."
+    },
+    {
+      "group": "Pot",
+      "source": "SCRIBE/assets/tools.glb",
+      "nodes": [
+        "Pot_Inkwell",
+        "Pot_Inlay",
+        "Pot_Liquid"
+      ],
+      "anchor_m": [
+        0.238,
+        0.086,
+        0.063014
+      ],
+      "yaw_deg": -21,
+      "scale": 1,
+      "bounds_m": [
+        [
+          0.20900993,
+          0.05700994,
+          0.063014
+        ],
+        [
+          0.26699007,
+          0.11499006,
+          0.115014
+        ]
+      ],
+      "size_m": [
+        0.05798014,
+        0.05798012,
+        0.052
+      ],
+      "note": "local XY box centre, min Z. Codex uses the turned leaf exported at 0.31."
+    }
+  ],
+  "camera": {
+    "eye": [
+      0.097,
+      -0.48,
+      0.793
+    ],
+    "look": [
+      -0.01,
+      0,
+      0.105
+    ],
+    "lens": 51,
+    "gate_mm": 36,
+    "hour": "day"
+  },
+  "sun": [
+    0.5154629664149668,
+    -0.18470756296536311,
+    0.8367682154802961
+  ],
+  "key": [
+    0.907,
+    0.8,
+    0.59
+  ],
+  "base": [
+    0.86,
+    0.87,
+    1.02
+  ],
+  "sky": [
+    0.7,
+    0.84,
+    1.0
+  ],
+  "exposure": 0.516,
+  "lamps": [],
+  "rate_hz": 24
+}
