@@ -1,0 +1,14 @@
+場面,配布先,枝,版,ファイル,使う所
+book,proofgauge/propmesh,delivery-writing-v1,16e279bd42416f567bf3c9f1a78f60ba1e7a7bb8,assets/codex.glb,羊皮紙の冊子と金具
+book,proofgauge/propmesh,delivery-writing-v1,16e279bd42416f567bf3c9f1a78f60ba1e7a7bb8,writing.py,同じ本文で途中まで返した Turning_leaf の出力 turned.glb
+tablet,proofgauge/propmesh,delivery-writing-v1,16e279bd42416f567bf3c9f1a78f60ba1e7a7bb8,assets/wax.glb,木枠付きのろう板とラテン文字
+book+tablet,proofgauge/propmesh,delivery-writing-v1,16e279bd42416f567bf3c9f1a78f60ba1e7a7bb8,assets/tools.glb,あしのペンと墨入れおよび尖筆
+seal,proofgauge/propmesh,delivery-relics-close-v1,b7a98f14f67ccfdf833ec439195d7977643c84a8,models/matrix.glb,印面と石を指輪の上部に合わせる
+seal,proofgauge/propmesh,delivery-relics-close-v1,b7a98f14f67ccfdf833ec439195d7977643c84a8,models/wax.glb,花を押した赤い封ろう
+seal,proofgauge/propmesh,delivery-materials-household-v3,66cd64d9e2a4cbb4874c4e215fd765a021c1950b,models/silver.glb,銀貨
+all,proofgauge/propmesh,delivery-textile-close-v1,301e61407c14228fdf9d1ef03f686977e5c7eaa5,thread.py,亜麻布 flax の糸の凹凸を袖に使う
+all,proofgauge/propmesh,delivery-word-surfaces-v1,e7cd38e63e88bc038930fa7118ec0f351c8bf8b5,surfaces.py,木面に印を入れる wood
+all,proofgauge/morphstage,delivery-hands-on-things-v2,8e18080999acf4718538d315a93eef84618c70bf,motion/write.npz,机の左手と手首の姿勢
+all,proofgauge/morphstage,delivery-hands-on-things-v2,8e18080999acf4718538d315a93eef84618c70bf,shapes.py,左の前腕と袖および指
+all,proofgauge/morphstage,delivery-hands-on-things-v2,8e18080999acf4718538d315a93eef84618c70bf,props.py,机の天板5枚
+all,proofgauge/propmesh,delivery-textile-close-v1,301e61407c14228fdf9d1ef03f686977e5c7eaa5,drape.py,机の奥の亜麻布
