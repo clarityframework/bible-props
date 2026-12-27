@@ -1,0 +1,6 @@
+out/
+tests/
+*.so
+.ruff_cache/
+__pycache__/
+work/
