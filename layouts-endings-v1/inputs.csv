@@ -1,0 +1,7 @@
+使用物,取得先,版,ファイル,条件
+人物6姿勢,https://github.com/proofgauge/morphstage/tree/delivery-crowd-v1,5a4b940e4174444ce53d2771d202d3ffe7196888,src/actor.hpp + src/geo.hpp,MIT
+器と家具8点,https://github.com/proofgauge/propmesh/tree/delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,household-v2/far/04 05 07 12 15 21 32 61 .glb,許諾
+丸石,https://github.com/clarityframework/bible-props/tree/delivery-garden-tomb-1c-v1,c019b08122e2d67045c254c68fd499ed741b63ed,scenes/garden.glb / Wheel,許諾
+遠山と石,https://github.com/clarityframework/bible-props/tree/delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,mountains-rocks-v1/assets/chalk/range.glb + seat.glb,許諾
+天空の光源,https://github.com/proofgauge/terramesh/tree/delivery-sky-v1,d1c468f5a6f81ccda2272af3501394eb0fc01294,qa/eight.csv,許諾
+描画と構図帳,https://github.com/clarityframework/bible-props/tree/delivery-layouts-evidence-v1,df01094a437c1da26ed1855ebe44f85fb79c2c89,layouts-evidence-v1,MIT
