@@ -1,0 +1,19 @@
+set,shot,aim_m,nearest_m,first_mesh
+aula,dawn,22.67835,33.90028,Order
+aula,day,22.67835,33.90028,Order
+aula,dusk,22.67835,33.90028,Order
+aula,seats,3.82933,6.3102,Bench / Jointed planks
+aula,gold,1.39073,1.58607,Frame
+aula,banks,16.32399,21.86489,Inlay
+aula,light,9.60675,14.58356,Bay / Sill
+shore,gate,12.29117,12.93673,Voussoir
+shore,garden,21.48859,21.98042,Timber boards
+shore,water,19.9665,22.0098,Stone pine / Scaffold
+shore,bank,8.08215,14.35392,Lake
+shore,packs,2.08187,2.84353,Bundles / Satchel
+lodging,cot,3.34349,4.38305,Paint
+lodging,chest,3.24488,4.16699,Travel gear / Blanket roll
+scribe,desk,2.87604,4.85671,Cheek
+scribe,tablet,0.82322,0.87585,Wax
+scribe,revision,0.34913,0.38361,Dittography
+scribe,folio,0.78566,0.81938,Tabletop

@@ -1,0 +1,20 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二つの場所</title>
+<style>body{background:#151b1b;color:#f1eadd;margin:3vw;font:17px/1.8 system-ui}main{display:grid;grid-template-columns:1fr 1fr;gap:.6em}img{width:100%;display:block;margin-bottom:.6em}h2{font-weight:400}a,button{color:#f6cd9c}button{padding:.55em 1em;background:none;border:1px solid;font:inherit;cursor:pointer;margin:0 .7em 1em 0}</style>
+<h2>二組の写真は同じ部屋に見えますか</h2>
+<p>左右の違いを先に書き留めてください。答えは送信も保存もされません。</p>
+<main><div id="one"></div><div id="two"></div></main>
+<button id="answer">照合する</button><button id="again">左右を入れ替える</button><a href="index.html">写真一覧</a>
+<p id="key"></p>
+<script>
+const $=x=>document.getElementById(x);
+let swapped=Math.random()>.5;
+const groups=[['stills/aula-day-1.jpg','stills/aula-seats-0.jpg','stills/aula-gold-2.jpg'],['compare/entry_white.jpg','compare/seats_white.jpg','compare/throne_white.jpg']];
+function draw(){
+ $('key').textContent='';
+ ['one','two'].forEach((id,i)=>{const box=$(id);box.replaceChildren();
+ for(const path of groups[swapped?1-i:i]){const image=document.createElement('img');image.alt='';image.src=path;box.append(image)}})
+}
+$('answer').onclick=()=>{$('key').textContent=(swapped?'右':'左')+'が325年の案。切妻・木の小屋組、長椅子、背のない金の小椅子。反対側は7世紀の案。丸天井、個別の椅子、段の上の背付きの席。'};
+$('again').onclick=()=>{swapped=!swapped;draw()};draw();
+</script></html>

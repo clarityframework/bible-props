@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>湖畔の長堂　325</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#171b19;color:#f0ece1;font:16px/1.65 system-ui,sans-serif;max-width:1580px;padding:1.5vw 3vw 4em}
+header,nav,footer{display:flex;gap:1em;align-items:center;flex-wrap:wrap}
+h1{font:500 clamp(24px,3.4vw,52px)/1.2 serif;letter-spacing:.1em;margin:.6em auto .5em 0}
+h1 small,b{color:#bdb096;font:500 .65em/1 system-ui;letter-spacing:.15em}
+a{color:#f2c798;text-underline-offset:.22em}
+button{background:none;color:inherit;border:1px solid #656961;padding:.52em 1em;font:inherit;cursor:pointer;border-radius:3px}
+button:hover,button[aria-current=true]{background:#efe3c9;color:#1c2322}
+nav{gap:.44em;margin:.5em 0 1em}
+#stage{overflow:auto;max-height:77vh;cursor:zoom-in;position:relative}
+#frame{width:100%;max-height:76vh;object-fit:contain;display:block}
+#frame.big{max-height:none;object-fit:fill;width:3840px;cursor:zoom-out}
+footer{font-size:.92em;margin:.6em 0 2em}
+#number{margin-left:auto;color:#c1c4ba;font-variant-numeric:tabular-nums}
+h2{margin:.6em 0 .3em;font-size:1.14em;font-weight:500}
+summary{cursor:pointer;font-size:1.16em;color:#f2c798}
+article{background:#f5efdb;color:#312819;font:22px/1.7 serif;padding:2vw 4vw;margin-top:1em;max-width:920px}
+article h2{color:#923624}
+</style>
+<header><h1>湖畔の長堂　<small>325</small></h1><a href="compare.html">年代を伏せて比較</a><a href="#reading">ギリシャ語の対照</a><a href="資料.md">資料</a><a href="弱い所.md">限界</a></header>
+<nav id="groups"></nav><nav id="pictures"></nav>
+<div id="stage"><img id="frame" alt=""></div>
+<footer><button id="prev">←</button><button id="next">→</button><span id="caption"></span><span id="number"></span><button id="zoom">原寸の2倍</button></footer>
+<details id="reading"><summary>325年と381年のギリシャ語を読む</summary>
+<p>机の左は誤って繰り返した ΘΕΟΝ を消した草稿。右は清書。いずれも325年の冒頭。381年はここで比較するための別文です。</p>
+<article><h2>325　ニケア</h2><section lang="grc">%325%</section></article>
+<article><h2>381　コンスタンティノープルに帰される形</h2><section lang="grc">%381%</section></article></details>
+<p><a href="checks/seats.csv">座面と方位</a>　<a href="checks/rear.csv">奥の明るさ</a>　<a href="服の手引き.md">着衣案</a></p>
+<script>
+const rows=%shots%;
+const $=id=>document.getElementById(id);
+let current=0;
+function button(text,idx,active) {
+ const b=document.createElement("button");b.textContent=text;
+ b.onclick=()=>show(idx);b.setAttribute('aria-current',String(active));return b
+}
+function show(i) {
+ current=(i+rows.length)%rows.length;
+ const [group,label,caption,path]=rows[current];
+ $('groups').replaceChildren();$('pictures').replaceChildren();
+ rows.forEach(([g,l],j)=>{
+  if(!j||g!==rows[j-1][0]) $('groups').append(button(g,j,g===group));
+  if(g===group) $('pictures').append(button(l,j,current===j));
+ });
+ $('frame').className='';$('frame').src=path;$('frame').alt=caption;
+ $('zoom').textContent='原寸の2倍';$('number').textContent=(current+1)+' / '+rows.length;
+ $('caption').textContent=caption;$('stage').scrollTop=0;$('stage').scrollLeft=0;
+}
+$('next').onclick=()=>show(current+1);$('prev').onclick=()=>show(current-1);
+function zoom(x=.5,y=.5){
+ const big=$('frame').className!=='big';
+ $('frame').className=big?'big':'';
+ const box=$('stage');box.scrollLeft=big?x*3840-box.clientWidth/2:0;box.scrollTop=big?y*2160-box.clientHeight/2:0;
+ $('zoom').textContent=big?'全体を見る':'原寸の2倍';
+}
+$('zoom').onclick=()=>zoom();
+$('frame').onclick=e=>{const b=e.target.getBoundingClientRect(),w=Math.min(b.width,b.height*16/9),h=w*9/16;
+ zoom((e.clientX-b.left-(b.width-w)/2)/w,(e.clientY-b.top-(b.height-h)/2)/h)};
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+show(0)
+</script></html>
