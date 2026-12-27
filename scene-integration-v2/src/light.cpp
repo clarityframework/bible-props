@@ -205,14 +205,114 @@ struct Light {
   V sun, rgb, fill;
   float exposure, indoor;
   V lamp, col;
-  float power;
+  float power, second;
 };
+struct Wave {
+  float x, y, amp, omega, phase;
+};
+V *env;
+int sizeX;
+Wave *waves;
+extern "C" void set_env(V *e, int w, Wave *data) {
+  env = e;
+  sizeX = w;
+  waves = data;
+}
+float smooth(float x) {
+  x = sat(x);
+  return x * x * (3 - 2 * x);
+}
+float noise(float x, float y) {
+  int i = floorf(x), j = floorf(y);
+  float u = smooth(x - i), v = smooth(y - j);
+  int a = (unsigned)i + 1769u * (unsigned)j;
+  return (rnd(a) * (1 - u) + rnd(a + 1) * u) * (1 - v) + (rnd(a + 1769) * (1 - u) + rnd(a + 1770) * u) * v;
+}
+float grain(float x, float y) {
+  return .51f * noise(x, y) + .26f * noise(1.74f * x + y, 1.74f * y - x) +
+         .151f * noise(4.23f * y, 4.23f * x) + .079f * noise(8.74f * x, 8.74f * y);
+}
+V sky(V d, Light &l) {
+  float x = (.5f + atan2f(d.x, d.y) / 2.f / PI) * sizeX,
+        y = (.5f - asinf(clamp(d.z, -.999f, .999f)) / PI) * sizeX * .5f;
+  int i = int(x) % sizeX, j = int(y) * sizeX, u = (i + 1) % sizeX;
+  V c = mix(mix(env[j + i], env[j + u], fract(x)), mix(env[j + sizeX + i], env[j + sizeX + u], fract(x)),
+            fract(y));
+  float a = 1.f - dot(d, l.sun);
+  return c + l.rgb * (.043f * expf(-a * 154.f) + .55f * expf(-a * 3600.f) +
+                      8.f * smooth((.000013f - a) / .000004f));
+}
+// The low layer integrates the delivered exponential density along a finite ray.
+V wave(V p, float t, float distance) {
+  float x = p.x, y = p.y;
+  if (place == 1)
+    y += .48f * t + .079f * sinf(.76f * x + .96f * y + .36f * t);
+  V n = {0, 0, 1};
+  if (pass >= 2) {
+    float u = x, v = y;
+    x += 1.43f * grain(u * 1.216f - .18f * t, v * 1.452f) + .311f * cos(.826f * u + .622f * v);
+    y += 1.14f * grain(v * 1.124f, u * 1.03f + .19f * t) + .166f * sin(.733f * u + 1.81f * v);
+  }
+  float detail = 442.f / (6 + distance);
+  for (int i = 0; i < 19; i++) {
+    auto w = waves[i];
+    float k = sqrtf(w.x * w.x + w.y * w.y);
+    float signal = sat(1.78f - k / (detail + .014f));
+    if (signal > 0) {
+      float a = w.amp * cosf(w.x * x + w.y * y - w.omega * t + w.phase) * signal;
+      n.x -= w.x * a;
+      n.y -= w.y * a;
+    }
+  }
+  if (place == 0) {
+    float a =
+        .346f * y + .728f * x + 2.712f * .74f * t + .65f * sinf(.69f * y + .22f * x + .81f * t * .74f);
+    if (pass >= 2) {
+      a += .689f * sin(.53f * y + .32f * x + .12f * t) + .527f * sin(.223f * x - .43f * y - .235f * t);
+      float fade = sat(28.f / (distance + .01f));
+      float j = .025f * fade * cos(9.13f * x + 4.631f * y + 2.51f * t + .367f * cos(6.1f * y - .141f * t));
+      n.y += j;
+      n.x += .47f * j - .014f * fade * sin(8.446f * y - 5.2f * x + 1.61f * t);
+    }
+    float h = .033f * (sinf(a) + .58f * sinf(2 * a + .12f) + .285f * sinf(3 * a + .42f));
+    if (pass >= 2) {
+      float strength = sat(26.f / distance);
+      h *= strength * .52f;
+      n.y += .024f * strength * cos(15.621f * x + 4.23f * y + 2.16f * t + sin(.345f * y - .351f * x));
+      n.x += .016f * strength * sin(12.53f * y - 4.33f * x + .896f * t);
+    }
+    n.x += h;
+    n.y += .37f * h;
+  } else {
+    if (pass >= 2) {
+      x += .196f * sin(.727f * y + .041f * x) + .073f * cos(2.35f * y);
+      n.y += .022f * sin(2.18f * y - 1.552f * x + 2 * noise(3 * y, x)) * sat(38.f / distance);
+    }
+    n.x += .016f * sinf(4.7f * x + 1.09f * y + 1.83f * t + .67f * cos(1.2f * y));
+  }
+  return unit(n);
+}
 V shade(Sample s, Light &l, int ns) {
+  if (s.k < 0 && place == 10)
+    return sky(s.d, l);
   if (s.k < 0)
     return mix(V{.94f, .98f, 1.02f}, V{.18f, .37f, .65f}, sqrtf(sat(s.d.z * 1.23f)));
   Coat m = coats[s.k];
+  if (pass >= 2 && m.role == 2 && place == 10) {
+    V n = wave(s.p, l.second, s.dist);
+    V refl = s.d - n * (2 * dot(n, s.d));
+    refl.z = max(.005f, refl.z);
+    float k = powf(1.f - sat(-dot(s.d, n)), 4.f);
+    V c = sky(unit(refl), l);
+    float a = 1.f - sat(dot(refl, l.sun));
+    return mix(V{.048f, .135f, .165f}, c, .21f + .54f * k) + l.rgb * (.079f * expf(-a * 172.f));
+  }
+  if (pass >= 2 && m.role == 3)
+    return V{2.41f, 1.31f, .55f};
   V n = s.n;
   float occ = .09f + .91f * sq(s.ao);
+  if (pass >= 2 && m.role == 1)
+    occ = .25f + .85f * s.ao;
   float amb = (.69f + .31f * n.z) * occ;
   V illumination = (l.fill * amb + (l.indoor ? V{.09f, .061f, .044f} : V{.20f, .15f, .103f}) *
                                        (1.f - sat(n.z)) * (.18f + .82f * s.ao));
@@ -246,7 +346,11 @@ V shade(Sample s, Light &l, int ns) {
     float f = sq(1.f - abs(dot(n, s.d)));
     c = c + l.fill * (s.ao * f * (m.role ? .033f : .014f));
   }
-  float air = l.indoor ? .001f : .0055f;
+  float air = l.indoor ? .001f : (pass >= 2 ? .00154f : .0055f);
+  if (place == 10) {
+    float f = 1 - expf(-.00041f * max(s.dist - 4.0f, 0.f));
+    return mix(c, V{.68f, .554f, .398f}, f);
+  }
   return mix(c, V{.68f, .73f, .77f}, 1 - expf(-max(0.f, s.dist - 4) * air));
 }
 float tone(float x) {

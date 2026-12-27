@@ -160,13 +160,13 @@ for r in rows():
     k = r["kind"]
     key = ref(r)
     s = root(r)
-    if not k in ["place", "person", "sky", "act"] or key in seen:
+    if not k in ["place", "person", "sky", "wave", "act"] or key in seen:
         continue
     if len(sys.argv) > 2 and key not in sys.argv[2:]:
         continue
     seen.add(key)
     p = base / s / r["input"].removeprefix(s + "/")
-    if k == "sky":
+    if k in ("sky", "wave"):
         shutil.copyfile(p, store / p.name)
     elif k == "act":
         state = np.load(p)["state"]

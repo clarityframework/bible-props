@@ -95,7 +95,7 @@ class Rays:
                 tx(t["normal"]),
                 C.c_float(t["rough"]),
                 C.c_float(t["metal"]),
-                int(role != "solid"),
+                2 if m == "water" else 3 if m in ["wick", "Lamp"] else int(role != "solid"),
             )
         lib.commit()
 

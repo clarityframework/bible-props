@@ -26,7 +26,7 @@ def revision(row):
 
 
 def dim(key, kind):
-    from library import fetch, pixels
+    from library import load_asset, pixels, bounds
 
     c, skip, count = load_asset(key)
     low, high = bounds(c)
@@ -63,7 +63,7 @@ def manifests():
         d = out.setdefault(b, revision(row))
         i = int(row["番号"])
         k = row["kind"]
-        if k in ("attachment", "fit"):
+        if k in ("attachment", "fit", "wave"):
             continue
         names_here = ["speech0", "speech1"] if k == "pair" else [ref(row)]
         for key in names_here:
@@ -133,7 +133,7 @@ def manifests():
                     if key == "garden":
                         item.update(source_seconds=4, source_fps=24)
                     if key == "galilee":
-                        item.update(source_seconds=5, source_fps=24)
+                        item.update(source_seconds=5, source_fps=24, reflection_waves="sources/waves.txt")
             d["assets"][key] = item
     for b, d in out.items():
         save(ROOT / "cards" / (b + ".json"), d)

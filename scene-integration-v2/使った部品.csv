@@ -43,6 +43,7 @@
 10,morphstage,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,speaking-body-v1/points/tell.npz,pair
 10,morphstage,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,speaking-body-v1/points/scold.npz,act
 10,bible-props,delivery-polish-land-and-water-v1,615207bae1d03989afcc56de0739517067524d77,polish-land-and-water-v1/sources/galilee-sky.npz,sky
+10,bible-props,delivery-polish-land-and-water-v1,615207bae1d03989afcc56de0739517067524d77,polish-land-and-water-v1/sources/waves.txt,wave
 11,bible-props,delivery-rome-1c-4c-v1,fd10876c888214a29cdc010f3e7536e6a75d6215,rome-1c-4c-v1/models/hall312.glb,place
 11,morphstage,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,speaking-body-v1/points/tell.npz,pair
 11,morphstage,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,speaking-body-v1/points/comfort.npz,act

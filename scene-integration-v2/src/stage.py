@@ -1,3 +1,4 @@
+from repairs import repair
 from plan import *
 
 
@@ -60,6 +61,22 @@ class Player:
                 p[:, :2] *= -1
                 v[:, 3:5] *= -1
                 v[:, 11:13] *= -1
+            if r >= 2 and m == "robe16":
+                hem = p[:, 2] < 0.63
+                p[hem, :2] *= (1 - 0.235 * np.clip((0.63 - p[hem, 2]) / 0.395, 0, 1))[:, None]
+                # Vary the dye and value while preserving woven highlights
+                dye = [
+                    [0.87, 0.66, 0.48],
+                    [0.78, 0.96, 1.4],
+                    [0.96, 0.81, 0.64],
+                    [0.61, 1, 1.36],
+                    [1, 0.68, 0.54],
+                    [0.81, 1.09, 1.14],
+                    [0.81, 0.83, 1.18],
+                    [0.86, 1.03, 0.8],
+                    [0.91, 0.92, 0.88],
+                ][i - 5]
+                v[:, 8:11] = np.clip(v[:, 8:11] * dye, 0, 1)
             rot = yaw(o["yaw_deg"])
             nn = motion(v)
             delta = np.array([b @ rot for b in nn], "f")
@@ -124,7 +141,7 @@ class Stage:
     def __init__(s, d, r=3):
         s.d = d
         s.r = r
-        s.place = cut(load_asset(d["place"])[0], d["origin"])
+        s.place = repair(cut(load_asset(d["place"])[0], d["origin"]), d["id"], r)
         floor = Rays(s.place)
         s.cast = [Player(o, floor, d["id"], j, d["act"], r) for j, o in enumerate(d["actors"])]
         s.view = d["view"]
@@ -141,6 +158,13 @@ def make(i, r=3):
 def draw(s, f=48, width=640, aa=1, ao=3):
     items = s.world(f)
     ray = Rays(items, s.r, True)
+    if s.r >= 2:
+        lib.revision(s.r, s.d["id"])
+        if s.d["id"] == 10:
+            if not hasattr(s, "dome"):
+                s.dome = np.ascontiguousarray(np.load(ROOT / "sources/galilee-sky.npz")["dome"], "f")
+                s.waves = np.ascontiguousarray(np.loadtxt(ROOT / "sources/waves.txt"), "f")
+            lib.set_env(ptr(s.dome), s.dome.shape[1], ptr(s.waves))
     c = s.view
     l = s.light
     H = width * 9 // 16
@@ -156,6 +180,7 @@ def draw(s, f=48, width=640, aa=1, ao=3):
             *l["lamp"],
             *l["color"],
             l["power"],
+            f / 24,
         ],
         "f",
     )
