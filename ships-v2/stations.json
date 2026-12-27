@@ -1,0 +1,448 @@
+{
+  "lake": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        1.5936000000000001,
+        0,
+        0.086
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -1.7015,
+        0,
+        0.086
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "thwart-0",
+      "action": "sit",
+      "xyz_m": [
+        -2.4402,
+        0,
+        0.513
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-1",
+      "action": "sit",
+      "xyz_m": [
+        -1.1869,
+        0,
+        0.513
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-2",
+      "action": "sit",
+      "xyz_m": [
+        0.39010000000000006,
+        0,
+        0.513
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-3",
+      "action": "sit",
+      "xyz_m": [
+        2.0252000000000003,
+        0,
+        0.513
+      ],
+      "forward_x": -1
+    }
+  ],
+  "grain": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        6.912,
+        2.809,
+        1.84
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -7.38,
+        2.809,
+        1.84
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "locker-0",
+      "action": "sit",
+      "xyz_m": [
+        6.263999999999999,
+        -3.2329999999999997,
+        2.2600000000000002
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "locker-1",
+      "action": "sit",
+      "xyz_m": [
+        6.263999999999999,
+        3.2329999999999997,
+        2.2600000000000002
+      ],
+      "forward_x": -1
+    }
+  ],
+  "trader": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        3.5712,
+        0,
+        0.82
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -3.813,
+        0,
+        0.82
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "locker-0",
+      "action": "sit",
+      "xyz_m": [
+        3.2364,
+        -1.7232500000000002,
+        1.24
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "locker-1",
+      "action": "sit",
+      "xyz_m": [
+        3.2364,
+        1.7232500000000002,
+        1.24
+      ],
+      "forward_x": -1
+    }
+  ],
+  "coaster": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        2.0736000000000003,
+        0,
+        0.39
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -2.214,
+        0,
+        0.39
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "thwart-0",
+      "action": "sit",
+      "xyz_m": [
+        -3.1752000000000002,
+        0,
+        0.817
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-1",
+      "action": "sit",
+      "xyz_m": [
+        -1.5444,
+        0,
+        0.817
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-2",
+      "action": "sit",
+      "xyz_m": [
+        0.5076,
+        0,
+        0.817
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "thwart-3",
+      "action": "sit",
+      "xyz_m": [
+        2.6352,
+        0,
+        0.817
+      ],
+      "forward_x": -1
+    }
+  ],
+  "cog": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        4.2816,
+        0,
+        1.16
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -4.5714999999999995,
+        0,
+        1.16
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "locker-0",
+      "action": "sit",
+      "xyz_m": [
+        3.8802,
+        -2.20515,
+        1.5799999999999998
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "locker-1",
+      "action": "sit",
+      "xyz_m": [
+        3.8802,
+        2.20515,
+        1.5799999999999998
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "upper-0",
+      "action": "stand",
+      "xyz_m": [
+        -6.207428,
+        1.01752128,
+        4.757999999999999
+      ],
+      "forward_x": 1
+    }
+  ],
+  "carrack": [
+    {
+      "place": "deck-0",
+      "action": "stand",
+      "xyz_m": [
+        5.6448,
+        0,
+        1.48
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "deck-1",
+      "action": "stand",
+      "xyz_m": [
+        -6.026999999999999,
+        0,
+        1.48
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "locker-0",
+      "action": "sit",
+      "xyz_m": [
+        5.1156,
+        -2.88835,
+        1.9
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "locker-1",
+      "action": "sit",
+      "xyz_m": [
+        5.1156,
+        2.88835,
+        1.9
+      ],
+      "forward_x": -1
+    },
+    {
+      "place": "upper-0",
+      "action": "stand",
+      "xyz_m": [
+        -9.179724288000001,
+        1.1994929280000002,
+        7.3384
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "upper-1",
+      "action": "stand",
+      "xyz_m": [
+        11.008535999999998,
+        1.10367168,
+        5.3484
+      ],
+      "forward_x": 1
+    }
+  ],
+  "box": [
+    {
+      "place": "passage-1",
+      "action": "stand",
+      "xyz_m": [
+        13.5,
+        -0.91,
+        -4.869999999999999
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "bench-1",
+      "action": "sit",
+      "xyz_m": [
+        11.0,
+        1.04,
+        -4.43
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "passage-2",
+      "action": "stand",
+      "xyz_m": [
+        13.5,
+        -0.91,
+        -0.36999999999999966
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "bench-2",
+      "action": "sit",
+      "xyz_m": [
+        11.0,
+        1.04,
+        0.0700000000000004
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "passage-3",
+      "action": "stand",
+      "xyz_m": [
+        13.5,
+        -0.91,
+        4.130000000000001
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "bench-3",
+      "action": "sit",
+      "xyz_m": [
+        11.0,
+        1.04,
+        4.57
+      ],
+      "forward_x": 1
+    }
+  ],
+  "quay": [
+    {
+      "place": "bench",
+      "action": "sit",
+      "xyz_m": [
+        -17,
+        2.174,
+        1.849
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "paving",
+      "action": "stand",
+      "xyz_m": [
+        -17,
+        3.01,
+        1.409
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "bench",
+      "action": "sit",
+      "xyz_m": [
+        4.75,
+        2.174,
+        1.849
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "paving",
+      "action": "stand",
+      "xyz_m": [
+        3.33,
+        2.94,
+        1.409
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "bench",
+      "action": "sit",
+      "xyz_m": [
+        11.46,
+        2.174,
+        1.849
+      ],
+      "forward_x": 1
+    },
+    {
+      "place": "paving",
+      "action": "stand",
+      "xyz_m": [
+        11.46,
+        3.01,
+        1.409
+      ],
+      "forward_x": 1
+    }
+  ]
+}
