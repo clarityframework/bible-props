@@ -18,8 +18,7 @@
    ],
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
-    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
    ],
    "mesh_points": 18189,
    "placed_points": 18189,
@@ -252,6 +251,13 @@
      -0.00113,
      0.00146
     ]
+   },
+   "assembled_points": 18189,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "comfort",
+    "start": 49
    }
   },
   "road64": {
@@ -268,8 +274,7 @@
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
     "縮尺用人形、配置済み人物を外す。詳細はomit。",
-    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
    ],
    "mesh_points": 61867,
    "placed_points": 212372,
@@ -515,7 +520,14 @@
      "scale": 1
     }
    ],
-   "material_offset_m": {}
+   "material_offset_m": {},
+   "assembled_points": 212372,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "tell",
+    "start": 56
+   }
   },
   "rental64": {
    "kind": "place",
@@ -530,8 +542,7 @@
    ],
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
-    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
    ],
    "mesh_points": 21456,
    "placed_points": 21456,
@@ -814,6 +825,13 @@
      -0.00113,
      0.00146
     ]
+   },
+   "assembled_points": 21456,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "teach",
+    "start": 63
    }
   },
   "hall312": {
@@ -829,8 +847,7 @@
    ],
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
-    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
    ],
    "mesh_points": 27241,
    "placed_points": 50675,
@@ -1072,7 +1089,14 @@
      "scale": 1
     }
    ],
-   "material_offset_m": {}
+   "material_offset_m": {},
+   "assembled_points": 50675,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "comfort",
+    "start": 77
+   }
   }
  }
 }

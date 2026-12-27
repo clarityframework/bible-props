@@ -1,7 +1,8 @@
 """Test the published calls, ground, actor-to-actor separation and centre rays."""
 
 from parts import *
-import re, importlib, copy
+import re, copy
+import parts
 
 
 def sight(ray, c):
@@ -34,18 +35,49 @@ def stand(ray, s, p):
     return max(gaps)
 
 
+def seat_test(ray, s, c):
+    # Contact patches of a seated 1.70 m adult. Hip at +.093 above the cushion.
+    x, y, h, yaw_deg = c
+    rot = yaw(yaw_deg)
+    footprint = (
+        np.array([[x, y, h]])
+        + np.array([[u, v, 0] for u in (-0.076, 0, 0.076) for v in (-0.061, 0.037)]) @ rot
+    )
+    z, k = ray.ground(footprint[:, :2], h + 0.18)
+    assert (k >= 0).all() and max(abs(z - h)) < 0.01
+    both = []
+    for side in [-1, 1]:
+        pelvis = np.array([x, y, h]) + np.array([side * 0.088, 0, 0.093]) @ rot
+        knee = pelvis + np.array([side * 0.02, -0.415, -0.043]) @ rot
+        ankle = knee + np.array([0, -0.01, -0.417]) @ rot
+        sole = ankle - [0, 0, 0.072]
+        probes = (
+            sole
+            + np.array([[u, v, 0] for u in (-0.038, 0, 0.038) for v in (-0.128, -0.073, 0, 0.044)]) @ rot
+        )
+        floor, idx = ray.ground(probes[:, :2], 0.17)
+        assert (idx >= 0).all() and max(abs(floor - probes[:, 2])) <= 0.01
+        for a, b in [(pelvis, knee), (knee, ankle), (pelvis, pelvis + [0, 0, 0.785])]:
+            t, j = ray.ids(a, unit(b - a))
+            assert t[0] >= np.linalg.norm(b - a)
+        both.extend(abs(floor - probes[:, 2]))
+    return max(both)
+
+
 def test(file):
     d = read(file)
-    mod = importlib.import_module(d["module"][:-3])
+    assert d["module"] == "parts.py"
     m = re.fullmatch(r"(room)\(([0-9]+)\)", d["call"])
     assert m
-    s = getattr(mod, m[1])(int(m[2]))
+    s = parts.room(int(m[2]))
     ray = Rays(s.place)
     assert np.allclose(np.diff(bounds(s.world(48)), axis=0)[0], d["size_m"], atol=0.00002)
     views = [sight(ray, v) for v in d["views"]]
-    assert min(views) > 0.92, ("camera", views)
+    assert min(views) > 1.0, ("camera", views)
     gaps = [stand(ray, s, p) for p in d["stand"]]
-    assert len(gaps) >= 2 and not d.get("seat")
+    assert len(gaps) >= 2
+    for p in d.get("seat", []):
+        gaps.append(seat_test(ray, s, p))
     return max(gaps), min(views)
 
 

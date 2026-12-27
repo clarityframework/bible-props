@@ -46,7 +46,17 @@ class Player:
         s.o = o
         s.track = driver(act, j, i, r)
         source, *_ = load_asset(o["key"])
-        R = yaw(o["yaw_deg"] + o["axis_offset"])
+        gesture = r >= 3 and o["key"] == "speech0"
+        if gesture:
+            a = np.load(ROOT / "sources/figures/speech0.npz")
+            b = a["tracking"]
+            u = b[:, list(a["id"]).index("wristR")] - b[:, list(a["id"]).index("elbowR")]
+            # Rotate the exposed forearm about the delivered elbow, using
+            # the original signed elevation, including pauses between phrases.
+            phi = np.unwrap(np.arctan2(u[:, 2], u[:, 1]))
+            a0 = (i * 7) % 110
+            angle = -0.38 * (phi[a0 : a0 + 121] - phi[72])
+            s.track = np.column_stack([s.track, np.sin(angle), np.cos(angle) - 1]).astype("f")
         s.parts = []
         s.gaps = []
         s.deltas = []
@@ -79,6 +89,15 @@ class Player:
                 v[:, 8:11] = np.clip(v[:, 8:11] * dye, 0, 1)
             rot = yaw(o["yaw_deg"])
             nn = motion(v)
+            if gesture:
+                elbow = p - [-0.24, -0.104, 1.037]
+                delta = elbow.copy()
+                delta[:, 0] = 0
+                bend = np.clip((-p[:, 0] - 0.011) / 0.087, 0, 1) * np.clip((-p[:, 1] - 0.071) / 0.081, 0, 1)
+                bend *= np.clip((1.243 - p[:, 2]) / 0.20, 0, 1)
+                bend *= int(m == "body14")
+                bend = (bend**2 * (3 - 2 * bend))[:, None]
+                nn.extend([bend * np.cross(X, delta), bend * delta])
             delta = np.array([b @ rot for b in nn], "f")
             s.deltas.append(delta)
             s.parts.append((role + str(j), m, tag, v, f))
@@ -152,7 +171,12 @@ class Stage:
 
 
 def make(i, r=3):
-    return Stage(read(ROOT / f"scenes/{i:02}.json"), r)
+    if r not in [1, 2, 3]:
+        raise ValueError("revision")
+    d = read(ROOT / f"scenes/{i:02}.json")
+    if r < 3:
+        d.update(read(ROOT / f"history/round{r}.json")[str(i)])
+    return Stage(d, r)
 
 
 def draw(s, f=48, width=640, aa=1, ao=3):

@@ -19,7 +19,7 @@
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
     "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "重なる面の厚みを個別調整。座標差 sources/panels18.npz。"
    ],
    "mesh_points": 39399,
    "placed_points": 39399,
@@ -297,6 +297,13 @@
      -0.00113,
      0.00146
     ]
+   },
+   "assembled_points": 39399,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "scold",
+    "start": 16
    }
   },
   "library": {
@@ -313,7 +320,7 @@
    "correction": [
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
     "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "色係数を線形に変換し、場面の素材ごとに識別。"
+    "重なる面の厚みを個別調整。座標差 sources/panels19.npz。"
    ],
    "mesh_points": 142082,
    "placed_points": 142082,
@@ -631,6 +638,13 @@
      -0.00113,
      0.00146
     ]
+   },
+   "assembled_points": 142082,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "comfort",
+    "start": 23
    }
   }
  }

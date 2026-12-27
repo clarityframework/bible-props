@@ -110,7 +110,26 @@ class Writer:
 
 def export(s, path, at=None):
     a = Writer()
-    for item in s.place:
+    if not hasattr(s, "batches"):
+        s.batches = []
+        for item in s.place:
+            role, material, props, v, f = item
+            if s.d["id"] in [5, 10] and material in ("soil", "ledge"):
+                # Keep room-sized and distant components separate without cutting a surface.
+                from scipy.sparse.csgraph import connected_components
+                from scipy.sparse import coo_matrix
+
+                edge = f[:, [0, 1, 1, 2, 2, 0]].reshape(-1, 2)
+                groups, part = connected_components(
+                    coo_matrix((np.ones(len(edge)), edge.T), shape=(len(v), len(v))), directed=False
+                )
+                block = part[f[:, 0]]
+                ids = np.where(np.bincount(block)[block] > 2400, block, -1)
+                for index in np.unique(ids):
+                    s.batches.append((role, material, props, *subset(v, f[ids == index])))
+            else:
+                s.batches.append(item)
+    for item in s.batches:
         a.geometry(item)
     for c in s.cast:
         if at is None:

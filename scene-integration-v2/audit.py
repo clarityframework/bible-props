@@ -1,7 +1,7 @@
 """Independent placements, geometric support, visibility and motion on every displayed frame."""
 
 from test_parts import *
-from scipy.spatial import cKDTree
+
 import csv
 
 
@@ -96,7 +96,8 @@ def measure(i, r):
     d = read(ROOT / f"scenes/{i:02}.json")
     plan = arrange(ROOT / "cards", i)
     assert not compare(d, plan)
-    s = Stage(plan, r)
+    s = Stage(plan, r) if r == 3 else make(i, r)
+    d = s.d
     traces = []
     gaps = []
     moves = []

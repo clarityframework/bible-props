@@ -20,7 +20,7 @@
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
     "反復する草木・遠景の浮彫・牛像を軽量化。",
     "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "地面の開いた縁は側面と底を追加。環状の斜面には平行な裏を追加。",
+    "開いた地形に側面と底を追加。環状の斜面には平行な裏を追加。",
     "孤立した飾り・葉片の除外表 sources/loose5.npz。"
    ],
    "mesh_points": 359929,
@@ -237,7 +237,14 @@
    ],
    "source_seconds": 4,
    "source_fps": 24,
-   "material_offset_m": {}
+   "material_offset_m": {},
+   "assembled_points": 574082,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "teach",
+    "start": 35
+   }
   }
  }
 }

@@ -294,7 +294,7 @@ V wave(V p, float t, float distance) {
 }
 V shade(Sample s, Light &l, int ns) {
   if (s.k < 0 && place == 10)
-    return sky(s.d, l);
+    return sky(s.d, l) * (pass >= 3 ? .8f : 1.f);
   if (s.k < 0)
     return mix(V{.94f, .98f, 1.02f}, V{.18f, .37f, .65f}, sqrtf(sat(s.d.z * 1.23f)));
   Coat m = coats[s.k];
@@ -303,7 +303,7 @@ V shade(Sample s, Light &l, int ns) {
     V refl = s.d - n * (2 * dot(n, s.d));
     refl.z = max(.005f, refl.z);
     float k = powf(1.f - sat(-dot(s.d, n)), 4.f);
-    V c = sky(unit(refl), l);
+    V c = sky(unit(refl), l) * (pass >= 3 ? .74f : 1.f);
     float a = 1.f - sat(dot(refl, l.sun));
     return mix(V{.048f, .135f, .165f}, c, .21f + .54f * k) + l.rgb * (.079f * expf(-a * 172.f));
   }
@@ -340,6 +340,27 @@ V shade(Sample s, Light &l, int ns) {
     float gloss = 1.f - m.rough;
     spec = spec + energy * powf(sat(dot(n, unit(d - s.d))), 8 + 100 * gloss) * nl *
                       (.016f + .27f * sq(gloss) + .23f * m.metal);
+  }
+  // Light returned by the pavement, the sky along an arcade, and the lit side of a room.
+  if (pass >= 3) {
+    float side = max(0.f, dot(n, unit(V{.77f, -.41f, .59f})));
+    float foot = sat(s.p.z / .34f);
+    if (m.role == 1) {
+      V bounce = place >= 18 ? V{.096f, .12f, .155f} : V{.198f, .149f, .104f};
+      illumination = illumination + bounce * (s.ao * (.47f + side) * (.45f + .55f * foot));
+    }
+    if (l.indoor) {
+      float across = expf(-.138f * abs(s.p.x + 1.5f));
+      illumination = illumination * mix(V{.79f, .74f, .68f}, WHITE, across);
+      illumination = illumination + V{.12f, .144f, .18f} * (side * across * occ);
+    } else {
+      illumination = illumination * mix(V{.85f, .84f, .87f}, WHITE, sat(s.sky * 1.9f));
+    }
+    if (place == 10 && m.role == 0 && s.dist < 24.f) {
+      float g = grain(s.p.x * 47.4f, s.p.y * 39.f);
+      float a = grain(s.p.x * 14.8f, s.p.y * 16.2f);
+      s.c = s.c * (.68f + .46f * g + .21f * a);
+    }
   }
   V c = illumination * s.c + spec;
   if (pass >= 2) {

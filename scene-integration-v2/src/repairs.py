@@ -56,6 +56,9 @@ def repair(chunks, index, r):
         return chunks
     spacing = read(ROOT / "sources/spacing.json").get(f"{index:02}", {})
     omit = dict(np.load(ROOT / f"sources/loose{index}.npz")) if 2 <= index <= 5 else {}
+    panels = (
+        dict(np.load(ROOT / f"sources/panels{index}.npz")) if r >= 3 and index in [14, 15, 18, 19] else {}
+    )
     out = []
     for k, m, tag, v, f in chunks:
         if m in omit:
@@ -68,5 +71,24 @@ def repair(chunks, index, r):
             v[:, :3] += spacing[m]
         if index in (1, 2, 3, 4, 5, 10) and m in ["soil", "dune", "ledge", "gravel"]:
             v, f = close_open(v, f, index, m)
+        if m in panels:
+            adjust = panels[m]
+            v[adjust[:, 0].astype(int), :3] += adjust[:, 1:]
+        if r >= 3 and index == 10:
+            if m == "soil":
+                shore(v, 0)
+            if m == "water":
+                v[:, 1] += np.minimum(0, v[:, 1] + 300) * 22
         out.append((k, m, tag, v, f))
     return out
+
+
+def shore(v, tweak):
+    x, y, z = v[:, :3].T
+    far = (x > 30) & (y < 200)
+    a = np.clip((y[far] + 1001) / (315 + tweak * 260), 0, 1)
+    ramp = a * a * (3 - 2 * a)
+    a = np.clip((x[far] + y[far] - 15) / (x[far] * (0.44 + tweak * 0.27)), 0, 1)
+    ramp *= a * a * (3 - 2 * a)
+    z[far] = np.minimum(z[far], 0) + np.maximum(z[far], 0) * ramp - (1 - ramp) * 0.48
+    y[far] += np.minimum(0, y[far] + 790) * (8 + tweak * 2)

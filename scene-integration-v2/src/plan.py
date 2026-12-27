@@ -161,9 +161,10 @@ def setup(i, r):
 
 
 if __name__ == "__main__":
+    (ROOT / "work/draft").mkdir(exist_ok=True, parents=True)
     for i in range(1, 21):
         d = setup(i, 1)
         print(
             i, *[(o["position_m"].round(3), o["spread_mm"], o["blocked"]) for o in d["actors"]], flush=True
         )
-        save(ROOT / f"scenes/{i:02}.json", d)
+        save(ROOT / f"work/draft/{i:02}.json", d)

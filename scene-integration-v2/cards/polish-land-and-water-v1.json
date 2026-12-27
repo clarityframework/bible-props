@@ -20,7 +20,8 @@
     "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
     "縮尺用人形、配置済み人物を外す。詳細はomit。",
     "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。",
-    "地面の開いた縁は側面と底を追加。環状の斜面には平行な裏を追加。"
+    "開いた地形に側面と底を追加。環状の斜面には平行な裏を追加。",
+    "遠岸の端を下げ、水域の南の縁を延長。"
    ],
    "mesh_points": 238673,
    "placed_points": 238673,
@@ -182,7 +183,14 @@
    "source_seconds": 5,
    "source_fps": 24,
    "reflection_waves": "sources/waves.txt",
-   "material_offset_m": {}
+   "material_offset_m": {},
+   "assembled_points": 241926,
+   "motion": {
+    "seconds": 5,
+    "fps": 24,
+    "input": "scold",
+    "start": 70
+   }
   },
   "galilee-sky": {
    "kind": "sky",

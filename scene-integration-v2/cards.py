@@ -134,6 +134,32 @@ def manifests():
                         item.update(source_seconds=4, source_fps=24)
                     if key == "galilee":
                         item.update(source_seconds=5, source_fps=24, reflection_waves="sources/waves.txt")
+            if kind == "place":
+                if i in [1, 2, 3, 4, 5, 10]:
+                    item["correction"].append("開いた地形に側面と底を追加。環状の斜面には平行な裏を追加。")
+                if i in [2, 3, 4, 5]:
+                    item["correction"].append(f"孤立した飾り・葉片の除外表 sources/loose{i}.npz。")
+                if i in [14, 15, 18, 19]:
+                    item["correction"].append(f"重なる面の厚みを個別調整。座標差 sources/panels{i}.npz。")
+                if i == 10:
+                    item["correction"].append("遠岸の端を下げ、水域の南の縁を延長。")
+                item["material_offset_m"] = read(ROOT / "sources/spacing.json").get(f"{i:02}", {})
+                from repairs import repair
+                from plan import cut
+                from library import load_asset
+
+                world = repair(cut(load_asset(key)[0], scene["origin"]), i, 3)
+                item["assembled_points"] = sum(len(v) for *_, v, f in world)
+                item["motion"] = {
+                    "seconds": scene["seconds"],
+                    "fps": scene["fps"],
+                    "input": scene["act"],
+                    "start": (i * 7) % 110,
+                }
+            if k == "pair":
+                item["correction"].append(
+                    "長衣の裾を膝下から絞り、立ち位置ごとの光に合わせて染色を変更。第一話者の右肘に元の手首の仰角差を移す。"
+                )
             d["assets"][key] = item
     for b, d in out.items():
         save(ROOT / "cards" / (b + ".json"), d)

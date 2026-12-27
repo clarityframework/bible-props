@@ -5,11 +5,6 @@ from scipy.spatial.transform import Rotation
 from collections import defaultdict
 
 ROOT = Path(__file__).resolve().parents[1]
-MAPS = ["cut", "ledge", "gravel", "flax"]
-NAMES = (
-    MAPS
-    + "plaster foliage wick basalt gold cedar clay bronze shade linen pigment water smoke lateres stucco tegula calcite mortar leaf draft soil".split()
-)
 X, Y, Z = np.eye(3)
 
 

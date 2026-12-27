@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二人のいる場所　見比べ帳</title>
+<style>
+:root{color-scheme:dark;--ink:#efeadd;--leaf:#b7d5c2;--paper:#111817;--line:#364341}
+*{box-sizing:border-box}body{margin:0;padding:2.2vw 3vw 4vw;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1850px;margin:auto}header,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap}
+header{padding-bottom:1rem;border-bottom:1px solid var(--line)}h1,h2,p{margin:0}h1{font-family:serif;font-size:clamp(23px,2.2vw,42px);font-weight:500;letter-spacing:.08em}
+h2{font-size:1.15rem;font-weight:500}p,small{color:#bfc9c1}small{letter-spacing:.06em}nav{margin:1.1rem 0}
+button,select{background:#202a28;border:1px solid #41514c;color:inherit;font:inherit;border-radius:6px;padding:.4rem .88rem;cursor:pointer}
+button:hover,button:focus-visible,select:focus-visible{border-color:var(--leaf)}button[aria-pressed=true]{background:var(--leaf);color:#112019}
+button:disabled{opacity:.4;cursor:default}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:1.1vw}
+figure{margin:0;min-width:0}img,video{display:block;width:100%;aspect-ratio:16/9;background:#202a28;object-fit:contain}
+img{cursor:zoom-in}figcaption{font-size:.87rem;display:flex;justify-content:space-between;align-items:center;padding:.5rem .05rem;color:#caddd3}
+.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin:.8rem 0}section{margin:1rem 0 2.1rem}
+.grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin-top:1rem}
+.grid button{padding:.34em .1em;font-size:.88rem;font-variant-numeric:tabular-nums}
+details{border-top:1px solid var(--line);padding:1.1em 0}summary{cursor:pointer;font-weight:500}#movies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1em}
+dialog{background:#18221f;width:96vw;max-width:none;height:94vh;border:1px solid var(--line);padding:1rem}
+dialog::backdrop{background:#060808ee}#pane{width:100%;height:calc(100% - 50px);overflow:auto;margin-top:.5rem}#zoom{max-width:none;width:auto;cursor:zoom-out}
+#tally{white-space:pre-line;line-height:1.9;margin-top:.5rem}
+@media(max-width:780px){body{padding:4vw;font-size:14px}.columns,#movies{grid-template-columns:1fr}.grid{grid-template-columns:repeat(5,minmax(0,1fr))}nav{gap:.45rem}.actions{gap:.4rem}button,select{font-size:14px;padding:.4em .63em}}
+</style>
+<main>
+<header><h1>二人のいる場所</h1><small>同じカメラで 20 組　／　無音の動画 3 本</small></header>
+<nav><div class="row"><button id="prev">← 前</button><button id="next">次 →</button><strong id="counter"></strong></div><h2 id="place"></h2><small id="progress"></small></nav>
+<div class="columns">
+<figure><img id="ia" alt="Aの絵" tabindex="0"><figcaption><b id="tagA">A</b><span>押して原寸・2倍</span></figcaption></figure>
+<figure><img id="ib" alt="Bの絵" tabindex="0"><figcaption><b id="tagB">B</b><span>押して原寸・2倍</span></figcaption></figure>
+</div>
+<section>
+<p>二人と周囲が自然につながって見える方を選べます。左右の順は組ごとに無作為です。</p>
+<div class="row"><div class="actions"><button id="left">Aを選ぶ</button><button id="same">差が分からない</button><button id="right">Bを選ぶ</button></div><button id="reveal">版を表示</button></div>
+<div class="grid" id="number"></div>
+</section>
+<details open><summary>動画　各5秒、24コマ毎秒</summary><div id="movies"></div></details>
+<details><summary>選んだ版を見る</summary><p>選択はこの画面だけで使い、再読み込みすると消えます。外部への送信はありません。</p><p id="tally"></p></details>
+</main>
+<dialog id="big"><div class="row"><strong id="which"></strong><div class="row"><button id="ratio">2倍にする</button><button id="closeZoom">閉じる</button></div></div><div id="pane"><img id="zoom" alt="拡大した絵"></div></dialog>
+<script>
+const $=id=>document.getElementById(id)
+const names=['列柱と土壁','青銅の水盤','彩色れんがの門','石段の下','岩の入口','柱廊','土器を並べた店','石敷きの街道','貸間','湖畔の道','邸宅の広間','寝台のある宿','大広間','丸いアーチ','木組みの路地','講義室','川港の荷','病院の廊下','閲覧室','台所']
+const flip=names.map(()=>Math.random()<.5), results=names.map(()=>null)
+let i=0,show=false,scale=1
+const pad=k=>String(k+1).padStart(2,'0')
+const buttons=names.map((tag,j)=>{
+ const b=document.createElement('button');b.onclick=()=>go(j);b.title=tag;$('number').append(b);return b
+})
+function go(j){
+ i=Math.max(0,Math.min(19,j));show=false
+ $('counter').textContent=pad(i)+' / 20';$('place').textContent=names[i]
+ $('ia').src=(flip[i]?'third/':'first/')+pad(i)+'.jpg'
+ $('ib').src=(flip[i]?'first/':'third/')+pad(i)+'.jpg'
+ $('prev').disabled=!i;$('next').disabled=i===19;refresh()
+}
+function refresh(){
+ $('tagA').textContent='A'+(show?(flip[i]?'　3回目':'　1回目'):'')
+ $('tagB').textContent='B'+(show?(flip[i]?'　1回目':'　3回目'):'')
+ $('reveal').textContent=show?'版を隠す':'版を表示'
+ $('progress').textContent='選択済み '+results.filter(x=>x!==null).length+' / 20'
+ buttons.forEach((b,k)=>{b.textContent=pad(k)+(results[k]!==null?' ✓':'');b.setAttribute('aria-pressed',k===i)})
+ for(const id of ['left','right','same'])$(id).setAttribute('aria-pressed',results[i]===id)
+ $('tally').textContent=results.map((x,k)=>pad(k)+'　'+names[k]+'　'+(!x?'未選択':x==='same'?'差が分からない':(x==='left')===flip[k]?'3回目':'1回目')).join('\n')
+}
+for(const id of ['left','right','same'])$(id).onclick=()=>{results[i]=results[i]===id?null:id;refresh()}
+$('reveal').onclick=()=>{show=!show;refresh()}
+$('next').onclick=()=>go(i+1);$('prev').onclick=()=>go(i-1)
+function size(){
+ const p=$('pane'),z=$('zoom');z.style.width=(z.naturalWidth*scale)+'px'
+ p.scrollLeft=(p.scrollWidth-p.clientWidth)/2;p.scrollTop=(p.scrollHeight-p.clientHeight)/2
+ $('ratio').textContent=scale===1?'2倍にする':'原寸にする'
+}
+$('ratio').onclick=()=>{scale=3-scale;size()}
+for(const id of ['ia','ib']){
+ $(id).onclick=()=>{scale=1;$('which').textContent=names[i]+(id==='ia'?'　A':'　B');$('zoom').onload=size;$('zoom').src=$(id).src;$('big').showModal()}
+ $(id).onkeydown=e=>{if(e.key==='Enter')$(id).click()}
+}
+$('zoom').onclick=$('closeZoom').onclick=()=>$('big').close()
+document.addEventListener('keydown',e=>{if(!$('big').open&&e.target.tagName!=='VIDEO'){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)}})
+for(const k of [2,10,17]){
+ const v=document.createElement('video');v.controls=true;v.preload='metadata';v.playsInline=true;v.src=pad(k)+'.mp4';v.setAttribute('aria-label',names[k]);$('movies').append(v)
+}
+go(0)
+</script>
+</html>
