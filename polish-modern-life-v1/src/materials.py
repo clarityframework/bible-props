@@ -8,6 +8,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 MATS = {
+    "Text": ("script", 1, 0.82, 0),
     "Canvas": ("linen", 0.38, 0.85, 0),
     "Wall": ("plaster", 2.8, 0.86, 0),
     "White": ("plaster", 1.7, 0.55, 0),
@@ -59,10 +60,7 @@ def tile(key, n, seed):
         v = y + 12 * q + 2 * r + 0.32 * s
         rings = np.zeros_like(v)
         for i in range(8):
-            a, b = [
-                (d - c + n * 0.5) % n - n * 0.5
-                for c, d in zip(rand.random(2) * n, (x, y))
-            ]
+            a, b = [(d - c + n * 0.5) % n - n * 0.5 for c, d in zip(rand.random(2) * n, (x, y))]
             radius = np.hypot(a * 0.39, b)
             k = rand.uniform(8, 24)
             v += b * np.exp(-0.38 * (radius / k) ** 2)
@@ -70,16 +68,7 @@ def tile(key, n, seed):
         fib = field(193, 3, x, v) + 0.42 * field(69, 1.7, x, v)
         grain = np.cos(6.28318 * 26 * v / n + 0.45 * fib + 0.25 * s)
         streak = ramp((field(128, 1.4, x, v) + fib * 0.63 - 1.45) * 3.7)
-        k = (
-            10 * p
-            + 8 * q
-            + 4 * s
-            + 6 * f
-            + 7 * grain
-            + 9 * fib
-            - 37 * streak
-            - 28 * rings
-        )
+        k = 10 * p + 8 * q + 4 * s + 6 * f + 7 * grain + 9 * fib - 37 * streak - 28 * rings
         z = 0.21 * fib + 0.064 * f + 0.13 * grain - 0.38 * streak
         warmth = 4 * q
     elif key in ("linen", "rib"):
@@ -87,22 +76,10 @@ def tile(key, n, seed):
         a = x * 2 * np.pi * 137 / n + 0.15 * s + 0.19 * r + 0.24 * g
         b = y * 2 * np.pi * 142 / n + 0.112 * s + 0.24 * r + 0.15 * g
         weave = np.sin(a) * np.sin(b)
-        k = (
-            12 * weave
-            + 6 * np.cos(2 * a)
-            + 3 * np.sin(2 * b)
-            + 8 * f
-            + 3 * s
-            + 4 * r
-            + 5 * p
-        )
+        k = 12 * weave + 6 * np.cos(2 * a) + 3 * np.sin(2 * b) + 8 * f + 3 * s + 4 * r + 5 * p
         z = 0.16 * weave + 0.089 * f + 0.06 * g + 0.06 * np.cos(2 * a)
         if key == "rib":
-            v = np.sin(
-                x * 2 * np.pi * 42 / n
-                + 0.47 * np.sin(y * 2 * np.pi * 58 / n)
-                + 0.137 * s
-            )
+            v = np.sin(x * 2 * np.pi * 42 / n + 0.47 * np.sin(y * 2 * np.pi * 58 / n) + 0.137 * s)
             k += 20 * v
             z += 0.52 * v
     elif key == "ice":
@@ -148,15 +125,7 @@ def tile(key, n, seed):
         warmth = 3 * p + 6 * stain
     elif key == "pitted":
         base = [169, 159, 148]
-        k = (
-            12 * p
-            + 12 * q
-            + 14 * r
-            + 14 * s
-            + 17 * g
-            + 16 * f
-            - 28 * ramp((-s - g - 1.42) * 3)
-        )
+        k = 12 * p + 12 * q + 14 * r + 14 * s + 17 * g + 16 * f - 28 * ramp((-s - g - 1.42) * 3)
         z = 0.8 * r + 0.55 * s + 0.4 * g + 0.28 * f
     else:
         base = [247, 247, 243]

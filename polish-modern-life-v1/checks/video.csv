@@ -1,0 +1,5 @@
+set,source,frames,fps,max_mean_change,max_pixel_mae,max_return,max_reversal_area,flashes,jumps
+ward,png,120,24,0.01574,0.22511,0.16149,3.1e-05,0,0
+rail,png,120,24,0.0053,0.05444,0.04178,2.1e-05,0,0
+ward,mp4,120,24,0.05472,0.23729,0.15139,3.1e-05,0,0
+rail,mp4,120,24,0.01147,0.05923,0.047,1.4e-05,0,0

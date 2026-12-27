@@ -19,7 +19,7 @@ def ptr(a):
 
 
 class Stage:
-    def __init__(self, loc, actor=None):
+    def __init__(self, loc, tracks=None):
         lights = json.loads((ROOT / "models" / (loc + ".json")).read_text())["lamps"]
 
         self.lib = ct.CDLL(str(ROOT / "src/light.so"))
@@ -30,15 +30,8 @@ class Stage:
             read_file(path, self.nodes, self.mats, self.textures, index)
 
         load(ROOT / "models" / (loc + ".glb"))
-        if actor is not None:
-            from mesh import spin
-
-            x, y, yaw = actor[:3]
-            load(ROOT / "models" / "scale.glb")
-            for key, (v, f) in self.nodes["Scale"].items():
-                for j in (0, 3, 6):
-                    v[:, j : j + 3] = v[:, j : j + 3] @ spin(yaw).T
-                v[:, :3] += [x, y, 0]
+        self.moving = tracks or {}
+        self.vranges = []
         self.lib.reset()
         for a in self.textures:
             self.lib.texture(len(a), ptr(a))
@@ -49,6 +42,10 @@ class Stage:
         offset = 0
         for part, m in self.nodes.items():
             for mat, (verts, faces) in m.items():
+                if part in self.moving:
+                    self.vranges.append(
+                        (slice(offset, offset + len(verts)), verts[:, :3], self.moving[part])
+                    )
                 v.append(verts)
                 f.append(
                     np.c_[
@@ -61,6 +58,11 @@ class Stage:
             np.ascontiguousarray(np.vstack(v), "f"),
             np.ascontiguousarray(np.vstack(f), "i"),
         )
+        self.pose(0)
+
+    def pose(self, i):
+        for section, base, track in self.vranges:
+            self.v[section, :3] = base + track[i]
         self.lib.setup(
             len(self.v),
             ptr(self.v),
@@ -78,13 +80,20 @@ class Stage:
         up = np.cross(right, d)
         l = HOURS[hour]
         if place == "sedan" and hour == "night":
-            l = (l[0],[.072,.13,.278],[.026,.039,.082],[.015,.027,.061],.58,1.,.82,1.038,.002)
+            l = (
+                l[0],
+                [0.072, 0.13, 0.278],
+                [0.026, 0.039, 0.082],
+                [0.015, 0.027, 0.061],
+                0.58,
+                1.0,
+                0.82,
+                1.038,
+                0.002,
+            )
         if len(self.lights):
             self.lights[:, 3] = self.nominal[:, 3] * np.array(
-                [
-                    0 if x[4] == np.float32(0.477) and hour != "night" else 1
-                    for x in self.lights
-                ]
+                [0 if x[4] == np.float32(0.477) and hour != "night" else 1 for x in self.lights]
             )
         params = np.float32(
             np.concatenate(
@@ -101,9 +110,7 @@ class Stage:
         )
         pixels = np.empty((round(width * 9 / 16), width, 3), "f")
         self.ids = np.zeros(pixels.shape[:2], "u1")
-        self.lib.render(
-            width, len(pixels), ptr(params), samples, ao, ptr(pixels), ptr(self.ids)
-        )
+        self.lib.render(width, len(pixels), ptr(params), samples, ao, ptr(pixels), ptr(self.ids))
         assert np.isfinite(pixels).all()
         return grade(pixels)
 
@@ -114,5 +121,3 @@ def grade(rgb):
     c = x * (2.51 * x + 0.036) / (x * (2.43 * x + 0.59) + 0.14)
     c = np.where(c < 0.0031308, c * 12.92, 1.055 * c ** (1 / 2.4) - 0.055)
     return Image.fromarray(np.uint8(np.clip(c * 255 + 0.5, 0, 255)))
-
-

@@ -35,10 +35,7 @@ def ring(name, mat, center, r, tint, thick=0.004, rot=0):
     tube(
         name,
         mat,
-        [
-            matx @ [cos(a) * r, sin(a) * r, 0] + V(center)
-            for a in np.linspace(0, 2 * pi, 49)
-        ],
+        [matx @ [cos(a) * r, sin(a) * r, 0] + V(center) for a in np.linspace(0, 2 * pi, 49)],
         thick,
         tint,
         8,
@@ -84,9 +81,7 @@ def rounded(name, mat, p, dims, tint, rot=0, ex=0.36, dimple=0):
         sp(np.sin(a)),
     )
     z -= dimple * np.exp(-((x + 0.08) ** 2 + (y - 0.17) ** 2) * 3.6) * (z > 0)
-    z += 0.051 * np.sin(x * 21 + y * 6) * np.sin(x * 9 - y * 3) + 0.023 * np.sin(
-        y * 31 - x * 8
-    )
+    z += 0.051 * np.sin(x * 21 + y * 6) * np.sin(x * 9 - y * 3) + 0.023 * np.sin(y * 31 - x * 8)
     pts = np.stack([x, y, z], 2) * V(dims) / 2
     m = spin(rot) if np.isscalar(rot) else rot
     pts = pts @ m.T + p
@@ -137,9 +132,7 @@ def planked(name, a, b, l, h, tile=False):
             )
 
 
-def wall(
-    id, a, b, u, side=False, z0=-0.01, z1=2.64, tint=ivory, base=True, thick=0.154
-):
+def wall(id, a, b, u, side=False, z0=-0.01, z1=2.64, tint=ivory, base=True, thick=0.154):
     def pos(q, z):
         return (u, q, z) if side else (q, u, z)
 
@@ -166,7 +159,7 @@ def wall(
             angle,
             0.48,
         )
-        box(id, pos(c, 0.015), (b - a - .022, thick + 0.058, 0.023), 0.37, "Oak", 0.002, angle)
+        box(id, pos(c, 0.015), (b - a - 0.022, thick + 0.058, 0.023), 0.37, "Oak", 0.002, angle)
 
 
 def partition(id, x, y0, y1):
@@ -175,9 +168,7 @@ def partition(id, x, y0, y1):
     wall(id, y0, y1, x, True, 2.065)
     for y in [y0, y1]:
         box(id, (x, y, 1.042), (0.234, 0.075, 2.084), ivory, "White", 0.006)
-    box(
-        id, (x, (y0 + y1) * 0.5, 2.076), (0.232, y1 - y0 + 0.098, 0.078), ivory, "White"
-    )
+    box(id, (x, (y0 + y1) * 0.5, 2.076), (0.232, y1 - y0 + 0.098, 0.078), ivory, "White")
     box(
         id,
         (x, (y0 + y1) * 0.5, 0.01),
@@ -391,10 +382,7 @@ def shoe(id, p, angle, col=ink):
         tube(
             id,
             "Cotton",
-            [
-                loc(s * 0.023 * (-1) ** i, -0.046 + i * 0.013, 0.079 + 0.003 * i)
-                for i in range(5)
-            ],
+            [loc(s * 0.023 * (-1) ** i, -0.046 + i * 0.013, 0.079 + 0.003 * i) for i in range(5)],
             0.002,
             grey,
             6,

@@ -1,0 +1,3 @@
+set,keys,seconds,fps,slip_mm,one_frame_events,left_finger_deg,right_finger_deg,left_wrist_deg,right_wrist_deg
+ward,121,5,24,0,0,14,14,6.6,6.6
+rail,121,5,24,0,0,14,14,6.6,6.6

@@ -37,4 +37,5 @@ HOURS = {
         0.011,
     ),
 }
-SHOTS={};FIGURES={}
+SHOTS = {}
+FIGURES = {}

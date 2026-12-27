@@ -61,10 +61,7 @@ def counter():
     tube(
         id,
         "Steel",
-        [
-            (x, 2.044 + 0.117 * cos(t), 1.175 + 0.117 * sin(t))
-            for t in np.linspace(0, pi, 28)
-        ],
+        [(x, 2.044 + 0.117 * cos(t), 1.175 + 0.117 * sin(t)) for t in np.linspace(0, pi, 28)],
         0.018,
         0.718,
         16,
@@ -211,10 +208,7 @@ def kettle():
     tube(
         id,
         "Steel",
-        [
-            (x + 0.136 * cos(t), y, 1.061 + 0.283 * sin(t))
-            for t in np.linspace(0, pi, 36)
-        ],
+        [(x + 0.136 * cos(t), y, 1.061 + 0.283 * sin(t)) for t in np.linspace(0, pi, 36)],
         0.011,
         iron,
         10,
@@ -222,10 +216,7 @@ def kettle():
     tube(
         id,
         "Oak",
-        [
-            (x + 0.138 * cos(t), y, 1.061 + 0.283 * sin(t))
-            for t in np.linspace(0.86, pi - 0.86, 28)
-        ],
+        [(x + 0.138 * cos(t), y, 1.061 + 0.283 * sin(t)) for t in np.linspace(0.86, pi - 0.86, 28)],
         0.021,
         0.332,
         13,
@@ -248,9 +239,7 @@ def kettle():
         28,
         m,
     )
-    pole(
-        id, "Steel", base + m @ [0, 0, 0.176], base + m @ [0, 0, 0.179], 0.0215, ink, 20
-    )
+    pole(id, "Steel", base + m @ [0, 0, 0.176], base + m @ [0, 0, 0.179], 0.0215, ink, 20)
 
 
 def sill():

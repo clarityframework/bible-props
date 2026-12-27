@@ -24,9 +24,7 @@ def read_file(path, nodes, materials, textures, lookup):
         a = doc["accessors"][i]
         x = np.frombuffer(
             view(a["bufferView"]),
-            dtype={5121: "u1", 5123: "<u2", 5125: "<u4", 5126: "<f4"}[
-                a["componentType"]
-            ],
+            dtype={5121: "u1", 5123: "<u2", 5125: "<u4", 5126: "<f4"}[a["componentType"]],
         )
         return x.reshape(a["count"], -1)
 
@@ -91,7 +89,8 @@ def read_file(path, nodes, materials, textures, lookup):
         return p[:, [0, 2, 1]] * [1, -1, 1]
 
     for node in doc["nodes"]:
-        if "mesh" not in node:continue
+        if "mesh" not in node:
+            continue
         name = node["name"]
         assert name not in nodes
         nodes[name] = {}

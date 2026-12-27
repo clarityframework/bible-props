@@ -25,7 +25,7 @@ def weather():
         0.02,
         0.84,
     )
-    fabric("Fog", p, "Condensate", .261*frost[:, :, None] * [0.914, 0.979, 1.0], 0.7)
+    fabric("Fog", p, "Condensate", 0.261 * frost[:, :, None] * [0.914, 0.979, 1.0], 0.7)
     for i in range(674):
         u = R(-0.98, 0.98)
         t = R(0.024, 0.943)
@@ -83,9 +83,7 @@ def make_sedan():
     keys((0.028, -0.921, 0.594), 0.187)
     bag((0.394, -0.906, 0.591), -0.157)
     bottle((0.465, -0.572, 0.2445))
-    details.extend(
-        ["On_seat", "Tissue", "Reader", "Pen", "Keys", "Tote", "Bottle", "Drops"]
-    )
+    details.extend(["On_seat", "Tissue", "Reader", "Pen", "Keys", "Tote", "Bottle", "Drops"])
     gbox("Lot", (0, 0, -0.103), (55, 48, 0.206), (0.158, 0.178, 0.206), "Earth")
     for x in [-4.116, -1.372, 1.372, 4.116]:
         gbox("Stripe", (x, -0.382, 0.003), (0.099, 5.447, 0.006), ivory, "White")

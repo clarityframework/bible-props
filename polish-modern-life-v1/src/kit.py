@@ -118,9 +118,7 @@ def door(p, a=0, paint=ivory, n="Door"):
                         V(paint) * 0.744,
                         "White",
                     )
-                    gbox(
-                        n, (x, 0.032 * s, z), (0.311, 0.011, h - 0.033), paint, "White"
-                    )
+                    gbox(n, (x, 0.032 * s, z), (0.311, 0.011, h - 0.033), paint, "White")
             pole(
                 n,
                 "Steel",
@@ -291,17 +289,12 @@ def mug(p, a=0, col=wine, n="Mug"):
         tube(
             n,
             "Enamel",
-            [
-                (0.045 + 0.041 * cos(u), 0, 0.054 + 0.036 * sin(u))
-                for u in np.linspace(-1.672, 1.682, 14)
-            ],
+            [(0.045 + 0.041 * cos(u), 0, 0.054 + 0.036 * sin(u)) for u in np.linspace(-1.672, 1.682, 14)],
             0.007,
             col,
             8,
         )
-        pole(
-            n, "Enamel", (0, 0, 0.073), (0, 0, 0.075), 0.043, (0.099, 0.043, 0.012), 32
-        )
+        pole(n, "Enamel", (0, 0, 0.073), (0, 0, 0.075), 0.043, (0.099, 0.043, 0.012), 32)
 
 
 def bottle(p, n="Bottle"):
@@ -348,17 +341,12 @@ def bag(p, a=0, n="Tote", col=wine):
             tube(
                 n,
                 "Knit",
-                [
-                    (0.126 * cos(t), s * 0.061, 0.263 + 0.231 * sin(t))
-                    for t in np.linspace(0, pi, 21)
-                ],
+                [(0.126 * cos(t), s * 0.061, 0.263 + 0.231 * sin(t)) for t in np.linspace(0, pi, 21)],
                 0.011,
                 umber,
                 7,
             )
-            gbox(
-                n, (0, s * 0.079, 0.135), (0.225, 0.007, 0.172), V(col) * 0.849, "Knit"
-            )
+            gbox(n, (0, s * 0.079, 0.135), (0.225, 0.007, 0.172), V(col) * 0.849, "Knit")
             for x in [-0.121, 0.121]:
                 pole(
                     n,
@@ -498,18 +486,10 @@ def print_art(p, a=0):
         gbox("Still", (0, -0.023, 0), (0.773, 0.01, 0.541), cream, "Wall")
         x, z = np.meshgrid(np.linspace(-1, 1, 42), np.linspace(-1, 1, 31))
         phase = (p[0] + p[1]) * 1.541
-        y = (
-            np.sin(x * 4 + 0.96 + phase) * 0.29
-            + 0.15 * np.cos(9 * x)
-            + 0.06 * np.sin(x * 17)
-        )
+        y = np.sin(x * 4 + 0.96 + phase) * 0.29 + 0.15 * np.cos(9 * x) + 0.06 * np.sin(x * 17)
         tone = lightblue * (1 - 0.39 * z[:, :, None]) + np.exp(
             -((x - 0.54 * sin(phase)) ** 2 + (z - 0.467) ** 2) * 28
         )[:, :, None] * [0.37, 0.18, -0.14]
         tone[z < y - 0.11] = blue if sin(phase) > -0.13 else umber
-        tone[z < -0.613 + 0.21 * np.sin(3 * x + phase)] = (
-            olive if cos(phase) < 0.31 else sea
-        )
-        fabric(
-            "Still", np.stack([x * 0.319, 0 * x - 0.03, z * 0.202], 2), "Cotton", tone
-        )
+        tone[z < -0.613 + 0.21 * np.sin(3 * x + phase)] = olive if cos(phase) < 0.31 else sea
+        fabric("Still", np.stack([x * 0.319, 0 * x - 0.03, z * 0.202], 2), "Cotton", tone)

@@ -70,9 +70,7 @@ class Mat:
     pitch: float = 1
 
     def tint(self, h):
-        return Mat(
-            h, self.rough, self.metal, self.mode, self.glow, self.tile, self.pitch
-        )
+        return Mat(h, self.rough, self.metal, self.mode, self.glow, self.tile, self.pitch)
 
 
 def paint(h):
@@ -112,11 +110,7 @@ black = Mat("121419", 0.58)
 @lru_cache(None)
 def faces(h, w):
     i = np.arange(h * w).reshape(h, w)[:-1, :-1].ravel()
-    return (
-        np.stack((i, i + 1, i + w, i + w, i + 1, i + w + 1), 1)
-        .reshape(-1, 3)
-        .astype("i")
-    )
+    return np.stack((i, i + 1, i + w, i + w, i + 1, i + w + 1), 1).reshape(-1, 3).astype("i")
 
 
 def normals(p, f):
@@ -166,9 +160,7 @@ class Model:
 
     def box(self, c, size, m, R=None):
         pts = CUBE * V(size) * 0.5
-        self.add(
-            c + (pts if R is None else pts @ R.T), CF, m, CN if R is None else CN @ R.T
-        )
+        self.add(c + (pts if R is None else pts @ R.T), CF, m, CN if R is None else CN @ R.T)
 
     def soft(self, c, size, m, edge=0.025, R=None, n=3):
         # Sample each face at the centre and on quarter-circle end fillets.
@@ -187,9 +179,7 @@ class Model:
         )
 
     def oval(self, c, r, m, R=None, n=20, b=10, power=1.0):
-        a, t = np.meshgrid(
-            np.linspace(0, 2 * pi, n + 1), np.linspace(-pi * 0.5, pi * 0.5, b + 1)
-        )
+        a, t = np.meshgrid(np.linspace(0, 2 * pi, n + 1), np.linspace(-pi * 0.5, pi * 0.5, b + 1))
         p = signed_pow(
             np.stack((np.cos(t) * np.cos(a), np.cos(t) * np.sin(a), np.sin(t)), 2),
             power,
@@ -233,9 +223,7 @@ class Model:
             u[i] = unit(x) if np.linalg.norm(x) > 1e-6 else frame(axis[i])[:, 0]
         v = np.cross(axis, u)
         a = np.linspace(0, 2 * pi, n + 1)[None, :, None]
-        self.panel(
-            p[:, None] + r * (u[:, None] * np.cos(a) + v[:, None] * np.sin(a)), m, True
-        )
+        self.panel(p[:, None] + r * (u[:, None] * np.cos(a) + v[:, None] * np.sin(a)), m, True)
 
     def ring(self, c, axis, r, w, m, n=28, b=8):
         a = np.linspace(0, 2 * pi, b + 1)

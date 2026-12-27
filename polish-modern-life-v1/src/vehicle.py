@@ -138,9 +138,7 @@ def tyre(v, s, y, light):
         alloy("6e6c64", 0.62),
         32,
     )
-    v.spin(
-        org, s * X, [(0.068, 0.066), (0.1, 0.063), (0.113, 0.046), (0.114, 0)], hub, 22
-    )
+    v.spin(org, s * X, [(0.068, 0.066), (0.1, 0.063), (0.113, 0.046), (0.114, 0)], hub, 22)
     for k in range(5):
         a = k * 2 * pi / 5 + 0.19
         d = Y * cos(a) + Z * sin(a)
@@ -155,10 +153,7 @@ def tyre(v, s, y, light):
     for j in [-0.056, -0.019, 0.019, 0.056]:
         v.spin(at(j), X, [(-0.004, 0.3175), (0.004, 0.3175)], black, 48, 0.0024)
     for sign in (-1, 1):
-        a = (
-            np.linspace(0, 2 * pi, 67)[:-1, None, None]
-            + sign * np.array([0.0, 0.09])[None, :, None]
-        )
+        a = np.linspace(0, 2 * pi, 67)[:-1, None, None] + sign * np.array([0.0, 0.09])[None, :, None]
         d = Y * np.cos(a) + Z * np.sin(a)
         t = -Y * np.sin(a) + Z * np.cos(a)
         p = org + 0.3178 * d + np.array([0.016, 0.09])[None, :, None] * X * sign
@@ -166,9 +161,7 @@ def tyre(v, s, y, light):
         q[:, :, :, 2] = np.maximum(q[:, :, :, 2], 0.0027)
         v.add(
             q,
-            np.concatenate(
-                [np.array([[0, 1, 2], [1, 3, 2]]) + 4 * i for i in range(len(q))]
-            ),
+            np.concatenate([np.array([[0, 1, 2], [1, 3, 2]]) + 4 * i for i in range(len(q))]),
             black,
         )
 
@@ -205,9 +198,7 @@ def bodywork(v, s, start, end, door=False):
     length = end - start
     v.soft([s * 0.758, y, 0.611], [0.103, length - 0.047, 0.434], trim, 0.038, n=2)
     v.soft([s * 0.706, y, 0.653], [0.042, length * 0.84, 0.15], lining, 0.019, n=2)
-    v.soft(
-        [s * 0.678, y - 0.036, 0.566], [0.094, length * 0.58, 0.068], trim, 0.024, n=2
-    )
+    v.soft([s * 0.678, y - 0.036, 0.566], [0.094, length * 0.58, 0.068], trim, 0.024, n=2)
     v.soft([s * 0.684, y + 0.16, 0.693], [0.026, 0.132, 0.044], black, 0.011, n=2)
     v.rod([s * 0.666, y + 0.105, 0.702], [s * 0.668, y + 0.206, 0.683], 0.009, chrome)
     v.soft([s * 0.674, y, 0.329], [0.051, length * 0.61, 0.15], trim, 0.025, n=2)
@@ -318,7 +309,7 @@ def canopy(v):
             0.008,
             trim,
         )
-    v.rod([0,-1.524,.921],[0,-1.524,.58],.012,black)
+    v.rod([0, -1.524, 0.921], [0, -1.524, 0.58], 0.012, black)
     v.soft([0, -1.524, 0.921], [0.348, 0.051, 0.034], red, 0.016, n=2)
     # Wipers seated above the cowl.
     for lo in (-0.61, 0.045):
@@ -366,11 +357,7 @@ def ends(v, simple):
         tip = F if front else L
         y0 = 1.18 if front else -1.716
         y, x = np.meshgrid(np.linspace(y0, tip, 32), np.linspace(-1, 1, 43))
-        z = (
-            waist(y)
-            + 0.045 * (1 - x * x)
-            + 0.017 * np.exp(-(((abs(x) - 0.75) / 0.091) ** 2))
-        )
+        z = waist(y) + 0.045 * (1 - x * x) + 0.017 * np.exp(-(((abs(x) - 0.75) / 0.091) ** 2))
         p = np.stack((x * abs(side(1, y, waist(y))), y, z), 2)
         v.panel(p, body)
         for j in [6, -7]:
@@ -389,9 +376,7 @@ def ends(v, simple):
             (
                 t * span,
                 np.zeros_like(t) + tip,
-                waist(tip)
-                + 0.045 * (1 - t * t)
-                + 0.017 * np.exp(-(((abs(t) - 0.75) / 0.091) ** 2)),
+                waist(tip) + 0.045 * (1 - t * t) + 0.017 * np.exp(-(((abs(t) - 0.75) / 0.091) ** 2)),
             ),
             1,
         )
@@ -441,14 +426,10 @@ def ends(v, simple):
             for i in range(5):
                 v.box([0, tip + 0.067, 0.463 + i * 0.027], [0.68, 0.005, 0.006], metal)
             for i in range(18):
-                v.box(
-                    [0.045 * (i - 8.5), tip + 0.065, 0.334], [0.01, 0.006, 0.087], black
-                )
+                v.box([0.045 * (i - 8.5), tip + 0.065, 0.334], [0.01, 0.006, 0.087], black)
         else:
             v.soft([0, tip - 0.018, 0.5], [0.574, 0.024, 0.165], trim, 0.01, n=3)
-            v.box(
-                [0, tip - 0.033, 0.505], [0.461, 0.012, 0.113], Mat("abaea4", 0.6, 0.18)
-            )
+            v.box([0, tip - 0.033, 0.505], [0.461, 0.012, 0.113], Mat("abaea4", 0.6, 0.18))
             v.soft([0, tip - 0.014, 0.628], [0.552, 0.042, 0.023], chrome, 0.009, n=2)
             v.rod(
                 [-0.481, tip + 0.096, 0.186],
@@ -501,9 +482,7 @@ def seat(v, s):
     v.soft([x, -0.406, 1.203], [0.265, 0.15, 0.213], leather, 0.064, rx(-0.081), 4)
     v.soft([x, -0.405, 0.711], [0.338, 0.059, 0.24], trim, 0.025, rx(0.19), 2)
     v.rod([x - 0.153, -0.454, 0.813], [x + 0.153, -0.454, 0.813], 0.006, lining)
-    v.rod(
-        [x + s * 0.328, -0.175, 1.212], [x + s * 0.253, -0.35, 0.379], 0.017, black, 5
-    )
+    v.rod([x + s * 0.328, -0.175, 1.212], [x + s * 0.253, -0.35, 0.379], 0.017, black, 5)
     v.box([x - s * 0.239, -0.173, 0.473], [0.035, 0.039, 0.076], "752524")
 
 
@@ -516,12 +495,7 @@ def belongings(v):
         p = c + np.stack(
             (
                 0.112 * t,
-                s
-                * (
-                    0.068
-                    + 0.019 * np.sin(t * 3 + 1.9 * s) * z
-                    + 0.004 * np.cos(t * 10) * z
-                ),
+                s * (0.068 + 0.019 * np.sin(t * 3 + 1.9 * s) * z + 0.004 * np.cos(t * 10) * z),
                 0.326 * z + 0.009 * z * np.sin(3 * t + s),
             ),
             2,
@@ -545,10 +519,7 @@ def belongings(v):
             Mat("e0c38c"),
         )
         v.panel(
-            c
-            + np.stack(
-                [s * (0.112 - 0.023 * (1 - abs(t)) * z), 0.07 * t, 0.326 * z], 2
-            ),
+            c + np.stack([s * (0.112 - 0.023 * (1 - abs(t)) * z), 0.07 * t, 0.326 * z], 2),
             kraft.tint("865634"),
         )
     v.box(c + [0, 0, 0.01], [0.221, 0.133, 0.018], Mat("75451f"))

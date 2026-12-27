@@ -64,9 +64,7 @@ def grid(h, w):
     return np.stack((i, i + 1, i + w + 1, i, i + w + 1, i + w), axis=1).reshape(-1, 3)
 
 
-def lathe(
-    part, mat, pos, profile, col=1.0, k=24, rot=0, rough=0, flute=0, stretch=(1, 1)
-):
+def lathe(part, mat, pos, profile, col=1.0, k=24, rot=0, rough=0, flute=0, stretch=(1, 1)):
     profile = V(profile)
     a = np.linspace(0, 2 * pi, k + 1)
     r = profile[:, 0, None] * (1 + flute * np.cos(a * 14))
@@ -85,8 +83,10 @@ def lathe(
     ds = np.roll(p, -1, axis=1) - np.roll(p, 1, axis=1)
     ds[:, 0] = ds[:, -1] = p[:, 1] - p[:, -2]
     n = unit(np.cross(ds, np.gradient(p, axis=0)))
-    if profile[0,0]==0:n[0]=[0,0,-1]
-    if profile[-1,0]==0:n[-1]=[0,0,1]
+    if profile[0, 0] == 0:
+        n[0] = [0, 0, -1]
+    if profile[-1, 0] == 0:
+        n[-1] = [0, 0, 1]
     uv = np.stack(np.meshgrid(a * profile[:, 0].max(), h), 2)
     if mat in ("Oak", "Pine"):
         uv = uv[:, :, [1, 0]]
@@ -101,7 +101,7 @@ def pole(part, mat, a, b, r, col=1, k=9, r2=None):
         part,
         mat,
         a,
-        [(0., 0), (r, 0), (r2, l), (0., l)],
+        [(0.0, 0), (r, 0), (r2, l), (0.0, l)],
         col,
         k,
         frame(b - a),
@@ -128,17 +128,13 @@ def tube(part, mat, path, r, col=1, k=5):
     add(part, mat, p, grid(len(s), k + 1), uv, col, n.reshape(-1, 3))
 
 
-def block(
-    part, mat, pos, size, col=1.0, rot=0, b=0.012, wear=0.25, detail=0, filter_fn=None
-):
+def block(part, mat, pos, size, col=1.0, rot=0, b=0.012, wear=0.25, detail=0, filter_fn=None):
     # Four chipped courses per block. The top and bottom have independent UVs.
     w, d, h = V(size) * 0.5
     b = min(b, w * 0.38, d * 0.38, h * 0.55)
     sx, sy = detail, min(detail, round(detail * d / w)) if d < w else detail
     poly = []
-    for j, (a, c, steps) in enumerate(
-        [(-w, -d, sx), (w, -d, sy), (w, d, sx), (-w, d, sy)]
-    ):
+    for j, (a, c, steps) in enumerate([(-w, -d, sx), (w, -d, sy), (w, d, sx), (-w, d, sy)]):
         m, l = ((w * 2, 0), (0, d * 2), (-w * 2, 0), (0, -d * 2))[j]
         uvb = b / (abs(m) + abs(l))
         start, stop = uvb * R(1, 1 + wear), 1 - uvb * R(1, 1 + wear)
@@ -201,9 +197,7 @@ def block(
             for start, stop in [(m - 1, m + sy + 2), (back, k)]:
                 faces.extend((start, q, (q + 1) % k) for q in range(start + 1, stop))
             norm = np.tile([0.0, 0.0, 1.0], (k, 1))
-            norm[:, 0] = (
-                -0.119 * cap[:, 0] * np.exp(-(((cap[:, 0] + 0.08) / 0.452) ** 2))
-            )
+            norm[:, 0] = -0.119 * cap[:, 0] * np.exp(-(((cap[:, 0] + 0.08) / 0.452) ** 2))
             tint = np.broadcast_to(col, (k, 3)) * R(0.79, 1, (k, 1))
             add(part, mat, cap, faces, cap[:, :2], tint, unit(norm), rot, pos)
             continue
@@ -252,7 +246,7 @@ def collect(items):
 HINGE = (-0.424, -2.606, 0.006)
 
 
-def save(path,anim=None):
+def save(path, anim=None):
     binfile = bytearray()
     doc = dict(
         asset=dict(version="2.0", generator="Small rooms"),
@@ -297,9 +291,7 @@ def save(path,anim=None):
     @lru_cache(None)
     def texture(name):
         data = (ROOT / "maps" / (name + ".jpg")).read_bytes()
-        img = put(
-            "images", dict(name=name, mimeType="image/jpeg", bufferView=blob(data))
-        )
+        img = put("images", dict(name=name, mimeType="image/jpeg", bufferView=blob(data)))
         return put("textures", dict(source=img))
 
     @lru_cache(None)
@@ -311,9 +303,7 @@ def save(path,anim=None):
             doubleSided=True,
         )
         if base:
-            m["pbrMetallicRoughness"]["baseColorTexture"] = dict(
-                index=texture(base + "_color")
-            )
+            m["pbrMetallicRoughness"]["baseColorTexture"] = dict(index=texture(base + "_color"))
             m["normalTexture"] = dict(index=texture(base + "_normal"))
         if name in ("Glass", "Veil", "Rain", "Condensate", "Dew"):
             m.update(alphaMode="BLEND")
@@ -338,9 +328,7 @@ def save(path,anim=None):
             power = {"Screen": 0.37, "Lamp": 1.5, "Pane": 0.34}[name]
             m.update(
                 emissiveFactor=color,
-                extensions={
-                    "KHR_materials_emissive_strength": dict(emissiveStrength=power)
-                },
+                extensions={"KHR_materials_emissive_strength": dict(emissiveStrength=power)},
             )
             if base:
                 m["emissiveTexture"] = dict(index=texture(base + "_color"))
@@ -360,14 +348,10 @@ def save(path,anim=None):
             a = dict(
                 POSITION=accessor(p, True),
                 NORMAL=accessor(n),
-                COLOR_0=accessor(
-                    np.uint8(np.clip(np.c_[rgb, np.ones(len(rgb))] * 255 + 0.5, 0, 255))
-                ),
+                COLOR_0=accessor(np.uint8(np.clip(np.c_[rgb, np.ones(len(rgb))] * 255 + 0.5, 0, 255))),
             )
             if MATS[key][0]:
-                a.update(
-                    TEXCOORD_0=accessor(uv), TANGENT=accessor(tangents(p, n, uv, f))
-                )
+                a.update(TEXCOORD_0=accessor(uv), TANGENT=accessor(tangents(p, n, uv, f)))
             idx = accessor(f.reshape(-1, 1).astype("H" if len(p) < 65535 else "I"))
             primitives.append(dict(attributes=a, material=mat(key), indices=idx))
         mesh = put("meshes", dict(name=name, primitives=primitives))
@@ -375,7 +359,8 @@ def save(path,anim=None):
         if name == "EntryDoor":
             nd["translation"] = gltf(V([HINGE]))[0].tolist()
         doc["scenes"][0]["nodes"].append(put("nodes", nd))
-    if anim is not None:anim(doc,accessor)
+    if anim is not None:
+        anim(doc, accessor)
     doc["buffers"] = [dict(byteLength=len(binfile))]
     if not any("extensions" in m for m in doc["materials"]):
         doc.pop("extensionsUsed")
@@ -388,6 +373,4 @@ def save(path,anim=None):
         + struct.pack("<I4s", len(binfile), b"BIN\0")
         + binfile
     )
-    print(
-        path.name, len(parts), "nodes", nv, "vertices", nf, "triangles", length, "bytes"
-    )
+    print(path.name, len(parts), "nodes", nv, "vertices", nf, "triangles", length, "bytes")
