@@ -17,19 +17,17 @@ def schedule():
     Random(837).shuffle(cases)
     cases += [(n, "moon") for n in "camp rows ferry post".split()]
     cases += [
-        (n, "morning" if n != "fire" else "evening")
-        for n in "stone cart loads fire rope well".split()
+        (n, "morning" if n != "fire" else "evening") for n in "stone cart loads fire rope well".split()
     ]
     cases += [("wild", h) for h in ("noon", "dust", "evening", "moon")]
     assert len(set(cases)) == 36
-    return {pair: f"{i+1:02}.jpg" for i, pair in enumerate(cases)}
+    return {pair: f"{i + 1:02}.jpg" for i, pair in enumerate(cases)}
 
 
-def stills():
-    folder = Path("stills")
+def stills(folder=Path("stills"), places=None):
     folder.mkdir()
     log = []
-    for group in SPEC:
+    for group in places or SPEC:
         s = scene(group)
         plain = pack(s)
 
@@ -49,7 +47,10 @@ def stills():
             row = [file, group, name, time, quality, len(data), round(sec, 3)]
             print(*row, flush=True)
             log.append(row)
-    assert len(log) == 36 and sum(row[5] for row in log) < 24900000
+    assert len(log) == sum(places is None or CAM[n][0] in places for n, t in schedule())
+    if places is None:
+        assert len(log) == 36
+    assert sum(row[5] for row in log) < 24900000
     with (folder / "index.csv").open("w", newline="", encoding="utf-8") as fp:
         wr = csv.writer(fp, lineterminator="\n")
         wr.writerow("file model view phase quality bytes draw_s".split())

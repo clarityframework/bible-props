@@ -210,7 +210,7 @@ def scatter(s):
             side = s.rng.choice([-1, 1])
             x = s.axis(y) + side * s.r(5.36, 22.7)
             rad = s.r(0.762, 2.268)
-            p = s.point(x, y)
+            p = s.original_anchor(x, y)
             for k in range(s.rng.integers(1, 4)):
                 boulder(
                     s,

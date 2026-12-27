@@ -36,7 +36,7 @@ def profile(s, y):
     w = np.clip(w + end * np.maximum(0, 1.517 + 0.11 * np.cos(0.662 * y + phase) - w), 0.6, 2.5)
     margin = 0.536 + 0.171 * np.cos(0.39 * y + phase) + 0.072 * np.sin(2.7 * y + 0.14)
     drop = 0.029 + 0.012 * np.cos(0.208 * y + phase) + 0.003 * np.sin(0.957 * y)
-    return w, margin, drop
+    return w, np.clip(margin, 0.30, 0.80), drop
 
 
 def perpendicular(s, y):
@@ -69,6 +69,10 @@ def grids(s):
         np.arange(46, 102, 1.88),
         np.geomspace(102, 2750, 62),
     ]
+    if s.key == "wild":
+        # Resolve a worn sandal and its raised rim in the foreground.
+        x = np.r_[np.arange(0, 0.434, 0.012), x[x >= 0.448]]
+        y = np.r_[y[(y < -0.61) | (y > 4.64)], np.arange(-0.61, 4.638, 0.015)]
     if s.key == "spring":
         x = np.r_[x, np.arange(2.97, 4.76, 0.079), np.arange(4.87, 13.7, 0.267)]
         y = np.r_[y, np.arange(6.77, 8.53, 0.082)]
@@ -114,6 +118,23 @@ def tracks(s, x, y, u):
             0.74 + 0.24 * np.sin(k * 7.71 + j)
         )
     prints = np.clip(prints, 0, 1) * worn
+    rim = 0.0
+    if s.key == "wild":
+        count = (y - 0.12) / 0.632 + 0.032 * np.sin(y * 2.59)
+        step = np.rint(count)
+        toe = (count - step) * 0.632
+        sign = (-1.0) ** step
+        offset = side - 0.114 * sign - 0.063 * np.sin(step * 1.39) - sign * 0.124 * toe
+        # A continuous sole narrows on the inside near the heel.
+        width = 0.055 + 0.009 * np.sin(28 * toe) - 0.013 * np.exp(-(((toe + 0.043) / 0.031) ** 2))
+        radius = np.hypot(
+            (offset - 0.009 * sign * np.sin(toe * 31)) / width,
+            (toe - np.clip(toe, -0.078, 0.078)) / 0.061,
+        )
+        mark = (1 - smooth(0.71, 1.05, radius)) * (0.97 + 0.024 * np.sin(3 * step))
+        transition = smooth(-1.27, -0.51, y) * (1 - smooth(4.0, 4.73, y))
+        prints = prints * (1.0 - transition) + mark * transition
+        rim = np.exp(-(((radius - 1.154) / 0.237) ** 2)) * transition
     # Two wheels follow a displaced centre. The ruts break off where the trail narrows.
     track = abs(side - center * 0.57) - 0.591
     wheels = (1 - smooth(0.019, 0.092, abs(track + 0.011 * high))) * smooth(1.37, 1.95, w) * zone
@@ -123,6 +144,7 @@ def tracks(s, x, y, u):
     edgeLift = np.where(w < 1.0, drop * smooth(w * 0.18, w * 0.54, d), edgeLift)
     z = (
         edgeLift * (1 - smooth(w * 0.54 + 0.03, w * 0.5 + edge + 0.346, d))
+        + 0.0026 * rim
         + loose * (0.32 + 0.68 * smooth(0.32, 1, d))
         - np.minimum(0.0072 + 0.009 * smooth(0.52, 0.687, d), 0.0074 * prints + 0.0141 * wheels)
     ) * zone
@@ -137,7 +159,8 @@ def tracks(s, x, y, u):
         1.0
         + worn * (k + 0.019 * fine)
         + zone * (0.019 * grit + 0.016 * high)
-        - 0.213 * prints
+        + 0.108 * rim
+        - (0.306 if s.key == "wild" else 0.213) * prints
         - 0.123 * wheels
     )
     return z, pigment, worn

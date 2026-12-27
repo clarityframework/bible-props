@@ -9,6 +9,7 @@ from angles import CAM, camera
 from mesh import V, X, Y, Z, rz, unit
 from export import GLB
 from render import schedule
+from survey import Reports
 
 TITLES = {
     "wild": "荒れ野の小道 谷 岩 乾燥 wilderness canyon",
@@ -55,12 +56,10 @@ def manifest(s, geo):
         stand=s.stand,
         views=views,
         clear_m=0.45,
-        light=dict(
-            sun=direction("morning").tolist(), lamps=[p.tolist() for p in s.lights]
-        ),
+        light=dict(sun=direction("morning").tolist(), lamps=[p.tolist() for p in s.lights]),
         never=["実在地点の測量・通行安全判定には使わない", "遠景を足場に使わない"],
         **{
-            "from": "Generated geometry, terrain-v1 and plants-v2. Usage and rights in SOURCES.md."
+            "from": "Procedural revision of journeys-v1, terrain-v1 and plants-v2. Usage and rights in SOURCES.md."
         },
     )
 
@@ -69,11 +68,7 @@ def materialize(d):
     key = d["name"]
     assert d["module"] == "places.py" and key in SPEC
     q = ast.parse(d["call"], mode="eval").body
-    assert (
-        isinstance(q, ast.Call)
-        and isinstance(q.func, ast.Name)
-        and q.func.id == "build"
-    )
+    assert isinstance(q, ast.Call) and isinstance(q.func, ast.Name) and q.func.id == "build"
     assert len(q.args) == 1 and ast.literal_eval(q.args[0]) == key
     assert len(q.keywords) == 1 and q.keywords[0].arg == "seed"
     return build(key, seed=ast.literal_eval(q.keywords[0].value))
@@ -88,11 +83,7 @@ def artifact(s):
     exp = GLB(s)
     assert exp.doc == d and exp.data == data[28 + m :]
     if s.key == "assembly":
-        assert (
-            sum(n["name"].startswith("black-tent-") for n in d["nodes"])
-            == len(s.tents)
-            == 50
-        )
+        assert sum(n["name"].startswith("black-tent-") for n in d["nodes"]) == len(s.tents) == 50
     if s.key == "camp":
         assert len(s.tents) == 1
     if s.key == "via":
@@ -167,11 +158,7 @@ def inspect(d, s, geo):
         tags.append(part.node)
         ends.append(ends[-1] + len(part.f))
     for view, (dist, index) in zip(d["views"], out[nfig:ncam]):
-        tag = (
-            tags[np.searchsorted(ends, int(index), side="right") - 1]
-            if index >= 0
-            else "sky"
-        )
+        tag = tags[np.searchsorted(ends, int(index), side="right") - 1] if index >= 0 else "sky"
         target = np.linalg.norm(V(view["look"]) - V(view["eye"]))
         assert dist > min(target * 0.32, 0.68) and not (
             tag in ("wayhouse", "gate") and dist < target * 0.66
@@ -214,21 +201,15 @@ def table(name, header, rows):
         t = csv.writer(f, lineterminator="\n")
         t.writerow(header.split())
         for row in rows:
-            t.writerow(
-                [
-                    round(float(x), 7) if isinstance(x, (float, np.floating)) else x
-                    for x in row
-                ]
-            )
+            t.writerow([round(float(x), 7) if isinstance(x, (float, np.floating)) else x for x in row])
 
 
-def test(key, write=False):
+def test(key, write=False, reports=None):
     path = Path(key + ".part.json")
     if write:
         initial = build(key)
         path.write_text(
-            json.dumps(manifest(initial, pack(initial)), ensure_ascii=False, indent=2)
-            + "\n",
+            json.dumps(manifest(initial, pack(initial)), ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
     d = json.loads(path.read_text(encoding="utf-8"))
@@ -238,6 +219,8 @@ def test(key, write=False):
     geo = pack(s)
     assert manifest(s, geo) == d
     p, v, t = inspect(d, s, geo)
+    if reports is not None:
+        reports.add(s, d, geo, write)
     t.extend([n, len(geo[1])])
     print(
         key,
@@ -256,18 +239,18 @@ if __name__ == "__main__":
     poses = []
     views = []
     trails = []
+    reports = Reports()
     for key in SPEC:
-        p, v, t = test(key, "--write" in sys.argv)
+        p, v, t = test(key, "--write" in sys.argv, reports)
         poses.extend(p)
         views.extend(v)
         trails.append(t)
+    reports.finish("--write" in sys.argv)
     if "--write" in sys.argv:
-        table(
-            "feet", "scene index x y yaw_deg floor_z left_error_m right_error_m", poses
-        )
+        table("feet", "scene index x y yaw_deg floor_z left_error_m right_error_m", poses)
         table("sights", "scene view focus_m hit_m node", views)
         table(
             "lanes",
-            "scene design_width_m sampled_width_x_m length_m rows columns rays low_m high_m tents lights bytes triangles",
+            "scene terrain_corridor_m sampled_width_x_m length_m rows columns rays low_m high_m tents lights bytes triangles",
             trails,
         )

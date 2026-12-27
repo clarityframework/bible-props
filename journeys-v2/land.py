@@ -130,7 +130,7 @@ class Land(Site):
                 self.parts[-1].tint = np.clip(np.sqrt(q[:, 6:9].mean(1)) / 0.391, 0.53, 1.35)
             self.node = before
             self.copies[key] = []
-        p = self.point(x, y)
+        p = self.original_anchor(x, y) if id == "acacia" or self.key == "post" else self.point(x, y)
         self.copies[key].append(
             (
                 p - Z * (0.022 * h),
@@ -202,9 +202,7 @@ class Land(Site):
             z -= 1.339 * (1 - ramp(0.54, 0.71, np.hypot(x - 3.849, y - 7.611)))
         return z
 
-    def build_ground(self):
-        if self.key != "via":
-            return ground_mesh(self)
+    def original_grid(self):
         x = np.unique(
             np.r_[
                 0,
@@ -234,6 +232,19 @@ class Land(Site):
         )
         if self.key == "spring":
             y = np.unique(np.r_[y, np.arange(6.77, 8.53, 0.082)])
+        return x, y
+
+    def original_anchor(self, x, y):
+        if not hasattr(self, "coarse"):
+            u, v = self.original_grid()
+            d, b = np.meshgrid(u, v)
+            self.coarse = u, v, self.field(d + self.axis(b), b, d)
+        return V([x, y, self.interpolate(x, y, *self.coarse)])
+
+    def build_ground(self):
+        if self.key != "via":
+            return ground_mesh(self)
+        x, y = self.original_grid()
         self.xx = x
         self.yy = y
         u, b = np.meshgrid(x, y)
@@ -272,13 +283,15 @@ class Land(Site):
         # Same diagonals as the exported grid. Interpolate in the row's local coordinates.
         if self.key == "via" and abs(x) <= 2.1 and -7 <= y < 24:
             return 0.0
-        a, b = self.xx, self.yy
+        return self.interpolate(x, y, self.xx, self.yy, self.zz)
+
+    def interpolate(self, x, y, a, b, z):
         j = int(np.clip(np.searchsorted(b, y) - 1, 0, len(b) - 2))
         v = (y - b[j]) / (b[j + 1] - b[j])
         offset = x - ((1 - v) * self.axis(b[j]) + v * self.axis(b[j + 1]))
         i = int(np.clip(np.searchsorted(a, offset) - 1, 0, len(a) - 2))
         u = (offset - a[i]) / (a[i + 1] - a[i])
-        p, q, r, t = self.zz[j : j + 2, i : i + 2].ravel()
+        p, q, r, t = z[j : j + 2, i : i + 2].ravel()
         return float(
             p * (1 - u - v) + q * u + r * v
             if u + v <= 1

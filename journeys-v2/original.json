@@ -1,0 +1,848 @@
+{
+ "assembly": {
+  "black-tent": [
+   50,
+   107000,
+   117.834932,
+   49.005123,
+   2.659721,
+   "a5009763fc9c0117b38ebc9fa5f3a16c3201880cc4781212015db0e90e8cf6be",
+   "9e8d0e0c031326c38d93cd74c0601353af729c43e35f1ff0c2abdc9ed8a35667"
+  ],
+  "botany-dry_grass": [
+   5,
+   71470,
+   0.976052,
+   37.657851,
+   0.372672,
+   "28d490bfdc2af869752488617183b1c4c387345051c8a88b77e4e2d662b10bec",
+   "bb118386afcde23e3b8a36ba4fcd10777736e3f76cbc61c46c66ea59aa3ebecd"
+  ],
+  "flame-1": [
+   1,
+   765,
+   0.476677,
+   0.339494,
+   0.500813,
+   "db511df8b95af3971d385a3701c1d217dc178071b0cec55f72b9f89f6755e18c",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-10": [
+   1,
+   765,
+   0.415843,
+   0.310427,
+   0.425729,
+   "145fff70e95d6e2b91b261423a34fb6390baf573e5bab1a357897763fd402c97",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-2": [
+   1,
+   765,
+   0.374865,
+   0.292157,
+   0.382111,
+   "41d042cd94fbdae595005fcddd3b7eb5fb3111107de062107b7fa85cd8e0817c",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-3": [
+   1,
+   765,
+   0.26675,
+   0.33135,
+   0.490764,
+   "13bce78785922e2225fabbad7eed46b9bf626be04f38e4e5f8eba3bc684535e6",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-4": [
+   1,
+   765,
+   0.321907,
+   0.31179,
+   0.380629,
+   "e1c4604f70a6e739a94b7ccb7a916c1e13e28151a33a7bdb7af106438e92c5a1",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-5": [
+   1,
+   765,
+   0.380238,
+   0.353995,
+   0.42876,
+   "0ce71a9413c8e6008324e19797441b2a47b036cf370350629c7844e3dc22516a",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-6": [
+   1,
+   765,
+   0.402859,
+   0.281235,
+   0.44491,
+   "4921d359c0435c8510713bd73b2a232c0bca900b5791a51b5a5b4ff0d6e64b18",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-7": [
+   1,
+   765,
+   0.381188,
+   0.18203,
+   0.420749,
+   "fa7cd32780f7cb56bcf8560e45229cca1e79caeda7ff07bf65503331d4b46446",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-8": [
+   1,
+   765,
+   0.488152,
+   0.284338,
+   0.469945,
+   "61cfea7b7d567548bb7da67eec1dd31c0a9bfe7b432754d645720f5950f97759",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-9": [
+   1,
+   765,
+   0.391693,
+   0.382318,
+   0.420948,
+   "d83286d5b49301c41ef39cfaf8d04992262c2b097b878cad38bc0593fd539e13",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   75936,
+   5880.022217,
+   3420.0,
+   168.068095,
+   "c61c0a0c02f7562ce11f27444576628bb7724b489c5a35531f4d4c33a6d05353",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-1": [
+   1,
+   830,
+   1.310677,
+   1.314346,
+   0.331124,
+   "1017092603df567a89eb55fc12816a65241d4c3c43408e91fea3dad7c572841f",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-10": [
+   1,
+   830,
+   1.310677,
+   1.314348,
+   0.331124,
+   "6b4937184ffc036b83b499d4773727f136d153a704b4a18a616e5b78068cf4c3",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-2": [
+   1,
+   830,
+   1.310676,
+   1.314346,
+   0.331124,
+   "b8ae9b1004fd7f47aa1437572581afc98830c624cf1d3a6cdb0b73663dd849a4",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-3": [
+   1,
+   830,
+   1.310677,
+   1.314346,
+   0.331124,
+   "0829bcfda605c9ebfc8be92f225ef0670da3628050d75c7cb24eee70ef84b536",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-4": [
+   1,
+   830,
+   1.310676,
+   1.314347,
+   0.331124,
+   "a75b32a8835fb31f8cf5923b89259216b9701059c9300f1d26c64d460fcf49e9",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-5": [
+   1,
+   830,
+   1.310677,
+   1.314346,
+   0.331124,
+   "d9fe1de3b84177e0a3f2dc88b57349cd97077a627352f2dec03a4a551b6fc9e8",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-6": [
+   1,
+   830,
+   1.310675,
+   1.314347,
+   0.331124,
+   "52fcd4b9d6dcf6935db14652f33683627bec8110d3dfc768a23c2c1bb147ae58",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-7": [
+   1,
+   830,
+   1.310676,
+   1.314346,
+   0.331124,
+   "0a89b363033f5b81863867df095773c09db0c535b3c510444fd656d234ee5c4f",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-8": [
+   1,
+   830,
+   1.310677,
+   1.314346,
+   0.331124,
+   "43c0e4239180919d406131d30a6ec71ed4c8f2741ca7953156044755a5d52deb",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-9": [
+   1,
+   830,
+   1.310677,
+   1.314346,
+   0.331124,
+   "58a1fe7061688667e042e4272301c34bb8c730a63d5b88b4f5a23aae441a4b9e",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "loaded": [
+   1,
+   5022,
+   1.832,
+   4.285999,
+   1.358,
+   "652a6721788bf53f4e67f67f5ce01f51dbe4472467fba0949310386b637cf1d6",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "stored": [
+   1,
+   11200,
+   109.721035,
+   42.321382,
+   0.50382,
+   "51edfb5b60322b6f7e2d2f054d0b3e6ff7ea81863af2ba31c66d8349daba214f",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "tether": [
+   1,
+   2588,
+   4.528,
+   1.271445,
+   1.124,
+   "6a0d051dc9786fc0e1edfc9e533af20b0b57143332eec50a57ff4974f9e2a0c2",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   18900,
+   6.627485,
+   42.693049,
+   0.108194,
+   "91f28b0f9274523c1d00b53221b7d5da2d4df8ab9130da93e35ed78d1db25fe9",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "camp": {
+  "botany-acacia": [
+   2,
+   78468,
+   30.608555,
+   21.300898,
+   5.452521,
+   "b69b14c29de0118eab4d7bc0d973399da5290c57b2c00e7a4616058bed9bea13",
+   "7c5b3eaeaefa6e51dba39aafae19919c9942ac79f550c743c802d8af169e7ef0"
+  ],
+  "botany-dry_grass": [
+   4,
+   57176,
+   5.509602,
+   24.420092,
+   0.366423,
+   "28d490bfdc2af869752488617183b1c4c387345051c8a88b77e4e2d662b10bec",
+   "83b68e30e58e6eb488bb39b2358fecf24b8b2e094b65bd814c6cbd78446eb7c1"
+  ],
+  "carry": [
+   1,
+   558,
+   0.667766,
+   0.449609,
+   0.312,
+   "02b0ac36e1ddf12176d631d90b944a6e1293440d3907bb1fcd6bd31630836250",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "cart": [
+   1,
+   10134,
+   1.832,
+   4.286,
+   1.358,
+   "cd9359028d579301ebf2304022ddab1f1422bc3bf6ef116972d67879c5cd5b45",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "flame-1": [
+   1,
+   2601,
+   0.439537,
+   0.366123,
+   0.516234,
+   "7c87fcade30843f6a4396a5f223f70516b7abd194761a1b13f30c1cd4f751897",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "goat-hair": [
+   1,
+   10692,
+   8.95343,
+   6.124494,
+   2.571193,
+   "0590d40534c6ff431359c46bd7735fe7f23096fc35f15e61bea9e868365f7b4c",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   75936,
+   5880.022217,
+   3420.0,
+   556.059052,
+   "62e9158042b79ab87f21d0271f410245c602ad60904c008087fc887db3474e62",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "hearth-1": [
+   1,
+   830,
+   1.310676,
+   1.314347,
+   0.331124,
+   "47cd4957744f71cd90f3efe7d122cdc09c81887124de2b79cb83cfd52892c02e",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "loads": [
+   1,
+   9360,
+   1.734219,
+   0.86656,
+   0.751319,
+   "e90c28ad1c35f5b73c09724e7f682ea15fb4fe3e0c6d9761fc1bf5a808884ed4",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "saddle": [
+   1,
+   1946,
+   1.063937,
+   0.814,
+   1.144769,
+   "7b75eaf2ade5527aa0d610a03d47774d53f43f2bec654e1814a8050496cca4a9",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "staff": [
+   1,
+   724,
+   0.361946,
+   0.192836,
+   1.72748,
+   "da188c3b308b901dc809bed2d91da822f4cfe2fa96baa9edfcc5dce3fce206be",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "tether": [
+   1,
+   2588,
+   4.528,
+   1.271446,
+   1.124,
+   "a8172785e893220cd8a44ff006c16f56e56c46e85f0e0c163ca2e95e18a1efce",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   18900,
+   5.547485,
+   42.693049,
+   0.779492,
+   "981ffae25e4b83947903fc243fbcf2556cc2430e2e1d127d840d3fc1e7a949e4",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "water": [
+   1,
+   856,
+   0.507253,
+   0.246976,
+   0.879669,
+   "e4cc67dc2bece5a9236bbf3d43a9d731315d39d645659347912a7f4dd1756032",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "wood": [
+   1,
+   452,
+   1.579568,
+   0.391953,
+   1.002184,
+   "2a584fbede3d9cce995bad0b8581aae4da57bfc67b7884395d1cbd4be939678a",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "ferry": {
+  "botany-palm": [
+   4,
+   199408,
+   12.374002,
+   10.961206,
+   10.197488,
+   "28e371f1b274b40553136757bd2a698f8522ace78a9ffb2a5b55953855c9cf7e",
+   "e94d7966619890b62052262a642ce6f0d2f9e67e3fb043eb11bc7fa155eba6f6"
+  ],
+  "botany-reed": [
+   20,
+   89760,
+   18.045112,
+   16.463393,
+   2.182749,
+   "aac387ca1819581fcbef3c48233796bfb43dca25e306f8477efb34398471a88e",
+   "c2e529572688a7595f58d9c5850905f7ebb455c37cfd70ace4dd310be0a00a42"
+  ],
+  "ferry": [
+   1,
+   1756,
+   3.153,
+   16.645622,
+   1.837,
+   "ba92791e7b39ae72c4920e2fad9cfbf853ea8dc98da094b0189f6ae99bedd119",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   75936,
+   5880.022217,
+   3420.0,
+   175.111709,
+   "f19921b491f803e64e80afd1fa6708b8cfd2acb94c1e15e19561e90a9e7ae179",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "jetty": [
+   1,
+   1860,
+   2.407,
+   15.861998,
+   1.573,
+   "abc044d2a72bfed0f8dd68b491c65b3252ac2ed52b3df5149e2fb0b31b693bc0",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "river": [
+   1,
+   21156,
+   288.0,
+   19.70697,
+   0.037991,
+   "be9073dd185f4c86e9fd96db6edfa50acb914d5e50afedaed5ce17b1e0def368",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   15532,
+   18.284291,
+   72.340936,
+   2.600517,
+   "852f8c78b5e12d7018c8a125747d1c1ff614a0aac36cd8dd230de50879331c10",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "passage": {
+  "botany-dry_grass": [
+   23,
+   328762,
+   11.546068,
+   38.454075,
+   8.007242,
+   "28d490bfdc2af869752488617183b1c4c387345051c8a88b77e4e2d662b10bec",
+   "fecea74cf31c27d5f1cba554449dedb1875359e4f209d21a1ddb94c6fe9b8599"
+  ],
+  "ground": [
+   1,
+   75936,
+   5878.776855,
+   3420.0,
+   1158.895666,
+   "ec212720300693ec40b368ba1be75e2e72bf462b259c10e0fe7c6003d8be0c7f",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "strata": [
+   1,
+   4298,
+   27.886367,
+   95.374375,
+   34.048786,
+   "9117e74b90b4ffc93b51fc989ee2234e29edb906c5a47765fedb1db2937a11fa",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   24320,
+   26.116039,
+   72.691515,
+   20.210268,
+   "ac7505eec4170c12556d0ec9c9fbb83179e675289b056925d362bdfeecbf0940",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "post": {
+  "botany-spring_grass": [
+   7,
+   84280,
+   7.587847,
+   36.885556,
+   0.373217,
+   "544b3d7147c23b23a5f396ff3382c449d89ec1a7c2ec49fb81a65837b4de43e0",
+   "47d843a8795b2ee289ac17d8fab70d0e04863ae55f603cdaf31821a156318a8d"
+  ],
+  "gate": [
+   1,
+   25504,
+   37.073595,
+   4.341549,
+   8.114146,
+   "f726718bb94524050c22ce1c176e4d8b7987fdad1ca5a734693fcd2e74cf890b",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   75936,
+   5880.022217,
+   3420.0,
+   76.300838,
+   "8c1dc997175556f2f198aa7ac31ff9d43f01c916b66a53e5bd15545be0c0ea5c",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "inspection": [
+   1,
+   3572,
+   8.5415,
+   8.348284,
+   4.005529,
+   "4496d6141f22a143feb24b6506bdf393dc3c896e1211e502e46ce0f4fbd4be54",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "loaded-cart": [
+   1,
+   5030,
+   1.832,
+   4.286,
+   1.358,
+   "1f76b5d3261610f723655f0bd7077e025baf60a633b9968ebb6875e78c968d2f",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-1": [
+   1,
+   1544,
+   0.677612,
+   0.771544,
+   1.667267,
+   "6176159641f9da579211e3bf925c88ca57d7f40391f99840a0d6d01fe77bb498",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-2": [
+   1,
+   1846,
+   0.797117,
+   0.564928,
+   1.711213,
+   "dda055259690cbeb2c3399d4763d784e234e86d7ea633856f793f332c643af31",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-3": [
+   1,
+   1552,
+   0.678624,
+   0.771544,
+   1.837145,
+   "3c82843af05688afdb7532a43745dbef07684cef0bceb4a7eb57737838adb6d4",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-4": [
+   1,
+   1846,
+   0.797328,
+   0.575068,
+   1.779148,
+   "338ae02611fcb9cf2d2e6b6aa176f9b39738e320eba62eedc7a0c525aa7defbc",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-5": [
+   1,
+   1548,
+   0.678557,
+   0.771544,
+   1.824231,
+   "f42bb11975ad175f2e92db8bb9e542cb137c3edfb08bd1927e70a12d2cfb0842",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-6": [
+   1,
+   1846,
+   0.796883,
+   0.554913,
+   1.644125,
+   "71eb9ba4505f8d067316462d0e929e38f49bb5c6aa8428e9c64960a14b231710",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-7": [
+   1,
+   1548,
+   0.677585,
+   0.771544,
+   1.663349,
+   "6e15ca18ffc932fd1b83d74635fd6c8538c8573ec5b8257f8929c4a38ce99d92",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-8": [
+   1,
+   1846,
+   0.797118,
+   0.564959,
+   1.711413,
+   "f8359a5b4cb6bb34d3c074f58b01e8b598edaf12e18a504f8ae18d2b2d389d55",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "queue-9": [
+   1,
+   1548,
+   0.678037,
+   0.771544,
+   1.732749,
+   "76394c17773f7ba1cab4a8c46574d9c0f4e9d9d0edc93a596d270f8a0a691784",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   18900,
+   7.967485,
+   42.693049,
+   0.282096,
+   "fc01a02a3d19acaf9bad67cd39cb77325fb890d5174b4fc0274f9dfdf211cc7c",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "wayhouse": [
+   1,
+   9970,
+   9.13976,
+   9.545974,
+   4.018717,
+   "136c2f622849cf50c78b043c4f25f0ece4ada889993c7109ac8a28a29fc0e9aa",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "snow": {
+  "botany-cypress": [
+   15,
+   709380,
+   19.23878,
+   79.221833,
+   18.832594,
+   "cb47863c5bf329a0134345396016a11a698f6f935d4e1a54e271c04a4355ceea",
+   "11fb620bd4cb6c4a4d9c6851c11e56d57a2705f6287642a06b785c5cd48f2146"
+  ],
+  "ground": [
+   1,
+   75936,
+   5878.776855,
+   3420.0,
+   1156.396399,
+   "e1f5d29bad2b18bb151eec099501953a0de73c9ee174f5bbcbdb7fe78524ccb8",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   32672,
+   25.785149,
+   72.419082,
+   17.388979,
+   "6e23b907c441f408e3a3a683cfcf4f151ec076bcd959f6ae2acd1fb0ecd31d48",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "spring": {
+  "botany-palm": [
+   12,
+   598224,
+   14.978164,
+   23.55906,
+   11.98368,
+   "28e371f1b274b40553136757bd2a698f8522ace78a9ffb2a5b55953855c9cf7e",
+   "db778b8186c18bfd86ee795c4da1e528941c62ce1cf1f39654432ba9ffb63586"
+  ],
+  "botany-reed": [
+   18,
+   80784,
+   8.890354,
+   11.935903,
+   1.423729,
+   "aac387ca1819581fcbef3c48233796bfb43dca25e306f8477efb34398471a88e",
+   "37eff4f2a4f136a5c2a3b235e03af782911892cf660b8cee0084fa5e7496e5f3"
+  ],
+  "empty-well": [
+   1,
+   10326,
+   2.912,
+   2.08307,
+   3.416479,
+   "73ce685611ad0faa933c3df294c28326daefe7635a01c693b0b14f23360225ed",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "grave": [
+   1,
+   620,
+   1.696091,
+   2.862,
+   1.278188,
+   "9ca7e7ab917a23f5c59bcf075dcf17b7ece606000f157c6b918240fbc233ed8e",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   106144,
+   5880.022217,
+   3420.0,
+   258.816441,
+   "7b3b9b8846cb9da19c2dc128f8991d4b0e78aac9a7fe5646410682355c283b60",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "heaped-stones": [
+   1,
+   816,
+   1.916741,
+   1.69991,
+   1.083203,
+   "04d90a2608ecd19204a9a35648f8d061f386650353a7613981a183211b54d8de",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "spring-fed": [
+   1,
+   2016,
+   10.42,
+   14.52,
+   0.024,
+   "6a9d34a62b96ec7aaebae9f1e9c1772beaff705e6b1eed17461e9e9aa04ae681",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   18900,
+   5.237485,
+   42.693049,
+   1.373051,
+   "a1b9c0525ffbdcdbdebc75364177b2cb1aef0b88dbd701c0d807a315537cc522",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "via": {
+  "botany-cypress": [
+   18,
+   851256,
+   14.324904,
+   76.353908,
+   12.235003,
+   "cb47863c5bf329a0134345396016a11a698f6f935d4e1a54e271c04a4355ceea",
+   "c74bf5fe13a83789c107c41bddb36ab2c68f412d5e840d992f83427671b1478f"
+  ],
+  "botany-spring_grass": [
+   23,
+   276920,
+   12.048305,
+   32.868614,
+   1.317598,
+   "544b3d7147c23b23a5f396ff3382c449d89ec1a7c2ec49fb81a65837b4de43e0",
+   "17da070bbfc50f136cf665c02a5cc6ab31cedee51320a509d73b1cbdcf153ad8"
+  ],
+  "far-pavement": [
+   1,
+   1750,
+   10.283129,
+   125.0,
+   8.980744,
+   "871203fad5561623d76e77ad98eb0684640bab65726f5ebbe4823c6dca623910",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "ground": [
+   1,
+   75936,
+   5816.804688,
+   3420.0,
+   76.359149,
+   "1d90a35c3b61bffcb35a3f25fd8ae146be5972c7ccd394bbca3cef8a402d492a",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "milestone": [
+   1,
+   2232,
+   0.405615,
+   0.411213,
+   1.876,
+   "df216f2a7714a012da4ae20f8c3bac395e18a73bb17604fa68893dd49140c542",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "pavement": [
+   1,
+   25564,
+   4.725087,
+   45.195401,
+   0.528664,
+   "a829c1b6da792751fc6d059780017f6f5d4827d8b3ffad332746666ac8ce127d",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   24154,
+   18.329062,
+   71.538184,
+   2.022965,
+   "04685cb0b11a1d842c7805aac8d378d78d6b58eda824870ecc5ca6704cf3851d",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ },
+ "wild": {
+  "botany-acacia": [
+   2,
+   78468,
+   20.955554,
+   20.99469,
+   4.296546,
+   "b69b14c29de0118eab4d7bc0d973399da5290c57b2c00e7a4616058bed9bea13",
+   "5df1ff39d874e805479955e65f2eca6268ece777b70665aee613f5ea4d101602"
+  ],
+  "botany-dry_grass": [
+   23,
+   328762,
+   10.130233,
+   38.079984,
+   1.868665,
+   "28d490bfdc2af869752488617183b1c4c387345051c8a88b77e4e2d662b10bec",
+   "e1fe1e95fd0f4d5fc5081105865596b17a638a76f261987fa01a46e7c2467bff"
+  ],
+  "ground": [
+   1,
+   75936,
+   5878.744873,
+   3420.0,
+   211.164532,
+   "a9233aa6a2f13897a49a6dfad3c1bf90e95ed7be07be3509d1246810aa4d57c2",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "strata": [
+   1,
+   4118,
+   54.577635,
+   94.750226,
+   10.443566,
+   "e3e97956004d847e348db42500f39c6ad9d5b783c2dd9589dc253ec9d2cc6e8d",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ],
+  "verge": [
+   1,
+   24320,
+   24.405042,
+   72.200111,
+   5.659436,
+   "c0f70e4fd3add0bff6d4aa3e20b1c2f90ad353701786eb47136cb265877dc67a",
+   "e96d2fe06b2c9c1f0e418e1b92ef7164fc5dd7aac9ed97bba33125e47603dbcd"
+  ]
+ }
+}
