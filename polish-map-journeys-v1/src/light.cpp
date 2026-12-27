@@ -97,6 +97,11 @@ V air(V d){
  V haze=world==2?V{1.38f,.76f,.362f}:V{1.08f,1.03f,.81f};
  V sky=mix(haze,world==2?V{.46f,.48f,.51f}:V{.155f,.41f,.58f},sqrtf(h));
  sky=mix(sky,haze,sat((cloud-.49f)*3)*.68f);
+ if(pass>=2 && !world){
+   float wisps=fBm(14*d.x+7*d.y,61*d.z);
+   sky=mix(V{.56f,.72f,.75f},V{.064f,.18f,.31f},sat(.10f+3.7f*d.z));
+   sky=mix(sky,V{1,.93f,.73f},sat(6*(wisps+.42f*cloud-.71f))*.58f);
+ }
  return sky;
 }
 V shade(V o,V d,int seed,int bounce=0){
@@ -122,11 +127,34 @@ V shade(V o,V d,int seed,int bounce=0){
   V ref=shade(p+V{0,0,.002},r,seed,1);
   float sheen=powf(1-sat(-dot(d,n)),4);
   float glint=powf(sat(dot(r,sun)),98);
+  if(pass>=2){
+   float trough=fBm(.74f*x,4*y+2*field(.18f*x,.35f*y));
+   base=mix(V{.003f,.027f,.048f},V{.025f,.23f,.232f},sat(2.9f*trough-.76f));
+   float foam=sat((trough-.735f)*13.f)*sat(1-t/170.f);
+   return mix(mix(base,ref,.12f+sheen*(.21f+.23f*w1)),WHITE,.31f*foam)+lit*glint;
+  }
   return mix(base*(.76f+1.35f*w2),ref,.23f+.37f*sheen)+lit*glint;
  }
  if(q.k==2){
   float grit=fBm(x*8,y*8);float beds=fBm(x*.55f+z,y*.43f);
   base=base*(.57f+grit*.53f+beds*.44f);
+  if(pass>=2){
+   float marks=fBm(x*2.55f+grit*1.6f,y*3.95f);
+   float path=world==1 ? (x-(.86f+.157f*y+1.53f*sinf(.33f*y))) : (x+1.06f+.093f*y-1.6f*sinf(.224f*y));
+   float width=.73f+marks*.55f;
+   float wear=ease(1.22f-abs(path)/width);
+   float tiny=field(52*x,51*y);
+   float tone=field(x*15.44f+grit*4,y*19.47f+marks);
+   V stones=world==1?V{.39f,.255f,.132f}:V{.33f,.176f,.08f};
+   float foot=sat((2*beds+marks+grit-2)*1.7f);
+   if(world==1)base=mix(base*V{.54f,.4f,.61f},V{.255f,.15f,.061f},foot*.63f);
+   if(world==2)base=base*V{.73f,.72f,.76f};
+   float strata=fBm(.083f*x+marks*.27f,.11f*y+.6f*z);
+   base=mix(base,stones*(.45f+1.2f*tone),sat((marks*.58f+tone-.95f)*3.4f)*.8f);
+   base=mix(base,stones*1.19f,wear*.87f)*( .48f+.22f*tiny+.45f*grit+.35f*marks);
+   base=base*(.45f+strata*.88f+.21f*sat((tone-.66f)*6.4f));
+   n=unit(n+V{tone-.5f,grit-.5f,.0f}*(.72f*sat(1.f-t/62)));
+  }
  }else if(q.k==3)base=base*(.88f+.22f*field(155*x+27*y,z*147));
  else if(q.k==4)base=base*(.8f+.43f*fBm(x*12+z*3,y*15+z*14));
  float phi=6.283185f*rand01(seed),r=rand01(seed+31);
@@ -141,6 +169,13 @@ V shade(V o,V d,int seed,int bounce=0){
  }
  V color=base*(amb*((.69f+.31f*n.z)*ao)+lit*light);
  float dist=max(0.f,t-9.f);float fog=1-expf(-dist*(world==0?.0013f:world==1?.00115f:.0017f));
+ if(pass>=2){
+   if(world==0){fog=1-expf(-dist*.00029f);if(t>80)color=color*1.27f;}
+   else{
+    fog=1-expf(-dist*(world==1?.00045f:.00043f));
+    return mix(color,world==1?V{.42f,.46f,.48f}:V{.66f,.365f,.21f},fog);
+   }
+ }
  return mix(color,air(d)*.83f,fog);
 }
 float rgb(float x){

@@ -33,7 +33,7 @@ def rebuild(key,base):
    put('wharf.'+n,m,v,f,quay.name)
   for n,m,v,f in decode(path('ships-v2','models/grain.glb'),2):
    if n=='laths': v[:,0]+=.004
-   put('vessel.'+{'foot':'lower-rope','sole':'hold-floor','light':'aperture'}.get(n,n),m,v,f,'grain.glb day 2s',(9,-124,0),-26)
+   put('vessel.'+{'foot':'lower-rope','sole':'hold-floor','light':'aperture'}.get(n,n),m,v,f,'grain.glb day 2s',(81,-127,0),-30)
   v=np.zeros((4,9),'f');v[:,:3]=[[-750,-1600,0],[750,-1600,0],[750,1.54,0],[-750,1.54,0]]
   v[:,5]=1; v[:,6:]=[.018,.13,.16]
   put('water','waves',v,np.array([[0,1,2],[2,3,0]]),'water plane')
@@ -51,11 +51,28 @@ def rebuild(key,base):
     mid=np.max(abs(q[:,:2]),axis=1)<1
     for title,sel in [('north',visible&(q[:,1]>=1)),('south',visible&(q[:,1]<=-1)),('west',visible&(abs(q[:,1])<1)&(q[:,0]<=-1)),('east',visible&(abs(q[:,1])<1)&(q[:,0]>=1)),('ground',mid)]:
      put(title,m,*sub(v,f,sel),terrain.name,-center)
+   elif n=='LooseStone':
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    mat=coo_matrix((np.ones(f.size),(f.ravel(),np.roll(f,1,axis=1).ravel())),shape=(len(v),len(v)))
+    count,group=connected_components(mat,directed=False)
+    lo=np.full((count,3),np.inf);hi=-lo.copy()
+    np.minimum.at(lo,group,v[:,:3]);np.maximum.at(hi,group,v[:,:3])
+    middle=(lo+hi)/2-center
+    valid=(middle[:,1]>-5)&(middle[:,1]<60)&(abs(middle[:,0])<20)&(np.linalg.norm(middle[:,:2],axis=1)>.64)
+    put('gravel',m,*sub(v,f,valid[group[f[:,0]]]),terrain.name,-center)
    elif n in ['Clods','Footprints','Hamlet']:
     put(n if n!='Footprints' else 'impressions',m,v,f,terrain.name,-center)
   rock=['','basalt','chalk'][ix];_,mat,v,f=next(decode(path('mountains-rocks-v1','assets/'+rock+'/hand.glb')))
-  for x,y,s,a in [(-1.45,-1.55,1.6,45),(-1.25,-1.48,.68,17),(1.55,-.88,1.1,6),(2.55,.13,1.4,111)]:
-   h=height(u,g,x,y)
+  rng=np.random.default_rng(321+ix)
+  bank=[]
+  for x,y,r in ([(2.55,.45,1.65),(6.7,4.6,2.7),(2,12,2.3)] if ix==1 else [(-2.3,-1.05,1.05),(-6,1.8,2.12),(-4.4,12,3.4)]):
+   bank.append((x,y,r,62))
+   for j in range(4):
+    b=j*1.81;bank.append((x+np.cos(b)*.14*r,y+np.sin(b)*.14*r,r*rng.uniform(.29,.61),32*j))
+  near=(abs(u[g,:2]).max((1,2))<18)
+  for x,y,s,a in bank+[(-1.45,-1.55,1.6,45),(-1.25,-1.48,.68,17),(1.55,-.88,1.1,6),(2.55,.13,1.4,111)]:
+   h=height(u,g[near],x,y)
    put('talus',rock,v,f,rock+'/hand.glb',(x,y,h-.042*s),a,s)
   pos=(0,0,height(u,g,0,0));yaw=153 if ix==1 else 211
   eye=([2,-8.4,1.91] if ix==1 else [-4.1,-7.25,1.84]);look=([3.4,.5,.99] if ix==1 else [-3.3,.5,.79])

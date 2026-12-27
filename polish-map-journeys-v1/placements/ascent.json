@@ -354,7 +354,29 @@
       "triangles": 606
     },
     {
-      "name": "impressions.006",
+      "name": "gravel.006",
+      "source": "samaria.glb",
+      "origin_m": [
+        4.8,
+        -6.51,
+        -220.597133491414
+      ],
+      "yaw_deg": 0,
+      "scale": 1,
+      "center_m": [
+        1.7874760627746582,
+        5.872763633728027,
+        -0.4669455289840698
+      ],
+      "size_m": [
+        35.439517974853516,
+        21.150625228881836,
+        2.573577880859375
+      ],
+      "triangles": 6015
+    },
+    {
+      "name": "impressions.007",
       "source": "samaria.glb",
       "origin_m": [
         4.8,
@@ -376,7 +398,7 @@
       "triangles": 2184
     },
     {
-      "name": "Hamlet.007",
+      "name": "Hamlet.008",
       "source": "samaria.glb",
       "origin_m": [
         4.8,
@@ -398,7 +420,337 @@
       "triangles": 910
     },
     {
-      "name": "talus.008",
+      "name": "talus.009",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.55,
+        0.45,
+        -0.06605323030171012
+      ],
+      "yaw_deg": 62,
+      "scale": 1.65,
+      "center_m": [
+        2.5550765991210938,
+        0.4513775110244751,
+        0.05433076620101929
+      ],
+      "size_m": [
+        0.2418971061706543,
+        0.23407641053199768,
+        0.24076798558235168
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.010",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.7809999999999997,
+        0.45,
+        -0.0038549770374478806
+      ],
+      "yaw_deg": 0,
+      "scale": 0.6414716447228256,
+      "center_m": [
+        2.7809998989105225,
+        0.44999998807907104,
+        0.042946793138980865
+      ],
+      "size_m": [
+        0.097503662109375,
+        0.08200058341026306,
+        0.09360353648662567
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.011",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.49526938975384,
+        0.6744227267949549,
+        -0.02768944869503983
+      ],
+      "yaw_deg": 32,
+      "scale": 0.7298997210664604,
+      "center_m": [
+        2.4970879554748535,
+        0.6754543781280518,
+        0.025564033538103104
+      ],
+      "size_m": [
+        0.1059725284576416,
+        0.09937542676925659,
+        0.10650696605443954
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.012",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.3449345428391086,
+        0.3436554736745014,
+        -0.02610814543644962
+      ],
+      "yaw_deg": 64,
+      "scale": 0.624019280376652,
+      "center_m": [
+        2.3468894958496094,
+        0.34417885541915894,
+        0.01942029967904091
+      ],
+      "size_m": [
+        0.09070277214050293,
+        0.08963882923126221,
+        0.09105689078569412
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.013",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.7019025376125954,
+        0.27596948811529054,
+        -0.01510542001072384
+      ],
+      "yaw_deg": 96,
+      "scale": 0.6160991680899622,
+      "center_m": [
+        2.7017316818237305,
+        0.27580225467681885,
+        0.02984517440199852
+      ],
+      "size_m": [
+        0.08136177062988281,
+        0.09218922257423401,
+        0.08990118652582169
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.014",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        6.7,
+        4.6,
+        -0.3790007971634167
+      ],
+      "yaw_deg": 62,
+      "scale": 2.7,
+      "center_m": [
+        6.708307266235352,
+        4.6022539138793945,
+        -0.1820088028907776
+      ],
+      "size_m": [
+        0.3958315849304199,
+        0.38303422927856445,
+        0.39398396015167236
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.015",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        7.078,
+        4.6,
+        -0.3071708345604973
+      ],
+      "yaw_deg": 0,
+      "scale": 1.282540791539057,
+      "center_m": [
+        7.078000068664551,
+        4.599999904632568,
+        -0.2135966718196869
+      ],
+      "size_m": [
+        0.1949462890625,
+        0.16394996643066406,
+        0.1871483474969864
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.016",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        6.610440819597193,
+        4.967237189300835,
+        -0.34027797325134473
+      ],
+      "yaw_deg": 32,
+      "scale": 0.9460020600655478,
+      "center_m": [
+        6.612797737121582,
+        4.968574523925781,
+        -0.2712576687335968
+      ],
+      "size_m": [
+        0.13734817504882812,
+        0.1287980079650879,
+        0.13804061710834503
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.017",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        6.364438342827633,
+        4.425981684194638,
+        -0.31572822505086284
+      ],
+      "yaw_deg": 64,
+      "scale": 0.9718447349242272,
+      "center_m": [
+        6.367482662200928,
+        4.426796913146973,
+        -0.2448224425315857
+      ],
+      "size_m": [
+        0.14126014709472656,
+        0.1396031379699707,
+        0.1418115645647049
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.018",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        6.948567788820611,
+        4.315222798734111,
+        -0.28682720268598433
+      ],
+      "yaw_deg": 96,
+      "scale": 1.2036149566784335,
+      "center_m": [
+        6.9482340812683105,
+        4.314896106719971,
+        -0.19901145994663239
+      ],
+      "size_m": [
+        0.1589488983154297,
+        0.1801013946533203,
+        0.17563149333000183
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.019",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.0,
+        12.0,
+        -1.2244361154935568
+      ],
+      "yaw_deg": 62,
+      "scale": 2.3,
+      "center_m": [
+        2.0070765018463135,
+        12.001919746398926,
+        -1.0566281080245972
+      ],
+      "size_m": [
+        0.33718979358673096,
+        0.32628822326660156,
+        0.3356160521507263
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.020",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.322,
+        12.0,
+        -1.2086375899777697
+      ],
+      "yaw_deg": 0,
+      "scale": 1.1493914471247073,
+      "center_m": [
+        2.322000026702881,
+        12.0,
+        -1.1247780323028564
+      ],
+      "size_m": [
+        0.17470741271972656,
+        0.1469287872314453,
+        0.16771924495697021
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.021",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        1.9237088463235348,
+        12.312831679774785,
+        -1.1705327324782002
+      ],
+      "yaw_deg": 32,
+      "scale": 1.2475383434796943,
+      "center_m": [
+        1.9268168210983276,
+        12.314595222473145,
+        -1.079512357711792
+      ],
+      "size_m": [
+        0.18112730979919434,
+        0.16985130310058594,
+        0.1820407509803772
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.022",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        1.7141511809272425,
+        11.851762175425062,
+        -1.1358477710837682
+      ],
+      "yaw_deg": 64,
+      "scale": 1.1548438163530608,
+      "center_m": [
+        1.717768907546997,
+        11.852730751037598,
+        -1.0515904426574707
+      ],
+      "size_m": [
+        0.16785955429077148,
+        0.16588973999023438,
+        0.16851484775543213
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.023",
+      "source": "basalt/hand.glb",
+      "origin_m": [
+        2.2117429312175574,
+        11.757412013736465,
+        -1.2130913359224698
+      ],
+      "yaw_deg": 96,
+      "scale": 1.3765934255534773,
+      "center_m": [
+        2.2113614082336426,
+        11.757038116455078,
+        -1.1126551628112793
+      ],
+      "size_m": [
+        0.1817924976348877,
+        0.20598506927490234,
+        0.200872540473938
+      ],
+      "triangles": 12288
+    },
+    {
+      "name": "talus.024",
       "source": "basalt/hand.glb",
       "origin_m": [
         -1.45,
@@ -420,7 +772,7 @@
       "triangles": 12288
     },
     {
-      "name": "talus.009",
+      "name": "talus.025",
       "source": "basalt/hand.glb",
       "origin_m": [
         -1.25,
@@ -442,7 +794,7 @@
       "triangles": 12288
     },
     {
-      "name": "talus.010",
+      "name": "talus.026",
       "source": "basalt/hand.glb",
       "origin_m": [
         1.55,
@@ -464,7 +816,7 @@
       "triangles": 12288
     },
     {
-      "name": "talus.011",
+      "name": "talus.027",
       "source": "basalt/hand.glb",
       "origin_m": [
         2.55,
@@ -486,7 +838,7 @@
       "triangles": 12288
     },
     {
-      "name": "robe.Tunic.012",
+      "name": "robe.Tunic.028",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -508,7 +860,7 @@
       "triangles": 17024
     },
     {
-      "name": "robe.Neckline.013",
+      "name": "robe.Neckline.029",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -530,7 +882,7 @@
       "triangles": 1120
     },
     {
-      "name": "robe.Turn.014",
+      "name": "robe.Turn.030",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -552,7 +904,7 @@
       "triangles": 1120
     },
     {
-      "name": "robe.Belt.015",
+      "name": "robe.Belt.031",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -574,7 +926,7 @@
       "triangles": 6606
     },
     {
-      "name": "robe.Soles.016",
+      "name": "robe.Soles.032",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -596,7 +948,7 @@
       "triangles": 1568
     },
     {
-      "name": "robe.Straps.017",
+      "name": "robe.Straps.033",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -618,7 +970,7 @@
       "triangles": 552
     },
     {
-      "name": "robe.Sleeves.018",
+      "name": "robe.Sleeves.034",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -640,7 +992,7 @@
       "triangles": 13824
     },
     {
-      "name": "robe.FoldedWool.019",
+      "name": "robe.FoldedWool.035",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -662,7 +1014,7 @@
       "triangles": 16356
     },
     {
-      "name": "robe.Tufts.020",
+      "name": "robe.Tufts.036",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -684,7 +1036,7 @@
       "triangles": 928
     },
     {
-      "name": "robe.Tassels.021",
+      "name": "robe.Tassels.037",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -706,7 +1058,7 @@
       "triangles": 320
     },
     {
-      "name": "robe.Knot.022",
+      "name": "robe.Knot.038",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -728,7 +1080,7 @@
       "triangles": 288
     },
     {
-      "name": "robe.Cap.023",
+      "name": "robe.Cap.039",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -750,7 +1102,7 @@
       "triangles": 960
     },
     {
-      "name": "robe.Kerchief.024",
+      "name": "robe.Kerchief.040",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -772,7 +1124,7 @@
       "triangles": 5580
     },
     {
-      "name": "robe.RolledHem.025",
+      "name": "robe.RolledHem.041",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -794,7 +1146,7 @@
       "triangles": 1080
     },
     {
-      "name": "robe.Cord.026",
+      "name": "robe.Cord.042",
       "source": "wool.glb",
       "origin_m": [
         0.0,
@@ -816,7 +1168,7 @@
       "triangles": 2016
     },
     {
-      "name": "Body.torso.027",
+      "name": "Body.torso.043",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -838,7 +1190,7 @@
       "triangles": 1748
     },
     {
-      "name": "Body.leg.028",
+      "name": "Body.leg.044",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -860,7 +1212,7 @@
       "triangles": 1920
     },
     {
-      "name": "Body.foot.029",
+      "name": "Body.foot.045",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -882,7 +1234,7 @@
       "triangles": 968
     },
     {
-      "name": "Body.head.030",
+      "name": "Body.head.046",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -904,7 +1256,7 @@
       "triangles": 2128
     },
     {
-      "name": "Body.neck.031",
+      "name": "Body.neck.047",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -926,7 +1278,7 @@
       "triangles": 1008
     },
     {
-      "name": "Body.arm.032",
+      "name": "Body.arm.048",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -948,7 +1300,7 @@
       "triangles": 2816
     },
     {
-      "name": "Body.hand.033",
+      "name": "Body.hand.049",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
@@ -970,7 +1322,7 @@
       "triangles": 1524
     },
     {
-      "name": "Body.beard.034",
+      "name": "Body.beard.050",
       "source": "assemble.build wool",
       "origin_m": [
         0.0,
