@@ -1,0 +1,8 @@
+場面,種類,元の枝,固定版,部品,位置と変更の方針,利用条件
+fork+twins+path,GLB,delivery-eden-v1,eb5bb83ff1e1b5bc2f8704ecc57bf778072cbd8c,assets/valley.glb,水辺は原点で等倍。道の奥には幹を再配置,MIT
+fork+twins,GLB,delivery-eden-v1,eb5bb83ff1e1b5bc2f8704ecc57bf778072cbd8c,assets/crowns.glb,原点で等倍の近景の葉と実,MIT
+fork+twins+path,GLB,delivery-eden-v1,eb5bb83ff1e1b5bc2f8704ecc57bf778072cbd8c,assets/distance.glb,水辺は原点で等倍。道の奥には枝葉を再配置,MIT
+path,GLB,delivery-olive-grove-v4,e41f8863e3778bf11b9788e8c8617ffaf5c170ab,assets/grove.glb,原点で等倍の木と地面と石,MIT
+fork+twins+path,描画,delivery-creation-views-v1,aea735271c5dd79aa23b8cdad3e5021471e4c89a,light.hpp,自然光と空,MIT
+fork+twins+path,描画,delivery-air-and-light-v1,f114afb1cb42be247ac35564344cf2139419e029,air.cpp,空気中の散乱,MIT
+fork+twins+path,描画,delivery-moving-light-v2,d09c1d90ea3ee9e183778884b95d6bd41134f1a6,src/track.py,太陽と照明の変化,MIT
