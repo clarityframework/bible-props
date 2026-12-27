@@ -1,0 +1,71 @@
+{
+  "name": "shore",
+  "kind": "place",
+  "ja": "雨の岸辺の火",
+  "words": [
+    "rain",
+    "shore",
+    "fire",
+    "たき火",
+    "岸"
+  ],
+  "module": "play.py",
+  "call": "stage('shore')",
+  "world": "bible",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    369.0,
+    246.0,
+    13.550790786743164
+  ],
+  "stand": [
+    [
+      0.03,
+      -1.25,
+      0
+    ]
+  ],
+  "ground": "cards.ground(x,y,'shore')",
+  "views": [
+    {
+      "eye": [
+        3.275,
+        -5.62,
+        1.391
+      ],
+      "look": [
+        0.0,
+        0.0,
+        1.105
+      ],
+      "lens": 38,
+      "hour": "dusk",
+      "says": "雨の岸辺の火"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.8602042518576052,
+      0.40102479910544697,
+      0.31500437391968644
+    ],
+    "lamps": [
+      [
+        0.083,
+        -0.04,
+        0.701
+      ],
+      [
+        -0.103,
+        0.054,
+        0.632
+      ]
+    ]
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}

@@ -1,0 +1,60 @@
+{
+  "name": "room",
+  "kind": "place",
+  "ja": "窓辺の口述筆記",
+  "words": [
+    "scribe",
+    "writing",
+    "窓",
+    "机",
+    "口述"
+  ],
+  "module": "play.py",
+  "call": "stage('room')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.415559768676758,
+    7.020999908447266,
+    3.756999969482422
+  ],
+  "stand": [
+    [
+      0.26,
+      -1.309,
+      123
+    ]
+  ],
+  "ground": "cards.ground(x,y,'room')",
+  "views": [
+    {
+      "eye": [
+        2.17,
+        -2.43,
+        1.983
+      ],
+      "look": [
+        -0.82,
+        0.26,
+        0.958
+      ],
+      "lens": 34,
+      "hour": "day",
+      "says": "窓辺の口述筆記"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.33174597090946356,
+      0.7924592019035352,
+      0.5118134661219352
+    ],
+    "lamps": []
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}

@@ -1,0 +1,59 @@
+{
+  "name": "storm",
+  "kind": "place",
+  "ja": "荒天の商船",
+  "words": [
+    "storm",
+    "sea",
+    "帆船",
+    "嵐"
+  ],
+  "module": "play.py",
+  "call": "stage('storm')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    226.0,
+    225.0,
+    29.076936721801758
+  ],
+  "stand": [
+    [
+      6.912,
+      2.809,
+      0
+    ]
+  ],
+  "ground": "cards.ground(x,y,'storm')",
+  "views": [
+    {
+      "eye": [
+        36.0,
+        -55.0,
+        3.276
+      ],
+      "look": [
+        0.5,
+        0.0,
+        10.67
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "荒天の商船"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.5800816903548203,
+      -0.5500417456757314,
+      0.6007988935817781
+    ],
+    "lamps": []
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}

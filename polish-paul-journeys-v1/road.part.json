@@ -1,0 +1,60 @@
+{
+  "name": "road",
+  "kind": "place",
+  "ja": "道と里程標",
+  "words": [
+    "stone",
+    "road",
+    "milestone",
+    "路上",
+    "旅人"
+  ],
+  "module": "play.py",
+  "call": "stage('road')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    5816.8046875,
+    3420.0,
+    76.59414672851562
+  ],
+  "stand": [
+    [
+      0,
+      2.97,
+      0
+    ]
+  ],
+  "ground": "cards.ground(x,y,'road')",
+  "views": [
+    {
+      "eye": [
+        -0.241,
+        -1.428,
+        1.088
+      ],
+      "look": [
+        0.977,
+        6.55,
+        1.218
+      ],
+      "lens": 31,
+      "hour": "day",
+      "says": "道と里程標"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.7794249964506939,
+      0.45966089534271687,
+      0.4256859595999943
+    ],
+    "lamps": []
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}

@@ -1,0 +1,59 @@
+{
+  "name": "quay",
+  "kind": "place",
+  "ja": "荷を積む夕方の港",
+  "words": [
+    "harbour",
+    "cargo",
+    "港",
+    "荷積み"
+  ],
+  "module": "play.py",
+  "call": "stage('quay')",
+  "world": "bible",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    230.0,
+    80.4578857421875,
+    15.08000373840332
+  ],
+  "stand": [
+    [
+      11.46,
+      3.01,
+      0
+    ]
+  ],
+  "ground": "cards.ground(x,y,'quay')",
+  "views": [
+    {
+      "eye": [
+        -3.148,
+        1.487,
+        3.024
+      ],
+      "look": [
+        2.48,
+        -0.138,
+        2.852
+      ],
+      "lens": 26,
+      "hour": "dusk",
+      "says": "荷を積む夕方の港"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.8911602129291969,
+      -0.3962818819195791,
+      0.22089396767287545
+    ],
+    "lamps": []
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}

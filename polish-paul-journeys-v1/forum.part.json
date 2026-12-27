@@ -1,0 +1,59 @@
+{
+  "name": "forum",
+  "kind": "place",
+  "ja": "広場の話し手と聞き手",
+  "words": [
+    "forum",
+    "orator",
+    "広場",
+    "聴衆"
+  ],
+  "module": "play.py",
+  "call": "stage('forum')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    175.0,
+    140.0,
+    39.180999755859375
+  ],
+  "stand": [
+    [
+      -3,
+      -6,
+      91
+    ]
+  ],
+  "ground": "cards.ground(x,y,'forum')",
+  "views": [
+    {
+      "eye": [
+        2.544,
+        -12.819,
+        1.534
+      ],
+      "look": [
+        0.813,
+        -4.09,
+        1.579
+      ],
+      "lens": 31,
+      "hour": "day",
+      "says": "広場の話し手と聞き手"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.6021315758714211,
+      -0.6843693264221489,
+      0.4111887527536392
+    ],
+    "lamps": []
+  },
+  "never": [
+    "遺構の実測復元、顔や筆跡の接写、別時代の証拠"
+  ],
+  "from": "Local generated geometry, same project releases and procedural additions. See SOURCES.md and LICENSE."
+}
