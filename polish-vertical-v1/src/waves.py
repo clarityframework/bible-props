@@ -33,9 +33,15 @@ def wave(rev):
     u = np.linspace(-1, 1, 320)
     a = np.linspace(0, 1, 356)
     x, y = np.meshgrid(92 * u, 1.65 - 143 * a)
+    if rev >= 2:
+        u = np.linspace(-1, 1, 428)
+        a = np.linspace(0, 1, 461)
+        x, y = np.meshgrid(18 * u + 74 * u**3, 1.65 - 39 * a - 104 * a**2)
     z = tide(x, y, rev)
     dx = tide(x + 0.03, y, rev) - tide(x - 0.03, y, rev)
     dy = tide(x, y + 0.03, rev) - tide(x, y - 0.03, rev)
+    if rev >= 2:
+        dy, dx = [d * 0.06 for d in np.gradient(z, y[:, 0], x[0])]
     p = np.stack([x, y, z], -1)
     n = unit(np.stack([-dx, -dy, dx * 0 + 0.06], -1))
     v = np.concatenate([p, n, np.tile([0.013, 0.092, 0.12], (*x.shape, 1))], 2)

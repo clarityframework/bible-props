@@ -63,6 +63,12 @@ class Stage:
                 if m in ["oxide", "edge", "bronze"]
                 else 0
             )
+            if n.startswith("vessel."):
+                kind = 7
+            if n.startswith(("room.wax.", "room.drip.")):
+                kind = 8
+            if m == "skin":
+                kind = 9
             assert v.flags.c_contiguous and f.flags.c_contiguous
             lib.add(kind, len(v), ptr(v), len(f), ptr(f))
         lib.ready()
@@ -88,7 +94,19 @@ class Stage:
         cam, size = photo(c, w)
         light = self.data["light"]
         q = light["sun"] if "sun" in light else light["lamps"][0]
-        return np.array([cam[0], cam[0] + cam[3], q, [cam[4, 0] / w * 36, self.i / 24, 0]], "f"), size
+        return np.array(
+            [
+                cam[0],
+                cam[0] + cam[3],
+                q,
+                [
+                    cam[4, 0] / w * 36,
+                    self.i / 24,
+                    self.anim["translation"][self.i][2] if self.runner else 0,
+                ],
+            ],
+            "f",
+        ), size
 
     def ids(self, w):
         a, (w, h) = self.params(w)

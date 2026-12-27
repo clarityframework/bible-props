@@ -113,7 +113,24 @@ extern "C" void pose(int i) {
  auto m=rtcGetGeometry(scene,i);rtcUpdateGeometryBuffer(m,RTC_BUFFER_TYPE_VERTEX,0);
  rtcCommitGeometry(m);rtcCommitScene(scene);
 }
-float tm;
+float tm,openY;
+// Sunlight entering the chamber. Integrate up to the visible stone or cloth.
+// Two planes bound the reveal and a moving circular occluder blocks the ray.
+float column(V o,V d,float t){
+ if(d.x<=.02f)return 0;
+ float far=min(t,(-.50f-o.x)/d.x);
+ V a=sun/sun.x;
+ V q=o-a*o.x,b=(d-a*d.x)*(far/12);
+ float sum=0; q=q+b*.5f;
+ for(int i=0;i<12;i++,q=q+b){
+   float r=sq(q.y+openY)+sq(q.z-.65f);
+   float in=ease((.326f-max(abs(q.y),abs(q.y-a.y*.5f)))*31);
+   in*=ease((1.267f-q.z)*29)*ease((q.z-a.z*.5f)*29);
+   sum+=in*ease((r-.548f)*31);
+ }
+ return sum*far/12;
+}
+
 V air(V d){
  if(world==2)return V{};
  float h=sat(d.z);
@@ -121,12 +138,22 @@ V air(V d){
  if(world==0){
   float hot=powf(sat(dot(d,sun)),62);
   V c=mix({1.35,.89,.42},{.15,.37,.58},sat(2*h));
+  if(pass>=2){
+   V horizon=mix(V{1.17,.75,.38},V{.137,.26,.42},ease(1.98f*h));
+   return mix(horizon,V{1.52,.91,.41},sat(cloud*2.9f-1.09f)) + V{2.4,1.4,.46}*hot;
+  }
   return mix(c,V{1.23,.88,.57},sat(cloud*2-.86f)) + V{5,2.6,.9}*hot;
  }
  float w=fBm(5*d.x+cloud,13*d.z+cloud*2);
  float h1=sat((w+.53f*cloud-.4f)*1.52f);
  V c=mix(V{.56,.604,.62},V{.075,.158,.218},sat(h*2.1));
  float l=powf(sat(dot(d,sun)),46);
+ if(pass>=2){
+    c=mix(V{.59,.59,.48},V{.048,.069,.088},ease(h*1.88f));
+    float cover=fBm(d.x*6+.85f*w,d.z*21+cloud*1.45f+d.x*1.56f);
+    h1=ease((h1+.59f*cover-.35f)*1.3f);
+    return mix(c,V{.028,.048,.068},h1*.88f)+V{1.43,.86,.42}*l*(1.f-h1);
+ }
  return mix(c,V{.045,.078,.115},h1*.95f)+V{1.1,.78,.44}*(l*(1-h1));
 }
 V shade(V o, V d, int seed, int bounce = 0) {
@@ -166,6 +193,14 @@ V shade(V o, V d, int seed, int bounce = 0) {
     foam=max(foam,sat((edge-.677f)*5.f)*fall);
   }
   V water=mix(V{.004f,.027f,.045f},V{.038f,.22f,.23f},sat(.41f+.19f*z+w2));
+  if(pass>=2){
+   float splay=fBm(x*3.7f-1.3f*w2,y*9.f+.61f*chop+z*3.41f);
+   float foamLight=sat((splay+chop*.41f-.46f)*4.2f);
+   foam=sat(foam*(.65f+foamLight*.47f)+foamLight*sat(z*.28f-.19f)*.4f);
+   V sea=water*V{.51f,.39f,.42f} + V{.008,.096,.093}*sat(.32f*z+n.z*.35f+chop*.31f);
+   V surf=mix(sea,reflect,.13f+.64f*fresnel);
+   return mix(surf,V{.85,.85,.78}*(.53f+.29f*n.z+.24f*foamLight),foam);
+  }
   if(pass>=1)water=water*V{.67f,.59f,.76f};
   return mix(mix(water,reflect,.12f+.47f*fresnel),V{.72,.79,.78}*(.68f+.56f*w2+.27f*n.z),foam);
  }
@@ -197,10 +232,21 @@ V shade(V o, V d, int seed, int bounce = 0) {
    if(q.k==3)c=c*1.84f;
    if(q.k==6)c=c*.48f;
   }
+  if(pass>=2){
+    if(q.k==4){
+     float ring=fBm(1.65f*x+y*2,43*y+62*z+1.7f*fBm(x*4,y*7));
+     c=c*V{1.f,1.15f,1.23f}*(.71f+.61f*ring)+base*V{.026f,.017f,.009f};
+    }
+    if(q.k==8){
+     float heat=sat(1.f-(sun.z-z)*7.4f);
+     c=c*(.66f+.99f*lit)+V{.495f,.24f,.06f}*(heat*heat);
+    }
+    if(q.k==3||q.k==9)c=c*V{.75f,.92f,1.17f} + V{.026,.014,.006}*(1+dot(n,d))*sat(1.f-rr*.76f);
+  }
   return c;
  }
  float direct=sat(dot(n,sun));
- if(direct>0&&block(h,unit(sun+s*.014f),2000))direct=0;
+ if(direct>0&&block(h,unit(sun+s*((pass>=2&&world==0)?.004f:.014f)),2000))direct=0;
  V axis=unit(cross(n,abs(n.z)>.8f?V{1,0,0}:V{0,0,1}));
  V dir=axis*s.x+cross(n,axis)*s.y+n*s.z;
  float ao=block(h,dir,.38f)?(pass?.76f:.28f):1.f;
@@ -218,9 +264,26 @@ V shade(V o, V d, int seed, int bounce = 0) {
     color=color*V{2.68f,2.44f,2.07f}*(.66f+1.64f*grazed);
    }
   }
+  if(pass>=2){
+    float spread=column(o,d,t);
+    if(x<-.48f){
+      float bounce=sat(1.5f-1.09f*abs(y)-.67f*z-.38f*abs(x+.5f));
+      color=color*V{.57f,.68f,.78f}+base*V{.122,.063,.023}*bounce*(.2f+.8f*sat(openY-.36f));
+      if(q.k==3){
+        V toward=unit(V{0,0,.94f}-p);
+        float facet=powf(sat(dot(n,toward)),2);
+        color=color*V{1.3f,1.48f,1.7f} + base*V{.7,.55,.33}*facet*sat(openY-.36f);
+      }
+    }
+    color=color+V{.024f,.014f,.006f}*spread;
+  }
  }else{
   color=base*(V{.33,.41,.5}*(ao*(.7f+.29f*n.z))+V{1.25,1.02,.76}*direct);
   color=mix(color,air(d),.65f*(1-expf(-.003f*t)));
+  if(pass>=2){
+    if(q.k==7)color=color*V{.42,.38,.32};
+    else color=color*V{.45,.52,.63}*(.76f+.38f*field(x*.48f,y*.74f));
+  }
  }
  return color;
 }
@@ -234,7 +297,7 @@ extern "C" void paint(int w, int h, int spp, V *camera, int version,
   V o = camera[0], d = unit(camera[1] - o);
   V side = unit(cross(d, {0, 0, 1})), up = cross(side, d);
   sun = camera[2];
-  pass=version;tm=camera[3].y;
+  pass=version;tm=camera[3].y;openY=camera[3].z;
   float focus = w * camera[3].x / 36;
 #pragma omp parallel for schedule(dynamic, 2)
   for (int y = 0; y < h; y++)
