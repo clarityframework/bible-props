@@ -1,0 +1,44 @@
+{
+  "name": "unfolded",
+  "kind": "prop",
+  "ja": "亜麻布と巻布",
+  "words": [
+    "亜麻布",
+    "巻布",
+    "linen",
+    "cloth",
+    "roll"
+  ],
+  "module": "parts.py",
+  "call": "part('unfolded')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    4.75066,
+    1.00636,
+    0.1487
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.52,
+        -2.41,
+        2.18
+      ],
+      "look": [
+        1.46,
+        0,
+        0.041
+      ],
+      "lens": 30,
+      "hour": "day",
+      "says": "置き方を変える前の二枚"
+    }
+  ],
+  "never": [
+    "地理・時刻の確定や個人の特定には使わない"
+  ],
+  "from": "Code geometry, see 資料.md + MIT numeric linen (data/LICENSE)"
+}
