@@ -1,0 +1,486 @@
+{
+  "key": "homecup",
+  "case": {
+    "key": "homecup",
+    "kind": "パンと杯",
+    "name": "家に集まる食卓",
+    "world": "bible",
+    "era": "1〜2世紀",
+    "setting": "初期の集まり",
+    "source": "ディダケー9–10、14章、第一コリント11章20–26節",
+    "distinction": "杯を先に記すディダケー9章の順を採用。第一コリントの記述順と区別",
+    "steps": "集まる→杯に感謝→裂いたパンに感謝→共に食べる→食後の祈り",
+    "imagined": "座る八人、器、パンの形、室内配置"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "食卓を囲む人",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "read",
+      "base": [
+        0,
+        1.312,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 22,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -1.056,
+        1.312,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 0,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        1.056,
+        1.312,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 7,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.335,
+        0.103,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 14,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        2.335,
+        0.103,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 21,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -1.126,
+        -1.309,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 28,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        0,
+        -1.309,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 6,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        1.126,
+        -1.309,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 13,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -2.76,
+        0.0
+      ],
+      "yaw_deg": 52.59464336859145,
+      "tone": 20,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -2.824,
+        0.0
+      ],
+      "yaw_deg": 126.80156269237914,
+      "tone": 27,
+      "scale": 0.9902331365446705,
+      "default": false
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -2.76,
+        0.0
+      ],
+      "yaw_deg": 41.679521341059015,
+      "tone": 5,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P12",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -2.824,
+        0.0
+      ],
+      "yaw_deg": 137.69645389420495,
+      "tone": 12,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -2.76,
+        0.0
+      ],
+      "yaw_deg": 67.9937929364865,
+      "tone": 19,
+      "scale": 1.0059613597473498,
+      "default": false
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -2.824,
+        0.0
+      ],
+      "yaw_deg": 111.57364773699247,
+      "tone": 26,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -4.211,
+        0.0
+      ],
+      "yaw_deg": 61.76540015619687,
+      "tone": 4,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -4.275,
+        0.0
+      ],
+      "yaw_deg": 117.88651283163281,
+      "tone": 11,
+      "scale": 0.9876939183402481,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -4.211,
+        0.0
+      ],
+      "yaw_deg": 52.20185217689734,
+      "tone": 18,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.367,
+        -4.275,
+        0.0
+      ],
+      "yaw_deg": 127.3928019334287,
+      "tone": 25,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -4.211,
+        0.0
+      ],
+      "yaw_deg": 73.4619402441361,
+      "tone": 3,
+      "scale": 0.9637083788538073,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -4.275,
+        0.0
+      ],
+      "yaw_deg": 106.31063804399487,
+      "tone": 10,
+      "scale": 0.967,
+      "default": false
+    }
+  ],
+  "seats": [
+    {
+      "person": "P01",
+      "point": [
+        0,
+        1.312,
+        0.44,
+        -90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P02",
+      "point": [
+        -1.056,
+        1.312,
+        0.44,
+        -90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P03",
+      "point": [
+        1.056,
+        1.312,
+        0.44,
+        -90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P04",
+      "point": [
+        -2.335,
+        0.103,
+        0.33528,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P05",
+      "point": [
+        2.335,
+        0.103,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P06",
+      "point": [
+        -1.126,
+        -1.309,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P07",
+      "point": [
+        0,
+        -1.309,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P08",
+      "point": [
+        1.126,
+        -1.309,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    }
+  ],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      -1.426,
+      0.218,
+      0.953
+    ],
+    [
+      1.426,
+      0.218,
+      0.953
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "集まる"
+    },
+    {
+      "step": 2,
+      "label": "杯に感謝"
+    },
+    {
+      "step": 3,
+      "label": "裂いたパンに感謝"
+    },
+    {
+      "step": 4,
+      "label": "共に食べる"
+    },
+    {
+      "step": 5,
+      "label": "食後の祈り"
+    }
+  ],
+  "normal": 8,
+  "capacity": 20
+}

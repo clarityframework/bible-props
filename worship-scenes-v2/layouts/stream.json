@@ -1,0 +1,384 @@
+{
+  "key": "stream",
+  "case": {
+    "key": "stream",
+    "kind": "洗礼",
+    "name": "川辺の洗礼",
+    "world": "bible",
+    "era": "1世紀",
+    "setting": "川岸",
+    "source": "使徒言行録 8章35–39節、ディダケー7章",
+    "distinction": "流れる水を選ぶ。水に入る二人を中心にする",
+    "steps": "教えを聞く→岸で足を止める→二人で水に入る→洗礼を行う→岸に上る",
+    "imagined": "川幅・水深、立会人、手の形"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "受洗者",
+      "group": "man",
+      "style": "alb",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        0.26,
+        0,
+        0.0
+      ],
+      "yaw_deg": 171,
+      "tone": 7,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "授ける人",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "bless",
+      "base": [
+        -0.554,
+        0.08,
+        0.0
+      ],
+      "yaw_deg": -5,
+      "tone": 14,
+      "scale": 0.9635016415385319,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        1.878,
+        0.33,
+        0.0
+      ],
+      "yaw_deg": 185,
+      "tone": 21,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.898,
+        -0.658,
+        0.0
+      ],
+      "yaw_deg": 155,
+      "tone": 28,
+      "scale": 0.9691133967936093,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -2.437,
+        0.0
+      ],
+      "yaw_deg": 49.273946097596955,
+      "tone": 6,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -2.501,
+        0.0
+      ],
+      "yaw_deg": 130.02974854603943,
+      "tone": 13,
+      "scale": 0.9936872022685908,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -2.437,
+        0.0
+      ],
+      "yaw_deg": 38.337633706137716,
+      "tone": 20,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -2.501,
+        0.0
+      ],
+      "yaw_deg": 140.97398688373337,
+      "tone": 27,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -2.437,
+        0.0
+      ],
+      "yaw_deg": 65.53418751211107,
+      "tone": 5,
+      "scale": 0.9669481047441837,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -2.501,
+        0.0
+      ],
+      "yaw_deg": 113.93823764964793,
+      "tone": 12,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.888,
+        0.0
+      ],
+      "yaw_deg": 59.880291847916816,
+      "tone": 19,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -3.952,
+        0.0
+      ],
+      "yaw_deg": 119.72825103790628,
+      "tone": 26,
+      "scale": 0.9666049371051201,
+      "default": false
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -3.888,
+        0.0
+      ],
+      "yaw_deg": 50.037696101173324,
+      "tone": 4,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P14",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.952,
+        0.0
+      ],
+      "yaw_deg": 129.51720219272875,
+      "tone": 11,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -3.888,
+        0.0
+      ],
+      "yaw_deg": 72.21342810848672,
+      "tone": 18,
+      "scale": 0.9931889147268022,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -3.952,
+        0.0
+      ],
+      "yaw_deg": 107.52489661342284,
+      "tone": 25,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -5.339,
+        0.0
+      ],
+      "yaw_deg": 67.99657254691589,
+      "tone": 3,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -5.4030000000000005,
+        0.0
+      ],
+      "yaw_deg": 111.77283749332643,
+      "tone": 10,
+      "scale": 1.005548670042853,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -5.339,
+        0.0
+      ],
+      "yaw_deg": 59.309718536301574,
+      "tone": 17,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -5.4030000000000005,
+        0.0
+      ],
+      "yaw_deg": 120.3985222789483,
+      "tone": 24,
+      "scale": 0.762,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "教えを聞く"
+    },
+    {
+      "step": 2,
+      "label": "岸で足を止める"
+    },
+    {
+      "step": 3,
+      "label": "二人で水に入る"
+    },
+    {
+      "step": 4,
+      "label": "洗礼を行う"
+    },
+    {
+      "step": 5,
+      "label": "岸に上る"
+    }
+  ],
+  "normal": 11,
+  "capacity": 20
+}

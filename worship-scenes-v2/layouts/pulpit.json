@@ -1,0 +1,576 @@
+{
+  "key": "pulpit",
+  "case": {
+    "key": "pulpit",
+    "kind": "朗読",
+    "name": "説教壇の大判本",
+    "world": "medieval",
+    "era": "17世紀",
+    "setting": "改革派の集会",
+    "source": "ウェストミンスター公的礼拝指針1645年「Of Publick Reading of the Holy Scriptures」「Of the Preaching of the Word」",
+    "distinction": "皆に聞こえる場所に印刷本を置く。聖書朗読と説教を区別する",
+    "steps": "祈り→箇所を告げる→公に読む→祈り→説教",
+    "imagined": "高い木製の壇から読む一例、座席、壇の高さ"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "朗読者",
+      "group": "man",
+      "style": "minister",
+      "pose": "stand",
+      "action": "read",
+      "base": [
+        0,
+        0.681,
+        0.634
+      ],
+      "yaw_deg": -90,
+      "tone": 15,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.745,
+        1.062,
+        0.0
+      ],
+      "yaw_deg": -44,
+      "tone": 22,
+      "scale": 0.9635016415385319,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 0,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 7,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 14,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.246,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 21,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 28,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 6,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 13,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 20,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 27,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 5,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 12,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 19,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 26,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 4,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 11,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.246,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 18,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 25,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 3,
+      "scale": 1.0,
+      "default": false
+    }
+  ],
+  "seats": [
+    {
+      "person": "P03",
+      "point": [
+        -2.21,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P04",
+      "point": [
+        2.21,
+        -1.6480000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P05",
+      "point": [
+        -3.246,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P06",
+      "point": [
+        3.246,
+        -1.6480000000000001,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P07",
+      "point": [
+        -1.168,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P08",
+      "point": [
+        1.168,
+        -1.6480000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P09",
+      "point": [
+        -2.331,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P10",
+      "point": [
+        2.331,
+        -3.099,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P11",
+      "point": [
+        -3.367,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P12",
+      "point": [
+        3.367,
+        -3.099,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P13",
+      "point": [
+        -1.289,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P14",
+      "point": [
+        1.289,
+        -3.099,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P15",
+      "point": [
+        -2.21,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P16",
+      "point": [
+        2.21,
+        -4.550000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P17",
+      "point": [
+        -3.246,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P18",
+      "point": [
+        3.246,
+        -4.550000000000001,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P19",
+      "point": [
+        -1.168,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P20",
+      "point": [
+        1.168,
+        -4.550000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    }
+  ],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.6920000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.6920000000000002
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "祈り"
+    },
+    {
+      "step": 2,
+      "label": "箇所を告げる"
+    },
+    {
+      "step": 3,
+      "label": "公に読む"
+    },
+    {
+      "step": 4,
+      "label": "祈り"
+    },
+    {
+      "step": 5,
+      "label": "説教"
+    }
+  ],
+  "normal": 14,
+  "capacity": 20
+}
