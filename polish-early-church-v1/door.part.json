@@ -1,0 +1,66 @@
+{
+  "name": "door",
+  "kind": "place",
+  "ja": "夜の戸口",
+  "words": [
+    "夜の戸口",
+    "door",
+    "戸をたたく",
+    "knock"
+  ],
+  "module": "atrium.py",
+  "call": "door()",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    9.0,
+    5.0,
+    3.7070000022649765
+  ],
+  "ground": "grade(x,y) -> z",
+  "views": [
+    {
+      "eye": [
+        1.888,
+        -2.38,
+        1.483
+      ],
+      "look": [
+        -0.127,
+        0,
+        1.352
+      ],
+      "lens": 42.8,
+      "hour": "night",
+      "says": "夜の戸口"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        -0.9219999999999999,
+        -0.219,
+        1.742
+      ],
+      [
+        1.202,
+        -0.216,
+        1.9749999999999999
+      ]
+    ]
+  },
+  "never": [
+    "人物を重ねて追加しない。足位置は同じ人を差し替える時のもの",
+    "特定遺構の現況測量として使わない"
+  ],
+  "stand": [
+    [
+      -0.241,
+      -0.4777,
+      90
+    ]
+  ],
+  "from": "Generated geometry, MIT. Measurements and comparisons in SOURCES.md"
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二枚ずつ見る</title>
+<style>
+*{box-sizing:border-box}body{background:#161716;color:#eee6d5;margin:0;font:16px/1.65 system-ui,sans-serif}main{max-width:1700px;margin:auto;padding:3vw}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #4d463c}h1{font:normal clamp(22px,3vw,34px) serif}small,#progress{color:#d1b285;letter-spacing:.1em}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1vw}button,input,textarea{font:inherit;border:1px solid #766955;background:#262724;color:inherit;padding:.5em .85em;border-radius:.26rem}button{cursor:pointer}button:focus-visible,button:hover{outline:2px solid #f8cf84}button[aria-pressed=true],#next{color:#201e1a;background:#e6c89c}button.p{padding:4px}img,video{display:block;width:100%;aspect-ratio:16/9}input,textarea{display:block;width:100%;min-width:0;margin-top:.24em}form{max-width:900px;margin:1em auto}label{display:block;margin:.5em 0}#next{float:right}article{padding:1em;border-bottom:1px solid #46433d}article p{white-space:pre-wrap} #score{font:normal 26px serif} :disabled{opacity:.42} [hidden]{display:none!important}
+@media(max-width:700px){main{padding:12px}.row{grid-template-columns:1fr;gap:10px}button.p{font-size:14px}}
+</style>
+<main><header><h1>二枚ずつ見る</h1><div id="progress"></div></header>
+<section id="choice"><p>場面がよく伝わる方を選んでください。絵を押して選べます。</p>
+<div class="row"><button class="p" id="a" aria-pressed="false"><img id="ia" alt="比較 A">A</button><button class="p" id="b" aria-pressed="false"><img id="ib" alt="比較 B">B</button></div>
+<form><button type="button" id="same">差を感じない</button>
+<label>時代と場所、何をしているところに見えますか<input id="what" autocomplete="off" required></label>
+<label>選んだ理由や気になった所<textarea id="why" rows="2" required></textarea></label>
+<button id="next" disabled>次へ</button><small>回答はこの画面だけに残ります</small></form></section>
+<section id="end" hidden><h2 id="score"></h2><div id="items"></div><p>第3稿を選んだ数を集計します。内容が伝わったかは自由記述で確かめてください。</p>
+<button onclick="print()">記録を印刷</button> <button onclick="location.reload()">混ぜ直す</button></section>
+<details style="margin-top:4rem" id="films"><summary>動画2本を再生する（比較後を推奨）</summary><div class="row"><video controls muted preload="none" src="door.mp4"></video><video muted controls preload="none" src="nave.mp4"></video></div></details></main>
+<script>
+const $=s=>document.getElementById(s),order=[0,1,2,3,4,5], keys=['door','supper','passage','pool','court','nave'], answers=['古代ローマの借家・夜の戸をたたいて待つ','ローマの家・境遇の違う人がパンを分ける','古代の地下墓道・二人が灯を運ぶ','古代の水の部屋・洗礼','古代の石造の法廷・役人の前に立つ','4世紀の長堂・朝の光を迎える'];
+for(let i=5;i;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+let n=0,vote,side,points=0;
+function flip(i){vote=i;['a','b','same'].forEach((id,j)=>$(id).setAttribute('aria-pressed',i===j));$('next').disabled=i<0}
+function show(){side=+(Math.random()<.5);flip(-1);$('what').value=$('why').value='';$('progress').textContent=(n+1)+' / 6';
+['ia','ib'].forEach((id,j)=>$(id).src=(j===side?'third/':'first/')+keys[order[n]]+'.jpg');$('next').textContent=n===5?'全ての結果を見る':'次へ';scrollTo(0,0)}
+['a','b','same'].forEach((id,i)=>$(id).onclick=()=>flip(i));
+document.querySelector('form').onsubmit=e=>{e.preventDefault();if(vote<0||!$('what').value.trim()||!$('why').value.trim())return;
+const art=document.createElement('article'),t=document.createElement('p');if(vote===side)points++;
+t.textContent=answers[order[n]]+'　選択 '+['A','B','同等'][vote]+'　／　第3稿 '+['A','B'][side]+'\n'+$('what').value+'\n'+$('why').value;art.append(t);
+let d=document.createElement('div');d.className='row';for(let id of ['ia','ib']){let cp=$(id).cloneNode(false);cp.removeAttribute("id");d.append(cp)};art.append(d);$('items').append(art);
+if(++n===6){$('choice').hidden=true;$('end').hidden=false;$('score').textContent='第3稿　'+points+' / 6';scrollTo(0,0)}else show()};
+show();
+</script></html>

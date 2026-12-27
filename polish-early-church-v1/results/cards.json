@@ -1,0 +1,68 @@
+[
+  {
+    "name": "court",
+    "slots": 4,
+    "max_mm": 2.8e-05,
+    "view_m": [
+      13.7943
+    ],
+    "prep_s": 0.16904,
+    "bytes": 2709744,
+    "triangles": 101200
+  },
+  {
+    "name": "door",
+    "slots": 1,
+    "max_mm": 0.0,
+    "view_m": [
+      3.1212
+    ],
+    "prep_s": 0.06605,
+    "bytes": 976792,
+    "triangles": 35752
+  },
+  {
+    "name": "nave",
+    "slots": 1,
+    "max_mm": 0.0,
+    "view_m": [
+      29.6624
+    ],
+    "prep_s": 0.22874,
+    "bytes": 3779728,
+    "triangles": 141080
+  },
+  {
+    "name": "passage",
+    "slots": 2,
+    "max_mm": 0.0,
+    "view_m": [
+      9.8362
+    ],
+    "prep_s": 0.18855,
+    "bytes": 2145476,
+    "triangles": 79716
+  },
+  {
+    "name": "pool",
+    "slots": 6,
+    "max_mm": 8e-06,
+    "view_m": [
+      9.3988
+    ],
+    "prep_s": 0.17084,
+    "bytes": 3519168,
+    "triangles": 131656
+  },
+  {
+    "name": "supper",
+    "slots": 6,
+    "max_mm": 0.0,
+    "view_m": [
+      6.3907
+    ],
+    "prep_s": 0.21498,
+    "bytes": 4147028,
+    "triangles": 155456
+  }
+]
