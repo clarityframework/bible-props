@@ -1,0 +1,122 @@
+[
+  {
+    "room": "Bed",
+    "part": "BedFloor",
+    "kind": "stand",
+    "point_m": [
+      -1.615,
+      -0.63,
+      0
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0
+    ]
+  },
+  {
+    "room": "Bed",
+    "part": "BedFloor",
+    "kind": "stand",
+    "point_m": [
+      -3.218,
+      -0.974,
+      0
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0
+    ]
+  },
+  {
+    "room": "Hall",
+    "part": "Rug",
+    "kind": "stand",
+    "point_m": [
+      0.093,
+      -1.774,
+      0.014
+    ],
+    "forward": [
+      0.0,
+      -1.0,
+      0
+    ]
+  },
+  {
+    "room": "Hall",
+    "part": "HallFloor",
+    "kind": "stand",
+    "point_m": [
+      0.113,
+      0.828,
+      0
+    ],
+    "forward": [
+      0.0,
+      -1.0,
+      0
+    ]
+  },
+  {
+    "room": "Kitchen",
+    "part": "KitchenFloor",
+    "kind": "stand",
+    "point_m": [
+      2.82,
+      1.181,
+      0
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0
+    ]
+  },
+  {
+    "room": "Kitchen",
+    "part": "KitchenFloor",
+    "kind": "stand",
+    "point_m": [
+      3.544,
+      -0.54,
+      0
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0
+    ]
+  },
+  {
+    "room": "Bed",
+    "part": "Sheet",
+    "kind": "seat",
+    "point_m": [
+      -2.313,
+      1.128,
+      0.559
+    ],
+    "forward": [
+      1.0,
+      -0.0,
+      0
+    ]
+  },
+  {
+    "room": "Outside",
+    "part": "Path",
+    "kind": "stand",
+    "point_m": [
+      0.094,
+      -4.719,
+      -0.1155
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0
+    ]
+  }
+]
