@@ -1,0 +1,59 @@
+{
+  "name": "route07",
+  "kind": "place",
+  "ja": "境の門の列",
+  "words": [
+    "境の門の列",
+    "route07",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route07')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.980801
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.274568,
+        -7.354801,
+        0.989
+      ],
+      "look": [
+        -0.650835,
+        -0.28977,
+        1.33
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "境の門の列"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.791622,
+      -0.583097,
+      0.182572
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

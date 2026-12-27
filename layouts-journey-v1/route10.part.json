@@ -1,0 +1,59 @@
+{
+  "name": "route10",
+  "kind": "place",
+  "ja": "初めての岸",
+  "words": [
+    "初めての岸",
+    "route10",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route10')",
+  "size_m": [
+    184.0,
+    191.817001,
+    4.856433
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.4,
+      -0.87,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -4.546047,
+        -23.387384,
+        1.591
+      ],
+      "look": [
+        -0.851579,
+        0.16553,
+        1.123
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "初めての岸"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.817936,
+      -0.173079,
+      0.548657
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "route03",
+  "kind": "place",
+  "ja": "二股の道標",
+  "words": [
+    "二股の道標",
+    "route03",
+    "道しるべの石"
+  ],
+  "module": "reader.py",
+  "call": "read('route03')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.1386
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.093883,
+        -5.088546,
+        1.591
+      ],
+      "look": [
+        1.178262,
+        0.269433,
+        0.791
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "二股の道標"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.103557,
+      0.18307,
+      0.97763
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

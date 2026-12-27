@@ -1,0 +1,59 @@
+{
+  "name": "route01",
+  "kind": "place",
+  "ja": "峠の向こうの町",
+  "words": [
+    "峠の向こうの町",
+    "route01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route01')",
+  "size_m": [
+    184.0,
+    126.0,
+    6.003627
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.731281,
+        -4.577674,
+        5.38
+      ],
+      "look": [
+        0.912209,
+        2.475877,
+        0.84
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "峠の向こうの町"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.415553,
+      0.702774,
+      0.577429
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

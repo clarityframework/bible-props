@@ -1,0 +1,59 @@
+{
+  "name": "route09",
+  "kind": "place",
+  "ja": "畝を抜ける道",
+  "words": [
+    "畝を抜ける道",
+    "route09",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route09')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.353666,
+        -3.917157,
+        1.591
+      ],
+      "look": [
+        0.856191,
+        -0.514452,
+        0.986
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "畝を抜ける道"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.426923,
+      0.722002,
+      0.544471
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

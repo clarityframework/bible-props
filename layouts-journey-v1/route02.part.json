@@ -1,0 +1,59 @@
+{
+  "name": "route02",
+  "kind": "place",
+  "ja": "道に残る二人",
+  "words": [
+    "道に残る二人",
+    "route02",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route02')",
+  "size_m": [
+    201.311996,
+    180.0,
+    8.15688
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.738118,
+        -7.522918,
+        0.989
+      ],
+      "look": [
+        0.970236,
+        0.353137,
+        1.18
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "道に残る二人"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.098141,
+      0.128518,
+      0.986839
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

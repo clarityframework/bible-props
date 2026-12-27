@@ -1,0 +1,59 @@
+{
+  "name": "route04",
+  "kind": "place",
+  "ja": "砂の壁が来る",
+  "words": [
+    "砂の壁が来る",
+    "route04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route04')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.8892
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.791444,
+        -4.518467,
+        2.818
+      ],
+      "look": [
+        1.012151,
+        0.849296,
+        1.272
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "砂の壁が来る"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.413023,
+      0.698495,
+      0.584395
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

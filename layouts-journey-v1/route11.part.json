@@ -1,0 +1,59 @@
+{
+  "name": "route11",
+  "kind": "place",
+  "ja": "庇の下の一息",
+  "words": [
+    "庇の下の一息",
+    "route11",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route11')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        7.790581,
+        -10.722815,
+        2.818
+      ],
+      "look": [
+        -0.661691,
+        -0.480747,
+        1.074
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "庇の下の一息"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799518,
+      -0.588913,
+      0.118122
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

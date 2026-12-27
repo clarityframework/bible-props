@@ -1,0 +1,59 @@
+{
+  "name": "route08",
+  "kind": "place",
+  "ja": "雪の切り通し",
+  "words": [
+    "雪の切り通し",
+    "route08",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route08')",
+  "size_m": [
+    376.920013,
+    224.149994,
+    14.9373
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.062994,
+        -10.681929,
+        2.818
+      ],
+      "look": [
+        1.122567,
+        0.321891,
+        1.211
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "雪の切り通し"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.810609,
+      -0.171528,
+      0.559903
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

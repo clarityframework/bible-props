@@ -1,0 +1,59 @@
+{
+  "name": "route06",
+  "kind": "place",
+  "ja": "追い越す足",
+  "words": [
+    "追い越す足",
+    "route06",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route06')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.824304
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.974974,
+        -18.603621,
+        2.818
+      ],
+      "look": [
+        -0.68018,
+        0.035647,
+        1.087
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "追い越す足"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.422023,
+      0.713715,
+      0.559024
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

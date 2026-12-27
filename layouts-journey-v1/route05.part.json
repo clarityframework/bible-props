@@ -1,0 +1,65 @@
+{
+  "name": "route05",
+  "kind": "place",
+  "ja": "星の下の炉",
+  "words": [
+    "星の下の炉",
+    "route05",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('route05')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.11198
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.528413,
+        -10.082717,
+        0.989
+      ],
+      "look": [
+        0.624003,
+        -0.032703,
+        0.983
+      ],
+      "lens": 50,
+      "hour": "night",
+      "says": "星の下の炉"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": [
+      [
+        -0.406,
+        -0.043,
+        0.49
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
