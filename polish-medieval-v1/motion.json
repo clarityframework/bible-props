@@ -1,0 +1,34 @@
+{
+  "travel_m": 2.948,
+  "feet": [
+    {
+      "side": "Right",
+      "stance_frames": 61,
+      "max_slip_mm": 0.0,
+      "nearest_mm": 0.2223,
+      "swing_mm": 59.0
+    },
+    {
+      "side": "Left",
+      "stance_frames": 68,
+      "max_slip_mm": 0.0,
+      "nearest_mm": 0.1553,
+      "swing_mm": 59.0
+    }
+  ],
+  "lamp_hand_drift_mm": 0.00011920928955078125,
+  "sun_vector_residual": 1.0913328276029367e-07,
+  "lit_frames": 121,
+  "impact_x_y_m": [
+    [
+      1.10888,
+      7.64926
+    ],
+    [
+      1.59875,
+      7.17992
+    ]
+  ],
+  "path_m": 0.6784152270598628,
+  "max_step_mm": 6.148251997148523
+}

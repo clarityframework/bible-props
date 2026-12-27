@@ -1,0 +1,65 @@
+{
+  "name": "tower",
+  "kind": "place",
+  "ja": "塔の工事と石の運搬",
+  "words": [
+    "塔の工事と石の運搬",
+    "石工",
+    "足場",
+    "工事",
+    "建設中",
+    "tower",
+    "scaffold",
+    "building",
+    "mason"
+  ],
+  "module": "parts.py",
+  "call": "load('tower', seconds=3.5)",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    77.0,
+    77.0,
+    11.579193
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.568,
+      -3.265,
+      180
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.055,
+        -7.43,
+        0.583
+      ],
+      "look": [
+        0.32,
+        0.524,
+        3.36
+      ],
+      "lens": 18,
+      "hour": "day",
+      "says": "塔の工事と石の運搬"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.7687384037446344,
+      -0.38986019047049314,
+      0.5070012805649137
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測された遺構としては使えない",
+    "顔を正面から大きく写さない"
+  ],
+  "from": "Metric reconstruction • MIT • 資料.md"
+}

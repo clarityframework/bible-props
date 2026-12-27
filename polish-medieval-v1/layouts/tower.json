@@ -1,0 +1,278 @@
+{
+  "name": "tower",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Workyard",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Back",
+        "BrokenTop",
+        "Floor",
+        "Lintel",
+        "Pier",
+        "Return"
+      ]
+    },
+    {
+      "part": "Scaffolding",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Cord",
+        "Crane",
+        "Deck",
+        "Diagonal",
+        "Hoist",
+        "Ledger",
+        "Rope",
+        "Stack",
+        "Upright"
+      ]
+    },
+    {
+      "part": "CutStone",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Chips",
+        "Stock"
+      ]
+    },
+    {
+      "part": "YardHouse",
+      "xyz_m": [
+        -6.633,
+        7.813,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "YardHouseBeam",
+        "YardHouseGable",
+        "YardHouseOak",
+        "YardHousePlaster",
+        "YardHouseShutters",
+        "YardHouseTile"
+      ]
+    },
+    {
+      "part": "Workshop",
+      "xyz_m": [
+        7.173,
+        10.462,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "WorkshopBeam",
+        "WorkshopGable",
+        "WorkshopOak",
+        "WorkshopPlaster",
+        "WorkshopShutters",
+        "WorkshopTile"
+      ]
+    },
+    {
+      "part": "Depot",
+      "xyz_m": [
+        -11.33,
+        9.453,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "DepotBeam",
+        "DepotGable",
+        "DepotOak",
+        "DepotPlaster",
+        "DepotShutters",
+        "DepotTile"
+      ]
+    },
+    {
+      "part": "Lifting",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Ladder",
+        "Loop",
+        "Rung",
+        "Supplies"
+      ]
+    },
+    {
+      "part": "Carrier",
+      "xyz_m": [
+        -0.846,
+        -2.908,
+        0
+      ],
+      "yaw_deg": 112,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "CarrierBeard",
+        "CarrierBelt",
+        "CarrierBlock",
+        "CarrierBootL",
+        "CarrierBootR",
+        "CarrierCoif",
+        "CarrierEye",
+        "CarrierFace",
+        "CarrierFinger",
+        "CarrierHair",
+        "CarrierHand",
+        "CarrierLegL",
+        "CarrierLegR",
+        "CarrierNeck",
+        "CarrierPalm",
+        "CarrierRobe",
+        "CarrierSleeve",
+        "CarrierThumb"
+      ]
+    },
+    {
+      "part": "Mason",
+      "xyz_m": [
+        0.437,
+        0.528,
+        0
+      ],
+      "yaw_deg": 218,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "MasonBeard",
+        "MasonBelt",
+        "MasonBootL",
+        "MasonBootR",
+        "MasonCoif",
+        "MasonEye",
+        "MasonFace",
+        "MasonFinger",
+        "MasonHair",
+        "MasonHand",
+        "MasonLegL",
+        "MasonLegR",
+        "MasonNeck",
+        "MasonPalm",
+        "MasonRobe",
+        "MasonSleeve",
+        "MasonThumb"
+      ]
+    }
+  ],
+  "people": [
+    "Carrier",
+    "Mason"
+  ],
+  "camera": {
+    "eye": [
+      2.055,
+      -7.43,
+      0.583
+    ],
+    "look": [
+      0.32,
+      0.524,
+      3.36
+    ],
+    "lens": 18,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        -0.7687384037446344,
+        -0.38986019047049314,
+        0.5070012805649137
+      ],
+      "key": [
+        3.116,
+        2.571,
+        1.821
+      ],
+      "sky_fill": [
+        0.662,
+        0.851,
+        1.066
+      ],
+      "horizon": [
+        0.677,
+        1.001,
+        1.469
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.484,
+      "haze": 0.007,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

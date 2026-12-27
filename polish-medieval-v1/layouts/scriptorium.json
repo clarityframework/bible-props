@@ -1,0 +1,287 @@
+{
+  "name": "scriptorium",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Room",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Beam",
+        "Border",
+        "Brace",
+        "Ceiling",
+        "Drift",
+        "Floor",
+        "Gable",
+        "Lattice",
+        "Mullion",
+        "Plinth",
+        "Screed",
+        "Sill",
+        "Snowbank",
+        "Tie",
+        "Trunk",
+        "Twig",
+        "Wall",
+        "Windows"
+      ]
+    },
+    {
+      "part": "Desk",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Binding",
+        "Blade",
+        "Bound",
+        "Cuts",
+        "Desk",
+        "Folio",
+        "GoldLine",
+        "Horn",
+        "Initial",
+        "Ink",
+        "InkRim",
+        "Leaves",
+        "Light",
+        "LightFlame",
+        "Liquid",
+        "Pages",
+        "Rib",
+        "Rubric",
+        "Scraper",
+        "Spine",
+        "Straightedge"
+      ]
+    },
+    {
+      "part": "Copyist",
+      "xyz_m": [
+        -0.012,
+        -0.549,
+        0
+      ],
+      "yaw_deg": 180,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "CopyistBelt",
+        "CopyistBootL",
+        "CopyistBootR",
+        "CopyistEye",
+        "CopyistFace",
+        "CopyistFinger",
+        "CopyistHair",
+        "CopyistHand",
+        "CopyistHood",
+        "CopyistLegL",
+        "CopyistLegR",
+        "CopyistNeck",
+        "CopyistPalm",
+        "CopyistQuill",
+        "CopyistRobe",
+        "CopyistSleeve",
+        "CopyistThumb"
+      ]
+    },
+    {
+      "part": "Cupboard",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Books",
+        "Ends",
+        "Shelf"
+      ]
+    },
+    {
+      "part": "Study",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Book",
+        "Braid",
+        "Cover",
+        "Cross",
+        "DeskBank",
+        "Stool",
+        "Table",
+        "Wax",
+        "WaxFlame"
+      ]
+    },
+    {
+      "part": "Reader",
+      "xyz_m": [
+        -1.496,
+        2.931,
+        0
+      ],
+      "yaw_deg": 177,
+      "scale": [
+        0.971,
+        0.971,
+        0.971
+      ],
+      "nodes": [
+        "ReaderBeard",
+        "ReaderBelt",
+        "ReaderBootL",
+        "ReaderBootR",
+        "ReaderEye",
+        "ReaderFace",
+        "ReaderFinger",
+        "ReaderHair",
+        "ReaderHand",
+        "ReaderHood",
+        "ReaderLegL",
+        "ReaderLegR",
+        "ReaderNeck",
+        "ReaderPalm",
+        "ReaderRobe",
+        "ReaderSleeve",
+        "ReaderThumb"
+      ]
+    }
+  ],
+  "people": [
+    "Copyist",
+    "Reader"
+  ],
+  "camera": {
+    "eye": [
+      1.455,
+      -0.884,
+      1.606
+    ],
+    "look": [
+      -0.194,
+      -0.045,
+      1.283
+    ],
+    "lens": 31,
+    "sensor_width": 36
+  },
+  "lamps": [
+    {
+      "part": "Light",
+      "xyz": [
+        -0.569,
+        0.277,
+        1.06
+      ],
+      "power": 0.259
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        1.1440000000000001,
+        5.122,
+        1.299
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        0.9330000000000002,
+        5.122,
+        1.412
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        2.31,
+        5.122,
+        1.299
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        2.521,
+        5.122,
+        1.412
+      ],
+      "power": 0.288
+    }
+  ],
+  "lighting": [
+    {
+      "sun": [
+        -0.9456341936273911,
+        -0.17777922840194954,
+        0.27234264776468864
+      ],
+      "key": [
+        4.158,
+        3.41,
+        2.466
+      ],
+      "sky_fill": [
+        0.946,
+        0.984,
+        1.443
+      ],
+      "horizon": [
+        0.751,
+        0.808,
+        1.021
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.761,
+      "haze": 0.007,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

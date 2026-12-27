@@ -1,0 +1,264 @@
+{
+  "name": "gate",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Crossing",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Band",
+        "Battlements",
+        "Cornice",
+        "Floor",
+        "Gate",
+        "Gatehouse",
+        "Grate",
+        "Jamb",
+        "Portal",
+        "Roadbed",
+        "Screed",
+        "Slit",
+        "Strap",
+        "Tower"
+      ]
+    },
+    {
+      "part": "Shop",
+      "xyz_m": [
+        3.173,
+        7.117,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "ShopBeam",
+        "ShopGable",
+        "ShopOak",
+        "ShopPlaster",
+        "ShopShutters",
+        "ShopTile"
+      ]
+    },
+    {
+      "part": "House",
+      "xyz_m": [
+        -2.617,
+        9.913,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "HouseBeam",
+        "HouseGable",
+        "HouseOak",
+        "HousePlaster",
+        "HouseShutters",
+        "HouseTile"
+      ]
+    },
+    {
+      "part": "Guest",
+      "xyz_m": [
+        -0.293,
+        -2.658,
+        0
+      ],
+      "yaw_deg": 170,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "GuestBeard",
+        "GuestBelt",
+        "GuestBootL",
+        "GuestBootR",
+        "GuestCloak",
+        "GuestEye",
+        "GuestFace",
+        "GuestFinger",
+        "GuestHair",
+        "GuestHand",
+        "GuestHat",
+        "GuestLegL",
+        "GuestLegR",
+        "GuestNeck",
+        "GuestPack",
+        "GuestPalm",
+        "GuestRobe",
+        "GuestSleeve",
+        "GuestStaff",
+        "GuestThumb"
+      ]
+    },
+    {
+      "part": "Beyond",
+      "xyz_m": [
+        -1.496,
+        16.958,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "BeyondBeam",
+        "BeyondGable",
+        "BeyondOak",
+        "BeyondPlaster",
+        "BeyondShutters",
+        "BeyondTile"
+      ]
+    },
+    {
+      "part": "GateFootings",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Flank"
+      ]
+    },
+    {
+      "part": "Inn",
+      "xyz_m": [
+        2.047,
+        13.181,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "InnBeam",
+        "InnGable",
+        "InnOak",
+        "InnPlaster",
+        "InnShutters",
+        "InnTile"
+      ]
+    },
+    {
+      "part": "Wayfarer",
+      "xyz_m": [
+        -0.973,
+        1.052,
+        0
+      ],
+      "yaw_deg": 191,
+      "scale": [
+        0.9388235294117648,
+        0.9388235294117648,
+        0.9388235294117648
+      ],
+      "nodes": [
+        "WayfarerBeard",
+        "WayfarerBelt",
+        "WayfarerBootL",
+        "WayfarerBootR",
+        "WayfarerCoif",
+        "WayfarerEye",
+        "WayfarerFace",
+        "WayfarerFinger",
+        "WayfarerHair",
+        "WayfarerHand",
+        "WayfarerLegL",
+        "WayfarerLegR",
+        "WayfarerNeck",
+        "WayfarerPalm",
+        "WayfarerRobe",
+        "WayfarerSleeve",
+        "WayfarerThumb"
+      ]
+    }
+  ],
+  "people": [
+    "Guest",
+    "Wayfarer"
+  ],
+  "camera": {
+    "eye": [
+      -1.492,
+      -9.471,
+      1.436
+    ],
+    "look": [
+      0.064,
+      -0.772,
+      2.358
+    ],
+    "lens": 29,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        0.6620661265000036,
+        -0.46829067484146597,
+        0.5851258736355843
+      ],
+      "key": [
+        3.58,
+        2.634,
+        1.457
+      ],
+      "sky_fill": [
+        0.642,
+        0.712,
+        0.891
+      ],
+      "horizon": [
+        1.061,
+        1.318,
+        1.822
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.504,
+      "haze": 0.009,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

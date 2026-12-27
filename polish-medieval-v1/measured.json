@@ -1,0 +1,244 @@
+{
+  "cloister": {
+    "ready_s": 1.2007,
+    "bytes": 6929216,
+    "sole_mm": 0.2147,
+    "centre": "Planks",
+    "min_view_m": 2.8267,
+    "grips_mm": {
+      "WalkerCandlestick": [
+        1.1732
+      ]
+    },
+    "cast": [
+      {
+        "actor": "Walker",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.1904,
+        "lowest_gap_mm": -0.2951,
+        "within_cm": 0.9753
+      },
+      {
+        "actor": "Walker",
+        "lift_mm": 23.6937,
+        "side": 1,
+        "nearest_mm": 0.141,
+        "lowest_gap_mm": 0.141,
+        "within_cm": 1.0
+      }
+    ]
+  },
+  "scriptorium": {
+    "ready_s": 0.3957,
+    "bytes": 8191728,
+    "sole_mm": 0.3486,
+    "centre": "Wall",
+    "min_view_m": 1.2265,
+    "grips_mm": {
+      "CopyistQuill": [
+        0.0275
+      ]
+    },
+    "cast": [
+      {
+        "actor": "Copyist",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0002,
+        "lowest_gap_mm": -0.0306,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Copyist",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0463,
+        "lowest_gap_mm": -0.1613,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Reader",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0011,
+        "lowest_gap_mm": 0.0011,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Reader",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0792,
+        "lowest_gap_mm": -0.3915,
+        "within_cm": 0.9753
+      }
+    ]
+  },
+  "nave": {
+    "ready_s": 0.3505,
+    "bytes": 15076016,
+    "sole_mm": 0.201,
+    "centre": "Apse",
+    "min_view_m": 5.0415,
+    "grips_mm": {},
+    "cast": [
+      {
+        "actor": "Observer",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0015,
+        "lowest_gap_mm": -0.1526,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Observer",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.1365,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Visitor",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.3573,
+        "lowest_gap_mm": 0.3573,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Visitor",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.1705,
+        "lowest_gap_mm": -0.197,
+        "within_cm": 0.9815
+      }
+    ]
+  },
+  "gate": {
+    "ready_s": 0.2577,
+    "bytes": 7786396,
+    "sole_mm": 0.2062,
+    "centre": "ShopPlaster",
+    "min_view_m": 6.616,
+    "grips_mm": {
+      "GuestStaff": [
+        0.4765
+      ]
+    },
+    "cast": [
+      {
+        "actor": "Guest",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0174,
+        "lowest_gap_mm": -0.0831,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Guest",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0146,
+        "lowest_gap_mm": -0.2119,
+        "within_cm": 0.9753
+      },
+      {
+        "actor": "Wayfarer",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0004,
+        "lowest_gap_mm": -0.0216,
+        "within_cm": 0.9259
+      },
+      {
+        "actor": "Wayfarer",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0355,
+        "lowest_gap_mm": 0.0355,
+        "within_cm": 1.0
+      }
+    ]
+  },
+  "ward": {
+    "ready_s": 0.3163,
+    "bytes": 8681504,
+    "sole_mm": 2.2659,
+    "centre": "Rest1BPosts",
+    "min_view_m": 2.106,
+    "grips_mm": {
+      "Bowl": [
+        1.4318,
+        1.4317
+      ]
+    },
+    "cast": [
+      {
+        "actor": "Helper",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0611,
+        "lowest_gap_mm": -0.2638,
+        "within_cm": 0.9506
+      },
+      {
+        "actor": "Helper",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0231,
+        "lowest_gap_mm": -0.4121,
+        "within_cm": 0.9691
+      }
+    ]
+  },
+  "tower": {
+    "ready_s": 0.1478,
+    "bytes": 7041084,
+    "sole_mm": 0.0,
+    "centre": "Deck",
+    "min_view_m": 4.8702,
+    "grips_mm": {
+      "CarrierBlock": [
+        0.0152,
+        0.0127
+      ]
+    },
+    "cast": [
+      {
+        "actor": "Carrier",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Carrier",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Mason",
+        "lift_mm": 0.0,
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Mason",
+        "lift_mm": 0.0,
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      }
+    ]
+  }
+}

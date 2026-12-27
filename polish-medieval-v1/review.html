@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六景・見くらべ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f5ebdd;background:#161b20;font:16px/1.6 system-ui,sans-serif}main{max-width:1800px;padding:1.6rem 2.5vw;margin:auto}header,nav,#pick{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+h1{font-size:1.4rem;letter-spacing:.08em;margin:.32rem 0}header{padding-bottom:.65rem;border-bottom:1px solid #49505a}nav{justify-content:flex-start}small{color:#e3c89e}p{margin:.9rem 0}button{color:#fcf7ee;background:#252c33;border:1px solid #53616d;border-radius:.25rem;font:inherit;cursor:pointer;padding:.44rem .95rem}button:focus-visible,button:hover,.on{background:#e8c691;color:#171a1e}.pair{display:grid;grid-template-columns:1fr 1fr;grid-gap:.8rem;margin:.8rem 0}figure{margin:0}img,video{width:100%;display:block;aspect-ratio:16/9;background:#0b1116}img{cursor:zoom-in}figcaption{margin-top:.5rem}#pick{justify-content:center}#pick button{min-width:8rem}dialog{color:#fff;background:#111519;max-width:98vw;padding:.55rem;border:1px solid #565d64}dialog::backdrop{background:#040709db}#detail{max-width:94vw;overflow:auto;max-height:79vh}#zoom{width:2560px;cursor:zoom-out}#score p{border-bottom:1px solid #414951;padding-bottom:.5rem}h2{font-size:1.21rem}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-bottom:1.7rem}.quiet{color:#c1cdd5}
+@media(max-width:850px){.pair,.gallery{grid-template-columns:1fr}button,#pick button{min-width:0;font-size:.93rem;padding:.4rem .65rem}#pick{position:sticky;bottom:0;background:#161b20;padding:.5rem 0}main{padding-top:.5rem}}
+</style>
+<main>
+<header><h1>六景・見くらべ</h1><nav><button id="again">版を隠して始める</button><button id="all">全3回の絵</button><button id="movie">動き 2本</button></nav></header>
+<div id="note"></div><div id="body"></div><div id="pick"></div><div id="score"></div>
+</main>
+<dialog id="modal"><nav><button id="close">閉じる</button><small>2倍表示　スクロールで移動</small></nav><div id="detail"><img id="zoom" alt="細部"></div></dialog>
+<script>
+const data=__DATA__, by=id=>document.getElementById(id)
+let choices=[],order=[],n=0
+function element(parent,tag,text){let o=document.createElement(tag);if(text)o.textContent=text;parent.append(o);return o}
+function panel(parent,what,label){let w=element(parent,'figure'),img=element(w,'img');img.alt=label;img.src=what;img.onclick=e=>{let x=e.offsetX/img.width,y=e.offsetY/img.height;by('zoom').src=what;by('modal').showModal();let a=by('detail');a.scrollLeft=x*2560-a.clientWidth/2;a.scrollTop=y*1440-a.clientHeight/2};element(w,'figcaption',label)}
+function clear(mode){for(let id of ['body','pick','score','note'])by(id).replaceChildren();for(let id of ['again','all','movie'])by(id).classList.toggle('on',id===mode);window.scrollTo(0,0)}
+function newStudy(){n=0;choices=[];order=data.map((entry,key)=>({key:key,rev:Math.random()<.5}));for(let i=order.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}next()}
+function next(){
+ clear('again')
+ if(n===6){result();return}
+ let v=order[n], pair=element(by('body'),'div');pair.className='pair'
+ element(by('note'),'p','第 '+(n+1)+' 組 ／ 6　いつ、どこで、何をしている場面だと思いますか。思い浮かべてから、様子がよく伝わる方を選んでください。')
+ element(by('note'),'small','絵を押すと2倍で確認できます。答えの保存と外部送信はありません。')
+ for(let side=0;side<2;side++){let file=data[v.key].images[Number(Boolean(side)!==v.rev)*2];panel(pair,file,'AB'[side])}
+ for(const [label,i] of [['A を選ぶ',0],['差がない',-1],['B を選ぶ',1]])element(by('pick'),'button',label).onclick=()=>{choices.push(i);n++;next()}
+}
+function result(){
+ let count=0,ties=0
+ order.forEach((v,i)=>{let name=data[v.key].label,answer=v.rev?0:1,choice=choices[i];count+=Number(choice===answer);ties+=Number(choice<0)
+ element(by('score'),'p',(i+1)+'　'+name+'　　選択 '+(choice<0?'同じ':'AB'[choice])+'　　3回目は '+'AB'[answer])})
+ element(by('note'),'h2','3回目を選択　'+count+' ／ 6　　　同じ　'+ties)
+ element(by('note'),'small','主に13～14世紀の西欧を想定した試作です。初めに思い浮かべた内容と以下を比べてください。')
+}
+by('again').onclick=newStudy
+by('movie').onclick=()=>{clear('movie');let p=element(by('body'),'div');p.className='pair';for(let q of data.filter(x=>x.movie)){let a=element(p,'figure');let v=element(a,'video');v.controls=true;v.preload='metadata';v.poster=q.images[2];v.src=q.movie;element(a,'figcaption',q.label+'　5秒・無音')}}
+by('all').onclick=()=>{clear('all');for(let q of data){element(by('body'),'h2',q.label);let p=element(by('body'),'div');p.className='gallery';q.images.forEach((f,i)=>panel(p,f,i+1+'回目'))}}
+by('close').onclick=by('zoom').onclick=()=>by('modal').close()
+newStudy()
+</script></html>

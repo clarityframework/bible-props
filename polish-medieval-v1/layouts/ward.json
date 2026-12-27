@@ -1,0 +1,406 @@
+{
+  "name": "ward",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Room",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Beam",
+        "Border",
+        "Brace",
+        "Ceiling",
+        "Floor",
+        "Gable",
+        "Lattice",
+        "Mullion",
+        "Plinth",
+        "Screed",
+        "Sill",
+        "Tie",
+        "Wall",
+        "Windows"
+      ]
+    },
+    {
+      "part": "Occupied",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "OccupiedBack",
+        "OccupiedBlanket",
+        "OccupiedBoards",
+        "OccupiedKnob",
+        "OccupiedMattress",
+        "OccupiedPillow",
+        "OccupiedPosts"
+      ]
+    },
+    {
+      "part": "Rest0B",
+      "xyz_m": [
+        -2.696,
+        1.612,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest0BBack",
+        "Rest0BBlanket",
+        "Rest0BBoards",
+        "Rest0BKnob",
+        "Rest0BMattress",
+        "Rest0BPillow",
+        "Rest0BPosts"
+      ]
+    },
+    {
+      "part": "Rest0A",
+      "xyz_m": [
+        2.696,
+        1.612,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest0ABack",
+        "Rest0ABlanket",
+        "Rest0ABoards",
+        "Rest0AKnob",
+        "Rest0AMattress",
+        "Rest0APillow",
+        "Rest0APosts"
+      ]
+    },
+    {
+      "part": "Rest1B",
+      "xyz_m": [
+        -2.696,
+        4.086,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest1BBack",
+        "Rest1BBlanket",
+        "Rest1BBoards",
+        "Rest1BKnob",
+        "Rest1BMattress",
+        "Rest1BPillow",
+        "Rest1BPosts"
+      ]
+    },
+    {
+      "part": "Rest1A",
+      "xyz_m": [
+        2.696,
+        4.086,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest1ABack",
+        "Rest1ABlanket",
+        "Rest1ABoards",
+        "Rest1AKnob",
+        "Rest1AMattress",
+        "Rest1APillow",
+        "Rest1APosts"
+      ]
+    },
+    {
+      "part": "Rest2B",
+      "xyz_m": [
+        -2.696,
+        6.5600000000000005,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest2BBack",
+        "Rest2BBlanket",
+        "Rest2BBoards",
+        "Rest2BKnob",
+        "Rest2BMattress",
+        "Rest2BPillow",
+        "Rest2BPosts"
+      ]
+    },
+    {
+      "part": "Rest2A",
+      "xyz_m": [
+        2.696,
+        6.5600000000000005,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Rest2ABack",
+        "Rest2ABlanket",
+        "Rest2ABoards",
+        "Rest2AKnob",
+        "Rest2AMattress",
+        "Rest2APillow",
+        "Rest2APosts"
+      ]
+    },
+    {
+      "part": "RestRear",
+      "xyz_m": [
+        0.768,
+        6.311,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "RestRearBack",
+        "RestRearBlanket",
+        "RestRearBoards",
+        "RestRearKnob",
+        "RestRearMattress",
+        "RestRearPillow",
+        "RestRearPosts"
+      ]
+    },
+    {
+      "part": "Helper",
+      "xyz_m": [
+        -0.849,
+        0.562,
+        0
+      ],
+      "yaw_deg": 90,
+      "scale": [
+        0.9647058823529412,
+        0.9647058823529412,
+        0.9647058823529412
+      ],
+      "nodes": [
+        "HelperBelt",
+        "HelperBootL",
+        "HelperBootR",
+        "HelperCoif",
+        "HelperEye",
+        "HelperFace",
+        "HelperFinger",
+        "HelperHair",
+        "HelperHand",
+        "HelperHood",
+        "HelperLegL",
+        "HelperLegR",
+        "HelperNeck",
+        "HelperPalm",
+        "HelperRobe",
+        "HelperSleeve",
+        "HelperThumb",
+        "HelperVeil"
+      ]
+    },
+    {
+      "part": "Supplies",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Bowl",
+        "Braid",
+        "Broth",
+        "Candle",
+        "CandleFlame",
+        "Cover",
+        "Cross",
+        "Pitcher",
+        "Stool",
+        "Table",
+        "Wax",
+        "WaxFlame"
+      ]
+    },
+    {
+      "part": "Patient",
+      "xyz_m": [
+        0,
+        0.703,
+        0.766
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "PatientBody",
+        "PatientEye",
+        "PatientFace",
+        "PatientHair",
+        "PatientHead",
+        "PatientNeck"
+      ]
+    }
+  ],
+  "people": [
+    "Helper"
+  ],
+  "camera": {
+    "eye": [
+      1.336,
+      -1.573,
+      1.583
+    ],
+    "look": [
+      -0.285,
+      0.555,
+      1.097
+    ],
+    "lens": 37,
+    "sensor_width": 36
+  },
+  "lamps": [
+    {
+      "part": "Wax",
+      "xyz": [
+        -0.903,
+        8.146999999999998,
+        1.299
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        -1.1139999999999999,
+        8.146999999999998,
+        1.412
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        0.26299999999999996,
+        8.146999999999998,
+        1.299
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Wax",
+      "xyz": [
+        0.4739999999999999,
+        8.146999999999998,
+        1.412
+      ],
+      "power": 0.288
+    },
+    {
+      "part": "Candle",
+      "xyz": [
+        0.778,
+        0.611,
+        0.8979999999999999
+      ],
+      "power": 0.498
+    }
+  ],
+  "lighting": [
+    {
+      "sun": [
+        0.9763925779901038,
+        -0.009763925779901038,
+        0.21578275973581293
+      ],
+      "key": [
+        1.456,
+        1.138,
+        0.974
+      ],
+      "sky_fill": [
+        0.838,
+        0.877,
+        0.992
+      ],
+      "horizon": [
+        1.104,
+        1.148,
+        1.196
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.824,
+      "haze": 0.007,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ],
+  "resting_people": [
+    "Patient"
+  ]
+}
