@@ -1,0 +1,58 @@
+{
+  "name": "path",
+  "kind": "place",
+  "ja": "香料を運ぶ道",
+  "words": [
+    "香料を運ぶ道",
+    "path"
+  ],
+  "module": "scenes.py",
+  "call": "make('path')",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    320.0,
+    61.91493225097656,
+    10.411829948425293
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      -1.67,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.361,
+        -3.28,
+        1.022
+      ],
+      "look": [
+        0,
+        1.1,
+        0.95
+      ],
+      "lens": 34,
+      "hour": "night",
+      "says": "香料を運ぶ道"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.2584643425963534,
+      0.9646020585144796,
+      0.052335956242943835
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/path.glb, procedural forms. MIT licence."
+}

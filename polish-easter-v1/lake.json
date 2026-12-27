@@ -1,0 +1,215 @@
+{
+  "name": "lake",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    340.0,
+    88.39468383789062,
+    10.56135082244873
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "lake",
+      "role": "water",
+      "at": [
+        0.0,
+        5.0,
+        0.0003
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "ridge",
+      "role": "terrain",
+      "at": [
+        0.0,
+        66.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "embers",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "board",
+      "role": "prop",
+      "at": [
+        0.656,
+        -0.112,
+        0.0
+      ],
+      "yaw_deg": -9,
+      "scale": 1.0
+    },
+    {
+      "name": "bread",
+      "role": "prop",
+      "at": [
+        0.664,
+        -0.123,
+        0.042
+      ],
+      "yaw_deg": -13,
+      "scale": 1.0
+    },
+    {
+      "name": "fish",
+      "role": "prop",
+      "at": [
+        0.016,
+        0.0,
+        0.111
+      ],
+      "yaw_deg": -11,
+      "scale": 1.0
+    },
+    {
+      "name": "roast-stick",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": -11,
+      "scale": 1.0
+    },
+    {
+      "name": "distant0",
+      "role": "person",
+      "at": [
+        4.16,
+        4.31,
+        0.0
+      ],
+      "yaw_deg": 15,
+      "scale": 0.98
+    },
+    {
+      "name": "distant1",
+      "role": "person",
+      "at": [
+        5.48,
+        4.31,
+        0.0
+      ],
+      "yaw_deg": -17,
+      "scale": 0.98
+    },
+    {
+      "name": "shingle",
+      "role": "gravel",
+      "at": [
+        0.0,
+        4.903,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "stones",
+      "role": "gravel",
+      "at": [
+        0.0,
+        1.972,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "rushes",
+      "role": "herbs",
+      "at": [
+        -1.771,
+        3.814,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "shoregrass",
+      "role": "herbs",
+      "at": [
+        2.087,
+        0.82,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    }
+  ],
+  "camera": {
+    "eye": [
+      -0.648,
+      -1.516,
+      0.877
+    ],
+    "look": [
+      0.324,
+      0.179,
+      0.479
+    ],
+    "lens": 27
+  },
+  "sky": "first",
+  "light": {
+    "sun": [
+      0.19008290954232634,
+      0.9778917956532961,
+      0.08715574274765817
+    ],
+    "lamps": [
+      [
+        0.01,
+        0.02,
+        0.142
+      ]
+    ],
+    "key": [
+      2.26,
+      1.16,
+      0.51
+    ],
+    "fill": [
+      0.309,
+      0.35,
+      0.41
+    ],
+    "strength": 0.483
+  },
+  "haze": 0.048,
+  "stand": [
+    [
+      -1.2,
+      1.2,
+      0
+    ]
+  ]
+}

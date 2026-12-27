@@ -1,0 +1,58 @@
+{
+  "name": "opening",
+  "kind": "place",
+  "ja": "岩室の内から見る朝",
+  "words": [
+    "岩室の内から見る朝",
+    "opening"
+  ],
+  "module": "scenes.py",
+  "call": "make('opening')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    320.0,
+    52.26089859008789,
+    10.411829948425293
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.831,
+      2.732,
+      -90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.522,
+        2.596,
+        0.691
+      ],
+      "look": [
+        -0.025,
+        0,
+        0.645
+      ],
+      "lens": 43,
+      "hour": "day",
+      "says": "岩室の内から見る朝"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.5618427259867129,
+      -0.7455904800857617,
+      0.35836794954530027
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/opening.glb, procedural forms. MIT licence."
+}

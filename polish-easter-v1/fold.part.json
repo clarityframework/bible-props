@@ -1,0 +1,58 @@
+{
+  "name": "fold",
+  "kind": "place",
+  "ja": "別に置いた小さな布",
+  "words": [
+    "別に置いた小さな布",
+    "fold"
+  ],
+  "module": "scenes.py",
+  "call": "make('fold')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    7.5,
+    5.0,
+    2.79591965675354
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -0.822,
+      60
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.41,
+        -1.517,
+        1.429
+      ],
+      "look": [
+        0.069,
+        -0.06,
+        0.602
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "別に置いた小さな布"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.5618427259867129,
+      -0.7455904800857617,
+      0.35836794954530027
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/fold.glb, procedural forms. MIT licence."
+}

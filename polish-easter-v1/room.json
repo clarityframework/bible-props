@@ -1,0 +1,215 @@
+{
+  "name": "room",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    6.199999809265137,
+    5.0,
+    3.322000026702881
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "walls",
+      "role": "structure",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "closed-door",
+      "role": "prop",
+      "at": [
+        0.0,
+        2.26,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "stool0",
+      "role": "prop",
+      "at": [
+        -1.509,
+        0.61,
+        0.0
+      ],
+      "yaw_deg": -94,
+      "scale": 1.0
+    },
+    {
+      "name": "seated0",
+      "role": "person",
+      "at": [
+        -1.509,
+        0.61,
+        0.0
+      ],
+      "yaw_deg": -94,
+      "scale": 1
+    },
+    {
+      "name": "stool1",
+      "role": "prop",
+      "at": [
+        1.556,
+        0.92,
+        0.0
+      ],
+      "yaw_deg": 81,
+      "scale": 1.0
+    },
+    {
+      "name": "seated1",
+      "role": "person",
+      "at": [
+        1.556,
+        0.92,
+        0.0
+      ],
+      "yaw_deg": 81,
+      "scale": 1
+    },
+    {
+      "name": "stool2",
+      "role": "prop",
+      "at": [
+        1.371,
+        -0.748,
+        0.0
+      ],
+      "yaw_deg": 32,
+      "scale": 1.0
+    },
+    {
+      "name": "seated2",
+      "role": "person",
+      "at": [
+        1.371,
+        -0.748,
+        0.0
+      ],
+      "yaw_deg": 32,
+      "scale": 1
+    },
+    {
+      "name": "low-table",
+      "role": "prop",
+      "at": [
+        -0.204,
+        0.027,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "cup",
+      "role": "prop",
+      "at": [
+        0.034,
+        -0.126,
+        0.384
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "oil-dish",
+      "role": "prop",
+      "at": [
+        -0.508,
+        -0.114,
+        0.384
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "wicklight",
+      "role": "fire",
+      "at": [
+        -0.437,
+        -0.114,
+        0.41700000000000004
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "pitcher",
+      "role": "prop",
+      "at": [
+        0.246,
+        0.112,
+        0.384
+      ],
+      "yaw_deg": 0,
+      "scale": 1
+    }
+  ],
+  "camera": {
+    "eye": [
+      -0.881,
+      -2.41,
+      1.132
+    ],
+    "look": [
+      0.026,
+      0.53,
+      0.893
+    ],
+    "lens": 24
+  },
+  "sky": "quiet",
+  "light": {
+    "sun": [
+      0.03386283249961966,
+      -0.9697046483360623,
+      0.24192189559966773
+    ],
+    "lamps": [
+      [
+        -0.437,
+        -0.114,
+        0.44447000000000003
+      ]
+    ],
+    "key": [
+      0.069,
+      0.126,
+      0.231
+    ],
+    "fill": [
+      0.101,
+      0.133,
+      0.222
+    ],
+    "strength": 0.791
+  },
+  "haze": 0.009,
+  "stand": [
+    [
+      0.098,
+      1.456,
+      -90
+    ]
+  ]
+}
