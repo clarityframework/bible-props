@@ -183,9 +183,12 @@ struct Actor{
             if((seated||shawl)&&v>=cap)color=a.mantle;
             if(!seated){
                 float belt=clamp(.37f*a.belt,.016f,.045f);
-                if(abs(v-.551f)<belt)color=a.band;
-                if(shawl&&abs(v-cap)<.04f)color=mix(a.band,a.mantle,.28f);
-                if(shawl&&abs(s-.28f)<.232f&&v>.38f)color=a.mantle;
+                if(abs(v-.551f)<belt)color=mix(a.band,a.robe,.56f);
+                if(shawl&&abs(v-cap)<.04f)color=mix(a.band,a.mantle,.7f);
+                if(shawl && c>0){
+                    float width=smooth((.229f-abs(s-.28f))*16.f)*smooth((v-.423f)*11.f);
+                    color=mix(color,a.mantle,width);
+                }
             }
             if(j==0||(j==1&&variant%3==1))color=mix(color,a.band,.63f);
             float hemLight=.67f+.31f*v+.054f*sinf(phi*21+a.seed)+.13f*cosf(12*phi+v*3)+2*F;
@@ -366,6 +369,7 @@ struct Actor{
         }else {m.part=12;face(neck,extent);}
         m.part=7;
         for(int i=0;i<2;i++){
+            m.part=7;
             V foot=p.foot[i];
             V toe=mood==0?unit(V{(i?.77f:-.77f),1.f,0}):Y;
             V crossFoot=cross(toe,Z);
@@ -379,12 +383,13 @@ struct Actor{
                 return Vertex{pos,{},col,0};});
             if(!seated){
                 // Complete the legs under the clothes. The original crowd mesh ended just inside the hem.
+                m.part=15;
                 V ball=foot+Z*.044f;
-                V knee={foot.x,.034f+foot.y*.51f,hip*.511f};
-                V top={foot.x*.77f,.012f,hip+.032f};
-                m.tube({ball,ball+Z*.131f,knee-Z*.133f,knee,top},.033f,.082f,a.skin,12,.017f,a.phase,Flesh);
+                V knee={foot.x*.824f,.028f+foot.y*.41f,hip*.511f};
+                V top={collar.x*.683f+foot.x*.523f*width,collar.y*.693f,hip+.032f};
+                m.tube({ball,ball+Z*.131f,knee-Z*.133f,knee,top},.032f,.064f*width,a.skin,12,.017f,a.phase,Flesh);
                 j[51+i]=knee;j[53+i]=top;
-                if(i==1)ellipsoid(m,{0,.012f,hip+.033f},{.143f,.115f,.125f},a.robe*.68f,Garment,16);
+                if(i==1)ellipsoid(m,{collar.x*.683f,collar.y*.693f,hip+.033f},{.119f*width,.084f*width,.109f},a.robe*.68f,Garment,16);
             }
         }
     }

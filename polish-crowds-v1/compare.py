@@ -69,7 +69,9 @@ body{background:#141716;color:#eee;font:17px/1.65 sans-serif;margin:4vw;max-widt
             if f == "README.md":
                 z.writestr(
                     f,
-                    (ROOT / f).read_text().replace("preview/gathering.zip", "index.html"),
+                    (ROOT / f)
+                    .read_text()
+                    .replace("preview/gathering.zip", "index.html"),
                 )
             else:
                 z.write(ROOT / f, f)

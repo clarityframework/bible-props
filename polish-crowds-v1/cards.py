@@ -8,13 +8,13 @@ from pathlib import Path
 import numpy as np
 
 from geometry import NAMES, ROOT, export
+from measure import floor, gap, intersect
 from render import load, titles
 
 
-from measure import floor, gap, intersect
+def surface_z(tris, x, y):
+    return -gap(tris, np.array([x, y, 0]))
 
-def surface_z(tris,x,y):
-    return -gap(tris,np.array([x,y,0]))
 
 def ground(x, y, name="hill"):
     return surface_z(floor(load(name)), x, y)
@@ -87,16 +87,16 @@ def ray(scene):
             hits.append((float(dist[i]), n, NAMES[f[i, 3]]))
     h = min(hits, default=(1e3, "clear", "sky"))
     print("centre", h, "to subject", round(D, 3))
-    assert h[0] > 0.55 * D and h[1].startswith(("actor-","oil-","ground","paving"))
+    assert h[0] > 0.55 * D and h[1].startswith(("actor-", "oil-", "ground", "paving"))
     return h
 
 
 def card(s):
     key = s["id"]
     c = s["camera"]
-    if key in ("apart","lamps"):
-        subject=s["actors"][0 if key=="apart" else 3]
-        c=dict(c,look=np.mean(subject["joints"][:2],0).tolist())
+    if key in ("apart", "lamps"):
+        subject = s["actors"][0 if key == "apart" else 3]
+        c = dict(c, look=np.mean(subject["joints"][:2], 0).tolist())
     k = list(titles).index(key)
     hour = ["day", "day", "night"][k]
     pos = [[0, 1.2, 90], [0, -3, 90], [0, -7.5, 90]][k]
@@ -119,7 +119,10 @@ def card(s):
         "ground": f"cards.ground(x,y,'{key}')",
         "stand": [pos],
         "views": [{**c, "hour": hour, "says": titles[key]}],
-        "light": {"sun": s["light"]["sun"], "lamps": [a["center"] for a in s["light"]["lamps"]]},
+        "light": {
+            "sun": s["light"]["sun"],
+            "lamps": [a["center"] for a in s["light"]["lamps"]],
+        },
         "never": ["顔の接写、群衆全体の歩行、人物や遺構の特定"],
         "from": "See 使った部品.csv and SOURCES.md for assembly rights, CMU and MIT notices.",
     }
@@ -140,7 +143,7 @@ def check(name, write=False, out=None):
     scene = load(row["name"])
     assert row == card(scene)
     tri = floor(scene)
-    scene["camera"]=row["views"][0]
+    scene["camera"] = row["views"][0]
     ray(scene)
     for x, y, angle in row["stand"]:
         z = ground(x, y, name)
@@ -149,8 +152,9 @@ def check(name, write=False, out=None):
         delta = max(abs(surface_z(tri, a, b) - c) for a, b, c in pts)
         print(name, "height", z, "foot mm", 1000 * float(delta), flush=True)
         assert delta < 0.01
-        for k,mesh in scene["meshes"].items():
-            if k not in ("ground","paving"):assert not intersect(proxy,mesh),k
+        for k, mesh in scene["meshes"].items():
+            if k not in ("ground", "paving"):
+                assert not intersect(proxy, mesh), k
         if out:
             out.mkdir(exist_ok=True, parents=True)
             models = {n: (v, f) for n, (v, f) in scene["meshes"].items()}

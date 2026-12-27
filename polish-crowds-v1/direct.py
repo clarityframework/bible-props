@@ -1,9 +1,9 @@
 """Continuous time score for listeners. Lengths are in m and angles in radians."""
 
-import numpy as np
 from math import pi
 from pathlib import Path
-import json
+
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 FPS = 24
@@ -16,12 +16,35 @@ PERIOD = 2.4
 FIELDS = "x y bearing height bulk age female hair beard variant skinR skinG skinB hairR hairG hairB beardR beardG beardB robeR robeG robeB mantleR mantleG mantleB bandR bandG bandB headWidth bridge chin eyeGap forehead seed role delay bank phase seat floor clothWidth clothDrop sleeve belt hanger hue".split()
 KEYS = "travel yaw tilt bow side breath hand open blink eyes footLX footLY footLZ footRX footRY footRZ arms sway lip engaged lean rock twist anger surprise rub look leave".split()
 LANDMARKS = "pelvis collar chin nose eyeL eyeR shoulderL shoulderR elbowL elbowR wristL wristR handL handR soleL soleR support crown".split()
-TASKS = ["listen", "nod", "rub", "whisper", "reply", "lean", "cradle", "shift", "glance", "exit", "infant"]
-CASES = [("ground", 8), ("stand", 30), ("terrace", 200), ("hall", 80), ("gate", 8), ("stand", 200)]
+TASKS = [
+    "listen",
+    "nod",
+    "rub",
+    "whisper",
+    "reply",
+    "lean",
+    "cradle",
+    "shift",
+    "glance",
+    "exit",
+    "infant",
+]
+CASES = [
+    ("ground", 8),
+    ("stand", 30),
+    ("terrace", 200),
+    ("hall", 80),
+    ("gate", 8),
+    ("stand", 200),
+]
 
 
 def color(h, f=1.0):
-    return (np.clip(np.array(list(bytes.fromhex(h))) / 255, 0, 1) ** 2 * f).clip(0, 1).tolist()
+    return (
+        (np.clip(np.array(list(bytes.fromhex(h))) / 255, 0, 1) ** 2 * f)
+        .clip(0, 1)
+        .tolist()
+    )
 
 
 def patterns(r):
@@ -60,7 +83,16 @@ def patterns(r):
         ]
         # Clothing and hair parameters shared by all instances of a prototype.
         group.append(
-            (row, [u(0.864, 1.047), u(0.64, 0.782), u(0.52, 0.96), u(0.054, 0.117), int(j % 3 != 0)])
+            (
+                row,
+                [
+                    u(0.864, 1.047),
+                    u(0.64, 0.782),
+                    u(0.52, 0.96),
+                    u(0.054, 0.117),
+                    int(j % 3 != 0),
+                ],
+            )
         )
     return group
 
@@ -125,7 +157,9 @@ def layout(k, n, seed):
     h = 0.44 if k == "terrace" else 0.446 if k == "hall" else 0.0
     if has_baby:
         x, y, z, yaw = (np.append(v, v[host]) for v in (x, y, z, yaw))
-    dist, delay, ranks = distance_delays(np.stack([x, y, z + h + (0.745 if seated else 1.564)], axis=1))
+    dist, delay, ranks = distance_delays(
+        np.stack([x, y, z + h + (0.745 if seated else 1.564)], axis=1)
+    )
     roles = r.choice([0, 1, 2, 5, 7, 8], N, p=[0.27, 0.23, 0.094, 0.122, 0.134, 0.15])
     roles[0:4] = [3, 4, 2, 1]
     for j in range(1, 1 + (N - 1) // ncol):
@@ -205,7 +239,11 @@ def layout(k, n, seed):
     for i in range(n):
         if not np.any((result[:, 9] == result[i, 9]) & near[i]):
             continue
-        j = i if i != host else int(np.flatnonzero((result[:, 9] == result[i, 9]) & near[i])[0])
+        j = (
+            i
+            if i != host
+            else int(np.flatnonzero((result[:, 9] == result[i, 9]) & near[i])[0])
+        )
         used = set(result[near[j], 9])
         tag = next(t for t in range(len(pool)) if t not in used)
         result[j, 3:34] = pool[tag][0]
@@ -233,7 +271,8 @@ def clock(t, group):
     return (
         c * PERIOD
         + group * PERIOD / 6
-        + (start(q - 0.48) - start(q - PERIOD + 0.154)) * (PERIOD / (PERIOD - 0.48 - 0.154))
+        + (start(q - 0.48) - start(q - PERIOD + 0.154))
+        * (PERIOD / (PERIOD - 0.48 - 0.154))
     )
 
 
@@ -250,7 +289,10 @@ def score(profiles, kind, times, mood="sequence"):
     age = clock(t, group)
     cues = [age - clock(c + delay, group) for c in CUES]
     if mood != "sequence":
-        cues = [cues[0] if i == MOODS.index(mood) else -np.ones_like(age) * 4 for i in range(4)]
+        cues = [
+            cues[0] if i == MOODS.index(mood) else -np.ones_like(age) * 4
+            for i in range(4)
+        ]
     q, s, g, e = cues
     quiet = pulse(q, 0.48, 0.411, 0.644)
     shock = pulse(s, 0.372 * dur + 0.419, 0.31, 0.89)
@@ -269,10 +311,15 @@ def score(profiles, kind, times, mood="sequence"):
     brow = shock * (0.83 + 0.12 * np.sin(phase))
     rock = (role == 6) * np.sin(wave * 1.577)
     side = (
-        0.037 * periodic + 0.009 * incline + turn * (0.062 * talk + 0.044 * glance) + 0.027 * sign * anger
+        0.037 * periodic
+        + 0.009 * incline
+        + turn * (0.062 * talk + 0.044 * glance)
+        + 0.027 * sign * anger
     )
     if kind == 4:
-        side += np.where(np.arange(len(phase)) % 2 == 0, -1.0, 1.0) * (0.036 + 0.041 * periodic)
+        side += np.where(np.arange(len(phase)) % 2 == 0, -1.0, 1.0) * (
+            0.036 + 0.041 * periodic
+        )
     yaw = (
         0.147 * np.sin(phase * 1.743 + age * 1.738)
         + turn * (0.75 * talk + 0.502 * glance)
@@ -290,7 +337,9 @@ def score(profiles, kind, times, mood="sequence"):
         - 0.112 * leave
         + 0.149 * rub
     )
-    sway = 0.384 * periodic + 0.093 * incline + 0.14 * sign * shock + 0.233 * sign * leave
+    sway = (
+        0.384 * periodic + 0.093 * incline + 0.14 * sign * shock + 0.233 * sign * leave
+    )
     breath = 0.0091 * np.sin(wave * 0.86) + 0.0034 * incline + 0.0069 * shock
     hand = (
         anger * (0.56 + 0.425 * np.sin(phase * 6.1))
@@ -298,7 +347,9 @@ def score(profiles, kind, times, mood="sequence"):
         + quiet * 0.063
     )
     eyes = 0.375 * np.sin(wave * 1.416) + 0.27 * turn * glance
-    blink = pulse((age + phase) % (3.106 + 0.437 * np.sin(phase)) - 0.118, 0.096, 0.023, 0.122)
+    blink = pulse(
+        (age + phase) % (3.106 + 0.437 * np.sin(phase)) - 0.118, 0.096, 0.023, 0.122
+    )
     lip = (0.37 + 0.307 * np.sin(wave * 6.54)) * (talk + 0.58 * anger) + 0.792 * shock
     lean = (
         0.024 * np.sin(wave * 1.63)
@@ -315,12 +366,18 @@ def score(profiles, kind, times, mood="sequence"):
         advance *= 0
     steps = advance * exit_actor
     travel = 0.513 * ease(steps / 1.39)
-    stride = np.sin(2 * np.pi * steps / 1.19) * np.sin(np.pi * np.clip(steps / 1.415, 0, 1)) ** 2
+    stride = (
+        np.sin(2 * np.pi * steps / 1.19)
+        * np.sin(np.pi * np.clip(steps / 1.415, 0, 1)) ** 2
+    )
     arms = 0.231 * stride
     sway += 0.207 * stride
     yaw -= sign * 0.457 * leave * exit_actor
     twist = (
-        turn * 0.21 * talk + sign * 0.185 * anger + sign * 0.391 * leave * (~exit_actor) + 0.063 * periodic
+        turn * 0.21 * talk
+        + sign * 0.185 * anger
+        + sign * 0.391 * leave * (~exit_actor)
+        + 0.063 * periodic
     )
 
     def ground_foot(j):

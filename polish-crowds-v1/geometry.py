@@ -10,7 +10,9 @@ from scipy.spatial.transform import Rotation
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "models"
 BASIS = np.array([[1, 0, 0], [0, 0, -1], [0, 1, 0]], "f")
-NAMES="Soil Stone Wood Leaf Ceramic Flame Plaster Textile Skin Hair Robe Sandal Sash Eye".split()
+NAMES = "Soil Stone Wood Leaf Ceramic Flame Plaster Textile Skin Hair Robe Sandal Sash Eye".split()
+
+
 def layers(path):
     b = path.read_bytes()
     n = struct.unpack_from("<I", b, 12)[0]
@@ -84,7 +86,7 @@ def combine(groups):
     return np.vstack(vv), np.vstack(ff)
 
 
-def export(path,layers,tracks=None,actors=None):
+def export(path, layers, tracks=None, actors=None):
     j = {
         "asset": {"version": "2.0", "generator": "Hillside assembly"},
         "scenes": [{"nodes": []}],
@@ -130,9 +132,9 @@ def export(path,layers,tracks=None,actors=None):
         assert np.isfinite(v).all() and f[:, :3].max() < len(v)
         c = np.full((len(v), 4), 255, "u1")
         c[:, :3] = np.rint(np.clip(v[:, 6:9], 0, 1) * 255)
-        pivot = tracks[name][0][0] if tracks and name in tracks else np.zeros(3,'f')
+        pivot = tracks[name][0][0] if tracks and name in tracks else np.zeros(3, "f")
         a = {
-            "POSITION": array((v[:, :3] @ BASIS-pivot).astype('f'), False, True),
+            "POSITION": array((v[:, :3] @ BASIS - pivot).astype("f"), False, True),
             "NORMAL": array(v[:, 3:6] @ BASIS),
             "COLOR_0": array(c),
         }
@@ -163,37 +165,63 @@ def export(path,layers,tracks=None,actors=None):
             {"name": name, "mesh": add("meshes", {"name": name, "primitives": prim})},
         )
         if tracks and name in tracks:
-            j['nodes'][node]['translation']=pivot.tolist()
+            j["nodes"][node]["translation"] = pivot.tolist()
         j["scenes"][0]["nodes"].append(node)
     if actors:
         # Named attachment locators are measured on the actual baked pose.
-        for k,q in enumerate(actors):
-            pts=np.array(q["joints"])@BASIS
-            pins={"hips":0,"neck":18}
-            for i,side in enumerate(["left","right"]):
-                pins.update({side+"_arm":6+i,side+"_elbow":8+i,side+"_hand":10+i,side+"_foot":14+i})
-                if len(pts)>19:
-                    pins[side+"_knee"]=51+i
-                    pins[side+"_hip"]=53+i
-                    for b,label in enumerate(["index","middle","ring","pinky"]):
-                        for h in range(4): pins[side+"_"+label+"_"+str(h+1)]=19+i*16+b*4+h
-            for label,i in pins.items():
-                item=add("nodes",dict(name=label+f"_{k:03}" if label=="hips" else f"{k:03}_"+label,translation=pts[i].tolist()))
+        for k, q in enumerate(actors):
+            pts = np.array(q["joints"]) @ BASIS
+            pins = {"hips": 0, "neck": 18}
+            for i, side in enumerate(["left", "right"]):
+                pins.update(
+                    {
+                        side + "_arm": 6 + i,
+                        side + "_elbow": 8 + i,
+                        side + "_hand": 10 + i,
+                        side + "_foot": 14 + i,
+                    }
+                )
+                if len(pts) > 19:
+                    pins[side + "_knee"] = 51 + i
+                    pins[side + "_hip"] = 53 + i
+                    for b, label in enumerate(["index", "middle", "ring", "pinky"]):
+                        for h in range(4):
+                            pins[side + "_" + label + "_" + str(h + 1)] = (
+                                19 + i * 16 + b * 4 + h
+                            )
+            for label, i in pins.items():
+                item = add(
+                    "nodes",
+                    dict(
+                        name=label + f"_{k:03}"
+                        if label == "hips"
+                        else f"{k:03}_" + label,
+                        translation=pts[i].tolist(),
+                    ),
+                )
                 j["scenes"][0]["nodes"].append(item)
     if tracks:
         off = len(j["bufferViews"])
-        time=array(np.arange(121,dtype='f')/24,True,True)
-        j['accessors'][time].update(min=[0],max=[5])
-        anim=dict(name='Attention',channels=[],samplers=[])
-        for idx,node in enumerate(j['nodes']):
-            if node['name'] not in tracks:continue
-            t,q=tracks[node['name']]
-            for ch,value in (('translation',t),('rotation',q)):
-                r=len(anim['samplers'])
-                anim['samplers'].append(dict(input=time,output=array(value.astype('f')),interpolation='LINEAR'))
-                anim['channels'].append(dict(sampler=r,target=dict(node=idx,path=ch)))
-        j['animations']=[anim]
-        for b in j['bufferViews'][off:]: b.pop('target',None)
+        time = array(np.arange(121, dtype="f") / 24, True, True)
+        j["accessors"][time].update(min=[0], max=[5])
+        anim = dict(name="Attention", channels=[], samplers=[])
+        for idx, node in enumerate(j["nodes"]):
+            if node["name"] not in tracks:
+                continue
+            t, q = tracks[node["name"]]
+            for ch, value in (("translation", t), ("rotation", q)):
+                r = len(anim["samplers"])
+                anim["samplers"].append(
+                    dict(
+                        input=time,
+                        output=array(value.astype("f")),
+                        interpolation="LINEAR",
+                    )
+                )
+                anim["channels"].append(dict(sampler=r, target=dict(node=idx, path=ch)))
+        j["animations"] = [anim]
+        for b in j["bufferViews"][off:]:
+            b.pop("target", None)
     stream.extend(b"\0" * (-len(stream) % 4))
     j["buffers"] = [{"byteLength": len(stream)}]
     meta = json.dumps(j, separators=(",", ":"), allow_nan=False).encode()
