@@ -3,7 +3,7 @@ Use --crops for enlarged stills and an index of the darkest highlights and shado
 """
 import argparse
 from pathlib import Path
-from PIL import Image,ImageOps
+from PIL import Image,ImageFilter
 import numpy as np
 from audit import ROOT,scale
 def develop(frame,moon):
@@ -20,6 +20,8 @@ def proof(room,folder,crops=None):
         views=CELL;lights=['morning','noon','moon']
     else:
         from hall_light import VIEWS
+        from daylight import Sunlight
+        sun=Sunlight()
         views=VIEWS;lights=['white']
     path=ROOT/room/'views'
     path.mkdir(exist_ok=True)
@@ -30,7 +32,12 @@ def proof(room,folder,crops=None):
             dest=path/(name+'.jpg')
             with Image.open(folder/(name+'.png')) as frame:
                 assert frame.size==(1920,1080)
-                develop(frame.convert('RGB'),key=='moon').save(dest,quality=94,subsampling=0,optimize=True)
+                rgb=frame.convert('RGB')
+                if room=='hall':
+                    # At wide angles retain the thin edges of the inlays after denoising.
+                    if i<4:rgb=rgb.filter(ImageFilter.UnsharpMask(1.12,34,4))
+                    rgb=sun.apply(rgb,views[view],view=='circle',strength=.015)
+                develop(rgb,key=='moon').save(dest,quality=94,subsampling=0,optimize=True)
             with Image.open(dest) as image:
                 y=np.asarray(image.convert('L'))
                 print(name,'1 / 50 / 99%',np.percentile(y,[1,50,99]),'black %',round(100*(y==0).mean(),3))

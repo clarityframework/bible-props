@@ -5,7 +5,7 @@
 ## 会議の記述
 
 - [Catholic Encyclopedia, Third Council of Constantinople](https://www.newadvent.org/cathen/04310a.htm) は、680年11月7日の開会と皇帝の宮殿の丸天井の広間（trullus）を記す。出席数は時期により異なる。画面内の80席はその日の出席者数を示すものではない。
-- [Norman P. Tanner 編、第三コンスタンティノープル公会議の序文](https://www.papalencyclicals.net/councils/ecum06.htm) によれば、全18回の会議のうち初めの11回を皇帝が主宰した。座る位置、段数、衣装、行列の経路までは決められない。中央の通路を空けて、出演者の動きを後から付けられるようにした。
+- [Papal Encyclicals Online 掲載、第三コンスタンティノープル公会議の序文](https://www.papalencyclicals.net/councils/ecum06.htm) によれば、全18回の会議のうち初めの11回を皇帝が主宰した。座る位置、段数、衣装、行列の経路までは決められない。中央の通路を空けて、出演者の動きを後から付けられるようにした。
 - [The Byzantine Legacy, Great Palace](https://www.thebyzantinelegacy.com/great-palace) で宮殿の範囲と時代の違いを確認した。後世の儀式の記述や金の広間の細部をこの会場に移していない。
 
 ## 比較資料にある数値と形

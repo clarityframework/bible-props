@@ -100,7 +100,22 @@ if __name__=='__main__':
     else:
         assert 'Gospel' in mesh and 'Imperial_seat' in mesh
         seats=json.loads((ROOT/'hall'/'seats.json').read_text())
-        assert len(seats)==80
+        assert {s['node'] for s in seats}=={k for k in mesh if k.startswith('Seat_')}
+        assert len(seats)==len({s['node'] for s in seats})==80
+        centers=np.array([s['seat_center_m'] for s in seats])
+        distance=np.linalg.norm(centers[None,:,:]-centers[:,None,:],axis=-1)
+        spacing=distance[np.triu_indices(len(seats),1)].min()
+        print('Minimum spacing between seat anchors (m):',round(spacing,5))
+        assert spacing>.7
         for seat in seats:
-            assert seat['node'] in mesh
+            p=mesh[seat['node']][0]
+            center=np.array(seat['seat_center_m'])
+            facing=np.array(seat['forward'])
+            yaw=seat['rotation_z_radians']
+            assert np.allclose(facing,[math.sin(yaw),-math.cos(yaw),0],atol=2e-6)
+            assert np.dot(facing,-center)/np.linalg.norm(center[:2])>.997
+            rim=p[abs(p[:,2]-center[2])<1.e-5]
+            assert len(rim)>2 and abs(p[:,2].min())<.01
+            # Upholstery is offset 9 mm towards the front from the sitting anchor.
+            assert np.linalg.norm((rim.max(0)+rim.min(0))/2-center)<.012
     if len(sys.argv)>2:scale(room,sys.argv[2],sys.argv[3])

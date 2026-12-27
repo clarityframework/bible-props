@@ -1,6 +1,6 @@
 # 7世紀のコンスタンティノープル
 
-[部屋のモデル・使い方・資料](constantinople/README.md) ・ [修道士の書く部屋](constantinople/cell/Cell.glb)
+[部屋のモデル・使い方・資料](constantinople/README.md) ・ [修道士の書く部屋](constantinople/cell/Cell.glb) ・ [宮殿の会議広間](constantinople/hall/Hall.glb)
 
 ---
 

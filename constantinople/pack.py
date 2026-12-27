@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 from audit import ROOT
 out=Path(sys.argv[1])
-rooms=sys.argv[2:]
+rooms=['cell','hall']
 files=['review.html']
 for room in rooms:
     views=sorted((ROOT/room/'views').glob('*.jpg'))
@@ -12,6 +12,7 @@ for room in rooms:
     files.extend(str(p.relative_to(ROOT)) for p in views)
     files.extend([room+'/SOURCES.md',room+'/CHECKS.md'])
     if room=='cell':files.append('cell/olive.mp4')
+    if room=='hall':files.append('hall/seats.json')
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
     for f in files:z.write(ROOT/f,arcname=f)
 with zipfile.ZipFile(out) as z:
