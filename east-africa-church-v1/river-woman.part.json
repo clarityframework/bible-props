@@ -1,0 +1,48 @@
+{
+  "name": "river-woman",
+  "kind": "person",
+  "ja": "ヌビアの壁画堂の女の服",
+  "words": [
+    "ヌビア",
+    "壁画",
+    "スーダン",
+    "Faras",
+    "mural",
+    "Nubia",
+    "服",
+    "woman",
+    "costume"
+  ],
+  "module": "parts.py",
+  "call": "part('river-woman')",
+  "world": "7c",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.71111,
+    0.567281,
+    1.63725
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        -4,
+        1.1
+      ],
+      "look": [
+        0,
+        -0.223,
+        0.91
+      ],
+      "lens": 41,
+      "hour": "day",
+      "says": "ヌビアの壁画堂の女の服"
+    }
+  ],
+  "never": [
+    "個人の同定や服の年代判定"
+  ],
+  "from": "Generated geometry and procedural textures, project tools, terms and references in 資料.md"
+}

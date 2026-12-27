@@ -1,0 +1,47 @@
+{
+  "name": "bank-man",
+  "kind": "person",
+  "ja": "ナイルの岸の男の服",
+  "words": [
+    "エジプト",
+    "船",
+    "ナイル",
+    "Nile",
+    "Egypt",
+    "服",
+    "man",
+    "costume"
+  ],
+  "module": "parts.py",
+  "call": "part('bank-man')",
+  "world": "7c",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.758773,
+    0.399741,
+    1.708497
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        -4,
+        1.1
+      ],
+      "look": [
+        0,
+        -0.223,
+        0.91
+      ],
+      "lens": 41,
+      "hour": "day",
+      "says": "ナイルの岸の男の服"
+    }
+  ],
+  "never": [
+    "個人の同定や服の年代判定"
+  ],
+  "from": "Generated geometry and procedural textures, project tools, terms and references in 資料.md"
+}

@@ -1,0 +1,2 @@
+BEARING = 0.255
+LINTEL = 0.14

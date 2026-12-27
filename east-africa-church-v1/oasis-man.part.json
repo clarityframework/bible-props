@@ -1,0 +1,49 @@
+{
+  "name": "oasis-man",
+  "kind": "person",
+  "ja": "高昌の土城の男の服",
+  "words": [
+    "ペルシアから中国",
+    "絹の道",
+    "高昌",
+    "土壁",
+    "Gaochang",
+    "oasis",
+    "silk",
+    "服",
+    "man",
+    "costume"
+  ],
+  "module": "parts.py",
+  "call": "part('oasis-man')",
+  "world": "7c",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.943142,
+    0.399741,
+    1.72725
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        -4,
+        1.1
+      ],
+      "look": [
+        0,
+        -0.223,
+        0.91
+      ],
+      "lens": 41,
+      "hour": "day",
+      "says": "高昌の土城の男の服"
+    }
+  ],
+  "never": [
+    "個人の同定や服の年代判定"
+  ],
+  "from": "Generated geometry and procedural textures, project tools, terms and references in 資料.md"
+}

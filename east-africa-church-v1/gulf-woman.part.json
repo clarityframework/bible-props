@@ -1,0 +1,50 @@
+{
+  "name": "gulf-woman",
+  "kind": "person",
+  "ja": "湾岸の東方教会の女の服",
+  "words": [
+    "ペルシアから中国",
+    "湾",
+    "島",
+    "ペルシア",
+    "東方教会",
+    "Persian",
+    "church",
+    "Kharg",
+    "服",
+    "woman",
+    "costume"
+  ],
+  "module": "parts.py",
+  "call": "part('gulf-woman')",
+  "world": "7c",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.71111,
+    0.505959,
+    1.63725
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        -4,
+        1.1
+      ],
+      "look": [
+        0,
+        -0.223,
+        0.91
+      ],
+      "lens": 41,
+      "hour": "day",
+      "says": "湾岸の東方教会の女の服"
+    }
+  ],
+  "never": [
+    "個人の同定や服の年代判定"
+  ],
+  "from": "Generated geometry and procedural textures, project tools, terms and references in 資料.md"
+}

@@ -1,0 +1,28 @@
+part,mesh,dimension,design_m,GLB_m,delta_mm
+arc,Plan,width,18,18.0,0.0
+arc,Plan,depth,32,32.0,0.0
+column,Platform,max_Z,18,18.0,0.0
+cone,Arm ceiling,width,5.969,5.9689999,0.0001
+cone,Arm ceiling,depth,7.4676,7.4675999,0.0001
+cross,Arm ceiling,width,11,11.0,0.0
+cross,Arm ceiling,depth,11,11.0,0.0
+cross,Stepped plinth,width,14,14.0,0.0
+cross,Stepped plinth,depth,14,14.0,0.0
+cross,Roof crosses,max_Z,11,11.0,0.0
+field,Crest,max_Z,24,24.000042,0.042
+gulf,Courtyard bounds,width,96,96.0,0.0
+gulf,Courtyard bounds,depth,85,85.0,0.0
+oasis,Earth wall,depth,12,12.0,0.0
+oasis,Earth wall,height,11.5,11.5,0.0
+red,Plan,width,23,23.0,0.0
+red,Plan,depth,44,44.0,0.0
+river,Plan,width,24,24.0,0.0
+river,Plan,depth,24.5,24.5,0.0
+river,Tempera,width,0.685,0.6849999,0.0001
+river,Tempera,height,0.69,0.6900001,0.0001
+tablet,Inscribed block,width,1.02,1.02,0.0
+tablet,Inscribed block,height,1.97,1.97,0.0
+tablet,Inscribed block,max_Z,2.79,2.79,0.0
+tablet,Cap,width,0.925,0.925,0.0
+white,Aisle limits,width,23.1648,23.1648006,0.0006
+white,Aisle limits,depth,52.4256,52.4256001,0.0001

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>石と土の建築図譜</title>
+<style>
+:root{background:#f3eee3;color:#26251f;font:16px/1.65 system-ui,sans-serif}
+body{margin:0 auto;padding:clamp(14px,3vw,45px);max-width:1260px}
+header{border-top:4px solid #993f25;padding-top:12px}
+h1{font:600 clamp(1.8rem,4vw,3rem) serif;letter-spacing:.065em;margin:0}
+h2,h3{font-family:serif;margin:1.1em 0 .65em}
+small{color:#714125;font-weight:bold;letter-spacing:.15em}
+button,select,summary{cursor:pointer;font:inherit}
+button{background:#843b27;padding:.51em 1.4em;color:white;border:0;border-radius:4px}
+button:disabled{opacity:.55}
+section,.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+figure{background:#fffcf5;margin:0}
+figcaption{padding:.45em .75em;display:flex;justify-content:space-between;align-items:center}
+img{width:100%;height:auto;display:block;aspect-ratio:16/9}
+select{padding:.15em;color:inherit;background:white;border:1px solid #b4aa9b}
+footer{margin:1.8em auto;border-top:1px solid #7e7568;padding:1em 0}
+details{margin:1.2em auto}
+article{margin-top:2em;border-top:1px solid #a39b8a}
+summary{font-weight:700}
+td,th{padding:.33em 1.2em;text-align:left;border-bottom:1px solid #c8bead}
+table{border-collapse:collapse}
+@media(max-width:800px){section,.strip{grid-template-columns:repeat(2,1fr)}figcaption{padding:.32em;font-size:.92rem}td,th{padding:.25em .5em}}
+@media(max-width:480px){.strip{grid-template-columns:1fr}section{gap:7px}select{font-size:16px;max-width:5em}}
+</style>
+<header><small>建築図譜　／　01</small><h1>石と土の建築</h1></header>
+<main id="trial">
+<p>下の遠景と同じ土地にある建物を、上の外観から一つずつ選んでください。選べないときは「不明」にします。画像を押すと別のタブで拡大できます。</p>
+<h2>外観</h2><section id="near"></section>
+<h2>遠景</h2><section id="far"></section>
+<p><button type="button" id="grade">答え合わせ</button>　<span id="notice" role="status"></span></p>
+</main>
+<div id="results" hidden aria-live="polite"></div>
+<footer>
+<button type="button" onclick="location.reload()">順番を変える</button>
+<details id="album"><summary>全12か所の図譜を開く（地名と答えを含みます）</summary>
+<p>外観、灯火、遠景、細部、装いの順です。寸法の根拠と想像で補った箇所は同梱の「資料.md」で確認できます。</p>
+<div id="places"></div></details>
+</footer>
+<script>
+const all=/*DATA*/[];
+const by=id=>document.getElementById(id);
+function shuffle(arr){
+ const copy=arr.slice();
+ for(let i=copy.length-1;i>0;--i){
+  const n=Math.floor(Math.random()*(i+1));
+  [copy[i],copy[n]]=[copy[n],copy[i]];
+ }
+ return copy;
+}
+const sample=[0,2,6,7,10,11], left=shuffle(sample), right=shuffle(sample);
+const letter=i=>'ABCDEF'[i];
+function picture(k,v,txt){
+ const path='gallery/'+all[k][3][v];
+ return '<figure><a href="'+path+'" target="_blank" rel="noopener"><img src="'+path+'" alt="'+txt+'"></a><figcaption>'+txt+'</figcaption></figure>';
+}
+by('near').innerHTML=left.map((k,i)=>picture(k,0,letter(i))).join('');
+by('far').innerHTML=right.map((k,i)=>picture(k,2,'遠景 '+(i+1))).join('');
+const selects=Array.from(document.querySelectorAll('#far figcaption'),(cap,i)=>{
+ const s=document.createElement('select');s.setAttribute('aria-label','遠景 '+(i+1)+' の外観');
+ s.add(new Option('選択',''));left.forEach((_,j)=>s.add(new Option(letter(j),letter(j))));
+ s.add(new Option('不明','不明'));cap.appendChild(s);return s;
+});
+by('grade').onclick=()=>{
+ const answers=selects.map(s=>s.value);
+ if(answers.includes('')){by('notice').textContent='すべての遠景について選んでください。';return}
+ let score=0;
+ const rows=right.map((k,i)=>{
+   const expected=letter(left.indexOf(k));
+   if(answers[i]===expected)score++;
+   return '<tr><td>'+(i+1)+'</td><td>'+answers[i]+'</td><td>'+expected+'</td><td>'+all[k][0]+'</td></tr>'
+ });
+ by('trial').hidden=true;
+ by('results').innerHTML='<h2>一致した組　'+score+' / 6</h2><table><tr><th>遠景</th><th>回答</th><th>正答</th><th>地域</th></tr>'+rows.join('')+'</table>';
+ by('results').hidden=false;window.scrollTo(0,0);
+};
+by('album').ontoggle=()=>{
+ if(!by('album').open||by('places').children.length)return;
+ by('places').innerHTML=all.map(([r,n,d],k)=>'<article><h2>'+r+'　'+n+'　<small>'+d+'年頃の設定</small></h2><div class="strip">'+['外観','灯火','遠景','細部','装い'].map((txt,v)=>picture(k,v,txt)).join('')+'</div></article>').join('');
+};
+</script>
+</html>
