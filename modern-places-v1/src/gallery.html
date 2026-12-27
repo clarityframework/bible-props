@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日々の場所</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ece7de;background:#13191c;font-family:system-ui,sans-serif}
+main{max-width:1430px;padding:1.5rem clamp(.65rem,4vw,4rem);margin:auto}
+header,.controls{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+h1{font-weight:500;font-size:clamp(1.15rem,3vw,1.75rem);margin:0;letter-spacing:.05em}
+#kicker{color:#dfbd80;font-size:.8rem;font-variant-numeric:tabular-nums;letter-spacing:.13em}
+p{color:#c2c9c7;line-height:1.7}button,select{font:inherit;border:1px solid #627074;color:inherit;background:#182226;padding:.64em .99em;border-radius:.25rem;cursor:pointer}
+button:focus-visible,select:focus-visible,button:hover{color:white;outline:2px solid #f3cb88;outline-offset:2px}
+#options{display:flex;gap:.75rem;flex-wrap:wrap}#options button{flex:auto;color:#152123;background:#e8cea6;border:0;font-weight:600}
+figure{overflow:hidden;display:flex;align-items:center;justify-content:center;margin:.6rem 0 1.25rem;background:#0a0e0e}
+img{display:block;max-height:68vh;max-width:100%;cursor:zoom-in}img.zoom{transform:scale(2);cursor:zoom-out}
+nav{display:flex;gap:.46rem;align-items:center}#result{white-space:pre-wrap;color:#e4c999}
+[hidden]{display:none!important}a{color:#e6c386}footer{font-size:.9rem;color:#a4b5b1;margin-top:1.32rem}
+</style>
+<main>
+<header><div><div id="kicker"></div><h1 id="heading"></h1></div>
+<nav><button id="quiz">採点</button><button id="album">全画像</button></nav></header>
+<p id="help"></p>
+<figure><img id="pic" alt="場面の確認"></figure>
+<div class="controls"><div id="options"></div>
+<nav id="browse" hidden><button id="back">前</button><select id="choose" aria-label="場面"></select><button id="next">次</button></nav></div>
+<p id="result" aria-live="polite"></p>
+<footer>画像を押すとその位置を2倍に拡大できます。もう一度押すと戻ります。</footer></main>
+<script>
+const places=__DATA__;
+const get=id=>document.getElementById(id),pic=get("pic"),help=get("help"),results=get("result"),menu=get("choose");
+let quiz=false,seq=[],scores=[],idx=0;
+function load(row,index,total){
+ get("kicker").textContent=String(index+1).padStart(2,"0")+" / "+total;
+ pic.classList.remove("zoom");
+ pic.src="images/"+row[0]+".jpg";
+ pic.hidden=false
+}
+pic.onclick=e=>{
+ if(pic.classList.contains("zoom")){pic.classList.remove("zoom");return}
+ const b=pic.getBoundingClientRect();
+ pic.style.transformOrigin=(e.clientX-b.x)+"px "+(e.clientY-b.y)+"px";
+ pic.classList.add("zoom")
+};
+places.forEach(row=>menu.add(new Option(row[0]+"　"+row[1],row[0])));
+function go(i){
+ quiz=false;idx=(i+places.length)%places.length;
+ get("options").hidden=true;get("browse").hidden=false;results.textContent="";
+ menu.selectedIndex=idx;
+ const row=places[idx];load(row,idx,places.length);
+ get("heading").textContent=row[1];
+ help.textContent=row[2]+"　"+row[3]+"　"+row[4]+" mm　｜　左右キーで移動";
+}
+function start(){
+ quiz=true;get("browse").hidden=true;get("options").hidden=false;results.textContent="";
+ get("heading").textContent="本物の場所に見えますか";
+ help.textContent="初めて見る印象で1〜10点を選んでください。1はまったく見えない、10は本物のように見える、です。";
+ seq=places.filter(row=>row[5]);scores=[];
+ for(let i=seq.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[seq[i],seq[j]]=[seq[j],seq[i]]}
+ load(seq[0],0,seq.length)
+}
+for(let i=1;i<=10;i++){
+ const btn=document.createElement("button");btn.textContent=i;
+ btn.onclick=()=>{
+  if(!quiz)return;
+  scores.push(i);
+  if(scores.length<seq.length){load(seq[scores.length],scores.length,seq.length);return}
+  quiz=false;pic.hidden=true;get("options").hidden=true;
+  const sum=scores.reduce((a,b)=>a+b,0);
+  get("heading").textContent="平均 "+(sum/scores.length).toFixed(2)+" / 10";
+  help.textContent="7点を超えた場面は "+scores.filter(n=>n>7).length+" 枚。結果はこの画面にだけ表示されます。";
+  results.textContent=seq.map((row,j)=>row[0]+"　"+scores[j]+" 点　"+row[1]).join("\n")
+ };
+ get("options").append(btn)
+}
+get("quiz").onclick=start;get("album").onclick=()=>go(0);get("back").onclick=()=>go(idx-1);get("next").onclick=()=>go(idx+1);
+menu.onchange=()=>go(menu.selectedIndex);
+document.onkeydown=e=>{if(get("browse").hidden||e.target===menu)return;if(e.key==="ArrowLeft")go(idx-1);if(e.key==="ArrowRight")go(idx+1)};
+start();
+</script>
+</html>

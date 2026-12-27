@@ -1,0 +1,91 @@
+{
+  "name": "cemetery",
+  "kind": "place",
+  "ja": "墓地",
+  "words": [
+    "墓石",
+    "墓地",
+    "cemetery",
+    "burial",
+    "ground"
+  ],
+  "module": "build.py",
+  "call": "cemetery()",
+  "world": "modern",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    190.0,
+    161.91509246826172,
+    16.010197013616562
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.089,
+      -2.478,
+      180
+    ],
+    [
+      -0.243,
+      0.038,
+      90
+    ]
+  ],
+  "seat": [
+    [
+      2.261,
+      -1.473,
+      0.4525,
+      0.0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.277,
+        -4.412,
+        1.326
+      ],
+      "look": [
+        -0.813,
+        1.219,
+        0.793
+      ],
+      "lens": 27,
+      "hour": "day",
+      "says": "献花",
+      "preset": "cemetery_a"
+    },
+    {
+      "eye": [
+        4.091,
+        -4.469,
+        1.298
+      ],
+      "look": [
+        1.426,
+        -0.286,
+        0.847
+      ],
+      "lens": 32,
+      "hour": "dusk",
+      "says": "花とベンチ",
+      "preset": "cemetery_b"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.26100513258323166,
+      -0.6636987657116463,
+      0.7009852132235365
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在施設の案内・寸法証明"
+  ],
+  "from": "Code-generated modern-places-v1. See SOURCES.md for source branches and rights. No third-party image assets."
+}

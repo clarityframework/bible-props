@@ -1,0 +1,7 @@
+work/
+out/
+.venv/
+__pycache__/
+*.so
+.ruff_cache/
+node_modules/

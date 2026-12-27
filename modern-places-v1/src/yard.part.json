@@ -1,0 +1,91 @@
+{
+  "name": "yard",
+  "kind": "place",
+  "ja": "家の柵",
+  "words": [
+    "柵",
+    "庭",
+    "玄関",
+    "fence",
+    "yard",
+    "garden"
+  ],
+  "module": "build.py",
+  "call": "yard()",
+  "world": "modern",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    188.00016021728516,
+    141.00020599365234,
+    10.664542704820633
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -0.123,
+      -2.74,
+      180
+    ],
+    [
+      0.236,
+      0.176,
+      0
+    ]
+  ],
+  "seat": [],
+  "views": [
+    {
+      "eye": [
+        -2.857,
+        -5.667,
+        1.222
+      ],
+      "look": [
+        0.261,
+        0.151,
+        1.137
+      ],
+      "lens": 23,
+      "hour": "day",
+      "says": "木戸の外",
+      "preset": "yard_a"
+    },
+    {
+      "eye": [
+        2.76,
+        -3.816,
+        1.124
+      ],
+      "look": [
+        0.924,
+        -0.786,
+        0.868
+      ],
+      "lens": 32,
+      "hour": "dusk",
+      "says": "郵便受け",
+      "preset": "yard_b"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.26100513258323166,
+      -0.6636987657116463,
+      0.7009852132235365
+    ],
+    "lamps": [
+      [
+        0.194,
+        3.471,
+        2.049
+      ]
+    ]
+  },
+  "never": [
+    "実在施設の案内・寸法証明"
+  ],
+  "from": "Code-generated modern-places-v1. See SOURCES.md for source branches and rights. No third-party image assets."
+}

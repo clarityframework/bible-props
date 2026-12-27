@@ -1,0 +1,85 @@
+{
+  "name": "coast",
+  "kind": "place",
+  "ja": "海辺",
+  "words": [
+    "海",
+    "波",
+    "海辺",
+    "ocean",
+    "coast",
+    "beach"
+  ],
+  "module": "build.py",
+  "call": "coast()",
+  "world": "modern",
+  "hours": [
+    "day",
+    "dusk"
+  ],
+  "size_m": [
+    198.00016021728516,
+    158.85459518432617,
+    3.3760409355163574
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.068,
+      0.913,
+      180
+    ],
+    [
+      0.061,
+      -1.717,
+      0
+    ]
+  ],
+  "seat": [],
+  "views": [
+    {
+      "eye": [
+        -2.32,
+        -3.69,
+        1.147
+      ],
+      "look": [
+        0.481,
+        1.137,
+        0.467
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "波打ち際",
+      "preset": "coast_a"
+    },
+    {
+      "eye": [
+        1.661,
+        -1.798,
+        0.836
+      ],
+      "look": [
+        -1.216,
+        0.743,
+        0.361
+      ],
+      "lens": 30,
+      "hour": "dusk",
+      "says": "砂に置いた靴",
+      "preset": "coast_b"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.26100513258323166,
+      -0.6636987657116463,
+      0.7009852132235365
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在施設の案内・寸法証明"
+  ],
+  "from": "Code-generated modern-places-v1. See SOURCES.md for source branches and rights. No third-party image assets."
+}

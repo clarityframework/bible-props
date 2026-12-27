@@ -1,0 +1,128 @@
+{
+  "name": "dining",
+  "kind": "place",
+  "ja": "台所と食卓",
+  "words": [
+    "台所",
+    "反射",
+    "流し",
+    "kitchen",
+    "dining",
+    "sink"
+  ],
+  "module": "build.py",
+  "call": "dining_room()",
+  "world": "modern",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    3.9044255018234253,
+    5.2848756313323975,
+    2.9085103422403336
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      2.672,
+      1.156,
+      180
+    ],
+    [
+      3.46,
+      0.327,
+      0
+    ]
+  ],
+  "seat": [],
+  "views": [
+    {
+      "eye": [
+        1.743,
+        -2.346,
+        1.48
+      ],
+      "look": [
+        3.175,
+        0.719,
+        1.09
+      ],
+      "lens": 19,
+      "hour": "day",
+      "says": "食卓と流し",
+      "preset": "dining_a"
+    },
+    {
+      "eye": [
+        3.929,
+        0.48,
+        1.539
+      ],
+      "look": [
+        2.873,
+        2.242,
+        1.407
+      ],
+      "lens": 26,
+      "hour": "night",
+      "says": "窓の奥",
+      "preset": "dining_b"
+    },
+    {
+      "eye": [
+        2.405,
+        0.959,
+        1.472
+      ],
+      "look": [
+        3.295,
+        1.944,
+        1.076
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "跡の残る流し",
+      "preset": "dining_kettle"
+    },
+    {
+      "eye": [
+        2.593,
+        1.211,
+        1.567
+      ],
+      "look": [
+        2.593,
+        2.201,
+        1.459
+      ],
+      "lens": 36,
+      "hour": "night",
+      "says": "ガラスに映る顔と手",
+      "preset": "dining_self"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.26100513258323166,
+      -0.6636987657116463,
+      0.7009852132235365
+    ],
+    "lamps": [
+      [
+        3.11,
+        -1.19,
+        1.8609999999999998
+      ],
+      [
+        3.363,
+        1.15,
+        2.3489999999999998
+      ]
+    ]
+  },
+  "never": [
+    "実在施設の案内・寸法証明"
+  ],
+  "from": "Code-generated modern-places-v1. See SOURCES.md for source branches and rights. No third-party image assets."
+}
