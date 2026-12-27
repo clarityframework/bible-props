@@ -43,11 +43,8 @@ def relief(family):
         q *= 0.62
     else:
         q *= 0.28
-    du = np.roll(q, -1, 1) - np.roll(q, 1, 1)
-    dv = np.roll(q, -1, 0) - np.roll(q, 1, 0)
-    h = unit(np.stack([-du, -dv, np.ones_like(du)], 2))
     base = np.clip(220 + q * 179, 0, 255).astype("u1")
-    return np.repeat(base[:, :, None], 3, 2), np.clip((h + 1) * 127.5, 0, 255).astype("u1")
+    return np.repeat(base[:, :, None], 3, 2)
 
 
 def png(img):
@@ -109,19 +106,19 @@ class GLB:
                     "NORMAL": self.attr(y_up(n), "VEC3"),
                 }
                 # Normalised RGBA8, four-byte vertex stride.
-                if not material.startswith("leaf") or material=="leaf":
-                    rgba=np.empty((len(tint),4),'u1')
-                    rgba[:,:3]=np.rint(np.minimum(1.,(tint[:,None]*.886)**2)*255)
-                    rgba[:,3]=255
-                    attrs["COLOR_0"]=self.attr(rgba,"VEC4")
-                if material in {"leaf0","leaf1","leaf2","leaf3"}:
-                    uv=np.concatenate([i.uv for i in parts])[used]
-                    attrs["TEXCOORD_0"]=self.attr(uv,"VEC2")
+                if not material.startswith("leaf") or material == "leaf":
+                    rgba = np.empty((len(tint), 4), "u1")
+                    rgba[:, :3] = np.rint(np.minimum(1.0, (tint[:, None] * 0.886) ** 2) * 255)
+                    rgba[:, 3] = 255
+                    attrs["COLOR_0"] = self.attr(rgba, "VEC4")
+                if material in {"leaf0", "leaf1", "leaf2", "leaf3"}:
+                    uv = np.concatenate([i.uv for i in parts])[used]
+                    attrs["TEXCOORD_0"] = self.attr(uv, "VEC2")
                 elif not self.far:
-                    gu=V([1.,.423,.091])
-                    gv=V([-.027,-.551,1.])
-                    uv=np.column_stack((p@gu,p@gv))/SURF[material][2]
-                    attrs["TEXCOORD_0"]=self.attr(uv,"VEC2")
+                    gu = V([1.0, 0.423, 0.091])
+                    gv = V([-0.027, -0.551, 1.0])
+                    uv = np.column_stack((p @ gu, p @ gv)) / SURF[material][2]
+                    attrs["TEXCOORD_0"] = self.attr(uv, "VEC2")
                 primitives.append(
                     {
                         "attributes": attrs,
@@ -149,8 +146,8 @@ class GLB:
         return len(views) - 1
 
     def attr(self, a, kind, bounds=False):
-        if a.dtype==np.uint8:
-            code,dt=5121,"u1"
+        if a.dtype == np.uint8:
+            code, dt = 5121, "u1"
         elif kind == "SCALAR":
             code, dt = (5123, "<u2") if a.max() < 65535 else (5125, "<u4")
         else:
@@ -164,8 +161,8 @@ class GLB:
             "type": kind,
             "bufferView": self.block(a.tobytes(), 34963 if kind == "SCALAR" else 34962),
         }
-        if code==5121:
-            spec["normalized"]=True
+        if code == 5121:
+            spec["normalized"] = True
         if bounds:
             spec.update(min=a.min(0).tolist(), max=a.max(0).tolist())
         self.doc["accessors"].append(spec)
@@ -184,20 +181,39 @@ class GLB:
             "metallicFactor": 0.73 if m in ("iron", "gold") else 0,
         }
         spec = {"name": m, "doubleSided": True, "pbrMetallicRoughness": pbr}
-        ink=m in {"leaf0","leaf1","leaf2","leaf3"}
+        ink = m in {"leaf0", "leaf1", "leaf2", "leaf3"}
         if not self.far or ink:
-            family=m if ink else ("wood" if m in WOOD else "lime" if m in ("lime","chalk","cream") else "metal" if rough<.5 else "stone")
+            family = (
+                m
+                if ink
+                else (
+                    "wood"
+                    if m in WOOD
+                    else "lime"
+                    if m in ("lime", "chalk", "cream")
+                    else "metal"
+                    if rough < 0.5
+                    else "stone"
+                )
+            )
             if family not in self.maps:
                 if ink:
                     from quill import page
-                    im=page(*divmod(int(m[-1]),2))
+
+                    im = page(*divmod(int(m[-1]), 2))
                 else:
-                    im=relief(family)[0]
-                index=len(self.doc["images"])
-                self.maps[family]=index
-                self.doc["images"].append({"name":family+"_surface","mimeType":"image/png","bufferView":self.block(png(im))})
-                self.doc["textures"].append({"source":index})
-            pbr["baseColorTexture"]={"index":self.maps[family]}
+                    im = relief(family)
+                index = len(self.doc["images"])
+                self.maps[family] = index
+                self.doc["images"].append(
+                    {
+                        "name": family + "_surface",
+                        "mimeType": "image/png",
+                        "bufferView": self.block(png(im)),
+                    }
+                )
+                self.doc["textures"].append({"source": index})
+            pbr["baseColorTexture"] = {"index": self.maps[family]}
         if m.startswith("glass_"):
             self.doc["extensionsUsed"] = ["KHR_materials_transmission"]
             spec["extensions"] = {"KHR_materials_transmission": {"transmissionFactor": 0.345}}

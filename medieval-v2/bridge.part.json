@@ -1,0 +1,104 @@
+{
+  "name": "bridge",
+  "kind": "place",
+  "ja": "石橋と城門",
+  "words": [
+    "bridge",
+    "川",
+    "防壁",
+    "城門",
+    "bridge",
+    "castle",
+    "gate"
+  ],
+  "module": "build.py",
+  "call": "make('bridge', where='europe', when=1275, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    81.5,
+    58.68333053588867,
+    27.076400756835938
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      2.0,
+      0
+    ],
+    [
+      0,
+      13.0,
+      0
+    ],
+    [
+      0,
+      26.41,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -31.224,
+        2.751,
+        1.723
+      ],
+      "look": [
+        0.011,
+        16.813,
+        6.663
+      ],
+      "lens": 22.228148817630927,
+      "hour": "day",
+      "says": "水面から城まで"
+    },
+    {
+      "eye": [
+        -1.611,
+        0.862,
+        1.603
+      ],
+      "look": [
+        0.014,
+        28.949,
+        8.383
+      ],
+      "lens": 21.075292190025706,
+      "hour": "day",
+      "says": "橋の上から見た門"
+    },
+    {
+      "eye": [
+        0.273,
+        18.687,
+        1.562
+      ],
+      "look": [
+        0.036,
+        27.369,
+        3.267
+      ],
+      "lens": 18.31693307349826,
+      "hour": "day",
+      "says": "門の正面"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.3420521912834742,
+      -0.2349449394674368,
+      0.9098357949964465
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md."
+}

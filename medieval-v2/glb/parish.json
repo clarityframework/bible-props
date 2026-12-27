@@ -2,7 +2,7 @@
  "kind": "parish",
  "when": 1070,
  "seed": 33,
- "triangles": 160244,
+ "triangles": 189574,
  "components": 4310,
  "openings": [
   [
@@ -173,6 +173,10 @@
    0.0
   ]
  },
- "bytes": 7455772,
- "export_s": 0.334
+ "bytes": 8158780,
+ "export_s": 0.536,
+ "images": {
+  "gallery/parish_outside.jpg": 37.948,
+  "gallery/parish_inside.jpg": 62.267
+ }
 }

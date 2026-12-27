@@ -1,52 +1,11 @@
-"""Drawn capital strokes, cut pieces of pot-metal glass and lead came."""
+"""Cut pieces of pot-metal glass and lead came."""
 
 from mason import *
 
-# Each coordinate pair is a pen path on a 4 by 6 grid. No font dependency.
-LETTERS = {
-    "A": "0046 4600",
-    "B": "0006364554330303 33414000",
-    "C": "4536160501103041",
-    "D": "00062645312000",
-    "E": "46060040 0323",
-    "F": "000646 0333",
-    "G": "45361605011030414323",
-    "H": "0006 4046 0343",
-    "I": "062646 260020 0040",
-    "L": "060040",
-    "M": "0006234640",
-    "N": "00064046",
-    "O": "163645413010010516",
-    "P": "00063645433303",
-    "R": "00063645433303 2340",
-    "S": "453616050413334241301001",
-    "T": "0646 2620",
-    "V": "062046",
-    "X": "0046 0640",
-}
-LETTERS.update(
-    {"A": "002640 1232", "B": "00063645433303 3342413000", "I": "0646 2620 0040", "D": "00062645412000"}
-)
 
-
-def lettering(s, text, x, y, z, width, m="gold"):
-    h = width / len(text)
-    for i, letter in enumerate(text):
-        if letter == " ":
-            continue
-        for run in LETTERS[letter].split():
-            pts = [
-                [x - width / 2 + h * (i + 0.153 + 0.174 * int(a)), y, z + h * (int(b) - 3) * 0.198]
-                for a, b in zip(run[::2], run[1::2])
-            ]
-            for a, b in zip(pts, pts[1:]):
-                s.beam(a, b, 0.072 * h, 0.083 * h, m, 0)
-
-
-def inscription(s, text, x, y, z, width):
-    # Blank wall. Advance the old colour stream to keep other details in place.
-    n=sum(len(run)//2-1 for char in text if char!=" " for run in LETTERS[char].split())
-    s.rng.random(n+3*(73 if s.lod==0 else 1))
+def blank_wall(s, stroke_count):
+    # Advance the v1 random stream past the removed plaques.
+    s.rng.random(stroke_count + 3 * (73 if s.lod == 0 else 1))
 
 
 def lights(s, along, x, y, base, spring, r, k, style):
@@ -151,9 +110,15 @@ def lights(s, along, x, y, base, spring, r, k, style):
             width = r * 1.82
             s.block(at(0, z, -0.061), [width, 0.021, width * 0.276], lily, 0.008)
             # Three smaller rosettes in place of the applied lettering.
-            for sign in (-1,0,1):
-                s.ring(at(sign*width*.307,z,-.081),Y,width*.095,.017,"lead",18,5)
-                s.rod(at(sign*width*.307,z,-.088),at(sign*width*.307,z,-.063),width*.059,amber,13)
+            for sign in (-1, 0, 1):
+                s.ring(at(sign * width * 0.307, z, -0.081), Y, width * 0.095, 0.017, "lead", 18, 5)
+                s.rod(
+                    at(sign * width * 0.307, z, -0.088),
+                    at(sign * width * 0.307, z, -0.063),
+                    width * 0.059,
+                    amber,
+                    13,
+                )
             s.rng.random(15)
         else:
             for z in np.arange(base + r * 1.12, spring - 0.51 * r, r * 2.17):
@@ -172,9 +137,9 @@ def lights(s, along, x, y, base, spring, r, k, style):
                     for coords, tone in pieces:
                         pts = V(coords)
                         s.prism(False, [(x + a * r, z + b * r) for a, b in pts], y - 0.101, 0.014, tone)
-                        edge=[at(a*r,z+b*r,-.114) for a,b in [*coords,coords[0]]]
-                        for start,end in zip(edge,edge[1:]):
-                            s.rod(start,end,.011,"lead",7,caps=False)
+                        edge = [at(a * r, z + b * r, -0.114) for a, b in [*coords, coords[0]]]
+                        for start, end in zip(edge, edge[1:]):
+                            s.rod(start, end, 0.011, "lead", 7, caps=False)
                     s.rod(
                         at(0.27 * r, z + 0.083 * r, -0.134),
                         at(0.27 * r, z + 0.083 * r, -0.111),
@@ -196,9 +161,7 @@ def lights(s, along, x, y, base, spring, r, k, style):
             )
     if style != "plain":
         s.rod(at(0, spring), at(0, spring + k * r), 0.039, "lead", 7)
-        s.ring(
-            at(0, spring + r * k * 0.376, -0.052), X if along else Y, r * 0.348, 0.043, "chalk", 21, 7
-        )
+        s.ring(at(0, spring + r * k * 0.376, -0.052), X if along else Y, r * 0.348, 0.043, "chalk", 21, 7)
 
 
 def rose(s, x, y, z, r, side):

@@ -1,0 +1,119 @@
+{
+  "name": "construction",
+  "kind": "place",
+  "ja": "建設中の聖堂",
+  "words": [
+    "construction",
+    "足場",
+    "踏み車",
+    "石工",
+    "hoist",
+    "building",
+    "scaffold"
+  ],
+  "module": "build.py",
+  "call": "make('construction', where='europe', when=1240, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    142.08684539794922,
+    124.55023956298828,
+    28.180575370788574
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      0.814,
+      0
+    ],
+    [
+      0,
+      4.027,
+      0
+    ],
+    [
+      1.017,
+      7.876,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -15.3,
+        -24.79,
+        4.273
+      ],
+      "look": [
+        0,
+        1.01,
+        6.36
+      ],
+      "lens": 22.629101380541183,
+      "hour": "day",
+      "says": "建物の外側"
+    },
+    {
+      "eye": [
+        -7.811,
+        -12.269,
+        1.497
+      ],
+      "look": [
+        -3.172,
+        -5.123,
+        2.398
+      ],
+      "lens": 23.4580567111417,
+      "hour": "day",
+      "says": "吊り具と荷"
+    },
+    {
+      "eye": [
+        3.274,
+        -9.553,
+        1.542
+      ],
+      "look": [
+        4.993,
+        -6.446,
+        0.731
+      ],
+      "lens": 22.228148817630927,
+      "hour": "day",
+      "says": "石工小屋"
+    },
+    {
+      "eye": [
+        -13.74,
+        -6.219,
+        2.048
+      ],
+      "look": [
+        -8.068,
+        5.074,
+        4.74
+      ],
+      "lens": 24.774874568481124,
+      "hour": "day",
+      "says": "足場"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.3420521912834742,
+      -0.2349449394674368,
+      0.9098357949964465
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md."
+}

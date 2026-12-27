@@ -123,15 +123,21 @@ class Site(Model):
         if m in MASON and min(size) > 0.062:
             # Dress bearing planes square. A flat centre with a narrow arris,
             # or split fieldstone with long diagonal facets and chipped ends.
-            rubble = self.root in ("parish","farm") and m in ("flint","stone","ashlar","ash","sandstone")
+            rubble = self.root in ("parish", "farm") and m in (
+                "flint",
+                "stone",
+                "ashlar",
+                "ash",
+                "sandstone",
+            )
             if rubble:
-                shear = self.field.uniform(.001, .094, (8,3))
-                shear[:, :2] *= .7
-                p -= CORNER*np.repeat(shear,3,0)*np.minimum(size,.33)*DIR
-                n=unit(DIR*CORNER + .36*n)
+                shear = self.field.uniform(0.001, 0.094, (8, 3))
+                shear[:, :2] *= 0.7
+                p -= CORNER * np.repeat(shear, 3, 0) * np.minimum(size, 0.33) * DIR
+                n = unit(DIR * CORNER + 0.36 * n)
             else:
-                p=CORNER*(size*.5-(1-DIR)*cutoff*np.minimum(1,.00145/max(radius,1e-9)))
-                n=unit(CORNER*(DIR+.006))
+                p = CORNER * (size * 0.5 - (1 - DIR) * cutoff * np.minimum(1, 0.00145 / max(radius, 1e-9)))
+                n = unit(CORNER * (DIR + 0.006))
         if R is not None:
             p = p @ R.T
             n = n @ R.T
@@ -497,12 +503,7 @@ class Site(Model):
             b = (i + 0.996) * pi / count
             outer = r + w + (0.055 if i == count // 2 else self.rng.uniform(-0.015, 0.015))
             corners = V(
-                [
-                    [q * cos(t), s * d / 2, q * sin(t)]
-                    for s in (-1, 1)
-                    for t in (a, b)
-                    for q in (r, outer)
-                ]
+                [[q * cos(t), s * d / 2, q * sin(t)] for s in (-1, 1) for t in (a, b) for q in (r, outer)]
             )
             if along:
                 corners = corners[:, [1, 0, 2]]

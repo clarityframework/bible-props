@@ -2,8 +2,8 @@
  "kind": "bridge",
  "when": 1275,
  "seed": 33,
- "triangles": 474948,
- "components": 7928,
+ "triangles": 462804,
+ "components": 7930,
  "openings": [
   [
    "bridge.gatehouse",
@@ -142,6 +142,11 @@
    0.0
   ]
  },
- "bytes": 16086252,
- "export_s": 1.178
+ "bytes": 17471900,
+ "export_s": 1.215,
+ "images": {
+  "gallery/bridge_river.jpg": 6.742,
+  "gallery/bridge_passage.jpg": 5.706,
+  "gallery/bridge_gate.jpg": 9.184
+ }
 }

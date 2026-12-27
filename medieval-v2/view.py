@@ -21,7 +21,9 @@ def pack(*models):
     mats = []
     for name, (c, r, _) in SURF.items():
         mode = (
-            7+int(name[-1]) if name in ("leaf0","leaf1","leaf2","leaf3") else 6
+            7 + int(name[-1])
+            if name in ("leaf0", "leaf1", "leaf2", "leaf3")
+            else 6
             if name == "river"
             else 5
             if name == "grass"
@@ -51,8 +53,8 @@ def pack(*models):
             a[:, 3:6] = part.n
             a[:, 6] = keys.index(part.mat)
             a[:, 7] = part.tint
-            if hasattr(part,"uv"):
-                a[:,8:]=part.uv
+            if hasattr(part, "uv"):
+                a[:, 8:] = part.uv
             v.append(a)
             f.append(part.f + ix)
             ix += len(a)
@@ -83,13 +85,14 @@ def draw(geo, shot, light=0, width=1920, aa=2, rays=5, lights=()):
     renderer = C.CDLL(str(Path(__file__).with_name("libsun.so").resolve())).render
     p = C.c_void_p
     i = C.c_int
-    renderer.argtypes = [p, i, p, i, p, p, i, i, i, i, i, p,p]
-    from quill import page,W,H
-    ink=np.zeros((4,H,W,3),"u1")
-    for number in set(v[:,6].astype(int)):
-        mode=int(m[number,5])
-        if mode>=7:
-            ink[mode-7]=page(*divmod(mode-7,2))
+    renderer.argtypes = [p, i, p, i, p, p, i, i, i, i, i, p, p]
+    from quill import page, W, H
+
+    ink = np.zeros((4, H, W, 3), "u1")
+    for number in set(v[:, 6].astype(int)):
+        mode = int(m[number, 5])
+        if mode >= 7:
+            ink[mode - 7] = page(*divmod(mode - 7, 2))
     start = perf_counter()
     code = renderer(
         v.ctypes.data,
@@ -103,7 +106,8 @@ def draw(geo, shot, light=0, width=1920, aa=2, rays=5, lights=()):
         h,
         aa,
         rays,
-        image.ctypes.data, ink.ctypes.data,
+        image.ctypes.data,
+        ink.ctypes.data,
     )
     if code:
         raise RuntimeError("Rendering failure " + str(code))

@@ -36,14 +36,14 @@ def well(s, x, y, z):
         "cedar",
         14,
     )
-    for sign in [-1,1]:
-        s.rod(c+[sign*.191,-.118,.642],c+[0,-.118,.726],.014,"iron",8)
+    for sign in [-1, 1]:
+        s.rod(c + [sign * 0.191, -0.118, 0.642], c + [0, -0.118, 0.726], 0.014, "iron", 8)
     for dz in [0.057, 0.318]:
         s.ring(c + [0, -0.118, 0.278 + dz], Z, 0.168 + dz * 0.133, 0.014, "iron")
-    for sign in (-1,1):
-        s.beam(c+[1.149*sign,0,2.732],c+[1.149*sign,0,3.264],.136)
-        for a in [-1,1]:
-            s.beam(c+[1.149*sign,0,3.229],c+[1.149*sign,1.146*a,2.673],.104)
+    for sign in (-1, 1):
+        s.beam(c + [1.149 * sign, 0, 2.732], c + [1.149 * sign, 0, 3.264], 0.136)
+        for a in [-1, 1]:
+            s.beam(c + [1.149 * sign, 0, 3.229], c + [1.149 * sign, 1.146 * a, 2.673], 0.104)
     for side in (-1, 1):
         s.beam(c + [0, 0, 2.762], c + [side * 1.472, 0, 2.762], 0.151, 0.163, "oak")
         s.block(c + [0, 0.573 * side, 2.992], [3.047, 1.307, 0.182], "tile", 0.012, rx(-side * 0.479))
@@ -86,7 +86,7 @@ def beds(s):
 def cloister(s):
     r = 6.0
     a = 9.416
-    s.earth(-0.311,rad=165)
+    s.earth(-0.311, rad=165)
     s.block([0, 0, -0.159], [12.221, 12.221, 0.299], "grass")
     s.floor(-0.788, 0.788, -6, -1.07)
     s.floor(-0.788, 0.788, 1.07, 6)
@@ -117,29 +117,27 @@ def cloister(s):
             s.span(along, -6.293, 6.293, axis, 3.806, 4.078, 0.711, "chalk")
             s.piece("boundary")
             if not along and side == -1:
-                s.bay(
-                    False, 0, -a, 2 * a, -0.311, 5.317, 0.661, 0, 2.312, 1.173, 1, None, "ashlar", "door"
-                )
+                s.bay(False, 0, -a, 2 * a, -0.311, 5.317, 0.661, 0, 2.312, 1.173, 1, None, "ashlar", "door")
                 s.stairs_to(False, 0, -a - 0.332, 3.339, 2)
                 for i in [-1, 1]:
                     s.pier(i * 1.446, -a - 0.371, 0, 2.312, 0.189)
                 s.archway(False, 0, -a - 0.398, 2.312, 1.281, 0.398, 0.291, 1)
-                inscription(s, "PAX VOBIS", 0, -a - 0.397, 4.287, 2.571)
+                blank_wall(s, 45)
                 s.cross(0, -a, 5.786, 0.968, "stone")
                 for x in (-6.659, 6.659):
                     tower(s, x, -a, 2.952, 6.482, 2.038, base=-0.311)
             else:
                 # The rooms supply the walls across the four door openings.
                 # Only the spandrels and unoccupied ends are built here.
-                offsets=(-4.431,4.431) if along and side<0 else (0.,)
-                x=-a
+                offsets = (-4.431, 4.431) if along and side < 0 else (0.0,)
+                x = -a
                 for c in offsets:
-                    hw=3.792 if along else 3.882
-                    s.courses(along,x,c-hw,side*a,-.313,5.351,.519,"stone")
+                    hw = 3.792 if along else 3.882
+                    s.courses(along, x, c - hw, side * a, -0.313, 5.351, 0.519, "stone")
                     if along:
-                        s.courses(along,c-hw,c+hw,side*a,3.804,5.351,.43,"ashlar")
-                    x=c+hw
-                s.courses(along,x,a,side*a,-.313,5.351,.519,"stone")
+                        s.courses(along, c - hw, c + hw, side * a, 3.804, 5.351, 0.43, "ashlar")
+                    x = c + hw
+                s.courses(along, x, a, side * a, -0.313, 5.351, 0.519, "stone")
             s.piece("ambulatory")
             for u in np.arange(-p0 + 0.146, p0, 0.827):
                 s.beam(pos(along, u, side * 5.79, 3.916), pos(along, u, side * a, 5.014), 0.153, 0.187)

@@ -21,7 +21,7 @@ struct V {
 };
 struct Vertex {
   V p, n;
-  float mat,tint,s,t;
+  float mat, tint, s, t;
 };
 struct Face {
   int v[3];
@@ -75,20 +75,28 @@ struct World {
     rtcOccluded1(scene, &r);
     return r.tfar < 0 ? 0.f : 1.f;
   }
-  V through(V p,V d) const {
-    V result=white;
-    for (int i=0;i<6;++i) {
+  V through(V p, V d) const {
+    V result = white;
+    for (int i = 0; i < 6; ++i) {
       RTCRayHit r{};
-      r.ray.org_x=p.x; r.ray.org_y=p.y; r.ray.org_z=p.z;
-      r.ray.dir_x=d.x; r.ray.dir_y=d.y; r.ray.dir_z=d.z;
-      r.ray.tnear=.00071f; r.ray.tfar=225.f; r.ray.mask=1;
-      r.hit.geomID=RTC_INVALID_GEOMETRY_ID;
-      rtcIntersect1(scene,&r);
-      if (r.hit.geomID==RTC_INVALID_GEOMETRY_ID) return result;
-      auto &pane=m[int(v[tris[r.hit.primID].v[0]].mat)];
-      if(pane.mode!=4) return {};
-      result=result*pane.color*1.278f;
-      p=p+d*(r.ray.tfar+.0021f);
+      r.ray.org_x = p.x;
+      r.ray.org_y = p.y;
+      r.ray.org_z = p.z;
+      r.ray.dir_x = d.x;
+      r.ray.dir_y = d.y;
+      r.ray.dir_z = d.z;
+      r.ray.tnear = .00071f;
+      r.ray.tfar = 225.f;
+      r.ray.mask = 1;
+      r.hit.geomID = RTC_INVALID_GEOMETRY_ID;
+      rtcIntersect1(scene, &r);
+      if (r.hit.geomID == RTC_INVALID_GEOMETRY_ID)
+        return result;
+      auto &pane = m[int(v[tris[r.hit.primID].v[0]].mat)];
+      if (pane.mode != 4)
+        return {};
+      result = result * pane.color * 1.278f;
+      p = p + d * (r.ray.tfar + .0021f);
     }
     return {};
   }
@@ -103,7 +111,7 @@ struct World {
     float cloud = noise(d * 5) + noise(d * 12) * .52f + noise(d * 27) * .34f;
     return mix(sky, horizon, k) + sky * (sat(cloud + .13f) * .44f);
   }
-  V sample(V eye, V d, float seed, bool first=true) const {
+  V sample(V eye, V d, float seed, bool first = true) const {
     RTCRayHit r{};
     r.ray.org_x = eye.x;
     r.ray.org_y = eye.y;
@@ -133,8 +141,10 @@ struct World {
     V key = hour == 0
                 ? V{-.594f, -.408f, 1.58f}
                 : (hour == 1 ? V{.913f, -.613f, .308f} : V{-.666, .41, .98});
-    if (hour == 0 && cfg[4].x<0) key = V{-.954f,-.272f,-cfg[4].x};
-    if (hour == 0 && cfg[4].x<0 && cfg[4].x>-.40f) key=V{.233f,-.988f,.622f};
+    if (hour == 0 && cfg[4].x < 0)
+      key = V{-.954f, -.272f, -cfg[4].x};
+    if (hour == 0 && cfg[4].x < 0 && cfg[4].x > -.40f)
+      key = V{.233f, -.988f, .622f};
     key = key.unit();
     V sun = hour == 0 ? V{3.422, 2.94, 2.511}
                       : (hour == 1 ? V{3.887, 1.76, .66} : V{.042, .069, .149});
@@ -142,22 +152,27 @@ struct World {
                     ? V{.192, .249, .307}
                     : (hour == 1 ? V{.169, .222, .331} : V{.012, .023, .054});
     V color = mat.color * (a.tint * a.tint);
-    if(mat.mode>=7) {
-      int tx=clamp(int((a.s*(1-u-w)+b.s*u+c.s*w)*1280),0,1279);
-      int ty=clamp(int((a.t*(1-u-w)+b.t*u+c.t*w)*1856),0,1855);
-      auto *pix=leaves+((int(mat.mode-7)*1856+ty)*1280+tx)*3;
-      V ink{pix[0]/255.f,pix[1]/255.f,pix[2]/255.f};
-      color=ink*ink;
+    if (mat.mode >= 7) {
+      int tx =
+          clamp(int((a.s * (1 - u - w) + b.s * u + c.s * w) * 1280), 0, 1279);
+      int ty =
+          clamp(int((a.t * (1 - u - w) + b.t * u + c.t * w) * 1856), 0, 1855);
+      auto *pix = leaves + ((int(mat.mode - 7) * 1856 + ty) * 1280 + tx) * 3;
+      V ink{pix[0] / 255.f, pix[1] / 255.f, pix[2] / 255.f};
+      color = ink * ink;
     }
-    if (mat.mode==4) {
-      float ripple=noise(p*39)*.078f+noise(p*12)*.136f+noise(p*2)*.147f;
-      float power=hour==0 ? 1.968f : (hour==1 ? 1.21f : .049f);
-      return color*(power*(1+ripple*1.632f)) + sky(d)*.014f;
+    if (mat.mode == 4) {
+      float ripple =
+          noise(p * 39) * .078f + noise(p * 12) * .136f + noise(p * 2) * .147f;
+      float power = hour == 0 ? 1.968f : (hour == 1 ? 1.21f : .049f);
+      return color * (power * (1 + ripple * 1.632f)) + sky(d) * .014f;
     }
     V surf = p;
-    if(mat.mode==5){
-      float stripe=noise(p*4.2f)+.483f*noise(p*18.21f);
-      color=color*V{1+.34f*stripe,1+.193f*stripe,1+.223f*stripe}*(.723f+.427f*noise(p*124));
+    if (mat.mode == 5) {
+      float stripe = noise(p * 4.2f) + .483f * noise(p * 18.21f);
+      color = color *
+              V{1 + .34f * stripe, 1 + .193f * stripe, 1 + .223f * stripe} *
+              (.723f + .427f * noise(p * 124));
     }
     if (mat.mode == 1) {
       V g = V{fabsf(n.x), fabsf(n.y), fabsf(n.z)};
@@ -172,7 +187,8 @@ struct World {
     float micro = noise(surf * 157.3f) * fade;
     float dust = noise(surf * 469.11f) * fade;
     float chips = sat((micro + fine * .47f - .595f) * 4.36f);
-    float patina= mat.mode>=7 ? .19f : mat.mode == 1   ? .83f
+    float patina = mat.mode >= 7   ? .19f
+                   : mat.mode == 1 ? .83f
                    : mat.mode == 2 ? 1.42f
                    : mat.mode == 3 ? .29f
                                    : 1.f;
@@ -180,9 +196,12 @@ struct World {
                                              .22f * micro + .166f * dust -
                                              .37f * chips));
     if (mat.mode == 1) {
-      float curl=noise(surf*6.83f);
-      float rings=sinf(98*surf.x+35*surf.z+81*surf.y+curl*2.65f);
-      color=color*(1+.147f*rings+.19f*noise(surf*V{86,101,165})+.18f*noise(surf*V{223,316,238}));
+      float curl = noise(surf * 6.83f);
+      float rings =
+          sinf(98 * surf.x + 35 * surf.z + 81 * surf.y + curl * 2.65f);
+      color =
+          color * (1 + .147f * rings + .19f * noise(surf * V{86, 101, 165}) +
+                   .18f * noise(surf * V{223, 316, 238}));
     }
     float ground = expf(-2.76f * max(0.f, p.z + .36f * macro));
     float stain = sat((macro + .42f * fine - .73f) * 2.1f) * .23f;
@@ -202,7 +221,7 @@ struct World {
       V hemi = t * sx + bt * sy + n * sqrtf(1 - q);
       ambient += visibility(start, hemi, i % 3 == 1 ? .24f : 1.97f);
     }
-    direct = direct*(1.f/ns);
+    direct = direct * (1.f / ns);
     ambient /= ns;
     V bounced = hour == 0   ? V{.084, .055, .029}
                 : hour == 1 ? V{.071, .048, .029}
@@ -228,8 +247,8 @@ struct World {
           continue;
         V l = delta.unit();
         float power = (1.f - r2 / 75.f) *
-                      visibility(start, l, max(.001f,sqrtf(r2) - .097f)) * sat(n2.dot(l)) *
-                      2.92f / (r2 + .109f);
+                      visibility(start, l, max(.001f, sqrtf(r2) - .097f)) *
+                      sat(n2.dot(l)) * 2.92f / (r2 + .109f);
         light = light + V{1, .422, .133} * power;
       }
     }
@@ -237,14 +256,15 @@ struct World {
         powf(sat(n2.dot((key - d).unit())), 29) * direct.x * (1 - mat.rough);
     V lit = color * light + sun * (gloss * .28f);
     if (mat.mode == 6 && first) {
-      V normal = (n+V{micro, fine, 0}*.038f).unit();
-      V reflect = (d-normal*(2.f*d.dot(normal))).unit();
-      V reflected = sample(start+up*.005f,reflect,seed,false);
-      lit = mix(lit*.59f, reflected, .21f+.6f*powf(1-sat(-d.dot(normal)), 4.f));
+      V normal = (n + V{micro, fine, 0} * .038f).unit();
+      V reflect = (d - normal * (2.f * d.dot(normal))).unit();
+      V reflected = sample(start + up * .005f, reflect, seed, false);
+      lit = mix(lit * .59f, reflected,
+                .21f + .6f * powf(1 - sat(-d.dot(normal)), 4.f));
     }
     float amount = 1 - expf(-max(0.f, dist - 4) * cfg[4].y *
                             (1 + .91f * sat((dist - 31) / 66)));
-    return mix(lit, sky(d) * (hour==2?.11f:.51f), amount);
+    return mix(lit, sky(d) * (hour == 2 ? .11f : .51f), amount);
   }
 };
 float encode(float a) {
@@ -254,7 +274,8 @@ float encode(float a) {
 } // namespace
 extern "C" int render(const Vertex *v, int nv, const Face *f, int nf,
                       const Material *m, const V *cfg, int hour, int W, int H,
-                      int aa, int ns, unsigned char *rgb,const unsigned char *leaves) {
+                      int aa, int ns, unsigned char *rgb,
+                      const unsigned char *leaves) {
   static auto dev = rtcNewDevice("threads=4");
   if (!dev)
     return 1;

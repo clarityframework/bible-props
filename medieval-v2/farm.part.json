@@ -1,0 +1,97 @@
+{
+  "name": "farm",
+  "kind": "place",
+  "ja": "草葺きの農家",
+  "words": [
+    "farm",
+    "炉",
+    "村",
+    "野石",
+    "farm",
+    "hearth",
+    "thatch"
+  ],
+  "module": "build.py",
+  "call": "make('farm', where='europe', when=1240, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    145.17789459228516,
+    120.0,
+    17.272357940673828
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      0.495,
+      0
+    ],
+    [
+      0,
+      1.34,
+      0
+    ],
+    [
+      0,
+      2.52,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.459,
+        0.954,
+        1.617
+      ],
+      "look": [
+        -1.211,
+        4.219,
+        1.007
+      ],
+      "lens": 23.4580567111417,
+      "hour": "day",
+      "says": "室内と奥行き"
+    },
+    {
+      "eye": [
+        -9.136,
+        -11.463,
+        2.125
+      ],
+      "look": [
+        0,
+        2.71,
+        2.235
+      ],
+      "lens": 29.373330368318214,
+      "hour": "day",
+      "says": "建物の外側"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.7891088795153175,
+      -0.2249870180588746,
+      0.5715662848480968
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md.",
+  "seat": [
+    [
+      -1.533,
+      2.198,
+      0.4399999976158142,
+      0
+    ]
+  ]
+}

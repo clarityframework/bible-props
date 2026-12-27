@@ -17,7 +17,7 @@ def frame(s, origin, a, width, index):
     roof = s.rng.choice(["tile", "shingles", "thatch", "slate"])
     flip = 1 if index % 2 else -1
     entrance = flip * w * 0.505
-    s.block([0, depth * .5 - .072, -.112], [width,depth+.144,.228], "stone")
+    s.block([0, depth * 0.5 - 0.072, -0.112], [width, depth + 0.144, 0.228], "stone")
     for i in range(floors):
         z = ht * i
         if i:
@@ -25,9 +25,7 @@ def frame(s, origin, a, width, index):
             y -= length
             for u in np.linspace(-w + 0.148, w - 0.148, 10):
                 s.beam([u, y - 0.127, z - 0.104], [u, y + 1.13, z - 0.104], 0.127, 0.162, timber)
-                s.beam(
-                    [u, y + length + 0.017, z - 0.696], [u, y + 0.011, z - 0.142], 0.081, 0.117, timber
-                )
+                s.beam([u, y + length + 0.017, z - 0.696], [u, y + 0.011, z - 0.142], 0.081, 0.117, timber)
             s.block([0, (depth + y) * 0.5, z], [width, depth - y, 0.143], "pine")
         s.block([0, depth, z + ht * 0.5], [width, 0.147, ht], tone)
         for d in [-1, 1]:
@@ -60,9 +58,7 @@ def frame(s, origin, a, width, index):
             s.span(False, c - r, c + r, y, head, z + ht, 0.174, tone)
             s.block([c, y, head], [2 * r + 0.338, 0.263, 0.145], timber)
             for sign in [-1, 1]:
-                s.block(
-                    [c + sign * (r + 0.048), y, (sill + head) / 2], [0.115, 0.247, head - sill], timber
-                )
+                s.block([c + sign * (r + 0.048), y, (sill + head) / 2], [0.115, 0.247, head - sill], timber)
             if door:
                 entrance = c
                 for j in range(6):
@@ -126,13 +122,20 @@ def frame(s, origin, a, width, index):
                         )
                 else:
                     # Seat along paved and unpaved streets, including the far houses.
-                    p=V(origin)+rz(a)@V([c,-1.076,0])
-                    edge=3.467 if s.root=="lane" else 10.233
-                    if s.root=="bridge": base=-.063
-                    elif abs(p[0])<edge and -4<=p[1]<=(20.49 if s.root=="lane" else 22.93): base=0.
-                    elif abs(p[0])<15.5 and (-14<p[1]<-4 or (20 if s.root=="lane" else 22.44)<p[1]< (30 if s.root=="lane" else 32.44)): base=-.012
-                    else: base=-.096
-                    barrel(s,c,-1.076,base-origin[2]-.002,r=.273)
+                    p = V(origin) + rz(a) @ V([c, -1.076, 0])
+                    edge = 3.467 if s.root == "lane" else 10.233
+                    if s.root == "bridge":
+                        base = -0.063
+                    elif abs(p[0]) < edge and -4 <= p[1] <= (20.49 if s.root == "lane" else 22.93):
+                        base = 0.0
+                    elif abs(p[0]) < 15.5 and (
+                        -14 < p[1] < -4
+                        or (20 if s.root == "lane" else 22.44) < p[1] < (30 if s.root == "lane" else 32.44)
+                    ):
+                        base = -0.012
+                    else:
+                        base = -0.096
+                    barrel(s, c, -1.076, base - origin[2] - 0.002, r=0.273)
                 if index % 3 == 2:
                     s.beam([c, -0.117, head], [c, -1.027, head], 0.082, 0.085, "oak")
                     s.beam([c, -0.15, head + 0.37], [c, -0.647, head], 0.066, 0.065)
@@ -222,7 +225,8 @@ def patch(s, x, y, index):
                 s.block([u, v + a * 0.363, 0.827], [0.829, 0.024, 0.119], "pine")
                 s.block([u + a * 0.402, v, 0.827], [0.024, 0.698, 0.119], "cedar")
             from harvest import produce
-            produce(s,u,v,index,i)
+
+            produce(s, u, v, index, i)
         elif index == 2:
             for j in range(2):
                 for k in range(3):
@@ -308,6 +312,47 @@ def town(s):
         s.shots["produce"] = (*s.shots["produce"][:3], -0.318)
 
 
+def segment(stone, x, y, z, a, radius, height, n):
+    """Flat facets share angular divisions across alternating courses."""
+    # Four equal sectors per block. Split at the same global meridians
+    # in every course and trim the two ends for the head joints.
+    span = pi / n
+    theta = np.linspace(a - span, a + span, 5)
+    theta[0] += 0.0026 / (radius + 0.506)
+    theta[-1] -= 0.0026 / (radius + 0.506)
+    normal = np.stack([np.cos(theta), np.sin(theta), np.zeros(5)], axis=-1)
+    center = V([x, y, z])
+    half = 0.5 * height - 0.0026
+    outside = center + normal * (radius + 0.506)
+    back = center + normal * (radius - 0.506)
+    strips = []
+
+    def strip(lo, hi, d):
+        strips.append((lo, hi, np.broadcast_to(d, lo.shape)))
+
+    strip(outside - half * Z, outside + half * Z, normal)
+    strip(back + half * Z, back - half * Z, -normal)
+    strip(outside + half * Z, back + half * Z, Z)
+    strip(back - half * Z, outside - half * Z, -Z)
+    for i, d in [(0, -1), (-1, 1)]:
+        q = V([outside[i], back[i]])[::d]
+        strip(q - half * Z, q + half * Z, d * np.cross(Z, normal[i]))
+    vp = []
+    vn = []
+    ff = []
+    offset = 0
+    for lo, hi, d in strips:
+        m = len(lo)
+        vp.extend((lo, hi))
+        vn.extend((d, d))
+        for j in range(offset, offset + m - 1):
+            ff.extend([[j, j + 1, j + m], [j + m, j + 1, j + m + 1]])
+        offset += 2 * m
+    stone.p = np.concatenate(vp).astype("f")
+    stone.n = np.concatenate(vn).astype("f")
+    stone.f = V(ff, "i")
+
+
 def fortified(s, y):
     s.piece("gatehouse")
     s.bay(False, 0, y, 8.49, -6.16, 10.77, 3.484, 0, 3.027, 1.891, 1.253, role="door")
@@ -338,15 +383,34 @@ def fortified(s, y):
             s.block([u, y - 0.465, 7.883], [1.193, 0.969, 1.229], "ashlar")
         s.piece("drum_tower")
         r = 3.142
-        for j in range(36):
-            n = 23
-            z = -5.623 + (j + 0.5) * 0.539
+        # Vary courses without moving either end of the tower. Cut the side
+        # faces to radii, so the head joints remain narrow around the curve.
+        weights = np.random.default_rng([s.seed, 212, sign + 1]).uniform(0.74, 1.25, 36)
+        z0 = -5.623
+        n = 23
+        tangent = np.tan(pi / n)
+        for j, height in enumerate(weights * (36 * 0.539 / weights.sum())):
+            z = z0 + 0.5 * height
+            z0 += height
             radius = r + 0.365 * max(0, min(1, (0.776 - z) * 0.48))
+            width = 2 * radius * tangent - 0.0052
             for i in range(n):
                 a = 2 * pi * (i + 0.5 * (j % 2)) / n
                 m = s.rng.choice(["ashlar", "ashlar", "stone", "chalk", "ashlar"])
-                c = V([x, y, 0]) + V([radius * cos(a), radius * sin(a), z])
-                s.block(c, [1.012, (radius + 0.42) * 2 * pi / n, 0.534], m, 0.0016, rz(a))
+                # Re-use block's tint stream before dressing the circular faces.
+                s.block(V([0.0, 0.0, 0.0]), [1.012, width, height - 0.0052], m, 0.0016)
+                segment(s.parts[-1], x, y, z, a, radius, height, n)
+                s.joints.append((s.node, height, width, 0.0052))
+        # Recessed lime core. Keep the random stream of the adjoining spans.
+        state = s.rng.bit_generator.state
+        s.spin(
+            [x, y, 0],
+            Z,
+            [(-5.613, r + 0.802), (-1.304, r + 0.802), (0.776, r + 0.437), (13.732, r + 0.437)],
+            "grout",
+            92,
+        )
+        s.rng.bit_generator.state = state
         s.rod([x, y, 13.686], [x, y, 14.182], r + 0.721, "chalk", 32)
         for j in range(16):
             a = j * pi / 8
@@ -381,9 +445,7 @@ def bridge(s):
     for i in range(2):
         y = -6 if i == 0 else 32.356
         s.block([0, y, -2.231], [79, 14.542, 4.337], "grass")
-        s.courses(
-            False, -39, 39, 1.141 if not i else 25.194, -4.714, -0.056, 0.684, "flint", 1.238, 0.549
-        )
+        s.courses(False, -39, 39, 1.141 if not i else 25.194, -4.714, -0.056, 0.684, "flint", 1.238, 0.549)
     for j in range(12):
         x = (-1) ** j * s.vary(9.214, 24.523)
         tree(s, x, s.vary(-5, -1.66) if j < 5 else s.vary(31.374, 37.7), -0.143, s.vary(4.577, 8.34))
@@ -413,7 +475,7 @@ def bridge(s):
 
 
 def borough(s):
-    s.crops=[]
+    s.crops = []
     if s.root == "bridge":
         bridge(s)
     else:

@@ -43,7 +43,7 @@ DETAILS = dict(
 )
 
 
-def make(kind, where="europe", when=None, rich=0.52, age=0.65, seed=33, lod=0,refit=False):
+def make(kind, where="europe", when=None, rich=0.52, age=0.65, seed=33, lod=0, refit=False):
     if where != "europe":
         raise ValueError("This period uses where=europe")
     when = when or YEARS.get(kind, 1250)
@@ -60,10 +60,11 @@ def make(kind, where="europe", when=None, rich=0.52, age=0.65, seed=33, lod=0,re
         nave(s)
     elif kind == "parish":
         parish(s)
-    elif kind in ("cloister","scriptorium","refectory","dormitory"):
+    elif kind in ("cloister", "scriptorium", "refectory", "dormitory"):
         from abbey import monastery
+
         monastery(s)
-    elif kind=="construction":
+    elif kind == "construction":
         from precinct import precinct
 
         precinct(s)
@@ -81,7 +82,8 @@ def make(kind, where="europe", when=None, rich=0.52, age=0.65, seed=33, lod=0,re
         if rich != 0.52 and part.mat in ("brass", "gold", "rouge", "ivory", "blue"):
             part.tint *= 1 + 0.312 * (rich - 0.52)
     from joints import finish
-    s.adjustments=finish(s,write=refit)
+
+    s.adjustments = finish(s, write=refit)
     return s
 
 
@@ -103,11 +105,21 @@ def check(s, geo):
     for n, rise, going, width, *rest in s.stairs:
         assert n > 0 and 0 < rise <= 0.197 and going >= 0.232 and width >= 0.622
         c, axis, along, *normal = rest
-        direction=normal[0] if normal else 1
+        direction = normal[0] if normal else 1
         for j in range(n):
             z = -j * rise
-            bottom = pos(along, c - 0.261, axis - direction * going * (j + (.75 if direction>0 else .25)), z + 0.005)
-            top = pos(along, c + 0.261, axis - direction * going * (j + (.25 if direction>0 else .75)), z + 1.7)
+            bottom = pos(
+                along,
+                c - 0.261,
+                axis - direction * going * (j + (0.75 if direction > 0 else 0.25)),
+                z + 0.005,
+            )
+            top = pos(
+                along,
+                c + 0.261,
+                axis - direction * going * (j + (0.25 if direction > 0 else 0.75)),
+                z + 1.7,
+            )
             assert not ((hi > bottom) & (lo < top)).all(axis=1).any(), (s.root, j)
     for tag, b, c, d in s.rests:
         assert c > b and abs(c - d) < 0.001
@@ -149,6 +161,8 @@ def build(s, folder, shots=True, quality=2):
         lights=s.lights,
         cameras=s.shots,
     )
+    if hasattr(s, "registration"):
+        entry["registration"] = s.registration
     glb = folder / (name + ".glb")
     GLB(s).write(glb)
     entry.update(bytes=glb.stat().st_size, export_s=round(time.perf_counter() - t, 3))

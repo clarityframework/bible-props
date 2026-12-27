@@ -4,3 +4,5 @@ tests/
 .ruff_cache/
 __pycache__/
 work/
+.venv/
+node_modules/

@@ -29,9 +29,7 @@ def run(k, root, full):
     exported = int((np.linalg.norm(np.cross(b - a, c - a), axis=1) > 1e-11).sum())
     assert 0 < exported <= count
     assert (
-        sum(
-            obj["accessors"][p["indices"]]["count"] for mesh in obj["meshes"] for p in mesh["primitives"]
-        )
+        sum(obj["accessors"][p["indices"]]["count"] for mesh in obj["meshes"] for p in mesh["primitives"])
         == exported * 3
     )
     if full:

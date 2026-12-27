@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>景色の記録</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.6 system-ui,sans-serif;background:#171c19;color:#eee6d3;width:min(94%,1230px);margin:16px auto 45px}
+header,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:11px}
+h1{font:400 clamp(20px,3vw,28px) serif;letter-spacing:.08em}
+b,a{color:#ecbc85}
+#scene{width:100%;height:auto;max-height:63vh;object-fit:contain;background:#101411}
+input,button{font:inherit;padding:10px 14px;background:#252b27;border:1px solid #938771;border-radius:3px;color:inherit}
+input{width:100%}
+label{flex:1 1 240px}
+button{cursor:pointer;color:#1c2319;background:#ecbc85;align-self:end;padding-inline:28px}
+p{color:#c6c0b4}
+table{border-collapse:collapse;width:100%;font-size:clamp(12px,1.42vw,16px)}
+th,td{text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #776f5c;padding:8px 6px}
+table img{width:min(16vw,159px)}
+[hidden]{display:none!important}
+</style>
+<header><h1>時代と用途を見分ける</h1><b id="number"></b></header>
+<main id="screen">
+<img alt="場所の全景" id="scene">
+<form class="row" id="form" autocomplete="off">
+<label>用途や時代（教会は1100年頃か1250年頃か）<input id="what" maxlength="100" required></label>
+<label>時代に合わないものがあれば<input id="why" maxlength="250"></label>
+<button id="next">次へ</button>
+</form>
+<p>分からないときは「不明」と書けます。一人ずつ、途中で相談せずにご覧ください。答えは全15枚の後に表示します。回答はこのページを閉じると消え、外部には送られません。</p>
+</main>
+<section id="done" hidden>
+<p>書いた内容と右の欄を見比べてください。</p>
+<table><thead><tr><th>画像</th><th>回答</th><th>気になる所</th><th>想定した題材</th></tr></thead><tbody id="results"></tbody></table>
+<p><a href="test.html">別の人が見る</a>　<a href="index.html">前後を比較する</a></p>
+</section>
+<script>
+const views=__BLIND__, $=id=>document.getElementById(id),notes=[]
+for(let i=views.length-1;i>0;i--){
+ const j=Math.floor(Math.random()*(i+1));[views[i],views[j]]=[views[j],views[i]]
+}
+function show(){
+ const k=notes.length
+ $('number').textContent=Math.min(k+1,views.length)+' / '+views.length
+ if(k<views.length){
+  $('scene').src=views[k][0]; $('what').value='';$('why').value=''
+  if(k) $('what').focus()
+  if(k===views.length-1)$('next').textContent='見比べる'
+  return
+ }
+ $('screen').hidden=true
+ views.forEach(([path,name],i)=>{
+  const tr=document.createElement('tr'),td=document.createElement('td'),im=new Image()
+  im.src=path;im.alt=String(i+1);td.append(im);tr.append(td)
+  for(let text of [...notes[i],name]){let cell=document.createElement('td');cell.textContent=text;tr.append(cell)}
+  $('results').append(tr)
+ })
+ $('done').hidden=false
+}
+$('form').onsubmit=e=>{
+ e.preventDefault()
+ if(!$('what').value.trim()||notes.length===views.length)return
+ notes.push([$('what').value.trim(),$('why').value.trim()])
+ show()
+}
+show()
+</script>
+</html>

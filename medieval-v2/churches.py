@@ -46,7 +46,7 @@ def tower(s, x, y, w, h, spire, base=0, bell=True):
             "brass",
         )
         s.rod([x, y, h - 2.03], [x, y, h - 1.2], 0.054, "iron")
-        s.beam([x - d - .24, y, h - 1.2], [x + d + .24, y, h - 1.2], 0.18)
+        s.beam([x - d - 0.24, y, h - 1.2], [x + d + 0.24, y, h - 1.2], 0.18)
     if spire:
         for j in range(4):
             a = V([x, y, h]) + rz(j * pi / 2) @ [d + 0.11, -d - 0.11, 0]
@@ -148,9 +148,7 @@ def vault(s, y, half, bay, z, rise, goth):
         t = np.linspace(0, pi, 41)
         x = half * np.cos(t)
         cap = z + half * np.sin(t)
-        s.panel(
-            [np.stack([x, np.full_like(x, y + side * bay / 2), cap], 1) for side in (-1, 1)], "plaster"
-        )
+        s.panel([np.stack([x, np.full_like(x, y + side * bay / 2), cap], 1) for side in (-1, 1)], "plaster")
         s.archway(False, 0, y - bay / 2, z, half - 0.287, 0.449, 0.295, 1.0, None, "stone", False)
 
 
@@ -226,9 +224,7 @@ def nave(s, work=False):
         for j in range(n):
             y = (j + 0.5) * bay
             s.piece("arcade")
-            s.archway(
-                True, y, x, lower, arch, 0.939, 0.294, k, gallery, mat="chalk" if gothic else "stone"
-            )
+            s.archway(True, y, x, lower, arch, 0.939, 0.294, k, gallery, mat="chalk" if gothic else "stone")
             for sign in (-1, 1):
                 a, b = sorted((y + sign * (arch + 0.294), y + sign * bay * 0.5))
                 s.span(True, a, b, x, lower, gallery, 0.759, "stone")
@@ -368,7 +364,7 @@ def nave(s, work=False):
         s.piece("chancel")
         s.block([0, L - 0.458, 2.416], [0.073, 0.238, 0.811], "oak", 0.008)
         s.cross(0, L - 0.574, 2.416, 1.194)
-        inscription(s, "EGO SVM LVX MVNDI", 0, L - 0.484, 3.511, 4.367)
+        blank_wall(s, 62)
         altar(s, L - 3.324, True)
         for side in (-1, 1):
             for j in range(1, n):
@@ -405,9 +401,7 @@ def nave(s, work=False):
                 s.block([x - 0.02 * sign, y, h - 0.797], [0.016, 0.074, 0.899], "gold", 0)
                 s.block([x - 0.02 * sign, y, h - 0.689], [0.016, 0.434, 0.079], "gold", 0)
     s.camera("inside", [1.218, 0.977, 1.54], [-0.32, 14, 5.104 if gothic else 3.895], 89)
-    s.camera(
-        "outside", [-15.451, -29.81, 3.541], [0, 5, 11.841 if gothic else 6.744], 86 if gothic else 65
-    )
+    s.camera("outside", [-15.451, -29.81, 3.541], [0, 5, 11.841 if gothic else 6.744], 86 if gothic else 65)
     s.camera("glass", [0.334, L - 6.616, 6.365], [0, L, 6.892], 57)
     s.camera("written", [-0.311, L - 6.191, 2.56], [0, L - 0.456, 3.29], 49)
     s.camera("floor", [2.69, 3.411, 0.751], [0.168, 10.431, 0.723], 74)
@@ -455,7 +449,7 @@ def parish(s):
     s.roofline(0, -0.754, 0.211, 8.562, 1.317, 0.837)
     s.cross(0, -0.317, 9.786, 0.718)
     altar(s, 8.931, False)
-    inscription(s, "PAX VOBIS", 0, 10.621, 4.179, 2.731)
+    blank_wall(s, 45)
     from countryside import meadow
 
     meadow(s, W, 11, -0.308)

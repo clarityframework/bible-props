@@ -1,0 +1,17 @@
+stage,door,x_m,y_m,angle_deg,floor_samples,max_error_mm
+cloister,scriptorium,9.416,0,-90,31,1.2
+cloister,refectory,-9.416,-4.431,90,31,5.328409
+cloister,dormitory,-9.416,4.431,90,31,5.328409
+cloister,chapel,0,9.416,0,31,5.5
+scriptorium,scriptorium,0.0,0.0,0,31,1.2
+scriptorium,refectory,4.431,-18.832,180,31,5.328409
+scriptorium,dormitory,-4.431,-18.832,180,31,5.328409
+scriptorium,chapel,-9.416,-9.416,90,31,5.5
+refectory,scriptorium,4.431,-18.832,-180,31,1.2
+refectory,refectory,0.0,0.0,0,31,5.328409
+refectory,dormitory,8.862,0.0,0,31,5.328409
+refectory,chapel,13.847000000000001,-9.416,-90,31,5.5
+dormitory,scriptorium,-4.431,-18.832,-180,31,1.2
+dormitory,refectory,-8.862,0.0,0,31,5.328409
+dormitory,dormitory,0.0,0.0,0,31,5.328409
+dormitory,chapel,4.985,-9.416,-90,31,5.5

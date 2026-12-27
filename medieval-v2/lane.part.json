@@ -1,0 +1,88 @@
+{
+  "name": "lane",
+  "kind": "place",
+  "ja": "木組みの路地",
+  "words": [
+    "lane",
+    "街並み",
+    "樽",
+    "street",
+    "alley",
+    "barrel"
+  ],
+  "module": "build.py",
+  "call": "make('lane', where='europe', when=1280, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    120.0,
+    120.0,
+    12.051918298006058
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.581,
+      1.3,
+      0
+    ],
+    [
+      0.581,
+      7.0,
+      0
+    ],
+    [
+      0.581,
+      12.4,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.322,
+        -1.667,
+        1.563
+      ],
+      "look": [
+        0.24,
+        9.651,
+        3.041
+      ],
+      "lens": 19.991025266925472,
+      "hour": "day",
+      "says": "通りと両側の家"
+    },
+    {
+      "eye": [
+        0.694,
+        16.42,
+        1.327
+      ],
+      "look": [
+        -1.479,
+        7.111,
+        2.782
+      ],
+      "lens": 18.968042255057323,
+      "hour": "day",
+      "says": "軒の重なる路地"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.3420521912834742,
+      -0.2349449394674368,
+      0.9098357949964465
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md."
+}

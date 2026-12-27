@@ -28,12 +28,12 @@ def tree(s, x, y, z, h=6):
             center = cluster + radial * r * s.vary(0.92, 1.391, (n, 1))
             long = unit(radial + s.rng.normal(size=(n, 3)) * 0.61) * r * s.vary(0.21, 0.48, (n, 1))
             short = unit(np.cross(long, Y)) * r * s.vary(0.104, 0.232, (n, 1))
-            anchor=cluster+radial*r*.59
-            tips=center+long
+            anchor = cluster + radial * r * 0.59
+            tips = center + long
             # Fold the blade about the midrib. The two flanks stay on
             # different sides even when the wind bends the tip back.
-            mid=anchor+.667*(tips-anchor)
-            points=np.stack([anchor,mid-short,tips,mid+short],1)
+            mid = anchor + 0.667 * (tips - anchor)
+            points = np.stack([anchor, mid - short, tips, mid + short], 1)
             faces = V([[0, 1, 2], [0, 2, 3]])[None] + np.arange(n)[:, None, None] * 4
             s.add(
                 points,
@@ -56,7 +56,10 @@ def meadow(s, w, L, z):
     s.piece("path")
     u, t = np.meshgrid(np.linspace(-1, 1, 17), np.linspace(0, 1, 46))
     x = u * (1.221 + 0.287 * np.sin(t * 16) + t) + t * t * 6.956 + 0.072 * np.sin(u * 8 + t * 57)
-    s.panel(np.stack([x, -t * 39.52, z+.005+.0018*np.cos(u*pi*2.5)-.010*abs(u)**6], 2), "soil")
+    s.panel(
+        np.stack([x, -t * 39.52, z + 0.005 + 0.0018 * np.cos(u * pi * 2.5) - 0.010 * abs(u) ** 6], 2),
+        "soil",
+    )
     for j in range(1822):
         x, y = s.vary(-w - 6, w + 5), s.vary(-14, L + 5)
         if (abs(x) < w + 0.03 and y >= 0 and y < L) or (y < 0 and abs(x) < 1.75):

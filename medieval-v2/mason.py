@@ -5,7 +5,7 @@ from mesh import unit, V, rx, ry, rz, X, Y, Z, np
 from stone import Site, SURF, MASON, WOOD
 
 for key, value in {
-    **{"leaf"+str(i):"ffffff" for i in range(4)},
+    **{"leaf" + str(i): "ffffff" for i in range(4)},
     "ashlar": "c1b099",
     "flint": "877e72",
     "sandstone": "b59a79",
@@ -102,6 +102,16 @@ class Scene(Site):
         self.arch_ratio = 1.0 if when < 1170 else 1.54
         self.node = "foundation"
 
+    def walkable(self):
+        if not hasattr(self, "_floor"):
+            from visit import Floor
+
+            self._floor = Floor(self)
+        return self._floor
+
+    def ground(self, x, y):
+        return self.walkable().height(x, y)
+
     def camera(self, name, eye, aim, fov=69):
         self.shots[name] = (eye, aim, fov, 0.0)
 
@@ -116,9 +126,7 @@ class Scene(Site):
         direction = unit(b - a)
         length = np.linalg.norm(b - a)
         u = unit(np.cross(direction, Z if abs(direction[2]) < 0.999 else X))
-        self.block(
-            (a + b) * 0.5, [w, d or w, length], m, edge, V([u, np.cross(direction, u), direction]).T
-        )
+        self.block((a + b) * 0.5, [w, d or w, length], m, edge, V([u, np.cross(direction, u), direction]).T)
 
     def prism(self, along, points, axis, depth, m):
         # Extrusion of a convex profile in the vertical plane.
@@ -145,19 +153,29 @@ class Scene(Site):
         if m in ("plaster", "cream", "lime") or self.lod >= 2:
             self.span(along, start, end, axis, z0, z1, d, m, 0.009)
             return
-        rubble = self.root in ("farm","parish") and m in ("stone","ashlar","flint")
+        rubble = self.root in ("farm", "parish") and m in ("stone", "ashlar", "flint")
         # Cut the backing short of the edge, bed all stones in the core.
-        inset = min(.00076, w*.01)
-        self.span(along, start+inset, end-inset, axis, z0-.0014,z1+.0012,d - (.044 if rubble else .013), "grout", 0)
+        inset = min(0.00076, w * 0.01)
+        self.span(
+            along,
+            start + inset,
+            end - inset,
+            axis,
+            z0 - 0.0014,
+            z1 + 0.0012,
+            d - (0.065 if rubble else 0.013),
+            "grout",
+            0,
+        )
         if rubble:
-            unit*=.76
-            height*=.83
+            unit *= 0.76
+            height *= 0.83
         rows = max(1, round(height0 / height))
-        dz = self.vary(0.51, 1.67, rows) if rubble else self.vary(.72,1.35,rows)
+        dz = self.vary(0.51, 1.67, rows) if rubble else self.vary(0.72, 1.35, rows)
         z = z0
         for span in height0 * dz / dz.sum():
             n = max(1, round(w / unit + self.vary(-0.39, 0.39)))
-            widths = self.vary(.32,1.72,n) if rubble else self.vary(0.63,1.34,n)
+            widths = self.vary(0.32, 1.72, n) if rubble else self.vary(0.63, 1.34, n)
             x = start
             for step in widths * w / widths.sum():
                 mat = (
@@ -167,12 +185,12 @@ class Scene(Site):
                         m, m
                     )
                 )
-                gap = min(0.006, 0.09*span, .09*step) if rubble else .0026
-                rough = self.vary(-.011, .016)
-                if not rubble and min(span,step)>.01:
-                    self.joints.append((self.node,span,step,2*gap))
-                if rubble and self.field.random()<.4:
-                    mat=self.field.choice(["flint","sandstone","stone","ash"])
+                gap = min(0.006, 0.09 * span, 0.09 * step) if rubble else 0.0026
+                rough = self.vary(-0.011, 0.016)
+                if not rubble and min(span, step) > 0.01:
+                    self.joints.append((self.node, span, step, 2 * gap))
+                if rubble and self.field.random() < 0.4:
+                    mat = self.field.choice(["flint", "sandstone", "stone", "ash"])
                 self.span(
                     along,
                     x + gap,
@@ -180,10 +198,23 @@ class Scene(Site):
                     axis,
                     z + gap,
                     z + span - gap,
-                    d + rough * (1.18 if rubble else .237),
+                    d + rough * (1.18 if rubble else 0.237),
                     mat,
-                    min(0.043, span * 0.15) if rubble else .0016,
+                    min(0.043, span * 0.15) if rubble else 0.0016,
                 )
+                if rubble and min(span, step) > 0.069 and self.lod == 0:
+                    from fieldstone import flake
+
+                    flake(
+                        self,
+                        along,
+                        x + 0.0037,
+                        step - 0.0074,
+                        axis,
+                        z + 0.0037,
+                        span - 0.0074,
+                        d + rough * 1.39,
+                    )
                 x += step
             z += span
 
@@ -287,7 +318,11 @@ class Scene(Site):
         for j in range(count):
             z = bottom + base + j * step
             self.rod(
-                [x, y, z], [x, y, z + step + .0012], r * self.vary(0.986, 1.009), mat if j % 3 else "ashlar", 22
+                [x, y, z],
+                [x, y, z + step + 0.0012],
+                r * self.vary(0.986, 1.009),
+                mat if j % 3 else "ashlar",
+                22,
             )
         if cluster:
             for a in np.arange(6) * pi / 3:

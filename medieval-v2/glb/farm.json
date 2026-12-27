@@ -2,7 +2,7 @@
  "kind": "farm",
  "when": 1240,
  "seed": 33,
- "triangles": 111402,
+ "triangles": 113848,
  "components": 2924,
  "openings": [
   [
@@ -139,6 +139,10 @@
    0.0
   ]
  },
- "bytes": 5952664,
- "export_s": 0.236
+ "bytes": 6011384,
+ "export_s": 1.175,
+ "images": {
+  "gallery/farm_inside.jpg": 46.713,
+  "gallery/farm_outside.jpg": 29.71
+ }
 }

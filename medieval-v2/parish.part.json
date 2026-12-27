@@ -1,0 +1,109 @@
+{
+  "name": "parish",
+  "kind": "place",
+  "ja": "村の教会",
+  "words": [
+    "parish",
+    "野石",
+    "礼拝堂",
+    "parish",
+    "village",
+    "church"
+  ],
+  "module": "build.py",
+  "call": "make('parish', where='europe', when=1070, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    142.42208862304688,
+    120.0,
+    19.693840980529785
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      0.495,
+      0
+    ],
+    [
+      0,
+      1.34,
+      0
+    ],
+    [
+      0,
+      2.52,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -10.21,
+        -11.751,
+        1.47
+      ],
+      "look": [
+        0,
+        2.11,
+        4.01
+      ],
+      "lens": 22.629101380541183,
+      "hour": "day",
+      "says": "建物の外側"
+    },
+    {
+      "eye": [
+        -1.883,
+        0.978,
+        1.576
+      ],
+      "look": [
+        0.71,
+        8.655,
+        2.454
+      ],
+      "lens": 23.03894937947542,
+      "hour": "day",
+      "says": "室内と奥行き"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.3420521912834742,
+      -0.2349449394674368,
+      0.9098357949964465
+    ],
+    "lamps": [
+      [
+        -0.929,
+        9.307999999999998,
+        2.322
+      ],
+      [
+        -2.249,
+        8.174,
+        1.8050000000000002
+      ],
+      [
+        0.929,
+        9.307999999999998,
+        2.322
+      ],
+      [
+        2.249,
+        8.174,
+        1.8050000000000002
+      ]
+    ]
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md."
+}

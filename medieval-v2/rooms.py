@@ -59,8 +59,7 @@ def jug(s, x, y, z, m="terracotta", r=1):
     a = np.linspace(0, pi, 16)
     s.line(
         c
-        + r
-        * np.stack([0.06 + 0.075 * np.sin(a) - 0.019 * np.cos(a), a * 0, 0.162 + 0.058 * np.cos(a)], 1),
+        + r * np.stack([0.06 + 0.075 * np.sin(a) - 0.019 * np.cos(a), a * 0, 0.162 + 0.058 * np.cos(a)], 1),
         0.011 * r,
         m,
         9,
@@ -114,7 +113,8 @@ def codex(s, x, y, z, opened=False, full=False, m="rouge"):
             s.block([x, y + v, z + 0.088], [0.266, 0.021, 0.006], "brass", 0.001)
         return
     from quill import spread
-    spread(s,x,y,z,m)
+
+    spread(s, x, y, z, m)
 
 
 def study(s, x, y, full=False):
@@ -189,8 +189,8 @@ def bed(s, x, y, m, ward):
         2,
     )
     s.panel(p, m)
-    trim=p[34:37].copy()
-    trim[1,:,2]+=.002
+    trim = p[34:37].copy()
+    trim[1, :, 2] += 0.002
     s.panel(trim, "linen" if not ward else "blue")
     if ward:
         furniture(s, x + 0.895, y + 0.49, 0.513, 0.473, 0.57)
@@ -241,12 +241,13 @@ def hall(s, w, d, H, timber):
         s.earth(-0.308)
     else:
         s.piece("sill")
-        s.block([0,d*.5,-.235],[w*2+.41,d,.218],"stone")
+        s.block([0, d * 0.5, -0.235], [w * 2 + 0.41, d, 0.218], "stone")
     s.floor(-w - 0.242, w + 0.242, 0, d, 0, "soil" if s.root == "farm" else "stone", 0.548)
     s.piece("walls")
     m = "plaster" if timber else "ashlar"
     s.bay(False, 0, 0, 2.421, -0.308, H, 0.444, 0, 1.908, 0.712, arch=1, m=m, role="door")
-    if not s.wing: s.stairs_to(False,0,-.222,2.392,2)
+    if not s.wing:
+        s.stairs_to(False, 0, -0.222, 2.392, 2)
     n = round(d / 2.662)
     for sign in [-1, 1]:
         if timber:
@@ -296,7 +297,8 @@ def hall(s, w, d, H, timber):
                     m=m,
                     glass="plain",
                 )
-            if s.root!="school":s.beam([0, j * d / n, H + 1.98], [w * sign, j * d / n, H - 0.21], 0.155, 0.194)
+            if s.root != "school":
+                s.beam([0, j * d / n, H + 1.98], [w * sign, j * d / n, H - 0.21], 0.155, 0.194)
             if timber:
                 for a in (-1, 1):
                     s.block([sign * w, y + a * (d / n / 2 - 0.139), H * 0.5], [0.561, 0.142, H], "dark")
@@ -314,7 +316,8 @@ def hall(s, w, d, H, timber):
             s.beam([sign * w, y, H - 1.131], [sign * (w - 0.919), y, H - 0.197], 0.13, 0.142)
     for y in np.linspace(0, d, n + 1):
         s.block([0, y, H - 0.219], [2 * w + 0.515, 0.226, 0.239], "oak")
-        if s.root!="school":s.block([0, y, H + 0.79], [0.167, 0.175, 2.058], "dark")
+        if s.root != "school":
+            s.block([0, y, H + 0.79], [0.167, 0.175, 2.058], "dark")
     s.courses(False, -w, w, d, -0.308, H, 0.46, m)
     if timber:
         for y in [0, d]:
@@ -324,15 +327,15 @@ def hall(s, w, d, H, timber):
                 s.beam([a * 1.267, y, 0], [a * w, y, 0.995], 0.12, 0.572)
             s.block([0, y, H - 0.124], [2 * w + 0.338, 0.596, 0.215], "oak")
     s.piece("roof")
-    if s.root=="school":
-        i=len(s.parts)
-        s.roofline(0,-w-.57,w+.57,H,d/2+.61,2.716,"shingles")
-        turn(s,i,[0,d/2,0],rz(pi/2))
-        for sign in [-1,1]:
-            x=sign*(w+.478)
-            for a in [-1,1]:
-                s.beam([x,d/2,H+2.74],[x,d/2+a*(d/2+.589),H-.005],.162,.184)
-            s.beam([x,d/2,H-.1],[x,d/2,H+2.727],.177)
+    if s.root == "school":
+        i = len(s.parts)
+        s.roofline(0, -w - 0.57, w + 0.57, H, d / 2 + 0.61, 2.716, "shingles")
+        turn(s, i, [0, d / 2, 0], rz(pi / 2))
+        for sign in [-1, 1]:
+            x = sign * (w + 0.478)
+            for a in [-1, 1]:
+                s.beam([x, d / 2, H + 2.74], [x, d / 2 + a * (d / 2 + 0.589), H - 0.005], 0.162, 0.184)
+            s.beam([x, d / 2, H - 0.1], [x, d / 2, H + 2.727], 0.177)
     else:
         s.roofline(
             0,
@@ -341,7 +344,7 @@ def hall(s, w, d, H, timber):
             H,
             w + 0.471,
             2.188,
-            {"farm":"thatch","merchant":"tile","school":"shingles"}.get(s.root,"slate"),
+            {"farm": "thatch", "merchant": "tile", "school": "shingles"}.get(s.root, "slate"),
         )
         for y in [-0.397, d + 0.397]:
             s.beam([0, y, H - 0.094], [0, y, H + 2.214], 0.187, 0.194)
@@ -384,113 +387,143 @@ def hall(s, w, d, H, timber):
         for sign in [-1, 1]:
             for z in [0.016, 0.42]:
                 s.beam([sign * 1.68, -3.903, z], [sign * 6.54, -3.903, z], 0.097, 0.067, "pine")
-    if s.root=="school":
-        s.cross(0, -.296,H-.431,.775,"dark")
+    if s.root == "school":
+        s.cross(0, -0.296, H - 0.431, 0.775, "dark")
     if not s.wing:
-        if s.root in ("school","merchant","farm"):
-            chimney(s,w,d,H)
+        if s.root in ("school", "merchant", "farm"):
+            chimney(s, w, d, H)
         meadow(s, w, d, -0.308)
 
 
-def chimney(s,w,d,h):
+def chimney(s, w, d, h):
     s.piece("smoke")
-    if s.root=="farm":
+    if s.root == "farm":
         # A high louvred smoke hood over the open hearth, thatch and fieldstones.
-        x,y=-.28,d-1.375
-        for sign in (-1,1):
-            s.courses(True,-.15,d+.143,sign*(w+.065),-.31,.662,.594,"flint")
-            s.courses(False,*sorted([sign*.964,sign*w]),-.104,-.309,.662,.544,"stone")
-            for a in [-1,1]:
-                s.beam([x+.491*a,y+sign*.591,h+1.18],[x+.491*a,y+sign*.591,h+2.732],.079)
-            for z in [2.258,2.392,2.526]:
-                s.block([x,y+sign*.604,h+z],[1.096,.117,.093],"oak",.009,rx(-sign*.26))
-        s.roofline(x,y-.829,y+.829,h+2.635,.784,.439,"thatch",False,False)
-    elif s.root=="merchant":
+        x, y = -0.28, d - 1.375
+        for sign in (-1, 1):
+            s.courses(True, -0.15, d + 0.143, sign * (w + 0.065), -0.31, 0.662, 0.594, "flint")
+            s.courses(False, *sorted([sign * 0.964, sign * w]), -0.104, -0.309, 0.662, 0.544, "stone")
+            for a in [-1, 1]:
+                s.beam(
+                    [x + 0.491 * a, y + sign * 0.591, h + 1.18],
+                    [x + 0.491 * a, y + sign * 0.591, h + 2.732],
+                    0.079,
+                )
+            for z in [2.258, 2.392, 2.526]:
+                s.block([x, y + sign * 0.604, h + z], [1.096, 0.117, 0.093], "oak", 0.009, rx(-sign * 0.26))
+        s.roofline(x, y - 0.829, y + 0.829, h + 2.635, 0.784, 0.439, "thatch", False, False)
+    elif s.root == "merchant":
         # A projecting tile-sided stack. The lip is built around an open flue.
-        x,y=-w-.014,d*.62
-        s.courses(True,y-.624,y+.624,x,-.311,h+.524,1.035,"sandstone",unit=.454,height=.247)
-        for side in (-1,1):
-            s.courses(True,y-.41,y+.41,x+side*.299,h+.514,h+2.986,.19,"tile",.287,.122)
-            s.courses(False,x-.22,x+.22,y+side*.32,h+.514,h+2.986,.178,"tile",.287,.122)
-            s.block([x+side*.333,y,h+3.017],[.227,.968,.121],"chalk")
-            s.block([x,y+side*.387,h+3.017],[.463,.191,.121],"chalk")
-        for sign in [-1,1]:
-            s.beam([w*sign,-.363,h-.79],[w*sign,-.361,.725],.148,.142)
-        for a in (-1,1):
-            s.beam([a*(w-.23),-.728,3.086],[a*(w-.23),-.092,2.379],.165)
-            s.block([a*(w-.232),-.468,3.058],[.193,1.156,.196],"dark")
-        s.block([0,-.408,3.129],[w*2+.462,1.264,.148],"oak")
-        s.block([0,-.817,3.864],[w*2,.163,1.351],"plaster")
-        for x0 in [-w,-2.46,-.764,.764,2.46,w]:
-            s.block([x0,-.817,3.864],[.157,.262,1.613],"oak")
-        for x0 in [-w,w]:
-            s.block([x0,-.412,3.864],[.179,.86,1.356],"plaster")
-        s.block([0,-.793,4.569],[w*2+.212,.384,.234],"dark")
-        for sign in (-1,1):
-            s.block([sign*(w*.5+.114),-.629,5.784],[w*1.196,.779,.129],"tile",.01,ry(sign*.511))
-        s.prism(False,[(-w,4.645),(w,4.645),(0,6.812)],-.791,.233,"plaster")
-        s.block([0,-.914,5.605],[.16,.127,2.366],"dark")
+        x, y = -w - 0.014, d * 0.62
+        s.courses(
+            True, y - 0.624, y + 0.624, x, -0.311, h + 0.524, 1.035, "sandstone", unit=0.454, height=0.247
+        )
+        for side in (-1, 1):
+            s.courses(
+                True, y - 0.41, y + 0.41, x + side * 0.299, h + 0.514, h + 2.986, 0.19, "tile", 0.287, 0.122
+            )
+            s.courses(
+                False,
+                x - 0.22,
+                x + 0.22,
+                y + side * 0.32,
+                h + 0.514,
+                h + 2.986,
+                0.178,
+                "tile",
+                0.287,
+                0.122,
+            )
+            s.block([x + side * 0.333, y, h + 3.017], [0.227, 0.968, 0.121], "chalk")
+            s.block([x, y + side * 0.387, h + 3.017], [0.463, 0.191, 0.121], "chalk")
+        for sign in [-1, 1]:
+            s.beam([w * sign, -0.363, h - 0.79], [w * sign, -0.361, 0.725], 0.148, 0.142)
+        for a in (-1, 1):
+            s.beam([a * (w - 0.23), -0.728, 3.086], [a * (w - 0.23), -0.092, 2.379], 0.165)
+            s.block([a * (w - 0.232), -0.468, 3.058], [0.193, 1.156, 0.196], "dark")
+        s.block([0, -0.408, 3.129], [w * 2 + 0.462, 1.264, 0.148], "oak")
+        s.block([0, -0.817, 3.864], [w * 2, 0.163, 1.351], "plaster")
+        for x0 in [-w, -2.46, -0.764, 0.764, 2.46, w]:
+            s.block([x0, -0.817, 3.864], [0.157, 0.262, 1.613], "oak")
+        for x0 in [-w, w]:
+            s.block([x0, -0.412, 3.864], [0.179, 0.86, 1.356], "plaster")
+        s.block([0, -0.793, 4.569], [w * 2 + 0.212, 0.384, 0.234], "dark")
+        for sign in (-1, 1):
+            s.block(
+                [sign * (w * 0.5 + 0.114), -0.629, 5.784],
+                [w * 1.196, 0.779, 0.129],
+                "tile",
+                0.01,
+                ry(sign * 0.511),
+            )
+        s.prism(False, [(-w, 4.645), (w, 4.645), (0, 6.812)], -0.791, 0.233, "plaster")
+        s.block([0, -0.914, 5.605], [0.16, 0.127, 2.366], "dark")
         # A shopfront with a small upper storage level in the roof space.
         for j in range(12):
-            s.block([-w+.332+j*(2*w-.664)/11, d*.515,3.169],[(w-.29)*.176,d-.232,.099],"pine",.007)
-        for sign in (-1,1):
-            s.block([sign*1.575,-.918,h-.834],[1.14,.088,1.087],"dark")
+            s.block(
+                [-w + 0.332 + j * (2 * w - 0.664) / 11, d * 0.515, 3.169],
+                [(w - 0.29) * 0.176, d - 0.232, 0.099],
+                "pine",
+                0.007,
+            )
+        for sign in (-1, 1):
+            s.block([sign * 1.575, -0.918, h - 0.834], [1.14, 0.088, 1.087], "dark")
             for j in range(6):
-                s.block([sign*1.575+(j-2.5)*.176,-.982,h-.834],[.171,.061,1.017],"cedar",.004)
-            for z in [-.319,.318]:
-                s.block([sign*1.575,-1.018,h-.834+z],[1.067,.055,.076],"oak")
+                s.block(
+                    [sign * 1.575 + (j - 2.5) * 0.176, -0.982, h - 0.834],
+                    [0.171, 0.061, 1.017],
+                    "cedar",
+                    0.004,
+                )
+            for z in [-0.319, 0.318]:
+                s.block([sign * 1.575, -1.018, h - 0.834 + z], [1.067, 0.055, 0.076], "oak")
     else:
         # Small rear gable flue with a stone weather cap.
-        y=d-.783
-        for side in (-1,1):
-            s.block([.287*side,y,h+1.774],[.159,.783,2.786],"flint")
-            s.block([0,y+.301*side,h+1.774],[.437,.162,2.786],"stone")
-            for sign in [-1,1]:
-                s.block([.259*sign,y+.247*side,h+3.259],[.124,.124,.273],"ashlar")
-        s.block([0,y,h+3.423],[.919,.983,.135],"slate")
-        for sign in [-1,1]:
-            s.beam([sign*1.21,-.296,h-.77],[0,-.297,h-.112],.131,.159)
-            s.beam([sign*w,-.361,1.023],[sign*(w-1.368),-.361,h-.151],.126,.144)
+        y = d - 0.783
+        for side in (-1, 1):
+            s.block([0.287 * side, y, h + 1.774], [0.159, 0.783, 2.786], "flint")
+            s.block([0, y + 0.301 * side, h + 1.774], [0.437, 0.162, 2.786], "stone")
+            for sign in [-1, 1]:
+                s.block([0.259 * sign, y + 0.247 * side, h + 3.259], [0.124, 0.124, 0.273], "ashlar")
+        s.block([0, y, h + 3.423], [0.919, 0.983, 0.135], "slate")
+        for sign in [-1, 1]:
+            s.beam([sign * 1.21, -0.296, h - 0.77], [0, -0.297, h - 0.112], 0.131, 0.159)
+            s.beam([sign * w, -0.361, 1.023], [sign * (w - 1.368), -0.361, h - 0.151], 0.126, 0.144)
         # The front bay has a lean-to porch and two separate posts.
-        s.block([0,-1.027,2.993],[3.307,2.076,.164],"shingles",.009,rx(.32))
-        for a in (-1,1):
-            s.beam([1.367*a,-1.804,-.31],[1.367*a,-1.804,2.756],.135)
-            s.beam([1.367*a,-1.804,1.94],[1.367*a,-.45,3.081],.106)
+        s.block([0, -1.027, 2.993], [3.307, 2.076, 0.164], "shingles", 0.009, rx(0.32))
+        for a in (-1, 1):
+            s.beam([1.367 * a, -1.804, -0.31], [1.367 * a, -1.804, 2.756], 0.135)
+            s.beam([1.367 * a, -1.804, 1.94], [1.367 * a, -0.45, 3.081], 0.106)
 
-def chapel_end(s,d):
+
+def chapel_end(s, d):
     s.piece("small_altar")
-    y=d-.901
-    s.block([0,y-.22,.082],[2.823,1.849,.164],"stone")
-    s.block([0,y,.639],[1.53,.594,.96],"ashlar")
-    s.block([0,y,1.134],[1.905,.876,.13],"ivory")
-    s.block([0,y,1.21],[1.963,.966,.034],"linen")
-    s.block([0,y-.467,.887],[.794,.042,.675],"blue")
-    s.candle(-.684,y,1.223,.269)
-    s.candle(.684,y,1.223,.269)
-    s.block([0,y+.197,1.276],[.348,.246,.112],"oak")
-    s.cross(0,y+.197,1.857,.945,"brass")
+    y = d - 0.901
+    s.block([0, y - 0.22, 0.082], [2.823, 1.849, 0.164], "stone")
+    s.block([0, y, 0.639], [1.53, 0.594, 0.96], "ashlar")
+    s.block([0, y, 1.134], [1.905, 0.876, 0.13], "ivory")
+    s.block([0, y, 1.21], [1.963, 0.966, 0.034], "linen")
+    s.block([0, y - 0.467, 0.887], [0.794, 0.042, 0.675], "blue")
+    s.candle(-0.684, y, 1.223, 0.269)
+    s.candle(0.684, y, 1.223, 0.269)
+    s.block([0, y + 0.197, 1.276], [0.348, 0.246, 0.112], "oak")
+    s.cross(0, y + 0.197, 1.857, 0.945, "brass")
     s.piece("ward_linen")
 
-def room(s,wing=False):
-    s.wing=wing
+
+def room(s, wing=False):
+    s.wing = wing
     kind = s.root
     small = kind in ("farm", "merchant")
-    w = dict(merchant=3.432,school=4.29,farm=3.24).get(kind,3.792)
+    w = dict(merchant=3.432, school=4.29, farm=3.24).get(kind, 3.792)
     d = dict(farm=6.781, merchant=7.45, dormitory=13.632, ward=12.495, refectory=11.712).get(kind, 8.296)
-    H = dict(merchant=4.68,school=3.964,farm=3.193).get(kind,3.814)
+    H = dict(merchant=4.68, school=3.964, farm=3.193).get(kind, 3.814)
     hall(s, w, d, H, small or kind == "school")
     s.piece(kind + "_fitments")
     s.camera("inside", [(3.24 if small else 3.792) - 0.673, 0.543, 1.693], [-0.331, d * 0.631, 1.021], 81)
     s.camera("outside", [-9.136, -11.463, 2.125], [0, 2.71, 2.235], 63)
     if not small:
-        inscription(
-            s,
-            "IN PRINCIPIO ERAT VERBVM" if kind == "scriptorium" else "PAX VOBIS",
-            0,
-            d - 0.273,
-            H - 0.848,
-            4.58 if kind == "scriptorium" else 2.548,
-        )
+        blank_wall(s, 97 if kind == "scriptorium" else 45)
     if kind == "scriptorium":
         for j in range(3):
             for i in [-1, 1]:
@@ -527,16 +560,17 @@ def room(s,wing=False):
                         if a > 0 and j % 2 == 0:
                             loaf(s, [x, v, 0.769])
         furniture(s, 0, d - 1.063, 3.94, 0.694)
-        s.block([0,d-.293,1.754],[.066,.214,.816],"oak")
-        s.cross(0,d-.371,1.754,.79)
+        s.block([0, d - 0.293, 1.754], [0.066, 0.214, 0.816], "oak")
+        s.cross(0, d - 0.371, 1.754, 0.79)
         s.camera("inside", [0.762, 0.561, 1.546], [-1.049, 6.932, 1.061], 89)
     if kind in ("ward", "dormitory"):
         ward = kind == "ward"
-        if ward:chapel_end(s,d)
+        if ward:
+            chapel_end(s, d)
         for side in [-1, 1]:
             for j in range(4):
                 y = (j + 0.5) * (d - 1.557) / 4 + 0.57
-                first=len(s.parts)
+                first = len(s.parts)
                 bed(
                     s,
                     side * 2.126,
@@ -548,7 +582,12 @@ def room(s,wing=False):
                 )
                 if ward:
                     # Shift the pillow end towards each long wall.
-                    turn(s,first, -rz(-side*pi/2)@V([side*2.126,y,0])+[side*2.467,y,0],rz(-side*pi/2))
+                    turn(
+                        s,
+                        first,
+                        -rz(-side * pi / 2) @ V([side * 2.126, y, 0]) + [side * 2.467, y, 0],
+                        rz(-side * pi / 2),
+                    )
                 else:
                     s.block([side * 1.259, y - 0.485, 0.219], [0.437, 0.77, 0.438], "cedar")
                     s.block([side * 1.259, y - 0.485, 0.456], [0.458, 0.792, 0.064], "dark")
@@ -585,9 +624,7 @@ def room(s,wing=False):
         s.beam([0.843, 3.671, 1.422], [1.698, 3.671, 1.422], 0.034, 0.022, "gold")
         for x in [0.874, 1.66]:
             for a in [0, 2.094, 4.189]:
-                s.rod(
-                    [x, 3.671, 1.421], [x + 0.157 * cos(a), 3.671 + 0.157 * sin(a), 0.982], 0.004, "reed"
-                )
+                s.rod([x, 3.671, 1.421], [x + 0.157 * cos(a), 3.671 + 0.157 * sin(a), 0.982], 0.004, "reed")
             bowl(s, [x, 3.671, 0.911], 0.152, "gold")
         for i in range(47):
             v = s.vary(-0.15, 0.148)

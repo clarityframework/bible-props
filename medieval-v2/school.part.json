@@ -1,0 +1,107 @@
+{
+  "name": "school",
+  "kind": "place",
+  "ja": "学校",
+  "words": [
+    "school",
+    "教室",
+    "蝋板",
+    "school",
+    "class"
+  ],
+  "module": "build.py",
+  "call": "make('school', where='europe', when=1240, rich=0.52, age=0.65, seed=33, lod=0)",
+  "world": "medieval",
+  "hours": [
+    "day",
+    "night"
+  ],
+  "size_m": [
+    127.2622184753418,
+    120.0,
+    18.557072639465332
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      0.495,
+      0
+    ],
+    [
+      0,
+      1.34,
+      0
+    ],
+    [
+      0,
+      2.52,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.1189999999999998,
+        0.543,
+        1.693
+      ],
+      "look": [
+        -0.331,
+        5.234775999999999,
+        1.021
+      ],
+      "lens": 21.075292190025706,
+      "hour": "day",
+      "says": "室内と奥行き"
+    },
+    {
+      "eye": [
+        -9.136,
+        -11.463,
+        2.125
+      ],
+      "look": [
+        0,
+        2.71,
+        2.235
+      ],
+      "lens": 29.373330368318214,
+      "hour": "day",
+      "says": "建物の外側"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.712595213964849,
+      -0.20317180104658172,
+      0.6715126806649888
+    ],
+    "lamps": [
+      [
+        1.153053653631447,
+        6.5809999999999995,
+        1.536
+      ]
+    ]
+  },
+  "never": [
+    "実測復元としての利用",
+    "地面の端より外側での撮影"
+  ],
+  "from": "medieval-v1 in the same repository and original procedural geometry. Reference works viewed under CC0, no external assets embedded. See SOURCES.md.",
+  "seat": [
+    [
+      -1.418,
+      1.912,
+      0.4399999976158142,
+      0
+    ],
+    [
+      1.418,
+      1.912,
+      0.4399999976158142,
+      0
+    ]
+  ]
+}
