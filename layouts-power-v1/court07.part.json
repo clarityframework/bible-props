@@ -1,0 +1,59 @@
+{
+  "name": "court07",
+  "kind": "place",
+  "ja": "掌の冠",
+  "words": [
+    "掌の冠",
+    "court07",
+    "飾り冠"
+  ],
+  "module": "reader.py",
+  "call": "read('court07')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.692
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.466482,
+        -0.466482,
+        1.039
+      ],
+      "look": [
+        0.027266,
+        0.027266,
+        0.839
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "掌の冠"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

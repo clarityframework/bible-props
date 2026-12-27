@@ -1,0 +1,59 @@
+{
+  "name": "court12",
+  "kind": "place",
+  "ja": "知らせを待つ窓",
+  "words": [
+    "知らせを待つ窓",
+    "court12",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court12')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.814
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.877094,
+        -4.126401,
+        0.48
+      ],
+      "look": [
+        -0.622301,
+        -0.132274,
+        1.213
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "知らせを待つ窓"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.100505,
+      0.131613,
+      0.986193
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

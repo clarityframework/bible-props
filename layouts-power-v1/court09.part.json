@@ -1,0 +1,59 @@
+{
+  "name": "court09",
+  "kind": "place",
+  "ja": "贈り物の順",
+  "words": [
+    "贈り物の順",
+    "court09",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court09')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.561873,
+        -6.035394,
+        5.38
+      ],
+      "look": [
+        0.636871,
+        0.270336,
+        1.108
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "贈り物の順"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.850679,
+      -0.435714,
+      0.294106
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "court11",
+  "kind": "place",
+  "ja": "家々より高く",
+  "words": [
+    "家々より高く",
+    "court11",
+    "大きな王の像"
+  ],
+  "module": "reader.py",
+  "call": "read('court11')",
+  "size_m": [
+    184.0,
+    180.0,
+    7.009494
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.303189,
+        -17.36968,
+        5.38
+      ],
+      "look": [
+        -2.598371,
+        0.045355,
+        3.352
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "家々より高く"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.850201,
+      -0.435469,
+      0.295848
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

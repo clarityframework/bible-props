@@ -1,0 +1,59 @@
+{
+  "name": "court06",
+  "kind": "place",
+  "ja": "一人だけ立つ",
+  "words": [
+    "一人だけ立つ",
+    "court06",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court06')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -5.368592,
+        -8.591543,
+        1.591
+      ],
+      "look": [
+        0.53208,
+        -0.332481,
+        1.216
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "一人だけ立つ"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.100465,
+      0.131561,
+      0.986204
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

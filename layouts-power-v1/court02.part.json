@@ -1,0 +1,59 @@
+{
+  "name": "court02",
+  "kind": "place",
+  "ja": "指先の命令",
+  "words": [
+    "指先の命令",
+    "court02",
+    "命を下す手"
+  ],
+  "module": "reader.py",
+  "call": "read('court02')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.692
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.452848,
+        -0.697325,
+        1.161
+      ],
+      "look": [
+        0.04256,
+        -0.027639,
+        0.798
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "指先の命令"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

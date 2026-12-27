@@ -1,0 +1,59 @@
+{
+  "name": "court10",
+  "kind": "place",
+  "ja": "朝の裁き",
+  "words": [
+    "朝の裁き",
+    "court10",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court10')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.101042,
+        -5.788692,
+        1.591
+      ],
+      "look": [
+        0.747347,
+        0.013045,
+        1.293
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "朝の裁き"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.09945,
+      0.130232,
+      0.986483
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

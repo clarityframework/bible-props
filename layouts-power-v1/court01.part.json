@@ -1,0 +1,59 @@
+{
+  "name": "court01",
+  "kind": "place",
+  "ja": "段の下から",
+  "words": [
+    "段の下から",
+    "court01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court01')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -3.1,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.291803,
+        -5.399149,
+        0.989
+      ],
+      "look": [
+        -0.480972,
+        0.20416,
+        1.713
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "段の下から"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.094253,
+      0.123427,
+      0.987867
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

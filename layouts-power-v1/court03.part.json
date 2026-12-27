@@ -1,0 +1,59 @@
+{
+  "name": "court03",
+  "kind": "place",
+  "ja": "広間に一人",
+  "words": [
+    "広間に一人",
+    "court03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court03')",
+  "size_m": [
+    184.0,
+    180.0,
+    10.764
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -3.1,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -11.722847,
+        -18.760477,
+        5.38
+      ],
+      "look": [
+        -2.828149,
+        1.767224,
+        1.588
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "広間に一人"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.095743,
+      0.125378,
+      0.987478
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

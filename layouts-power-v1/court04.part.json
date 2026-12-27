@@ -1,0 +1,59 @@
+{
+  "name": "court04",
+  "kind": "place",
+  "ja": "背後の決定者",
+  "words": [
+    "背後の決定者",
+    "court04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court04')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        7.631883,
+        -8.184193,
+        0.48
+      ],
+      "look": [
+        -0.298459,
+        -0.278318,
+        1.138
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "背後の決定者"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.101513,
+      0.132934,
+      0.985913
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

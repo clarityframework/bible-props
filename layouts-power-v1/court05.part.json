@@ -1,0 +1,65 @@
+{
+  "name": "court05",
+  "kind": "place",
+  "ja": "消え残る灯",
+  "words": [
+    "消え残る灯",
+    "court05",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court05')",
+  "size_m": [
+    184.0,
+    180.0,
+    8.104
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.160432,
+        -15.372273,
+        1.591
+      ],
+      "look": [
+        -0.940881,
+        0.132232,
+        1.147
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "消え残る灯"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": [
+      [
+        -1.504,
+        -0.608,
+        0.6483
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

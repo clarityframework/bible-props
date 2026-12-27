@@ -1,0 +1,59 @@
+{
+  "name": "court08",
+  "kind": "place",
+  "ja": "門上の視線",
+  "words": [
+    "門上の視線",
+    "court08",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('court08')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.583208
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.925365,
+        -10.91761,
+        5.897
+      ],
+      "look": [
+        -0.934558,
+        -0.250414,
+        1.555
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "門上の視線"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.096144,
+      0.125903,
+      0.987373
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
