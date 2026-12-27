@@ -1,0 +1,4 @@
+asset,bytes,vertices,triangles,images,nodes,x_extent_m,y_extent_m,z_extent_m
+site,8838212,207127,223868,8,10,170.0,142.0,10.6693
+building,2590528,56908,38740,4,10,80.89,24.031,20.745
+car,4787576,90140,135326,7,7,2.1893,4.5145,1.464

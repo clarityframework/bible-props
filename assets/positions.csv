@@ -1,0 +1,10 @@
+mark,x_m,y_m,z_m,clockwise_from_forward_deg,anchor
+driver,-0.383,-0.185,0.51,0,seat
+passenger,0.383,-0.185,0.51,0,seat_occupied
+pavement,-1.61,-0.46,0.004,90,stand
+rear,0,-2.79,0.004,0,stand
+cart,-5.902,7.04,0.004,180,stand
+lamp,9.86,6.76,0.004,260,stand
+approach,2.65,15.79,0.004,0,stand
+entrance,2.65,20.4,0.135,180,stand
+bench,6.65,25.66,0.636,180,seat
