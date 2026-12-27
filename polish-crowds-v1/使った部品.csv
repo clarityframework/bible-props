@@ -1,0 +1,9 @@
+場面,種別,元の枝,固定版,ファイル,用途,利用条件
+hill,GLB,delivery-galilee-village-v1,a28851a386bbef535d52e62c0997b3ab0ff82d2a,models/farm.glb,丘の地面と畑、木立、遠景,同一制作内の許諾
+apart,GLB,delivery-jerusalem-1c-v2,3015fa16e26cba293f3c229fc776138b58266428,models/gate.glb,石の門と広場,同一制作内の許諾
+lamps,GLB,delivery-galilee-village-v1,a28851a386bbef535d52e62c0997b3ab0ff82d2a,models/basalt.glb,玄武岩の家と陶灯,同一制作内の許諾
+hill+apart+lamps,人物,delivery-listening-crowd-v1,0102158df2a5698896d722df7228a3e1fc8b3928,src/actor.hpp+geo.hpp+direct.py,衣服と体と静聴の反応を元の立体から生成,MIT
+hill+apart+lamps,人物,delivery-listening-crowd-v1,0102158df2a5698896d722df7228a3e1fc8b3928,points/stand200.npz,立位の体格と姿勢,MIT
+hill+apart+lamps,衣,delivery-robe-1c-v6,86ccac07b4f048a5a5e0c76da66a06301f09e190,dress/cut.py,長衣のひだ関数,MIT
+hill,衣,delivery-seated-cloth-v1,f059bff951f40032b95535ce802a2e418a30f173,motion/05-lean.npz,地面に近い姿勢の肩掛け,MIT・服のみ
+apart,動き,delivery-motion-people-v4,94acdb0a1a26249dee9663269b0b294f056fb095,curves.npz 22_04,上半身の向き,CMU 利用条件は SOURCES.md
