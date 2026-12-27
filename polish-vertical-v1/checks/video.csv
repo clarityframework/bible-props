@@ -1,0 +1,5 @@
+set,source,frames,fps,max_mean_change,max_pixel_mae,max_return,max_reversal_area,flashes,jumps
+tomb,png,120,24,0.66821,0.96662,0.791,0.000147,0,0
+candle,png,120,24,0.20102,0.20124,0.16135,0.0,0,0
+tomb,mp4,120,24,0.85036,1.1725,0.89556,0.000141,0,0
+candle,mp4,120,24,0.30406,0.33309,0.25654,0.0,0,0

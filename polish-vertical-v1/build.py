@@ -4,7 +4,7 @@ import sys
 import json
 from pathlib import Path
 import numpy as np
-from src.geometry import decode, write, spin, metric, unit
+from src.geometry import decode, write, spin, metric, unit, track
 
 names = ["tomb", "storm", "candle"]
 clothes = ["wool", "linen", "black_monk_down"]
@@ -206,10 +206,18 @@ def rebuild(key, base, rev=1):
     size = np.ptp(xyz, axis=0)
     j = dict(
         scene=key,
-        axis="Z up, positive angle about Z from X, metres. Transforms baked.",
+        axis="Z up, positive angle about Z from X, metres. Static transforms baked. Animated item bounds local.",
         camera=cam,
         light=dict(sun=unit(np.array(sun)).tolist(), lamps=lamps) if sun else dict(lamps=lamps),
-        motion=motion,
+        motion=track(motion, True),
+        animation={
+            "node": next(o[0] for o in objects if o[0].startswith(("Wheel.", "Flame."))),
+            "space": "local to world, scale then quaternion xyzw then translation",
+            "fps": 24,
+            "frames": len(motion["rotation"]),
+        }
+        if motion
+        else None,
         size_m=size.tolist(),
         foot=pos,
         landmarks=landmarks,

@@ -44,6 +44,6 @@ for(let round=0;round<20;round++){
 const stills=execFileSync('unzip',['-p',zip,'stills.html'],{encoding:'utf8'});
 const links=Array.from(stills.matchAll(/(?:href|src|poster)="([^"]+)"/g),t=>t[1]);
 for(const p of links)assert(paths.has(p));
-assert.equal(new Set(links.filter(s=>s.endsWith('.jpg'))).size,9);
+assert.equal(new Set(links.filter(s=>s.endsWith('.jpg'))).size,10);
 assert.equal(links.filter(s=>s.endsWith('.mp4')).length,2);
-console.log('20 shuffled comparisons, 9 stills, two films');
+console.log('20 shuffled comparisons, 9 stills and a lettering example, two films');

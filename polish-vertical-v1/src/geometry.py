@@ -20,6 +20,17 @@ def unit(a):
     return a / np.maximum(1e-12, np.linalg.norm(a, axis=-1, keepdims=True))
 
 
+def track(motion, to_table):
+    """Exchange (x,y,z) between Y-up file and Z-up shot. Leave quaternion w intact."""
+    out = {}
+    for k, v in motion.items():
+        a = np.asarray(v, dtype=float)
+        b = a.copy()
+        b[:, :3] = (metric(a) if to_table else gl(a)) if k != "scale" else a[:, [0, 2, 1]]
+        out[k] = b.tolist()
+    return out
+
+
 def spin(deg):
     a = np.radians(deg)
     c, s = np.cos(a), np.sin(a)

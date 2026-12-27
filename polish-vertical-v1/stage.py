@@ -5,7 +5,7 @@ import json, time
 from pathlib import Path
 import numpy as np
 from scipy.spatial.transform import Rotation
-from src.geometry import decode, gl, metric, unit
+from src.geometry import decode, gl, metric, unit, track
 from src.camera import camera, project
 
 keys = ["tomb", "storm", "candle"]
@@ -35,16 +35,25 @@ def photo(c, w):
 
 
 class Stage:
+    active = None
+
+    def require_current(self):
+        if Stage.active is not self:
+            raise RuntimeError(
+                "Create a new stage after a change of scene. One active scene per process."
+            )
+
     def __init__(self, name):
         t = time.monotonic()
         self.key = name
         self.data = json.loads((root / "placements" / f"{name}.json").read_text())
         self.cam = self.data["camera"]
         self.mesh = list(decode(root / "models" / f"{name}.glb", local=True))
-        self.anim = self.data["motion"]
+        self.anim = track(self.data["motion"], False)
         self.runner = None
         self.lib = lib = ct.CDLL(str(root / "src/light.so"))
         lib.begin(keys.index(name))
+        Stage.active = self
         for i, (n, m, v, f) in enumerate(self.mesh):
             if n.startswith(("Wheel.", "Flame.")):
                 self.runner = (i, v.copy())
@@ -80,7 +89,9 @@ class Stage:
         self.seconds = time.monotonic() - t
 
     def set(self, i):
-        assert 0 <= i < 120
+        self.require_current()
+        if not isinstance(i, int) or not 0 <= i < 120:
+            raise ValueError("frame 0..119")
         self.i = i
         if self.runner is None:
             return
@@ -94,6 +105,9 @@ class Stage:
         self.lib.pose(j)
 
     def params(self, w):
+        self.require_current()
+        if not isinstance(w, int) or not 1 <= w <= 8192:
+            raise ValueError("width 1..8192")
         c = self.cam
         cam, size = photo(c, w)
         light = self.data["light"]
@@ -119,6 +133,8 @@ class Stage:
         return z
 
     def frame(self, i=119, w=1080, samples=4, rev=3):
+        if not isinstance(samples, int) or samples < 1:
+            raise ValueError("positive integer sample count required")
         self.set(i)
         a, (w, h) = self.params(w)
         img = np.empty((h, w, 3), "u1")

@@ -1,6 +1,6 @@
 {
   "scene": "storm",
-  "axis": "Z up, positive angle about Z from X, metres. Transforms baked.",
+  "axis": "Z up, positive angle about Z from X, metres. Static transforms baked. Animated item bounds local.",
   "camera": {
     "eye": [
       -1.08,
@@ -24,6 +24,7 @@
     "lamps": []
   },
   "motion": {},
+  "animation": null,
   "size_m": [
     184.0,
     151.53400001525878,

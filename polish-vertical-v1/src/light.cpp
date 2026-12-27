@@ -225,12 +225,12 @@ V shade(V o, V d, int seed, int bounce = 0) {
       V surf = mix(sea, reflect, .13f + .64f * fresnel);
       if (pass >= 3) {
         float b = fBm(.6f * x - .21f * y, 1.1f * z + .17f * y + 4.f * w2);
-        float curl =
+        float foamDetail =
             fBm(11.f * x + 3.2f * splay, 9.f * y + 3.6f * z + b * 2.3f);
         surf = surf * V{.73f, .78f, .91f} * (.71f + .55f * b) +
-               V{.32, .31, .21} * (sq(fresnel) * sat(2.7f * curl - .81f));
-        foam = sat(foam * (.71f + .53f * b) * (.66f + .81f * curl) +
-                   sat((curl + .23f * chop - .734f) * 5.8f) * .71f);
+               V{.32, .31, .21} * (sq(fresnel) * sat(2.7f * foamDetail - .81f));
+        foam = sat(foam * (.71f + .53f * b) * (.66f + .81f * foamDetail) +
+                   sat((foamDetail + .23f * chop - .734f) * 5.8f) * .71f);
       }
       return mix(surf,
                  V{.85, .85, .78} * (.53f + .29f * n.z + .24f * foamLight),

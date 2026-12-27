@@ -1,7 +1,6 @@
 """Count first hits per drawn node, independently of lighting. Exclude sky."""
 
 from stage import make, keys
-from pathlib import Path
 from PIL import Image
 from src import surfaces, strokes
 import csv, numpy as np, cv2
@@ -13,6 +12,7 @@ def count(k, writer):
     assert ids.shape == (1920, 1080)
     visible = np.bincount(ids[ids >= 0], minlength=len(s.mesh))
     groups = {}
+    added = set()
     ancestry = {
         row["source"].split("/")[-1]
         for row in csv.DictReader(open("使った部品.csv"))
@@ -25,7 +25,10 @@ def count(k, writer):
             src = "assemble.py"
         if src == "sea.hpp":
             src = "sea.hpp + field.hpp + shape.hpp"
-        assert src in ancestry, (k, n, src)
+        if source.startswith("new:"):
+            added.add(n)
+        else:
+            assert src in ancestry, (k, n, src)
         writer.writerow([k, n, source, int(c)])
         if c:
             groups[n] = int(c)
@@ -36,6 +39,9 @@ def count(k, writer):
     person = mask("Body.", "robe.")
     assert mask("Body.").any() and mask("robe.").any()
     assert len(groups) > 0 and all(x > 0 for x in groups.values())
+    assert len(added) <= 3
+    assert len(set(groups) - added) / len(groups) > 0.80
+    assert sum(c for n, c in groups.items() if n not in added) / sum(groups.values()) > 0.80
     if k == "candle":
         assert mask("room.text.").any() and mask("Flame.").any()
         im = np.array(Image.open("round3/candle.jpg"))
@@ -58,7 +64,7 @@ def count(k, writer):
         s.set(0)
         assert (s.ids(270) == s.runner[0]).any()
     # Give the alternative count even if the derived sea were a new object.
-    nonwater = sum(not n.startswith("water.") for n in groups)
+    nonwater = sum(not n.startswith("water.") and n not in added for n in groups)
     assert nonwater / len(groups) > 0.8
     print(
         k,
