@@ -24,9 +24,13 @@ NAMES = MAPS + [
     "pigment",
     "water",
     "smoke",
-    "lateres","stucco","tegula","calcite","mortar",
+    "lateres",
+    "stucco",
+    "tegula",
+    "calcite",
+    "mortar",
 ]
-SPAN = [1.7, 2.1, 1.46, 0.182] + [1] * 13 + [2.0,2.03,1.98,2.15,1.36]
+SPAN = [1.7, 2.1, 1.46, 0.182] + [1] * 13 + [2.0, 2.03, 1.98, 2.15, 1.36]
 
 
 def unit(a):
@@ -163,7 +167,7 @@ class Scene:
             p = p @ angles
         self.grid(name, k, p + o, u * radii[0], v * radii[2], c)
 
-    def save(self, file):
+    def save(self, file, output=ROOT):
         data = bytearray()
         D = dict(
             asset={
@@ -307,7 +311,7 @@ class Scene:
         D["buffers"] = [dict(byteLength=len(data))]
         j = json.dumps(D, separators=(",", ":"), allow_nan=False).encode()
         j += b" " * (-len(j) % 4)
-        file = ROOT / "models" / (file + ".glb")
+        file = output / "models" / (file + ".glb")
         file.write_bytes(
             struct.pack("<4s4I", b"glTF", 2, 28 + len(j) + len(data), len(j), 0x4E4F534A)
             + j

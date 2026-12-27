@@ -1,0 +1,54 @@
+name,view,hit_m,focus_m,first_object
+rome-arena-312,arena,67.91582,67.91582,Flavian bay / Side pier
+rome-arena-312,entry,129.25961,9.43402,Outer blocks 2 / Insula mass
+rome-arena-312,inside,13.58013,7.68587,Passage end
+rome-arena-64,arena,36.4383,36.43829,Circus bay / String course
+rome-arena-64,entry,4900.0,9.43402,sky
+rome-arena-64,inside,13.58013,7.68587,Passage end
+rome-attic-312,chamber,4.34064,3.70494,Sill
+rome-attic-312,table,1.66812,1.6375,Table boards
+rome-attic-64,chamber,4.34064,3.70494,Sill
+rome-attic-64,table,1.66812,1.6375,Table boards
+rome-cell-312,cell,5.7829,5.29333,Jambs
+rome-cell-312,grate,7.13525,4.59523,End blocks
+rome-cell-64,cell,5.7829,5.29333,Jambs
+rome-cell-64,grate,7.13525,4.59523,End blocks
+rome-forum-312,square,86.55004,45.27948,Archive wall
+rome-forum-312,side,43.4745,39.31407,Arch soffit
+rome-forum-312,dedication,24.29852,24.29852,Travertine inscription field
+rome-forum-64,square,86.55004,45.27948,Archive wall
+rome-forum-64,side,61.09954,39.31407,Wall pier
+rome-hall-312,hall,16.65749,10.65343,Timber boards
+rome-hall-312,bench,2.49628,2.49628,Hall columns / Order
+rome-hall-312,wall,6.1938,6.1938,Painted wall 1 / Wall pigment
+rome-hall-64,hall,16.65749,10.65343,Timber boards
+rome-hall-64,bench,2.49628,2.49628,Hall columns / Order
+rome-hall-64,wall,6.1938,6.1938,Painted wall 1 / Wall pigment
+rome-insula-312,street,26.21852,11.68388,Shopfront 1-2 / Shutters
+rome-insula-312,upper,18.7303,11.98596,Shopfront -1-2 / Roof tiles
+rome-insula-312,front,6.35531,6.35531,Shopfront 1-1 / Timber boards
+rome-insula-64,street,27.99987,11.68388,Shopfront 1-3 / Shutters
+rome-insula-64,upper,17.8133,11.98596,Shopfront -1-2 / Balcony deck
+rome-insula-64,front,6.35531,6.35531,Shopfront 1-1 / Timber boards
+rome-rental-312,lodging,5.92384,4.64703,Sill
+rome-rental-312,writing,2.09948,1.76023,Table boards
+rome-rental-64,lodging,5.92384,4.64703,Sill
+rome-rental-64,writing,2.09948,1.76023,Table boards
+rome-river-312,river,46.9133,46.9133,Relief masonry
+rome-river-312,water,32.02244,32.02244,Relief masonry
+rome-river-312,letters,12.63307,12.63307,Travertine inscription field
+rome-river-312,approval,7.01705,6.99233,Incised letters
+rome-river-64,river,46.9133,46.9133,Relief masonry
+rome-river-64,water,32.02244,32.02244,Relief masonry
+rome-river-64,letters,12.63307,12.63307,Travertine inscription field
+rome-river-64,approval,7.01705,6.99233,Incised letters
+rome-road-312,road,23.63741,23.63741,Monument / Shadow in recess
+rome-road-312,memorial,11.91785,11.91785,Monument / Upright drums
+rome-road-312,text,7.32876,7.32876,Monument / Incised letters
+rome-road-64,road,23.63741,23.63741,Monument / Shadow in recess
+rome-road-64,memorial,11.91785,11.91785,Monument / Upright drums
+rome-road-64,text,7.32876,7.32876,Monument / Incised letters
+rome-shop-312,counter,5.94634,4.32379,Back room
+rome-shop-312,wares,2.09947,2.09948,Ceramics
+rome-shop-64,counter,5.94634,4.32379,Back room
+rome-shop-64,wares,2.09947,2.09948,Ceramics

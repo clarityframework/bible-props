@@ -1,0 +1,105 @@
+{
+  "name": "rome-shop-64",
+  "kind": "place",
+  "ja": "ローマ 一階の店（64年）",
+  "words": [
+    "ローマ",
+    "Rome",
+    "64",
+    "店",
+    "店先",
+    "壺",
+    "食べ物",
+    "taberna",
+    "shop"
+  ],
+  "module": "rome.py",
+  "call": "make('shop', 64)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    5.64,
+    6.591,
+    4.12
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.688,
+      0.456,
+      255
+    ],
+    [
+      -0.328,
+      -2.22,
+      90
+    ],
+    [
+      0.137,
+      1.489,
+      85
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.138,
+        -2.926,
+        1.436
+      ],
+      "look": [
+        -0.314,
+        1.367,
+        1.189
+      ],
+      "lens": 20.706631,
+      "hour": "day",
+      "says": "一階の店と埋め込みの大壺"
+    },
+    {
+      "eye": [
+        0.696,
+        0.486,
+        1.492
+      ],
+      "look": [
+        0.194844,
+        2.51606,
+        1.680405
+      ],
+      "lens": 24.325604,
+      "hour": "day",
+      "says": "店の棚と陶器"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      0.455430180553409,
+      -0.6133787501699101,
+      0.6452517799131502
+    ],
+    "lamps": [
+      [
+        -1.839,
+        1.137,
+        1.018
+      ],
+      [
+        0.85,
+        -0.885,
+        1.215
+      ]
+    ]
+  },
+  "never": [
+    "測量図",
+    "他の年代との合成",
+    "競技場内部"
+  ],
+  "from": "Original code and procedural surfaces in rome-1c-4c-v1, using geometry and rendering utilities from jerusalem-1c-v2. No external assets. See 資料.md."
+}

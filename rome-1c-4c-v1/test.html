@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>街並みの見分け</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(95%,1240px);background:#111614;color:#f5eddf;font:16px/1.6 system-ui,sans-serif;padding:24px 0 36px}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}nav{justify-content:center}h1{font:normal 26px serif;letter-spacing:.09em}small{color:#ddbf85}img{display:block;max-width:100%;max-height:68vh;margin:0 auto 22px}a,button{font:inherit;border-radius:3px;padding:9px 18px;border:1px solid #665e4b;background:#252923;color:inherit;cursor:pointer;text-decoration:none}button:hover,button:focus{background:#dec18a;color:#201d14}p{color:#c7c3b6}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px 0;border-bottom:1px solid #494336}td img{margin:0;width:135px}td{font-size:clamp(12px,2vw,16px)}[hidden]{display:none!important}
+</style>
+<header><h1>この景色はどの町ですか</h1><small id="count"></small></header>
+<img id="picture" alt="町の様子">
+<nav id="actions"></nav>
+<p id="info">手掛かりにした形や色を覚えておいてください。答えは最後にまとめて表示します。回答は保存・送信しません。</p>
+<section id="result" hidden><h2 id="score"></h2>
+<table><thead><tr><th>絵</th><th>選んだ町</th><th>正解</th></tr></thead><tbody id="rows"></tbody></table>
+<p><a href="test.html">もう一度見る</a> <a href="index.html">見本一覧に戻る</a></p></section>
+<script>
+const items=__DATA__,names=['ローマ','エルサレム','コンスタンティノープル','分からない']
+const $=k=>document.getElementById(k), answers=[]
+for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]]}
+function refresh(){
+ const i=answers.length
+ $('count').textContent=Math.min(i+1,items.length)+' / '+items.length
+ if(i<items.length){$('picture').src=items[i][0];return}
+ $('actions').hidden=$('picture').hidden=$('info').hidden=true
+ let correct=0
+ items.forEach(([url,n],j)=>{
+  let tr=document.createElement('tr'),td=document.createElement('td'),im=new Image()
+  im.src=url;im.alt=String(j+1);td.append(im);tr.append(td)
+  for(let key of [answers[j],n]){td=document.createElement('td');td.textContent=names[key];tr.append(td)}
+  $('rows').append(tr)
+  if(n===answers[j])correct++
+ })
+ $('score').textContent=items.length+' 枚のうち '+correct+' 枚が一致'
+ $('result').hidden=false
+}
+names.forEach((text,key)=>{let b=document.createElement('button');b.textContent=text
+ b.onclick=()=>{if(!queued&&answers.length<items.length){queued=true;answers.push(key);refresh();setTimeout(()=>queued=false,340)}}
+ $('actions').append(b)})
+let queued=false
+refresh()
+</script>
+</html>

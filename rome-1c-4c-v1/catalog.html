@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ローマ ｜ 64年と312年</title>
+<style>
+:root{--ink:#272620;--accent:#843824;--muted:#695f50;--line:#c6b99f}
+*{box-sizing:border-box}
+body{width:min(94%,1530px);margin:auto;padding:24px 0 46px;background:#f3f0e7;color:var(--ink);font:15px/1.6 system-ui,sans-serif}
+header,nav,.switch,.caption,footer,.links{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:3px double var(--line);padding-bottom:16px}
+h1{font:400 clamp(25px,3.6vw,46px)/1.28 serif;letter-spacing:.084em;margin:1px 0 0}
+small{font:600 11px/2 system-ui,sans-serif;letter-spacing:.211em;color:var(--accent)}
+a{color:var(--accent);text-underline-offset:5px}
+button,select,.link{font:inherit;background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 15px;border-radius:3px;cursor:pointer}
+.link{color:var(--accent);border-color:var(--accent);text-decoration:none}
+button.active,button:hover,.link:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+nav{margin:17px 0}.switch{justify-content:flex-start;gap:5px}
+#photo img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;background:#191914}
+.caption{margin:11px 0 19px}
+h2{font:500 clamp(18px,2.1vw,26px) serif;margin:0}
+#num{color:var(--accent);font-size:13px;font-variant-numeric:tabular-nums}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(173px,1fr));gap:11px}
+#list button{padding:0 0 7px;text-align:left;font-size:13px;border:1px solid var(--line);overflow:hidden}
+#list img{display:block;width:100%;margin-bottom:6px}
+#list span{display:block;padding:0 8px}
+#list b{padding:0 8px;font-weight:650}
+footer{margin-top:28px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+[hidden]{display:none!important}
+@media(max-width:690px){body{padding:13px 0}button,select,.link{padding:7px 10px}#list{grid-template-columns:1fr 1fr}.links{font-size:14px}small{font-size:10px}nav{margin:11px 0}.caption{margin:10px 0}header{align-items:flex-end}}
+</style>
+<header><div><small>ROMA　 ⁄　 LXIV　·　CCCXII</small><h1>ローマの街と部屋</h1></div>
+<a class="link" href="test.html">名前を隠して見分ける</a></header>
+<nav><div id="tabs" class="switch"></div><div id="years" class="switch"></div></nav>
+<a id="photo" target="_blank" rel="noopener"><img id="image" alt=""></a>
+<div class="caption">
+ <div><small id="num"></small><h2 id="title"></h2></div>
+ <div class="switch"><button id="prev" aria-label="前の画像">←</button><a href="#" id="full" class="link" target="_blank" rel="noopener">原寸で開く</a><button id="next" aria-label="次の画像">→</button></div>
+</div>
+<div id="list"></div>
+<footer><span>54枚　/　1440 × 810 px</span><div class="links">
+ <a href="periods.csv">建物と年代</a><a href="inscriptions.csv">碑文</a><a href="pictures.csv">撮影位置</a><a href="資料.md">資料</a><a href="弱い所.md">弱い所</a></div></footer>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id)
+let year=64,section='scenes',index=0,items=[]
+function button(parent,label,active,action){
+ const btn=document.createElement('button')
+ btn.textContent=label;btn.className=active?'active':''
+ btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(parent).append(btn)
+ return btn
+}
+function choose(n){
+ index=(n+items.length)%items.length
+ const item=items[index]
+ $('photo').href=$('image').src=$('full').href=item.url
+ $('num').textContent=item.year+'年　/　'+item.hour+'　　　 '+String(index+1).padStart(2,'0')+'  ⁄  '+items.length
+ $('title').textContent=$('image').alt=item.caption
+ Array.from($('list').children).forEach((btn,i)=>{btn.className=index===i?'active':'';btn.setAttribute('aria-pressed',String(index===i))})
+}
+function refresh(n=0){
+ for(let parent of ['tabs','years','list'])$(parent).replaceChildren()
+ for(const [tag,name] of Object.entries({scenes:'街と室内',night:'夜の灯',smoke:'煙の朝',detail:'接写'})){
+  button('tabs',name,tag===section,()=>{section=tag;refresh()})
+ }
+ $('years').hidden=section!=='scenes'
+ for(let y of [64,312])button('years',y+'年',year===y,()=>{year=y;refresh(index)})
+ items=data.filter(d=>d.group===section&&(section!=='scenes'||year===d.year))
+ items.forEach((o,i)=>{
+  const btn=button('list','',i===n,()=>{choose(i);$('tabs').scrollIntoView({block:'nearest'})})
+  let im=new Image(),pos=document.createElement('b'),label=document.createElement('span')
+  im.loading='lazy';im.alt='';im.src=o.url;pos.textContent=o.year+'年　'+o.hour;label.textContent=o.caption
+  btn.append(im,pos,label)
+ })
+ choose(n)
+}
+$('prev').onclick=()=>choose(index-1)
+$('next').onclick=()=>choose(index+1)
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')choose(index-1);if(e.key==='ArrowRight')choose(index+1)})
+refresh()
+</script></html>

@@ -1,0 +1,95 @@
+{
+  "name": "rome-cell-312",
+  "kind": "place",
+  "ja": "ローマ 地下の石室（312年）",
+  "words": [
+    "ローマ",
+    "Rome",
+    "312",
+    "地下",
+    "石牢",
+    "監房",
+    "格子",
+    "prison",
+    "cell"
+  ],
+  "module": "rome.py",
+  "call": "make('cell', 312)",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    6.752,
+    7.361,
+    5.617327
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.35,
+      1.013,
+      90
+    ],
+    [
+      1.317,
+      -0.836,
+      131
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.648,
+        -2.609,
+        1.461
+      ],
+      "look": [
+        -0.136,
+        2.37,
+        1.676
+      ],
+      "lens": 21.075292,
+      "hour": "night",
+      "says": "石室の鉄格子と灯皿"
+    },
+    {
+      "eye": [
+        -1.59,
+        -2.831,
+        1.086
+      ],
+      "look": [
+        0.207,
+        0.951,
+        2.979
+      ],
+      "lens": 18.639546,
+      "hour": "day",
+      "says": "天井の採光口と石積み"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      0.455430180553409,
+      -0.6133787501699101,
+      0.6452517799131502
+    ],
+    "lamps": [
+      [
+        -1.523,
+        2.19,
+        0.5740000000000001
+      ]
+    ]
+  },
+  "never": [
+    "測量図",
+    "他の年代との合成",
+    "競技場内部"
+  ],
+  "from": "Original code and procedural surfaces in rome-1c-4c-v1, using geometry and rendering utilities from jerusalem-1c-v2. No external assets. See 資料.md."
+}
