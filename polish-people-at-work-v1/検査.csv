@@ -1,0 +1,4 @@
+view,mesh_nodes,source_nodes,added_nodes,bytes,hangs,twins,hard_samples,unasked,penetration,slide,jump,wrist,finger,knee,anachronism_seen,glb_errors,glb_warnings
+knead,42,41,1,7049472,0,0,5,0,0,0,0,0,0,0,0,0,0
+pour,47,45,2,7031748,0,0,5,0,0,0,0,0,0,0,0,0,0
+stitch,48,48,0,8888272,0,0,1,0,0,static,static,static,static,static,0,0,0

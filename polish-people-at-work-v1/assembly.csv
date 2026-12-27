@@ -1,0 +1,4 @@
+place,nodes,objects,people,group_pairs,intersections,stands,max_foot_error_mm,view_m
+knead,42,39,1,39,0,1,0.53816,1.5875
+pour,47,45,1,45,0,1,1.47323,1.0464
+stitch,48,42,2,85,0,1,0.84591,2.7889

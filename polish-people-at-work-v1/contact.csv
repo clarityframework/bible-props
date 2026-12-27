@@ -1,0 +1,11 @@
+place,first,second,side,gap_upper_mm
+knead,Body,Dough,-1,0.19677
+knead,Body,Dough,1,0.11358
+pour,Body,Jug,-1,0.20748
+pour,Body,Jug,1,0.20746
+pour,Robe,Seat 0,0,0.05585
+stitch,Body,Needle,-1,0.21307
+stitch,Body,Needle,1,0.10184
+stitch,Robe,Seat 0,0,0.15113
+stitch,Needle,Thread,-1,0.03518
+stitch,Needle,Thread,1,0.04839

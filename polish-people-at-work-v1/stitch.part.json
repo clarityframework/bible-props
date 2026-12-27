@@ -1,0 +1,58 @@
+{
+  "name": "stitch",
+  "kind": "place",
+  "ja": "縫い物を横で待つ子ども",
+  "words": [
+    "stitch",
+    "縫い物を横で待つ子ども"
+  ],
+  "module": "layout.py",
+  "call": "make('stitch')",
+  "size_m": [
+    11.006,
+    9.666,
+    3.995
+  ],
+  "world": "bible",
+  "hours": [
+    "dusk"
+  ],
+  "ground": "stitch_ground(x,y) -> z",
+  "stand": [
+    [
+      -1.293,
+      -1.773,
+      93
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.232,
+        -4.044,
+        1.311
+      ],
+      "look": [
+        0.267,
+        -1.209,
+        0.856
+      ],
+      "lens": 39,
+      "hour": "dusk",
+      "says": "縫い物を横で待つ子ども"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.24694058558247048,
+      -0.8911334175367414,
+      0.38065940070025095
+    ],
+    "lamps": []
+  },
+  "never": [
+    "正確な測量図",
+    "家具の背後の通行"
+  ],
+  "from": "Sources and usage terms in SOURCES.md"
+}
