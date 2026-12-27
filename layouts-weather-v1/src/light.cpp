@@ -291,7 +291,9 @@ V shade(V o, V d, int seed, int bounce = 0) {
       float drops = field(floorf(x * 17) + 19, floorf(y * 17));
       float dot = ease((.04f - tip * tip - spot * spot) * 55) *
                   (drops > .79f ? 1.f : 0.f);
-      base = base * ((.23f + .72f * crack) * (.48f + bed) * (1 - .799f * dot));
+      base = base *
+             ((.95f - (.72f - .427f * ease((t - 4.6f) * .42f)) * (1 - crack)) *
+              (.48f + bed) * (1 - .799f * dot));
     } else {
       base = base * (.69f + .34f * bed + .17f * crack);
     }
