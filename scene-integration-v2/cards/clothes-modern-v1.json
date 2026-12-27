@@ -1,0 +1,738 @@
+{
+ "branch": "delivery-clothes-modern-v1",
+ "commit": "7cda8e7807b1fa1e4487268f40f9b484a9f923c0",
+ "repository": "morphstage",
+ "license": "MIT + Apache-2.0 (modified GNM surface, rights/NOTICE.md)",
+ "unit": "m",
+ "assets": {
+  "visitor": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/visitor.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 76904,
+   "placed_points": 76904,
+   "box_m": [
+    [
+     -0.42828816175460815,
+     -0.3095501959323883,
+     0.0
+    ],
+    [
+     0.42568469047546387,
+     0.22729003429412842,
+     1.8691599369049072
+    ]
+   ],
+   "size_m": [
+    0.8539699912071228,
+    0.53684002161026,
+    1.8691600561141968
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.370843,
+      0.147004,
+      0.064784
+     ],
+     "brightness": 0.188656,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Denim",
+     "code": "robe_Denim",
+     "rgb": [
+      0.029446,
+      0.034825,
+      0.045291
+     ],
+     "brightness": 0.034437,
+     "base": "7ef09059a028ffcc3195",
+     "normal": "6fb234adacfa1904d8be",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.424556,
+      0.397387,
+      0.323539
+     ],
+     "brightness": 0.397831,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.479495,
+      0.409635,
+      0.314371
+     ],
+     "brightness": 0.417609,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Stocking stitch",
+     "code": "robe_Stocking stitch",
+     "rgb": [
+      0.188509,
+      0.077997,
+      0.039771
+     ],
+     "brightness": 0.098732,
+     "base": "85d3be16e34e3c6517f6",
+     "normal": "a396e0d60ba0279403e9",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Button",
+     "code": "robe_Button",
+     "rgb": [
+      0.114909,
+      0.106118,
+      0.096279
+     ],
+     "brightness": 0.107277,
+     "base": "8e029f1b28286531eb8d",
+     "normal": "3467adfabf78da0a7775",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.034505,
+      0.016902,
+      0.008929
+     ],
+     "brightness": 0.020069,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "nursing": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/nursing.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 72192,
+   "placed_points": 72192,
+   "box_m": [
+    [
+     -0.3476739525794983,
+     -0.2659968137741089,
+     0.0
+    ],
+    [
+     0.3485215902328491,
+     0.2307116687297821,
+     1.7142388820648193
+    ]
+   ],
+   "size_m": [
+    0.6962000131607056,
+    0.49671000242233276,
+    1.7142399549484253
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.532553,
+      0.271139,
+      0.129995
+     ],
+     "brightness": 0.316525,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.053539,
+      0.159234,
+      0.16801
+     ],
+     "brightness": 0.137397,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.424556,
+      0.397387,
+      0.323539
+     ],
+     "brightness": 0.397831,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.028173,
+      0.01114,
+      0.007892
+     ],
+     "brightness": 0.014527,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "shirt": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/shirt.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 76682,
+   "placed_points": 76682,
+   "box_m": [
+    [
+     -0.4249887764453888,
+     -0.2958700954914093,
+     0.0
+    ],
+    [
+     0.4221043884754181,
+     0.19867311418056488,
+     1.8691599369049072
+    ]
+   ],
+   "size_m": [
+    0.8470900058746338,
+    0.4945400059223175,
+    1.8691600561141968
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.370843,
+      0.147004,
+      0.064784
+     ],
+     "brightness": 0.188656,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.074217,
+      0.061298,
+      0.042054
+     ],
+     "brightness": 0.062655,
+     "base": "2e000ca963f100705499",
+     "normal": "2da8d85277e8b469e26a",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.039725,
+      0.027927,
+      0.021243
+     ],
+     "brightness": 0.029953,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.327675,
+      0.398669,
+      0.440552
+     ],
+     "brightness": 0.3866,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Button",
+     "code": "robe_Button",
+     "rgb": [
+      0.328468,
+      0.293768,
+      0.23326
+     ],
+     "brightness": 0.296776,
+     "base": "8e029f1b28286531eb8d",
+     "normal": "3467adfabf78da0a7775",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.034505,
+      0.016902,
+      0.008929
+     ],
+     "brightness": 0.020069,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "pullover": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/pullover.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 72713,
+   "placed_points": 72713,
+   "box_m": [
+    [
+     -0.3955129384994507,
+     -0.28032177686691284,
+     0.0
+    ],
+    [
+     0.40028971433639526,
+     0.22063693404197693,
+     1.7362819910049438
+    ]
+   ],
+   "size_m": [
+    0.795799970626831,
+    0.5009599924087524,
+    1.7362799644470215
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.495259,
+      0.234963,
+      0.104316
+     ],
+     "brightness": 0.280869,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.206652,
+      0.148534,
+      0.087192
+     ],
+     "brightness": 0.156461,
+     "base": "2e000ca963f100705499",
+     "normal": "2da8d85277e8b469e26a",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.039725,
+      0.027927,
+      0.021243
+     ],
+     "brightness": 0.029953,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.041281,
+      0.028579,
+      0.019053
+     ],
+     "brightness": 0.030592,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Stocking stitch",
+     "code": "robe_Stocking stitch",
+     "rgb": [
+      0.056436,
+      0.085451,
+      0.052413
+     ],
+     "brightness": 0.076897,
+     "base": "85d3be16e34e3c6517f6",
+     "normal": "a396e0d60ba0279403e9",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.402419,
+      0.353547,
+      0.307316
+     ],
+     "brightness": 0.360599,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "cardigan": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/cardigan.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 76720,
+   "placed_points": 76720,
+   "box_m": [
+    [
+     -0.3199196755886078,
+     -0.2125023752450943,
+     0.0
+    ],
+    [
+     0.31975987553596497,
+     0.17613717913627625,
+     1.331634283065796
+    ]
+   ],
+   "size_m": [
+    0.639680027961731,
+    0.38863998651504517,
+    1.331629991531372
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.272662,
+      0.093307,
+      0.048099
+     ],
+     "brightness": 0.128174,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Denim",
+     "code": "robe_Denim",
+     "rgb": [
+      0.026876,
+      0.037734,
+      0.061711
+     ],
+     "brightness": 0.037157,
+     "base": "7ef09059a028ffcc3195",
+     "normal": "6fb234adacfa1904d8be",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.424556,
+      0.397387,
+      0.323539
+     ],
+     "brightness": 0.397831,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.508321,
+      0.464884,
+      0.386172
+     ],
+     "brightness": 0.468436,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Stocking stitch",
+     "code": "robe_Stocking stitch",
+     "rgb": [
+      0.265974,
+      0.043358,
+      0.051687
+     ],
+     "brightness": 0.091287,
+     "base": "85d3be16e34e3c6517f6",
+     "normal": "a396e0d60ba0279403e9",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Button",
+     "code": "robe_Button",
+     "rgb": [
+      0.084184,
+      0.023426,
+      0.019919
+     ],
+     "brightness": 0.03609,
+     "base": "8e029f1b28286531eb8d",
+     "normal": "3467adfabf78da0a7775",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.076968,
+      0.02951,
+      0.014918
+     ],
+     "brightness": 0.038546,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "tee": {
+   "kind": "person",
+   "file": "clothes-modern-v1/models/tee.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 67581,
+   "placed_points": 67581,
+   "box_m": [
+    [
+     -0.3961278200149536,
+     -0.28734344244003296,
+     0.0
+    ],
+    [
+     0.39709359407424927,
+     0.21529842913150787,
+     1.8691599369049072
+    ]
+   ],
+   "size_m": [
+    0.7932199835777283,
+    0.5026400089263916,
+    1.8691600561141968
+   ],
+   "materials": [
+    {
+     "source": "Skin",
+     "code": "body_Skin",
+     "rgb": [
+      0.370843,
+      0.147004,
+      0.064784
+     ],
+     "brightness": 0.188656,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Denim",
+     "code": "robe_Denim",
+     "rgb": [
+      0.02172,
+      0.048362,
+      0.093885
+     ],
+     "brightness": 0.045985,
+     "base": "7ef09059a028ffcc3195",
+     "normal": "6fb234adacfa1904d8be",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.424556,
+      0.397387,
+      0.323539
+     ],
+     "brightness": 0.397831,
+     "base": "ee8fd119cd9fc854c9b6",
+     "normal": "6d8a80a36ea8be55a39e",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "robe_Cotton",
+     "rgb": [
+      0.241425,
+      0.081485,
+      0.049712
+     ],
+     "brightness": 0.113194,
+     "base": "b208cb807282d298d271",
+     "normal": "cb2015baf2ff30232110",
+     "rough": 1.0,
+     "metal": 1.0,
+     "alpha": 1
+    },
+    {
+     "source": "Skin",
+     "code": "robe_Skin",
+     "rgb": [
+      0.034505,
+      0.016902,
+      0.008929
+     ],
+     "brightness": 0.020069,
+     "base": null,
+     "normal": null,
+     "rough": 0.61,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  }
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "branch": "delivery-modern-home-v1",
+ "commit": "1bdeeee1f9b7db6b82a4174e1786324c2f03308c",
+ "repository": "bible-props",
+ "license": "Source owner grants reuse and adaptation in this collection. See SOURCES.md.",
+ "unit": "m",
+ "assets": {
+  "Kitchen": {
+   "kind": "place",
+   "file": "modern-home-v1/Kitchen.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": [
+    0,
+    0
+   ],
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
+   ],
+   "mesh_points": 97821,
+   "placed_points": 97821,
+   "box_m": [
+    [
+     -1.0013492107391357,
+     -2.8242948055267334,
+     -0.140276700258255
+    ],
+    [
+     4.8201799392700195,
+     2.4987080097198486,
+     2.7832672595977783
+    ]
+   ],
+   "size_m": [
+    5.821529865264893,
+    5.322999954223633,
+    2.9235401153564453
+   ],
+   "materials": [
+    {
+     "source": "Earth",
+     "code": "solid_Earth",
+     "rgb": [
+      0.233977,
+      0.210649,
+      0.173968
+     ],
+     "brightness": 0.21296,
+     "base": "37da42237da299105911",
+     "normal": "591a8a0eb5972732f5d5",
+     "rough": 0.91,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Wall",
+     "code": "solid_Wall",
+     "rgb": [
+      0.584846,
+      0.512451,
+      0.391102
+     ],
+     "brightness": 0.519081,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.86,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "White",
+     "code": "solid_White",
+     "rgb": [
+      0.369795,
+      0.388363,
+      0.302625
+     ],
+     "brightness": 0.378225,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.55,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Oak",
+     "code": "solid_Oak",
+     "rgb": [
+      0.247307,
+      0.115254,
+      0.050307
+     ],
+     "brightness": 0.138639,
+     "base": "f5410e0a89d5b4953069",
+     "normal": "575052244fe3c3989114",
+     "rough": 0.62,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Enamel",
+     "code": "solid_Enamel",
+     "rgb": [
+      0.415702,
+      0.463759,
+      0.412289
+     ],
+     "brightness": 0.449826,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.285,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Pane",
+     "code": "solid_Pane",
+     "rgb": [
+      0.26836,
+      0.347024,
+      0.381436
+     ],
+     "brightness": 0.332784,
+     "base": "053c7586d15f3b8a9902",
+     "normal": "d0d76c10213c7494de1f",
+     "rough": 0.38,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Steel",
+     "code": "solid_Steel",
+     "rgb": [
+      0.438009,
+      0.390893,
+      0.321227
+     ],
+     "brightness": 0.39588,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.28,
+     "metal": 0.72,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "solid_Cotton",
+     "rgb": [
+      0.449208,
+      0.37627,
+      0.246405
+     ],
+     "brightness": 0.3824,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.97,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Glass",
+     "code": "solid_Glass",
+     "rgb": [
+      0.485249,
+      0.55792,
+      0.569626
+     ],
+     "brightness": 0.543315,
+     "base": null,
+     "normal": null,
+     "rough": 0.14,
+     "metal": 0,
+     "alpha": 0.245
+    },
+    {
+     "source": "Leaf",
+     "code": "solid_Leaf",
+     "rgb": [
+      0.151669,
+      0.246552,
+      0.088993
+     ],
+     "brightness": 0.215004,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.74,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Ink",
+     "code": "solid_Ink",
+     "rgb": [
+      0.084242,
+      0.086618,
+      0.081147
+     ],
+     "brightness": 0.085717,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.419,
+     "metal": 0.15,
+     "alpha": 1
+    },
+    {
+     "source": "Lamp",
+     "code": "solid_Lamp",
+     "rgb": [
+      0.870588,
+      0.807843,
+      0.694118
+     ],
+     "brightness": 0.812972,
+     "base": null,
+     "normal": null,
+     "rough": 0.43,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Knit",
+     "code": "solid_Knit",
+     "rgb": [
+      0.257783,
+      0.158034,
+      0.104322
+     ],
+     "brightness": 0.175362,
+     "base": "4f2e98d07997b3de26e4",
+     "normal": "ea2ede52169fb16ed6af",
+     "rough": 0.93,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Coat",
+     "code": "solid_Coat",
+     "rgb": [
+      0.144683,
+      0.097086,
+      0.062248
+     ],
+     "brightness": 0.104689,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.85,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": [],
+   "attachments": [
+    "modern-home-v1/Hall.glb"
+   ],
+   "assembly": {
+    "id": 20,
+    "ja": "台所",
+    "era": "現代",
+    "unit_m": 1,
+    "up": "+Z",
+    "front": "-Y",
+    "place": "Kitchen",
+    "origin": [
+     3.18,
+     0.31,
+     0.0
+    ],
+    "act": "tell",
+    "fps": 24,
+    "seconds": 5,
+    "view": {
+     "eye": [
+      -0.45,
+      -2.49,
+      1.2
+     ],
+     "look": [
+      0.1,
+      0.61,
+      1
+     ],
+     "lens": 21.0
+    },
+    "light": {
+     "sun": [
+      -0.5065618614999237,
+      -0.5611146773537616,
+      0.6546337902460552
+     ],
+     "rgb": [
+      2.12,
+      1.78,
+      1.29
+     ],
+     "fill": [
+      0.51,
+      0.59,
+      0.76
+     ],
+     "exposure": 1.04,
+     "indoor": true,
+     "lamp": [
+      1.25,
+      -1.487,
+      2.1799999999999997
+     ],
+     "color": [
+      1,
+      0.76,
+      0.51
+     ],
+     "power": 3.8
+    }
+   },
+   "slots": [
+    {
+     "key": "cardigan",
+     "xyz_m": [
+      -0.69,
+      0.78,
+      0
+     ],
+     "yaw_deg": 58,
+     "scale": 1
+    },
+    {
+     "key": "tee",
+     "xyz_m": [
+      0.56,
+      0.43,
+      0
+     ],
+     "yaw_deg": -78,
+     "scale": 1
+    }
+   ]
+  }
+ }
+}

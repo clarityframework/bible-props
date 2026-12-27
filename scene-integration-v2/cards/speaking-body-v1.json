@@ -1,0 +1,313 @@
+{
+ "branch": "delivery-speaking-body-v1",
+ "commit": "8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e",
+ "repository": "morphstage",
+ "license": "MIT",
+ "unit": "m",
+ "assets": {
+  "teach": {
+   "kind": "act",
+   "file": "speaking-body-v1/points/teach.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 10,
+   "fps": 24,
+   "floor_m": 0,
+   "correction": [
+    "stateの傾きと旋回、呼吸、体重移動だけを同じ二人の順で転写。足は支持面に固定。"
+   ],
+   "source_samples": 240,
+   "use_seconds": 5
+  },
+  "scold": {
+   "kind": "act",
+   "file": "speaking-body-v1/points/scold.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 10,
+   "fps": 24,
+   "floor_m": 0,
+   "correction": [
+    "stateの傾きと旋回、呼吸、体重移動だけを同じ二人の順で転写。足は支持面に固定。"
+   ],
+   "source_samples": 240,
+   "use_seconds": 5
+  },
+  "comfort": {
+   "kind": "act",
+   "file": "speaking-body-v1/points/comfort.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 10,
+   "fps": 24,
+   "floor_m": 0,
+   "correction": [
+    "stateの傾きと旋回、呼吸、体重移動だけを同じ二人の順で転写。足は支持面に固定。"
+   ],
+   "source_samples": 240,
+   "use_seconds": 5
+  },
+  "tell": {
+   "kind": "act",
+   "file": "speaking-body-v1/points/tell.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 10,
+   "fps": 24,
+   "floor_m": 0,
+   "correction": [
+    "stateの傾きと旋回、呼吸、体重移動だけを同じ二人の順で転写。足は支持面に固定。"
+   ],
+   "source_samples": 240,
+   "use_seconds": 5
+  },
+  "speech0": {
+   "kind": "person",
+   "file": "speaking-body-v1/points/tell.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "生成結果はZ上・Y前。人物ごとに72番の形を読み、鉛直軸で180度補正。"
+   ],
+   "mesh_points": 30104,
+   "placed_points": 30104,
+   "box_m": [
+    [
+     -0.3073098957538605,
+     -0.28032517433166504,
+     0.0
+    ],
+    [
+     0.3125818967819214,
+     0.5505253672599792,
+     1.6866215467453003
+    ]
+   ],
+   "size_m": [
+    0.6198899745941162,
+    0.8308500051498413,
+    1.6866199970245361
+   ],
+   "materials": [
+    {
+     "source": "body14",
+     "code": "body_body14",
+     "rgb": [
+      0.510198,
+      0.206288,
+      0.096446
+     ],
+     "brightness": 0.262969,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_body14",
+     "code": "body_look_body14",
+     "rgb": [
+      0.44579,
+      0.346574,
+      0.265083
+     ],
+     "brightness": 0.361783,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_hair15",
+     "code": "body_look_hair15",
+     "rgb": [
+      0.34585,
+      0.319974,
+      0.261179
+     ],
+     "brightness": 0.32123,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "robe16",
+     "code": "robe_robe16",
+     "rgb": [
+      0.259726,
+      0.110357,
+      0.075456
+     ],
+     "brightness": 0.139593,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "sandal17",
+     "code": "robe_sandal17",
+     "rgb": [
+      0.148176,
+      0.058696,
+      0.023973
+     ],
+     "brightness": 0.075213,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_eye24",
+     "code": "body_look_eye24",
+     "rgb": [
+      0.288401,
+      0.208324,
+      0.139445
+     ],
+     "brightness": 0.220375,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "speech1": {
+   "kind": "person",
+   "file": "speaking-body-v1/points/tell.npz",
+   "up": "+Z",
+   "front": "+Y",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "生成結果はZ上・Y前。人物ごとに72番の形を読み、鉛直軸で180度補正。"
+   ],
+   "mesh_points": 28381,
+   "placed_points": 28381,
+   "box_m": [
+    [
+     -0.30956172943115234,
+     -0.2633187472820282,
+     0.0
+    ],
+    [
+     0.26684123277664185,
+     0.28391948342323303,
+     1.627859115600586
+    ]
+   ],
+   "size_m": [
+    0.5763999819755554,
+    0.5472400188446045,
+    1.6278599500656128
+   ],
+   "materials": [
+    {
+     "source": "body14",
+     "code": "body_body14",
+     "rgb": [
+      0.489656,
+      0.224523,
+      0.104711
+     ],
+     "brightness": 0.27224,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_body14",
+     "code": "body_look_body14",
+     "rgb": [
+      0.331402,
+      0.169691,
+      0.07989
+     ],
+     "brightness": 0.197587,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_hair15",
+     "code": "body_look_hair15",
+     "rgb": [
+      0.016732,
+      0.006536,
+      0.004612
+     ],
+     "brightness": 0.008565,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "robe16",
+     "code": "robe_robe16",
+     "rgb": [
+      0.347248,
+      0.238937,
+      0.126238
+     ],
+     "brightness": 0.253827,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "sandal17",
+     "code": "robe_sandal17",
+     "rgb": [
+      0.148176,
+      0.058696,
+      0.023973
+     ],
+     "brightness": 0.075213,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    },
+    {
+     "source": "look_eye24",
+     "code": "body_look_eye24",
+     "rgb": [
+      0.288401,
+      0.208324,
+      0.139445
+     ],
+     "brightness": 0.220375,
+     "base": null,
+     "normal": null,
+     "metal": 0,
+     "rough": 0.87,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  }
+ }
+}

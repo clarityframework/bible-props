@@ -1,0 +1,1509 @@
+{
+ "branch": "delivery-robe-fit-medieval-ot-v2",
+ "commit": "9a098eb364791a9d3e9fdf98b30fa8da9ce62746",
+ "repository": "morphstage",
+ "license": "MIT",
+ "unit": "m",
+ "assets": {
+  "linen": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/linen.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 48781,
+   "placed_points": 48781,
+   "box_m": [
+    [
+     -0.3654325008392334,
+     -0.23138882219791412,
+     9.692052316268018e-08
+    ],
+    [
+     0.3603019118309021,
+     0.1797676384449005,
+     1.7226793766021729
+    ]
+   ],
+   "size_m": [
+    0.7257300019264221,
+    0.4111599922180176,
+    1.7226799726486206
+   ],
+   "materials": [
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.694373,
+      0.646745,
+      0.536984
+     ],
+     "brightness": 0.648946,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.094835,
+      0.080724,
+      0.103786
+     ],
+     "brightness": 0.085389,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.477207,
+      0.293695,
+      0.164102
+     ],
+     "brightness": 0.323353,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "pleats": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/pleats.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 59929,
+   "placed_points": 59929,
+   "box_m": [
+    [
+     -0.38368046283721924,
+     -0.23568157851696014,
+     9.692052316268018e-08
+    ],
+    [
+     0.37895506620407104,
+     0.18494275212287903,
+     1.7285724878311157
+    ]
+   ],
+   "size_m": [
+    0.7626399993896484,
+    0.42061999440193176,
+    1.7285699844360352
+   ],
+   "materials": [
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.735889,
+      0.730662,
+      0.659925
+     ],
+     "brightness": 0.726666,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.666434,
+      0.389649,
+      0.091366
+     ],
+     "brightness": 0.426957,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.707,
+      0.456708,
+      0.201372
+     ],
+     "brightness": 0.491485,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "robe_Wood",
+     "rgb": [
+      0.024757,
+      0.022182,
+      0.024757
+     ],
+     "brightness": 0.022916,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.477207,
+      0.293695,
+      0.164102
+     ],
+     "brightness": 0.323353,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "priest": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/priest.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 37334,
+   "placed_points": 37334,
+   "box_m": [
+    [
+     -0.32595178484916687,
+     -0.20593643188476562,
+     9.692052316268018e-08
+    ],
+    [
+     0.33254823088645935,
+     0.18526700139045715,
+     1.748451590538025
+    ]
+   ],
+   "size_m": [
+    0.6585000157356262,
+    0.3912000060081482,
+    1.7484500408172607
+   ],
+   "materials": [
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.712875,
+      0.687929,
+      0.626367
+     ],
+     "brightness": 0.688788,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Trim",
+     "code": "robe_Trim",
+     "rgb": [
+      0.321842,
+      0.130514,
+      0.022624
+     ],
+     "brightness": 0.163401,
+     "base": "a14d3d5c6a451dc724a6",
+     "normal": "7fa1d475c9e0a46975ca",
+     "rough": 0.47,
+     "metal": 0.41,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.452738,
+      0.394995,
+      0.291401
+     ],
+     "brightness": 0.399792,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.477207,
+      0.293695,
+      0.164102
+     ],
+     "brightness": 0.323353,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "wool": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/wool.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 47571,
+   "placed_points": 47571,
+   "box_m": [
+    [
+     -0.32443132996559143,
+     -0.21538008749485016,
+     9.692052316268018e-08
+    ],
+    [
+     0.3271249830722809,
+     0.1891946643590927,
+     1.7226793766021729
+    ]
+   ],
+   "size_m": [
+    0.6515600085258484,
+    0.4045700132846832,
+    1.7226799726486206
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.209124,
+      0.161602,
+      0.114262
+     ],
+     "brightness": 0.168287,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.585359,
+      0.508169,
+      0.374803
+     ],
+     "brightness": 0.51495,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.400797,
+      0.340059,
+      0.254057
+     ],
+     "brightness": 0.346763,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Felt",
+     "code": "robe_Felt",
+     "rgb": [
+      0.3051,
+      0.273507,
+      0.217947
+     ],
+     "brightness": 0.276212,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.96,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.384839,
+      0.235334,
+      0.131206
+     ],
+     "brightness": 0.259601,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "babylon_official": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/babylon_official.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 46124,
+   "placed_points": 46124,
+   "box_m": [
+    [
+     -0.36732563376426697,
+     -0.2522661089897156,
+     9.692052316268018e-08
+    ],
+    [
+     0.364915132522583,
+     0.2023499608039856,
+     1.7504332065582275
+    ]
+   ],
+   "size_m": [
+    0.7322400212287903,
+    0.45462000370025635,
+    1.7504299879074097
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.033873,
+      0.254061,
+      0.253806
+     ],
+     "brightness": 0.207231,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Trim",
+     "code": "robe_Trim",
+     "rgb": [
+      0.321842,
+      0.130514,
+      0.022624
+     ],
+     "brightness": 0.163401,
+     "base": "a14d3d5c6a451dc724a6",
+     "normal": "7fa1d475c9e0a46975ca",
+     "rough": 0.47,
+     "metal": 0.41,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.628905,
+      0.555041,
+      0.412183
+     ],
+     "brightness": 0.56043,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.86033,
+      0.686913,
+      0.442694
+     ],
+     "brightness": 0.706149,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.659099,
+      0.39738,
+      0.111586
+     ],
+     "brightness": 0.432387,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Felt",
+     "code": "robe_Felt",
+     "rgb": [
+      0.033904,
+      0.257109,
+      0.257109
+     ],
+     "brightness": 0.209656,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.96,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.346445,
+      0.211314,
+      0.118063
+     ],
+     "brightness": 0.23331,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "babylon_soldier": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/babylon_soldier.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 45190,
+   "placed_points": 45190,
+   "box_m": [
+    [
+     -0.3666096031665802,
+     -0.24896779656410217,
+     9.692052316268018e-08
+    ],
+    [
+     0.36459559202194214,
+     0.2030753791332245,
+     1.740533709526062
+    ]
+   ],
+   "size_m": [
+    0.7312099933624268,
+    0.4520399868488312,
+    1.740530014038086
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.033933,
+      0.078248,
+      0.170319
+     ],
+     "brightness": 0.075474,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.55939,
+      0.324273,
+      0.093117
+     ],
+     "brightness": 0.357569,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.078391,
+      0.039195,
+      0.020904
+     ],
+     "brightness": 0.046208,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.865499,
+      0.489217,
+      0.119393
+     ],
+     "brightness": 0.542513,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.346445,
+      0.211314,
+      0.118063
+     ],
+     "brightness": 0.23331,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "persia_king": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/persia_king.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 64252,
+   "placed_points": 64252,
+   "box_m": [
+    [
+     -0.41083529591560364,
+     -0.23732587695121765,
+     9.692052316268018e-08
+    ],
+    [
+     0.4067164361476898,
+     0.19626545906066895,
+     1.7730352878570557
+    ]
+   ],
+   "size_m": [
+    0.817550003528595,
+    0.43358999490737915,
+    1.7730400562286377
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.226882,
+      0.054924,
+      0.109959
+     ],
+     "brightness": 0.095456,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Trim",
+     "code": "robe_Trim",
+     "rgb": [
+      0.322361,
+      0.132948,
+      0.023712
+     ],
+     "brightness": 0.16533,
+     "base": "a14d3d5c6a451dc724a6",
+     "normal": "7fa1d475c9e0a46975ca",
+     "rough": 0.47,
+     "metal": 0.41,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.090112,
+      0.046521,
+      0.025788
+     ],
+     "brightness": 0.054292,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.784101,
+      0.458446,
+      0.107498
+     ],
+     "brightness": 0.502342,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.659099,
+      0.39738,
+      0.111586
+     ],
+     "brightness": 0.432387,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Felt",
+     "code": "robe_Felt",
+     "rgb": [
+      0.1893,
+      0.028254,
+      0.11019
+     ],
+     "brightness": 0.068408,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.96,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.972549,
+      0.568627,
+      0.133333
+     ],
+     "brightness": 0.623073,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.346445,
+      0.211314,
+      0.118063
+     ],
+     "brightness": 0.23331,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "persia_official": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/persia_official.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 64182,
+   "placed_points": 64182,
+   "box_m": [
+    [
+     -0.41083529591560364,
+     -0.23585963249206543,
+     9.692052316268018e-08
+    ],
+    [
+     0.4067164361476898,
+     0.19626545906066895,
+     1.804036021232605
+    ]
+   ],
+   "size_m": [
+    0.817550003528595,
+    0.43213000893592834,
+    1.8040399551391602
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.444017,
+      0.079873,
+      0.050057
+     ],
+     "brightness": 0.155137,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Trim",
+     "code": "robe_Trim",
+     "rgb": [
+      0.322361,
+      0.132948,
+      0.023712
+     ],
+     "brightness": 0.16533,
+     "base": "a14d3d5c6a451dc724a6",
+     "normal": "7fa1d475c9e0a46975ca",
+     "rough": 0.47,
+     "metal": 0.41,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.090112,
+      0.046521,
+      0.025788
+     ],
+     "brightness": 0.054292,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.667118,
+      0.581752,
+      0.429991
+     ],
+     "brightness": 0.588944,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.659099,
+      0.39738,
+      0.111586
+     ],
+     "brightness": 0.432387,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Felt",
+     "code": "robe_Felt",
+     "rgb": [
+      0.426631,
+      0.048031,
+      0.025428
+     ],
+     "brightness": 0.12689,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.96,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.915362,
+      0.628906,
+      0.290984
+     ],
+     "brightness": 0.665408,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.346445,
+      0.211314,
+      0.118063
+     ],
+     "brightness": 0.23331,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "black_monk_up": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/black_monk_up.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 44098,
+   "placed_points": 44098,
+   "box_m": [
+    [
+     -0.35047176480293274,
+     -0.24179022014141083,
+     9.777000542499081e-08
+    ],
+    [
+     0.34429046511650085,
+     0.2186931073665619,
+     1.7720110416412354
+    ]
+   ],
+   "size_m": [
+    0.6947600245475769,
+    0.4604800045490265,
+    1.7720099687576294
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.026626,
+      0.025769,
+      0.025595
+     ],
+     "brightness": 0.025939,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.022132,
+      0.020551,
+      0.022132
+     ],
+     "brightness": 0.021001,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.087354,
+      0.044797,
+      0.024639
+     ],
+     "brightness": 0.052389,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.960784,
+      0.568627,
+      0.176471
+     ],
+     "brightness": 0.623686,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.427448,
+      0.262258,
+      0.146779
+     ],
+     "brightness": 0.28904,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "black_monk_down": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/black_monk_down.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 41199,
+   "placed_points": 41199,
+   "box_m": [
+    [
+     -0.35047176480293274,
+     -0.24179022014141083,
+     9.777000542499081e-08
+    ],
+    [
+     0.34429046511650085,
+     0.20349550247192383,
+     1.714895248413086
+    ]
+   ],
+   "size_m": [
+    0.6947600245475769,
+    0.4452899992465973,
+    1.714900016784668
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.02648,
+      0.025441,
+      0.025338
+     ],
+     "brightness": 0.025655,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.022132,
+      0.020551,
+      0.022132
+     ],
+     "brightness": 0.021001,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.087354,
+      0.044797,
+      0.024639
+     ],
+     "brightness": 0.052389,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.960784,
+      0.568627,
+      0.176471
+     ],
+     "brightness": 0.623686,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.427448,
+      0.262258,
+      0.146779
+     ],
+     "brightness": 0.28904,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "worker_1350": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/worker_1350.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 36376,
+   "placed_points": 36376,
+   "box_m": [
+    [
+     -0.329608678817749,
+     -0.1904834657907486,
+     9.777000542499081e-08
+    ],
+    [
+     0.3364722728729248,
+     0.1670093983411789,
+     1.7447998523712158
+    ]
+   ],
+   "size_m": [
+    0.6660799980163574,
+    0.35749000310897827,
+    1.7447999715805054
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.285536,
+      0.048937,
+      0.026829
+     ],
+     "brightness": 0.097642,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Flax",
+     "code": "robe_Flax",
+     "rgb": [
+      0.67216,
+      0.60961,
+      0.514331
+     ],
+     "brightness": 0.616029,
+     "base": "f7ef544580557f2ab76a",
+     "normal": "c7fa4b1a1eb3154f50f1",
+     "rough": 0.83,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.10492,
+      0.045555,
+      0.02564
+     ],
+     "brightness": 0.056738,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.960784,
+      0.568627,
+      0.176471
+     ],
+     "brightness": 0.623686,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.477207,
+      0.293695,
+      0.164102
+     ],
+     "brightness": 0.323353,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "merchant_1350": {
+   "kind": "person",
+   "file": "robe-fit-medieval-ot-v2/models/merchant_1350.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "同じ型名・標準寸法・立位のBody群をsrc/assemble.pyから追加。"
+   ],
+   "mesh_points": 38703,
+   "placed_points": 38703,
+   "box_m": [
+    [
+     -0.3291916847229004,
+     -0.25179630517959595,
+     9.777000542499081e-08
+    ],
+    [
+     0.3347216844558716,
+     0.1719880849123001,
+     1.7460936307907104
+    ]
+   ],
+   "size_m": [
+    0.6639099717140198,
+    0.42377999424934387,
+    1.746090054512024
+   ],
+   "materials": [
+    {
+     "source": "Wool",
+     "code": "robe_Wool",
+     "rgb": [
+      0.314065,
+      0.052709,
+      0.031053
+     ],
+     "brightness": 0.10671,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.94,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Trim",
+     "code": "robe_Trim",
+     "rgb": [
+      0.321842,
+      0.130514,
+      0.022624
+     ],
+     "brightness": 0.163401,
+     "base": "a14d3d5c6a451dc724a6",
+     "normal": "7fa1d475c9e0a46975ca",
+     "rough": 0.47,
+     "metal": 0.41,
+     "alpha": 1
+    },
+    {
+     "source": "Leather",
+     "code": "robe_Leather",
+     "rgb": [
+      0.089971,
+      0.046433,
+      0.025729
+     ],
+     "brightness": 0.054194,
+     "base": "4cca48408cb13a248d1b",
+     "normal": "78bb22f6260fc3f26bf8",
+     "rough": 0.59,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Gold",
+     "code": "robe_Gold",
+     "rgb": [
+      0.960784,
+      0.568627,
+      0.176471
+     ],
+     "brightness": 0.623686,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.83,
+     "alpha": 1
+    },
+    {
+     "source": "Cord",
+     "code": "robe_Cord",
+     "rgb": [
+      0.145111,
+      0.080617,
+      0.04837
+     ],
+     "brightness": 0.092,
+     "base": "44f4f4a3af69d30b6517",
+     "normal": "fc849556bbbaecbaa63f",
+     "rough": 0.79,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Felt",
+     "code": "robe_Felt",
+     "rgb": [
+      0.251458,
+      0.039555,
+      0.022603
+     ],
+     "brightness": 0.083382,
+     "base": "6b60489dff42e4f5230d",
+     "normal": "5809fe4c344a49646af3",
+     "rough": 0.96,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "Wood",
+     "code": "body_Wood",
+     "rgb": [
+      0.42745,
+      0.262262,
+      0.146782
+     ],
+     "brightness": 0.289043,
+     "base": null,
+     "normal": null,
+     "rough": 0.72,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  }
+ }
+}

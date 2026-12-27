@@ -1,0 +1,611 @@
+{
+ "branch": "delivery-modern-places-v1",
+ "commit": "97a81cbd305aa8aacbd197f0d80d3afcfb1671de",
+ "repository": "bible-props",
+ "license": "Source owner grants reuse and adaptation in this collection. See SOURCES.md.",
+ "unit": "m",
+ "assets": {
+  "corridor": {
+   "kind": "place",
+   "file": "modern-places-v1/models/corridor.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": [
+    -2.7e-05,
+    -1.7e-05
+   ],
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
+   ],
+   "mesh_points": 39399,
+   "placed_points": 39399,
+   "box_m": [
+    [
+     -1.964097023010254,
+     -8.10608959197998,
+     -0.10008406639099121
+    ],
+    [
+     1.9641318321228027,
+     8.106183052062988,
+     3.064077377319336
+    ]
+   ],
+   "size_m": [
+    3.928230047225952,
+    16.212270736694336,
+    3.1641600131988525
+   ],
+   "materials": [
+    {
+     "source": "Steel",
+     "code": "solid_Steel",
+     "rgb": [
+      0.463251,
+      0.427946,
+      0.351407
+     ],
+     "brightness": 0.429926,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.28,
+     "metal": 0.72,
+     "alpha": 1
+    },
+    {
+     "source": "White",
+     "code": "solid_White",
+     "rgb": [
+      0.28975,
+      0.357212,
+      0.307342
+     ],
+     "brightness": 0.339269,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.55,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Ink",
+     "code": "solid_Ink",
+     "rgb": [
+      0.039734,
+      0.044281,
+      0.039573
+     ],
+     "brightness": 0.042974,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.419,
+     "metal": 0.15,
+     "alpha": 1
+    },
+    {
+     "source": "Coat",
+     "code": "solid_Coat",
+     "rgb": [
+      0.287053,
+      0.064448,
+      0.041964
+     ],
+     "brightness": 0.11015,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.85,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Knit",
+     "code": "solid_Knit",
+     "rgb": [
+      0.189778,
+      0.121219,
+      0.085207
+     ],
+     "brightness": 0.133194,
+     "base": "4f2e98d07997b3de26e4",
+     "normal": "ea2ede52169fb16ed6af",
+     "rough": 0.93,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "solid_Cotton",
+     "rgb": [
+      0.313891,
+      0.35548,
+      0.298696
+     ],
+     "brightness": 0.342538,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.97,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Enamel",
+     "code": "solid_Enamel",
+     "rgb": [
+      0.366184,
+      0.301746,
+      0.260998
+     ],
+     "brightness": 0.312504,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.285,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Pine",
+     "code": "solid_Pine",
+     "rgb": [
+      0.381183,
+      0.181463,
+      0.080672
+     ],
+     "brightness": 0.216646,
+     "base": "f5410e0a89d5b4953069",
+     "normal": "575052244fe3c3989114",
+     "rough": 0.44,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Oak",
+     "code": "solid_Oak",
+     "rgb": [
+      0.193955,
+      0.092333,
+      0.041048
+     ],
+     "brightness": 0.110235,
+     "base": "f5410e0a89d5b4953069",
+     "normal": "575052244fe3c3989114",
+     "rough": 0.62,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Wall",
+     "code": "solid_Wall",
+     "rgb": [
+      0.367572,
+      0.343515,
+      0.282919
+     ],
+     "brightness": 0.344254,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.86,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Lamp",
+     "code": "solid_Lamp",
+     "rgb": [
+      0.805172,
+      0.81663,
+      0.739397
+     ],
+     "brightness": 0.808618,
+     "base": null,
+     "normal": null,
+     "rough": 0.43,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": [],
+   "attachments": [],
+   "assembly": {
+    "id": 18,
+    "ja": "病院の廊下",
+    "era": "現代",
+    "unit_m": 1,
+    "up": "+Z",
+    "front": "-Y",
+    "place": "corridor",
+    "origin": [
+     -0.11,
+     -0.24,
+     0.0
+    ],
+    "act": "scold",
+    "fps": 24,
+    "seconds": 5,
+    "view": {
+     "eye": [
+      -0.55,
+      -5.14,
+      1.43
+     ],
+     "look": [
+      0.0,
+      0.0635,
+      0.95
+     ],
+     "lens": 38.60112456917206
+    },
+    "light": {
+     "sun": [
+      -0.5065618614999237,
+      -0.5611146773537616,
+      0.6546337902460552
+     ],
+     "rgb": [
+      2.12,
+      1.78,
+      1.29
+     ],
+     "fill": [
+      0.51,
+      0.59,
+      0.76
+     ],
+     "exposure": 1.04,
+     "indoor": true,
+     "lamp": [
+      1.25,
+      -1.2965,
+      2.1799999999999997
+     ],
+     "color": [
+      1,
+      0.76,
+      0.51
+     ],
+     "power": 3.8
+    }
+   },
+   "slots": [
+    {
+     "key": "visitor",
+     "xyz_m": [
+      0.6,
+      0.947,
+      -2.7e-05
+     ],
+     "yaw_deg": -31.0579,
+     "scale": 1
+    },
+    {
+     "key": "nursing",
+     "xyz_m": [
+      -0.6,
+      -0.82,
+      -1.7e-05
+     ],
+     "yaw_deg": 132.6668,
+     "scale": 1
+    }
+   ]
+  },
+  "library": {
+   "kind": "place",
+   "file": "modern-places-v1/models/library.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": [
+    -7e-06,
+    4.3e-05
+   ],
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
+   ],
+   "mesh_points": 142082,
+   "placed_points": 142082,
+   "box_m": [
+    [
+     -4.771673202514648,
+     -4.4631876945495605,
+     -0.12523259222507477
+    ],
+    [
+     4.771670341491699,
+     4.4631123542785645,
+     3.507082939147949
+    ]
+   ],
+   "size_m": [
+    9.543339729309082,
+    8.926300048828125,
+    3.632319927215576
+   ],
+   "materials": [
+    {
+     "source": "Knit",
+     "code": "solid_Knit",
+     "rgb": [
+      0.580797,
+      0.457046,
+      0.302546
+     ],
+     "brightness": 0.472201,
+     "base": "4f2e98d07997b3de26e4",
+     "normal": "ea2ede52169fb16ed6af",
+     "rough": 0.93,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Cotton",
+     "code": "solid_Cotton",
+     "rgb": [
+      0.499845,
+      0.396656,
+      0.301296
+     ],
+     "brightness": 0.411709,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.97,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Coat",
+     "code": "solid_Coat",
+     "rgb": [
+      0.215669,
+      0.181566,
+      0.13336
+     ],
+     "brightness": 0.185336,
+     "base": "dcf536107172d2f9ab3e",
+     "normal": "2521abfc2ae28a7d621b",
+     "rough": 0.85,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Steel",
+     "code": "solid_Steel",
+     "rgb": [
+      0.486421,
+      0.409867,
+      0.296022
+     ],
+     "brightness": 0.417923,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.28,
+     "metal": 0.72,
+     "alpha": 1
+    },
+    {
+     "source": "Enamel",
+     "code": "solid_Enamel",
+     "rgb": [
+      0.357947,
+      0.240354,
+      0.179625
+     ],
+     "brightness": 0.26097,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.285,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Oak",
+     "code": "solid_Oak",
+     "rgb": [
+      0.253641,
+      0.116832,
+      0.050467
+     ],
+     "brightness": 0.141126,
+     "base": "f5410e0a89d5b4953069",
+     "normal": "575052244fe3c3989114",
+     "rough": 0.62,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Pine",
+     "code": "solid_Pine",
+     "rgb": [
+      0.295265,
+      0.140561,
+      0.062488
+     ],
+     "brightness": 0.167814,
+     "base": "f5410e0a89d5b4953069",
+     "normal": "575052244fe3c3989114",
+     "rough": 0.44,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "White",
+     "code": "solid_White",
+     "rgb": [
+      0.550019,
+      0.50751,
+      0.394049
+     ],
+     "brightness": 0.508356,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.55,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Pane",
+     "code": "solid_Pane",
+     "rgb": [
+      0.233314,
+      0.332972,
+      0.360596
+     ],
+     "brightness": 0.313779,
+     "base": "053c7586d15f3b8a9902",
+     "normal": "d0d76c10213c7494de1f",
+     "rough": 0.38,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Ink",
+     "code": "solid_Ink",
+     "rgb": [
+      0.039643,
+      0.043558,
+      0.038187
+     ],
+     "brightness": 0.042338,
+     "base": "3582ffaa3de3315808dd",
+     "normal": "6caead5f3c1670c62e4d",
+     "rough": 0.419,
+     "metal": 0.15,
+     "alpha": 1
+    },
+    {
+     "source": "Earth",
+     "code": "solid_Earth",
+     "rgb": [
+      0.063687,
+      0.055711,
+      0.048361
+     ],
+     "brightness": 0.056876,
+     "base": "37da42237da299105911",
+     "normal": "591a8a0eb5972732f5d5",
+     "rough": 0.91,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Wall",
+     "code": "solid_Wall",
+     "rgb": [
+      0.610003,
+      0.539416,
+      0.419699
+     ],
+     "brightness": 0.54578,
+     "base": "1f9ae0925abdfc2f2fa7",
+     "normal": "e54de5df91cb99d220fb",
+     "rough": 0.86,
+     "metal": 0,
+     "alpha": 1
+    },
+    {
+     "source": "Lamp",
+     "code": "solid_Lamp",
+     "rgb": [
+      0.629775,
+      0.743373,
+      0.75837
+     ],
+     "brightness": 0.720305,
+     "base": null,
+     "normal": null,
+     "rough": 0.43,
+     "metal": 0,
+     "alpha": 1
+    }
+   ],
+   "omit": [],
+   "attachments": [],
+   "assembly": {
+    "id": 19,
+    "ja": "閲覧室",
+    "era": "現代",
+    "unit_m": 1,
+    "up": "+Z",
+    "front": "-Y",
+    "place": "library",
+    "origin": [
+     -0.0925,
+     -0.812,
+     0.0
+    ],
+    "act": "comfort",
+    "fps": 24,
+    "seconds": 5,
+    "view": {
+     "eye": [
+      -3.7875,
+      -2.6479999999999997,
+      1.46
+     ],
+     "look": [
+      0.0,
+      -0.1905,
+      0.939
+     ],
+     "lens": 26.19016251610401
+    },
+    "light": {
+     "sun": [
+      -0.5065618614999237,
+      -0.5611146773537616,
+      0.6546337902460552
+     ],
+     "rgb": [
+      2.12,
+      1.78,
+      1.29
+     ],
+     "fill": [
+      0.51,
+      0.59,
+      0.76
+     ],
+     "exposure": 1.04,
+     "indoor": true,
+     "lamp": [
+      1.25,
+      -1.5505,
+      2.29
+     ],
+     "color": [
+      1,
+      0.76,
+      0.51
+     ],
+     "power": 3.8
+    }
+   },
+   "slots": [
+    {
+     "key": "shirt",
+     "xyz_m": [
+      -0.7225,
+      -0.002,
+      -7e-06
+     ],
+     "yaw_deg": 78.6062,
+     "scale": 1
+    },
+    {
+     "key": "pullover",
+     "xyz_m": [
+      0.7225,
+      -0.379,
+      4.3e-05
+     ],
+     "yaw_deg": -84.0067,
+     "scale": 1
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "branch": "delivery-nicaea-325-v1",
+ "commit": "51ada303d94962e760ded3b706b305aa135f8727",
+ "repository": "bible-props",
+ "license": "MIT",
+ "unit": "m",
+ "assets": {
+  "lodging": {
+   "kind": "place",
+   "file": "nicaea-325-v1/models/lodging.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": [
+    0.0,
+    0.0
+   ],
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
+   ],
+   "mesh_points": 27513,
+   "placed_points": 27513,
+   "box_m": [
+    [
+     -2.4200000762939453,
+     -2.429500102996826,
+     -0.11800000071525574
+    ],
+    [
+     2.4200000762939453,
+     2.429500102996826,
+     3.5244998931884766
+    ]
+   ],
+   "size_m": [
+    4.840000152587891,
+    4.859000205993652,
+    3.6424999237060547
+   ],
+   "materials": [
+    {
+     "source": "bronze",
+     "code": "solid_bronze",
+     "rgb": [
+      0.752941,
+      0.482353,
+      0.176471
+     ],
+     "brightness": 0.517795,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.832,
+     "alpha": 1
+    },
+    {
+     "source": "cedar",
+     "code": "solid_cedar",
+     "rgb": [
+      0.325086,
+      0.156212,
+      0.068733
+     ],
+     "brightness": 0.185799,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "solid_flax",
+     "rgb": [
+      0.292415,
+      0.2589,
+      0.151218
+     ],
+     "brightness": 0.258251,
+     "base": "eb2da110f7ec26551108",
+     "normal": "33a9f580f3587b4f5bcd",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "cut",
+     "code": "solid_cut",
+     "rgb": [
+      0.413825,
+      0.210704,
+      0.113238
+     ],
+     "brightness": 0.24685,
+     "base": "b220ebe4f0c54ec354da",
+     "normal": "926e49da43e122f45e76",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "wick",
+     "code": "solid_wick",
+     "rgb": [
+      1.0,
+      0.439216,
+      0.043137
+     ],
+     "brightness": 0.529842,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "basalt",
+     "code": "solid_basalt",
+     "rgb": [
+      0.027451,
+      0.019608,
+      0.019608
+     ],
+     "brightness": 0.021275,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "stucco",
+     "code": "solid_stucco",
+     "rgb": [
+      0.339345,
+      0.165844,
+      0.103487
+     ],
+     "brightness": 0.198228,
+     "base": "cd30cf2cbcf8183b3aee",
+     "normal": "7fe3283758a18811cf1d",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "calcite",
+     "code": "solid_calcite",
+     "rgb": [
+      0.762644,
+      0.706801,
+      0.622667
+     ],
+     "brightness": 0.712599,
+     "base": "51accaa33c3848587376",
+     "normal": "6d7ce9d22979bb340fc7",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "mortar",
+     "code": "solid_mortar",
+     "rgb": [
+      0.400741,
+      0.172435,
+      0.070889
+     ],
+     "brightness": 0.213641,
+     "base": "9e280cc9f3bd5b92ee0b",
+     "normal": "2ecc764f8ac4ec2552c6",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": [],
+   "attachments": [],
+   "assembly": {
+    "id": 12,
+    "ja": "寝台のある宿",
+    "era": "4世紀",
+    "unit_m": 1,
+    "up": "+Z",
+    "front": "-Y",
+    "place": "lodging",
+    "origin": [
+     0.02,
+     -1.05,
+     0.0
+    ],
+    "act": "tell",
+    "fps": 24,
+    "seconds": 5,
+    "view": {
+     "eye": [
+      -1.19,
+      2.74,
+      1.45
+     ],
+     "look": [
+      0.0,
+      0.0,
+      0.94
+     ],
+     "lens": 21.075292190025706
+    },
+    "light": {
+     "sun": [
+      -0.5065618614999237,
+      -0.5611146773537616,
+      0.6546337902460552
+     ],
+     "rgb": [
+      2.12,
+      1.78,
+      1.29
+     ],
+     "fill": [
+      0.51,
+      0.59,
+      0.76
+     ],
+     "exposure": 1.04,
+     "indoor": true,
+     "lamp": [
+      1.25,
+      -1.36,
+      2.1799999999999997
+     ],
+     "color": [
+      1,
+      0.76,
+      0.51
+     ],
+     "power": 3.8
+    }
+   },
+   "slots": [
+    {
+     "key": "speech0",
+     "xyz_m": [
+      -0.72,
+      0.0,
+      0.0
+     ],
+     "yaw_deg": 105.0048,
+     "scale": 1
+    },
+    {
+     "key": "speech1",
+     "xyz_m": [
+      0.72,
+      0.0,
+      0.0
+     ],
+     "yaw_deg": -100.5191,
+     "scale": 1
+    }
+   ]
+  },
+  "aula": {
+   "kind": "place",
+   "file": "nicaea-325-v1/models/aula.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": [
+    0.0,
+    0.001
+   ],
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。",
+    "配置原点をassembly.originだけ引く。床高は各立ち位置の靴底標本中央値。靴底は最大26mm、靴底から160mmまで補正。"
+   ],
+   "mesh_points": 51982,
+   "placed_points": 287074,
+   "box_m": [
+    [
+     -9.250499725341797,
+     -18.327999114990234,
+     -0.13600000739097595
+    ],
+    [
+     9.250499725341797,
+     18.327999114990234,
+     12.64799976348877
+    ]
+   ],
+   "size_m": [
+    18.500999450683594,
+    36.65599822998047,
+    12.784000396728516
+   ],
+   "materials": [
+    {
+     "source": "calcite",
+     "code": "solid_calcite",
+     "rgb": [
+      0.556121,
+      0.513595,
+      0.434527
+     ],
+     "brightness": 0.516927,
+     "base": "51accaa33c3848587376",
+     "normal": "6d7ce9d22979bb340fc7",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "stucco",
+     "code": "solid_stucco",
+     "rgb": [
+      0.650648,
+      0.559465,
+      0.41039
+     ],
+     "brightness": 0.568088,
+     "base": "cd30cf2cbcf8183b3aee",
+     "normal": "7fe3283758a18811cf1d",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "cedar",
+     "code": "solid_cedar",
+     "rgb": [
+      0.354182,
+      0.167998,
+      0.07251
+     ],
+     "brightness": 0.200687,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "bronze",
+     "code": "solid_bronze",
+     "rgb": [
+      0.752941,
+      0.482353,
+      0.176471
+     ],
+     "brightness": 0.517795,
+     "base": null,
+     "normal": null,
+     "rough": 0.39,
+     "metal": 0.832,
+     "alpha": 1
+    },
+    {
+     "source": "cut",
+     "code": "solid_cut",
+     "rgb": [
+      0.341619,
+      0.095237,
+      0.036671
+     ],
+     "brightness": 0.143389,
+     "base": "b220ebe4f0c54ec354da",
+     "normal": "926e49da43e122f45e76",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "wick",
+     "code": "solid_wick",
+     "rgb": [
+      1.0,
+      0.439216,
+      0.043137
+     ],
+     "brightness": 0.529842,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "gold",
+     "code": "solid_gold",
+     "rgb": [
+      0.902083,
+      0.573603,
+      0.173259
+     ],
+     "brightness": 0.614533,
+     "base": null,
+     "normal": null,
+     "rough": 0.237,
+     "metal": 0.966,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "solid_flax",
+     "rgb": [
+      0.139879,
+      0.032,
+      0.032217
+     ],
+     "brightness": 0.05495,
+     "base": "eb2da110f7ec26551108",
+     "normal": "33a9f580f3587b4f5bcd",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "mortar",
+     "code": "solid_mortar",
+     "rgb": [
+      0.060616,
+      0.022424,
+      0.00843
+     ],
+     "brightness": 0.029534,
+     "base": "9e280cc9f3bd5b92ee0b",
+     "normal": "2ecc764f8ac4ec2552c6",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "tegula",
+     "code": "solid_tegula",
+     "rgb": [
+      0.405103,
+      0.08721,
+      0.033253
+     ],
+     "brightness": 0.150898,
+     "base": "e06919877d587371533d",
+     "normal": "14bbdd57477edffb1220",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": [],
+   "attachments": [],
+   "assembly": {
+    "id": 13,
+    "ja": "大広間",
+    "era": "4世紀",
+    "unit_m": 1,
+    "up": "+Z",
+    "front": "-Y",
+    "place": "aula",
+    "origin": [
+     -0.04,
+     -7.755,
+     0.0
+    ],
+    "act": "teach",
+    "fps": 24,
+    "seconds": 5,
+    "view": {
+     "eye": [
+      0.47,
+      -6.3950000000000005,
+      1.41
+     ],
+     "look": [
+      0.0,
+      0.0,
+      1.66
+     ],
+     "lens": 28.80602152273891
+    },
+    "light": {
+     "sun": [
+      -0.5065618614999237,
+      -0.5611146773537616,
+      0.6546337902460552
+     ],
+     "rgb": [
+      2.12,
+      1.78,
+      1.29
+     ],
+     "fill": [
+      0.51,
+      0.59,
+      0.76
+     ],
+     "exposure": 1.04,
+     "indoor": true,
+     "lamp": [
+      1.25,
+      -1.36,
+      3.13
+     ],
+     "color": [
+      1,
+      0.76,
+      0.51
+     ],
+     "power": 3.8
+    }
+   },
+   "slots": [
+    {
+     "key": "speech0",
+     "xyz_m": [
+      -1.05,
+      -0.245,
+      0.0
+     ],
+     "yaw_deg": 88.6082,
+     "scale": 1
+    },
+    {
+     "key": "speech1",
+     "xyz_m": [
+      1.05,
+      0.245,
+      0.001
+     ],
+     "yaw_deg": -63.9891,
+     "scale": 1
+    }
+   ]
+  }
+ }
+}

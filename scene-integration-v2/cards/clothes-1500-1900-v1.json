@@ -1,0 +1,385 @@
+{
+ "branch": "delivery-clothes-1500-1900-v1",
+ "commit": "8933b4a67751a03ecac9c210aee12389c07f5580",
+ "repository": "morphstage",
+ "license": "MIT",
+ "unit": "m",
+ "assets": {
+  "faculty-1520": {
+   "kind": "person",
+   "file": "clothes-1500-1900-v1/scenes/faculty-1520.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 54133,
+   "placed_points": 54133,
+   "box_m": [
+    [
+     -0.3622448742389679,
+     -0.27059656381607056,
+     0.0
+    ],
+    [
+     0.36259275674819946,
+     0.29684439301490784,
+     1.7187138795852661
+    ]
+   ],
+   "size_m": [
+    0.724839985370636,
+    0.5674399733543396,
+    1.718709945678711
+   ],
+   "materials": [
+    {
+     "source": "cedar",
+     "code": "body_cedar",
+     "rgb": [
+      0.313819,
+      0.210139,
+      0.137875
+     ],
+     "brightness": 0.226964,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "tarred",
+     "code": "robe_tarred",
+     "rgb": [
+      0.024359,
+      0.012235,
+      0.008772
+     ],
+     "brightness": 0.014562,
+     "base": "131d118e32c8e61d988a",
+     "normal": "bec1f350ee31ee7dfe29",
+     "rough": 0.55,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "robe_flax",
+     "rgb": [
+      0.110934,
+      0.094792,
+      0.069328
+     ],
+     "brightness": 0.096385,
+     "base": "17e2c1eca72af2a96df7",
+     "normal": "0953b6daed3c1ae5cbc0",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "plaster",
+     "code": "robe_plaster",
+     "rgb": [
+      0.078431,
+      0.035294,
+      0.019608
+     ],
+     "brightness": 0.043333,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "friar-1520": {
+   "kind": "person",
+   "file": "clothes-1500-1900-v1/scenes/friar-1520.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 43562,
+   "placed_points": 43562,
+   "box_m": [
+    [
+     -0.3622448742389679,
+     -0.26485946774482727,
+     0.0
+    ],
+    [
+     0.36259275674819946,
+     0.2944982647895813,
+     1.7000000476837158
+    ]
+   ],
+   "size_m": [
+    0.724839985370636,
+    0.5593600273132324,
+    1.7000000476837158
+   ],
+   "materials": [
+    {
+     "source": "cedar",
+     "code": "body_cedar",
+     "rgb": [
+      0.313819,
+      0.210139,
+      0.137875
+     ],
+     "brightness": 0.226964,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "tarred",
+     "code": "robe_tarred",
+     "rgb": [
+      0.023986,
+      0.012097,
+      0.008702
+     ],
+     "brightness": 0.01438,
+     "base": "131d118e32c8e61d988a",
+     "normal": "bec1f350ee31ee7dfe29",
+     "rough": 0.55,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "robe_flax",
+     "rgb": [
+      0.027677,
+      0.022438,
+      0.018825
+     ],
+     "brightness": 0.023291,
+     "base": "17e2c1eca72af2a96df7",
+     "normal": "0953b6daed3c1ae5cbc0",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "plaster",
+     "code": "robe_plaster",
+     "rgb": [
+      0.117647,
+      0.109804,
+      0.105882
+     ],
+     "brightness": 0.111188,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "trader-1520": {
+   "kind": "person",
+   "file": "clothes-1500-1900-v1/scenes/trader-1520.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 76346,
+   "placed_points": 76346,
+   "box_m": [
+    [
+     -0.3836275637149811,
+     -0.27778366208076477,
+     0.0
+    ],
+    [
+     0.38390928506851196,
+     0.2814495265483856,
+     1.7364426851272583
+    ]
+   ],
+   "size_m": [
+    0.7675399780273438,
+    0.5592300295829773,
+    1.7364399433135986
+   ],
+   "materials": [
+    {
+     "source": "cedar",
+     "code": "body_cedar",
+     "rgb": [
+      0.313819,
+      0.210139,
+      0.137875
+     ],
+     "brightness": 0.226964,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "tarred",
+     "code": "robe_tarred",
+     "rgb": [
+      0.018737,
+      0.015036,
+      0.012478
+     ],
+     "brightness": 0.015638,
+     "base": "131d118e32c8e61d988a",
+     "normal": "bec1f350ee31ee7dfe29",
+     "rough": 0.55,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "plaster",
+     "code": "robe_plaster",
+     "rgb": [
+      0.090267,
+      0.072157,
+      0.054546
+     ],
+     "brightness": 0.074736,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "robe_flax",
+     "rgb": [
+      0.128686,
+      0.122802,
+      0.069635
+     ],
+     "brightness": 0.120214,
+     "base": "17e2c1eca72af2a96df7",
+     "normal": "0953b6daed3c1ae5cbc0",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  },
+  "pressman-1520": {
+   "kind": "person",
+   "file": "clothes-1500-1900-v1/scenes/pressman-1520.glb",
+   "up": "+Y",
+   "front": "+Z",
+   "seconds": 0,
+   "fps": 0,
+   "floor_m": 0,
+   "correction": [
+    "glTF (x,y,z) → (x,−z,y)。法線と接線にも軸変換。頂点色と係数を線形で乗算。"
+   ],
+   "mesh_points": 54041,
+   "placed_points": 54041,
+   "box_m": [
+    [
+     -0.35909613966941833,
+     -0.20994731783866882,
+     0.0
+    ],
+    [
+     0.3615247309207916,
+     0.19873452186584473,
+     1.7393975257873535
+    ]
+   ],
+   "size_m": [
+    0.7206199765205383,
+    0.4086799919605255,
+    1.739400029182434
+   ],
+   "materials": [
+    {
+     "source": "cedar",
+     "code": "body_cedar",
+     "rgb": [
+      0.31385,
+      0.210002,
+      0.137876
+     ],
+     "brightness": 0.226872,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "tarred",
+     "code": "robe_tarred",
+     "rgb": [
+      0.04253,
+      0.014756,
+      0.007356
+     ],
+     "brightness": 0.020126,
+     "base": "131d118e32c8e61d988a",
+     "normal": "bec1f350ee31ee7dfe29",
+     "rough": 0.55,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "flax",
+     "code": "robe_flax",
+     "rgb": [
+      0.285287,
+      0.221367,
+      0.137314
+     ],
+     "brightness": 0.228888,
+     "base": "17e2c1eca72af2a96df7",
+     "normal": "0953b6daed3c1ae5cbc0",
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    },
+    {
+     "source": "plaster",
+     "code": "robe_plaster",
+     "rgb": [
+      0.117647,
+      0.109804,
+      0.105882
+     ],
+     "brightness": 0.111188,
+     "base": null,
+     "normal": null,
+     "rough": 0.86,
+     "metal": 0.0,
+     "alpha": 1
+    }
+   ],
+   "omit": []
+  }
+ }
+}
