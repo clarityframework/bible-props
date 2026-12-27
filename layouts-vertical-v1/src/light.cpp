@@ -243,16 +243,33 @@ V shade(V o, V d, int seed, int bounce = 0) {
   }
   if (q.k == 9) {
     float u = (x + .219f) / .438f;
-    float line = (z - .37f) * 26;
-    float ink = fract(48 * u);
-    if (u > .087f && u < .744f + field(floorf(line), 4) * .185f && z > .363f &&
-        z < 1.726f && fract(line) < .49f && ink < .84f &&
-        field(floorf(48 * u), floorf(line)) > .17f)
-      base = base * ((ink < .185f || fract(line) < .14f || fract(line) > .37f)
-                         ? .123f
-                         : .57f);
+    float line = (z - .365f) * 27 + .071f * field(u * 11, z * 18) + .06f * u;
+    float row = floorf(line),
+          col = u * 42.f - .13f * fract(line) + .19f * field(u * 9, row);
+    float letter = floorf(col);
+    float kind = field(letter, row);
+    float x0 = fract(col), y0 = fract(line) * 1.67f;
+    if (u > .082f && u < .632f + .293f * field(row, 2) && z > .366f &&
+        z < 1.715f && y0 < 1.f && kind > .118f) {
+      float pen = .061f + .068f * field(41 * u, z * 30);
+      float stem = abs(x0 - .196f + .09f * y0);
+      float crossbar = abs(y0 - .463f - kind * .413f);
+      float bend = abs(
+          sqrtf(sq((x0 - .417f) * 1.13f) + sq((y0 - .466f) * .77f)) - .308f);
+      bool ink =
+          kind < .284f   ? stem < pen
+          : kind < .403f ? bend < pen * .72f
+          : kind < .553f
+              ? (stem < pen ||
+                 (x0 < .73f && (crossbar < .072f || abs(y0 - .12f) < .075f)))
+          : kind < .712f ? (abs(abs(x0 - .453f) - (.31f - .297f * y0)) < .074f)
+          : kind < .875f ? (stem < pen || abs(x0 - .673f) < .086f ||
+                            (x0 < .61f && crossbar < .08f))
+                         : abs(x0 - .4f + .27f * sinf(5.3f * y0)) < .099f;
+      if (ink)
+        base = base * (.09f + kind * .14f);
+    }
   }
-
   V radiance = base * lit + amber * edge * .154f;
   if (q.k == 7)
     radiance = radiance + base * 2.45f;
