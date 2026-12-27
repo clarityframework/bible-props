@@ -14,9 +14,9 @@
 <button id="next" disabled>次へ</button><small>回答はこの画面だけに残ります</small></form></section>
 <section id="end" hidden><h2 id="score"></h2><div id="items"></div><p>第3稿を選んだ数を集計します。内容が伝わったかは自由記述で確かめてください。</p>
 <button onclick="print()">記録を印刷</button> <button onclick="location.reload()">混ぜ直す</button></section>
-<details style="margin-top:4rem" id="films"><summary>動画2本を再生する（比較後を推奨）</summary><div class="row"><video controls muted preload="none" src="aula.mp4"></video><video muted controls preload="none" src="scribe.mp4"></video></div></details></main>
+<details style="margin-top:4rem" id="films"><summary>動画2本を再生する（比較後を推奨）</summary><div class="row"><video controls muted preload="none" src="galilee.mp4"></video><video muted controls preload="none" src="jordan.mp4"></video></div></details></main>
 <script>
-const $=s=>document.getElementById(s),order=[0,1,2], keys=['aula','scribe','shore'], answers=['4世紀の広間・長椅子に座って聴く','4世紀の書記室・二人が一枚の紙を確かめる','4世紀の湖岸・荷を置いて舟を待つ'];
+const $=s=>document.getElementById(s),order=[0,1,2], keys=['galilee','jordan','desert'], answers=['古代のガリラヤ湖・明け方の水際に立つ','古代のヨルダン川・葦の間から流れを見る','古代のユダの荒れ野・昼に枯れ谷を望む'];
 for(let i=2;i;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
 let n=0,vote,side,points=0;
 function flip(i){vote=i;['a','b','same'].forEach((id,j)=>$(id).setAttribute('aria-pressed',i===j));$('next').disabled=i<0}

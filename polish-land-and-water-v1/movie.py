@@ -3,13 +3,12 @@ import subprocess as sp
 
 W, H, FPS, N, DURATION = 1024, 576, 24, 120, 5
 OUT = ROOT / "work"
-films = ["aula", "scribe"]
+films = ["galilee", "jordan"]
 
 
 def movie(k):
     s = Room(k, 3)
-    if s.i == 0:
-        prepare(s, W, 2, 6)
+    prepare(s,W,2,6)
     ini = time.perf_counter()
     with sp.Popen(
         [
@@ -45,8 +44,6 @@ def movie(k):
         stdin=sp.PIPE,
     ) as ff:
         for j in range(N):
-            if s.i == 1:
-                prepare(s, W, 2, 5, j / FPS)
             frame = paint(s, W, j / FPS, 3)
             ff.stdin.write(frame.tobytes())
             if j % 24 == 0:

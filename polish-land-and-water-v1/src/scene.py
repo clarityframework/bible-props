@@ -47,6 +47,17 @@ class Room:
    elif i==0:
     c[:]=(1-blend[:,None])*c+blend[:,None]*V([.142,.109,.08])
    z+=blend*fine
+   if s.r>=2:
+    z+=(.015*sin(x*18.716+sin(y*41.2))+.011*cos(31.1*y+sin(x*7.46)))*blend
+    if i==1:
+     c[:]*=V([.78,.844,.889])
+     z[:]+=.088*sin(x*.87+sin(y*.64))*blend
+    elif i==2:
+     z+=.69*(1-blend)*sin(x*.7+y*.29)*cos(z*3.08-y*.861)
+     c[:]*=V([.931,1.019,1.146])
+    else:
+     z+=blend*(.057*sin(y*2.34+x*.921)+.038*sin(4.46*x+2.45*y))*np.clip(1.-abs(z),0,1)
+     c[:]*=V([1.001,1.092,1.206])
    # Only a small footrest is flat. Blend the perimeter back into the existing gradient.
    j,k,h,_=s.slot
    t=smooth((np.hypot(x-j,y-k)-.56)/1.174)
@@ -86,6 +97,8 @@ class Room:
     hem=(p[:,2]<.62)&(np.linalg.norm(p[:,:2],axis=1)>.169)
     p[hem,:2]*=(1-.186*np.clip((.61-p[hem,2])/.415,0,1))[:,None]
    m='linen' if 'robe' in n else ('plaster' if 'body' in n else 'pigment')
+   if s.r>=2 and m=='linen':
+    c*=V([[1.213,1.23,1.264],[.778,1.14,1.52],[.974,1.293,1.54]][s.i])
    s.add(n,m,makeverts(p,f,c),f,[pose([x,y,h],angle-90)])
   M=yaw(angle-90)
   for n,p in zip(a['id'],a['tracking'][72]@M+[x,y,h]):
@@ -110,6 +123,12 @@ class Room:
    R=max(diameter[0],diameter[1])*.515
    if s.i==0:x,y=c[1]-.694,c[0]*.74+2.81
    else:x,y=c[0]+5.411,c[1]+3.64
+   if s.r>=2:
+    if s.i==2:
+     x,y=x+.75*sin(c[1]*1.6),y+1.31*sin(1.44*c[0])+.59*cos(c[1]*2.67)
+    else:
+     x+=.27*cos(y*1.525)
+     y+=.49*sin(x*1.31)
    if max(abs(x),abs(y))>15.87 or np.hypot(x-s.slot[0],y-s.slot[1])<.843+R or any((x-b)**2+(y-d)**2<(r+R)**2 for b,d,r in taken):
     include[j:k]=False
     continue
@@ -134,7 +153,9 @@ class Room:
     p.extend([o-w,o+w]);c.extend([col*(.73+.28*j/len(q)),col])
     i=a+2*j
     if j:f.extend([[i-2,i-1,i],[i,i-1,i+1]])
-  for x,y,extent,num in [(-.382,.6,1.441,148),(.464,6.94,1.07,164),(2.54,12,2.07,240),(.842,-3.03,.63,112)]:
+  clusters=[(-.382,.6,1.441,148),(.464,6.94,1.07,164),(2.54,12,2.07,240),(.842,-3.03,.63,112)]
+  if s.r>=2:clusters=[(-.53,.41,1.124,107),(.99,8.19,1.403,136),(2.54,12,2.07,179),(-1.367,-2.62,.696,70),(-.047,2.076,.613,41)]
+  for x,y,extent,num in clusters:
    for j in range(num):
     theta=rng.uniform(0,2*pi)
     X=x+rng.normal()*.386;Y=y+rng.normal()*.609*extent
@@ -143,9 +164,13 @@ class Room:
     if not -.387<h<.72:continue
     drift=V([cos(theta),sin(theta),0]);side=V([-sin(theta),cos(theta),0])
     length=rng.uniform(.65,1.54);lean=rng.uniform(.022,.25)
+    if s.r>=2:
+     length*=.86+.388*sin(.82*Y+1.61*X)**2
+     lean+=.18*cos(Y*.57)
     stem=V([X,Y,h-.06])
     v=V([stem+drift*lean*u*u+Z*length*u for u in np.linspace(0,1,6)])
     tint=V([.138,.231,.038])*rng.uniform(.68,1.24)
+    if s.r>=2:tint=tint*V([1.26,1.13,1.19]) if j%4 else V([.418,.259,.094])
     ribbon(v,side,np.linspace(.006,.002,6),tint)
     for i in [1,2,3,4]:
      a=v[i];d=drift*(1 if i%2 else -1)

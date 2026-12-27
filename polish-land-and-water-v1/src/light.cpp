@@ -234,6 +234,7 @@ V haze(V c,V o,V d,float far,Light& l){
   float bank=abs(za-zb)>.0001f?(expf(-za/H)-expf(-zb/H))*H*depth/(zb-za):expf(-za/H)*depth;
   V p=o+d*(depth*.5f);
   bank*=.82f+.31f*noise(.132f*p.x-.028f*l.t,p.y*.212f)+.091f*sin(.151f*p.y+.095f*p.x-.113f*l.t);
+  if(pass>=2)bank*=1.317f;
   c=mix(c,V{.717f,.591f,.496f},1.f-expf(-.031f*bank));
  }
  return c;
@@ -242,6 +243,11 @@ V wave(V p,float t,float distance){
  float x=p.x,y=p.y;
  if(place==1)y+=.48f*t+.079f*sinf(.76f*x+.96f*y+.36f*t);
  V n={0,0,1};
+ if(pass>=2) {
+  float u=x, v=y;
+  x+=1.43f*grain(u*1.216f-.18f*t,v*1.452f)+.311f*cos(.826f*u+.622f*v);
+  y+=1.14f*grain(v*1.124f,u*1.03f+.19f*t)+.166f*sin(.733f*u+1.81f*v);
+ }
  float detail=442.f/(6+distance);
  for(int i=0;i<19;i++){
    auto w=waves[i];float k=sqrtf(w.x*w.x+w.y*w.y);
@@ -253,9 +259,26 @@ V wave(V p,float t,float distance){
  }
  if(place==0){
    float a=.346f*y+.728f*x+2.712f*.74f*t+.65f*sinf(.69f*y+.22f*x+.81f*t*.74f);
-   float h=.033f*(sinf(a)+.58f*sinf(2*a+.12f)+.285f*sinf(3*a+.42f));
+   if(pass>=2){
+   a+=.689f*sin(.53f*y+.32f*x+.12f*t)+.527f*sin(.223f*x-.43f*y-.235f*t);
+   float fade=sat(28.f/(distance+.01f));
+   float j=.025f*fade*cos(9.13f*x+4.631f*y+2.51f*t+.367f*cos(6.1f*y-.141f*t));
+   n.y+=j;
+   n.x+=.47f*j-.014f*fade*sin(8.446f*y-5.2f*x+1.61f*t);
+  }
+  float h=.033f*(sinf(a)+.58f*sinf(2*a+.12f)+.285f*sinf(3*a+.42f));
+   if(pass>=2){
+    float strength=sat(26.f/distance);
+    h*=strength*.52f;
+    n.y+=.024f*strength*cos(15.621f*x+4.23f*y+2.16f*t+sin(.345f*y-.351f*x));
+    n.x+=.016f*strength*sin(12.53f*y-4.33f*x+.896f*t);
+   }
    n.x+=h;n.y+=.37f*h;
  }else {
+   if(pass>=2){
+    x+=.196f*sin(.727f*y+.041f*x)+.073f*cos(2.35f*y);
+    n.y+=.022f*sin(2.18f*y-1.552f*x+2*noise(3*y,x))*sat(38.f/distance);
+   }
    n.x+=.016f*sinf(4.7f*x+1.09f*y+1.83f*t+.67f*cos(1.2f*y));
  }
  return unit(n);
@@ -286,6 +309,17 @@ V shade(Sample s,Light&l,int ns){
    env=mix(env,V{.361f,.378f,.431f},smooth((s.dist-46.f)/345.f)*.81f);
    water=water*V{.625f,.921f,1.16f};
   }
+  if(pass>=2) {
+    if(place==0){
+      water=water*V{.552f,.931f,1.12f};
+      spec*=1.281f;
+      f=.043f+.74f*powf(1.f-sat(-dot(w,s.d)),4.8f);
+    }else{
+      float flow=grain(p.x*.947f,p.y*.351f+l.t*.215f);
+      water=water*V{1.23f,1.25f,.876f}*(.643f+.87f*flow);
+      f=.045f+.613f*powf(1.f-sat(-dot(w,s.d)),4.67f);
+    }
+  }
   V col=mix(water,env,f)+l.solar*(.294f*spec);
   return haze(col,eye,s.d,s.dist,l);
  }
@@ -297,7 +331,33 @@ V shade(Sample s,Light&l,int ns){
    float near=sat(23.f/(1+s.dist));
    c=c*(.815f+.376f*a+near*(.53f*(f-.5f)+.592f*(grainy-.5f)));
    if(place==1)c=c*V{.741f,.817f,.81f};
-  if(place==2){
+   if(pass>=2) {
+     float seam=grain(x*1.73f,y*1.28f);
+     float j=grain(x*21.36f+.71f,y*28.549f);
+     float stone=smooth((j-.517f)*5.7f);
+     float b=grain(x*38.21f+.42f,y*39.457f);
+     float strength=place==2?.85f:place==0?.65f:.51f;
+     c=c*(1.f+near*strength*(stone*.349f-.211f+.873f*(seam-.5f)+.843f*(b-.5f)));
+     n=unit(n+V{j-.5f,b-.5f,0}*(.41f*near));
+     if(place==1) {
+       float t=smooth((p.z+.057f)/.72f);
+       c=c*mix(V{.344f,.298f,.211f},V{.881f,.836f,.679f},t);
+       float bush=smooth((noise(x*.713f,y*.743f)+.31f*seam-.516f)*3.71f)*smooth((s.dist-13.f)/3.2f)*smooth((9.1f-p.z)*.25f);
+       c=mix(c,V{.127f,.154f,.041f}*(.161f+1.429f*grainy),bush*.664f);
+     }
+     if(place==2) {
+       float t=smooth((s.dist-18)/29);
+       float height=p.z+.013f*x+.073f*y;
+       float e=.996f*height+3.21f*noise(height*.152f,.012f*x)+2.07f*grain(x*.074f,y*.101f)+.94f*grainy;
+       float fault=grain(x*.496f+p.z*.169f,y*.629f-p.z*.34f);
+       float band=smooth((cos(e)-.283f)*2.38f);
+       float albedo=.463f+.43f*noise(.461f*x+.364f*y,.753f*p.z)+.113f*sin(e*.392f)-.125f*band+.538f*fault;
+       c=mix(c,V{.522f,.336f,.188f}*(.76f+.402f*grain(.021f*x+.063f*height,y*.034f)),t*.69f);
+       c=c*(1-t+t*albedo);
+       n=unit(n+V{.153f*(grainy-.5f),.111f*(seam-.5f),-.131f*band}*t);
+     }
+   }
+   if(place==2){
     float line=.61f+.26f*noise(x*.173f+p.z*1.11f,y*.051f)+.061f*cos(p.z*2.41f+x*.041f);
     c=c*V{.76f,.84f,.916f}*(.49f+.48f*line+.216f*f);
    }
