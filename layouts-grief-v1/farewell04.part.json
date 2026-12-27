@@ -1,0 +1,59 @@
+{
+  "name": "farewell04",
+  "kind": "place",
+  "ja": "空いた席",
+  "words": [
+    "空いた席",
+    "farewell04",
+    "空の腰掛け"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell04')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.47577
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.0,
+        -2.287982,
+        0.388
+      ],
+      "look": [
+        0.499547,
+        0.0,
+        0.671
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "空いた席"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.119695,
+      0.156744,
+      0.980359
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "farewell01",
+  "kind": "place",
+  "ja": "帰った後",
+  "words": [
+    "帰った後",
+    "farewell01",
+    "新しい墓"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell01')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.1803
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.283045,
+        -2.819326,
+        2.318
+      ],
+      "look": [
+        0.680254,
+        0.550859,
+        0.541
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "帰った後"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.451087,
+      0.762868,
+      0.463199
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

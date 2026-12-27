@@ -1,0 +1,59 @@
+{
+  "name": "farewell09",
+  "kind": "place",
+  "ja": "箱の中の小袋",
+  "words": [
+    "箱の中の小袋",
+    "farewell09",
+    "小さな布袋"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell09')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.47577
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.385721,
+        -2.558015,
+        1.479
+      ],
+      "look": [
+        0.129114,
+        -0.488593,
+        0.673
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "箱の中の小袋"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

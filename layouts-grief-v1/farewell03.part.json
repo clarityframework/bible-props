@@ -1,0 +1,59 @@
+{
+  "name": "farewell03",
+  "kind": "place",
+  "ja": "遠くの白い布",
+  "words": [
+    "遠くの白い布",
+    "farewell03",
+    "白い布のふくらみ"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell03')",
+  "size_m": [
+    184.0,
+    180.0,
+    7.030036
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -8.516509,
+        -10.517013,
+        0.894
+      ],
+      "look": [
+        -0.929829,
+        0.752961,
+        0.892
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "遠くの白い布"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.104429,
+      0.136753,
+      0.985085
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

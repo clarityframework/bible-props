@@ -1,0 +1,65 @@
+{
+  "name": "farewell11",
+  "kind": "place",
+  "ja": "夜の園の灯",
+  "words": [
+    "夜の園の灯",
+    "farewell11",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell11')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.108714
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.769014,
+        -3.064023,
+        0.894
+      ],
+      "look": [
+        0.663934,
+        0.383323,
+        0.913
+      ],
+      "lens": 24,
+      "hour": "night",
+      "says": "夜の園の灯"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.119695,
+      0.156744,
+      0.980359
+    ],
+    "lamps": [
+      [
+        0.387,
+        -0.606,
+        0.507873
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

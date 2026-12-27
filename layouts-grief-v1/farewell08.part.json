@@ -1,0 +1,65 @@
+{
+  "name": "farewell08",
+  "kind": "place",
+  "ja": "届いた知らせ",
+  "words": [
+    "届いた知らせ",
+    "farewell08",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell08')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.47577
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.819612,
+        -8.047821,
+        2.318
+      ],
+      "look": [
+        -0.285308,
+        -0.404843,
+        1.056
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "届いた知らせ"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": [
+      [
+        -0.326,
+        -0.484,
+        0.809
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

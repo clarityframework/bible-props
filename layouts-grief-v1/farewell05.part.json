@@ -1,0 +1,59 @@
+{
+  "name": "farewell05",
+  "kind": "place",
+  "ja": "石室からの朝",
+  "words": [
+    "石室からの朝",
+    "farewell05",
+    "朝のオリーブ"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell05')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.84384,
+        -2.950761,
+        0.894
+      ],
+      "look": [
+        0.381335,
+        0.238285,
+        1.131
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "石室からの朝"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.426394,
+      0.721108,
+      0.546069
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "farewell10",
+  "kind": "place",
+  "ja": "新しい花",
+  "words": [
+    "新しい花",
+    "farewell10",
+    "花"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell10')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.780402
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.283843,
+        -2.060681,
+        1.479
+      ],
+      "look": [
+        -0.35495,
+        -0.04193,
+        0.471
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "新しい花"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.110686,
+      0.170079,
+      0.979194
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

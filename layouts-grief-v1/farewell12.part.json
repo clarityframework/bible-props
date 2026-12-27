@@ -1,0 +1,59 @@
+{
+  "name": "farewell12",
+  "kind": "place",
+  "ja": "開いたまま",
+  "words": [
+    "開いたまま",
+    "farewell12",
+    "空の石の台"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell12')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.840368
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.231625,
+        -4.41966,
+        1.479
+      ],
+      "look": [
+        0.571769,
+        -0.029965,
+        1.115
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "開いたまま"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.101194,
+      0.132516,
+      0.986002
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

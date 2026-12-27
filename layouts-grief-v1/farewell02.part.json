@@ -1,0 +1,59 @@
+{
+  "name": "farewell02",
+  "kind": "place",
+  "ja": "最後のひと押し",
+  "words": [
+    "最後のひと押し",
+    "farewell02",
+    "閉じ石"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell02')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.92187,
+        -10.537025,
+        0.894
+      ],
+      "look": [
+        0.652119,
+        -0.057053,
+        0.889
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "最後のひと押し"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.804403,
+      -0.592511,
+      0.04321
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

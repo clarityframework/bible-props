@@ -1,0 +1,59 @@
+{
+  "name": "farewell06",
+  "kind": "place",
+  "ja": "道に沿う古い石",
+  "words": [
+    "道に沿う古い石",
+    "farewell06",
+    "街道の墓"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell06')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.949688,
+        -7.703112,
+        2.318
+      ],
+      "look": [
+        -2.8563,
+        0.245299,
+        0.74
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "道に沿う古い石"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.817547,
+      -0.465334,
+      0.339236
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

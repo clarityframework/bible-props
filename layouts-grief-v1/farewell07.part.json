@@ -1,0 +1,59 @@
+{
+  "name": "farewell07",
+  "kind": "place",
+  "ja": "後に続く足音",
+  "words": [
+    "後に続く足音",
+    "farewell07",
+    "木のひつぎ"
+  ],
+  "module": "reader.py",
+  "call": "read('farewell07')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.885093
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -6.7317,
+        -10.254053,
+        4.481
+      ],
+      "look": [
+        -0.686795,
+        0.323846,
+        1.015
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "後に続く足音"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.747283,
+      -0.660631,
+      0.071657
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
