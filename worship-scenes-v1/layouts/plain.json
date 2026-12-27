@@ -1,0 +1,409 @@
+{
+  "key": "plain",
+  "case": {
+    "key": "plain",
+    "kind": "パンと杯",
+    "name": "白布を掛けた卓",
+    "world": "medieval",
+    "era": "17世紀",
+    "setting": "英国国教会",
+    "source": "祈祷書1662年版「The Order for the Administration of the Lord’s Supper」冒頭・配餐規定",
+    "distinction": "白い亜麻布、北側に立つ司式者、ひざまずく受領者。模型の左が典礼上の北",
+    "steps": "祈り→朗読→勧めと告白→感謝→パンと杯→祝福",
+    "imagined": "卓の長さ、窓、配餐の列"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "司式者",
+      "group": "man",
+      "style": "minister",
+      "pose": "stand",
+      "action": "offer",
+      "base": [
+        -1.722,
+        0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 28,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.843,
+        0.264,
+        0.0
+      ],
+      "yaw_deg": 192,
+      "tone": 6,
+      "scale": 0.9635016415385319,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.697,
+        1.138,
+        0.0
+      ],
+      "yaw_deg": -64,
+      "tone": 13,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -2.041,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 20,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -2.105,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 27,
+      "scale": 0.9871489933950539,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -2.041,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 5,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        3.246,
+        -2.105,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 12,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -2.041,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 19,
+      "scale": 1.0059217780777656,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -2.105,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 26,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.492,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 4,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -3.556,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 11,
+      "scale": 0.9907601696374968,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -3.492,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 18,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.556,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 25,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -3.492,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 3,
+      "scale": 0.9651339787512662,
+      "default": true
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -3.556,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 10,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -4.943,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 17,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -5.007,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 24,
+      "scale": 0.9687119418095724,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -4.943,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 2,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "kneel",
+      "action": "fold",
+      "base": [
+        3.246,
+        -5.007,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 9,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "kneel",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -4.943,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 16,
+      "scale": 0.9959554567624652,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.6920000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.6920000000000002
+    ],
+    [
+      -1.021,
+      0.218,
+      1.4360000000000002
+    ],
+    [
+      1.021,
+      0.218,
+      1.4360000000000002
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "祈り"
+    },
+    {
+      "step": 2,
+      "label": "朗読"
+    },
+    {
+      "step": 3,
+      "label": "勧めと告白"
+    },
+    {
+      "step": 4,
+      "label": "感謝"
+    },
+    {
+      "step": 5,
+      "label": "パンと杯"
+    },
+    {
+      "step": 6,
+      "label": "祝福"
+    }
+  ],
+  "normal": 15,
+  "capacity": 20
+}

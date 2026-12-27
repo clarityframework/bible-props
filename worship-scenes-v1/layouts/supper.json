@@ -1,0 +1,405 @@
+{
+  "key": "supper",
+  "case": {
+    "key": "supper",
+    "kind": "パンと杯",
+    "name": "一世紀の低い卓",
+    "world": "bible",
+    "era": "1世紀",
+    "setting": "ユダヤの上の部屋",
+    "source": "第二福音書14章12–26節、第一福音書26章20–29節",
+    "distinction": "食事の席でパンと杯。横になる十三人を通常表示",
+    "steps": "部屋を整える→食卓に着く→パンを裂いて渡す→杯を回す→退出",
+    "imagined": "三辺の寝台、個々の席順、器の材質と数"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "disciple",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        0,
+        1.497,
+        0.174
+      ],
+      "yaw_deg": -90,
+      "tone": 19,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -0.876,
+        1.497,
+        0.174
+      ],
+      "yaw_deg": -90,
+      "tone": 26,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        0.876,
+        1.497,
+        0.174
+      ],
+      "yaw_deg": -90,
+      "tone": 4,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -1.752,
+        1.497,
+        0.174
+      ],
+      "yaw_deg": -90,
+      "tone": 11,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        1.752,
+        1.497,
+        0.174
+      ],
+      "yaw_deg": -90,
+      "tone": 18,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -3.101,
+        1.663,
+        0.174
+      ],
+      "yaw_deg": 0,
+      "tone": 25,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -3.101,
+        0.742,
+        0.174
+      ],
+      "yaw_deg": 0,
+      "tone": 3,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -3.101,
+        -0.17900000000000005,
+        0.174
+      ],
+      "yaw_deg": 0,
+      "tone": 10,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        -3.101,
+        -1.0999999999999999,
+        0.174
+      ],
+      "yaw_deg": 0,
+      "tone": 17,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        3.101,
+        1.663,
+        0.174
+      ],
+      "yaw_deg": 180,
+      "tone": 24,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        3.101,
+        0.742,
+        0.174
+      ],
+      "yaw_deg": 180,
+      "tone": 2,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        3.101,
+        -0.17900000000000005,
+        0.174
+      ],
+      "yaw_deg": 180,
+      "tone": 9,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "食卓の人",
+      "group": "man",
+      "style": "guest",
+      "pose": "recline",
+      "action": "fold",
+      "base": [
+        3.101,
+        -1.0999999999999999,
+        0.174
+      ],
+      "yaw_deg": 180,
+      "tone": 16,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -2.862,
+        0.0
+      ],
+      "yaw_deg": 53.54907682041869,
+      "tone": 23,
+      "scale": 0.9651339787512662,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.21,
+        -2.926,
+        0.0
+      ],
+      "yaw_deg": 125.87323274065616,
+      "tone": 1,
+      "scale": 0.9931889147268022,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -3.246,
+        -2.862,
+        0.0
+      ],
+      "yaw_deg": 42.668308255191405,
+      "tone": 8,
+      "scale": 0.9876939183402481,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -2.926,
+        0.0
+      ],
+      "yaw_deg": 136.726896459785,
+      "tone": 15,
+      "scale": 0.9687119418095724,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.168,
+        -2.862,
+        0.0
+      ],
+      "yaw_deg": 68.67560263350637,
+      "tone": 22,
+      "scale": 1.005548670042853,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        1.168,
+        -2.926,
+        0.0
+      ],
+      "yaw_deg": 110.91680380334273,
+      "tone": 0,
+      "scale": 0.9637083788538073,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -4.313000000000001,
+        0.0
+      ],
+      "yaw_deg": 62.31645174345966,
+      "tone": 7,
+      "scale": 0.9959554567624652,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      -1.426,
+      0.218,
+      0.5479999999999999
+    ],
+    [
+      1.426,
+      0.218,
+      0.5479999999999999
+    ]
+  ],
+  "mode": 3,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "部屋を整える"
+    },
+    {
+      "step": 2,
+      "label": "食卓に着く"
+    },
+    {
+      "step": 3,
+      "label": "パンを裂いて渡す"
+    },
+    {
+      "step": 4,
+      "label": "杯を回す"
+    },
+    {
+      "step": 5,
+      "label": "退出"
+    }
+  ],
+  "normal": 13,
+  "capacity": 20
+}

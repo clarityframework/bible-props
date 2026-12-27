@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="940" viewBox="0 0 1080 940">
+<rect width="100%" height="100%" fill="#faf7f1"/>
+<style>text{font-family:sans-serif;fill:#223436;font-size:17px} .id{font:bold 13px sans-serif;fill:white;text-anchor:middle} .small{font-size:15px;fill:#475c60}</style>
+<defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" x="388" y="366"><path d="M0 64V0H64" fill="none" stroke="#d6d1c3" stroke-width="1.5"/></pattern>
+<clipPath id="view"><rect x="36" y="75" width="704" height="814"/></clipPath></defs>
+<rect x="36" y="75" width="704" height="814" fill="url(#grid)" stroke="#b2ac9d"/>
+<text x="36" y="46" style="font-size:29px;font-weight:bold">修道院の墓域</text>
+<text x="525" y="43" >上からの配置　＋Y ↑</text>
+<text x="767" y="43" style="font-size:22px;font-weight:bold">位置と役割</text>
+<g clip-path="url(#view)">
+<polygon points="323.54998779296875,390.3500061035156 452.45001220703125,390.3500061035156 452.45001220703125,341.6499938964844 323.54998779296875,341.6499938964844" fill="#d4bd96" stroke="#947650" stroke-width="1"/>
+<polygon points="350.69000244140625,392.17999267578125 425.30999755859375,392.17999267578125 425.30999755859375,390.7699890136719 350.69000244140625,390.7699890136719" fill="#d4bd96" stroke="#947650" stroke-width="1"/>
+<polygon points="350.69000244140625,391.9200134277344 425.30999755859375,391.9200134277344 425.30999755859375,340.0799865722656 350.69000244140625,340.0799865722656" fill="#d4bd96" stroke="#947650" stroke-width="1"/>
+<polygon points="-59.36000061035156,185.7100067138672 -58.040000915527344,192.32000732421875 -54.29999923706055,197.92999267578125 -48.689998626708984,201.67999267578125 -42.08000183105469,202.99000549316406 -35.470001220703125,201.67999267578125 -29.860000610351562,197.92999267578125 -26.1200008392334,192.32000732421875 -24.799999237060547,185.7100067138672 -26.1200008392334,179.10000610351562 -29.860000610351562,173.49000549316406 -35.470001220703125,169.75 -42.08000183105469,168.42999267578125 -48.689998626708984,169.75 -54.29999923706055,173.49000549316406 -58.040000915527344,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="84.0,185.7100067138672 85.31999969482422,192.32000732421875 89.05999755859375,197.92999267578125 94.66999816894531,201.67999267578125 101.27999877929688,202.99000549316406 107.88999938964844,201.67999267578125 113.5,197.92999267578125 117.23999786376953,192.32000732421875 118.55999755859375,185.7100067138672 117.23999786376953,179.10000610351562 113.5,173.49000549316406 107.88999938964844,169.75 101.27999877929688,168.42999267578125 94.66999816894531,169.75 89.05999755859375,173.49000549316406 85.31999969482422,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="227.36000061035156,185.7100067138672 228.67999267578125,192.32000732421875 232.4199981689453,197.92999267578125 238.02999877929688,201.67999267578125 244.63999938964844,202.99000549316406 251.25,201.67999267578125 256.8599853515625,197.92999267578125 260.6000061035156,192.32000732421875 261.9200134277344,185.7100067138672 260.6000061035156,179.10000610351562 256.8599853515625,173.49000549316406 251.25,169.75 244.63999938964844,168.42999267578125 238.02999877929688,169.75 232.4199981689453,173.49000549316406 228.67999267578125,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="370.7200012207031,185.7100067138672 372.0400085449219,192.32000732421875 375.7799987792969,197.92999267578125 381.3900146484375,201.67999267578125 388.0,202.99000549316406 394.6099853515625,201.67999267578125 400.2200012207031,197.92999267578125 403.9599914550781,192.32000732421875 405.2799987792969,185.7100067138672 403.9599914550781,179.10000610351562 400.2200012207031,173.49000549316406 394.6099853515625,169.75 388.0,168.42999267578125 381.3900146484375,169.75 375.7799987792969,173.49000549316406 372.0400085449219,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="514.0800170898438,185.7100067138672 515.4000244140625,192.32000732421875 519.1400146484375,197.92999267578125 524.75,201.67999267578125 531.3599853515625,202.99000549316406 537.969970703125,201.67999267578125 543.5800170898438,197.92999267578125 547.3200073242188,192.32000732421875 548.6400146484375,185.7100067138672 547.3200073242188,179.10000610351562 543.5800170898438,173.49000549316406 537.969970703125,169.75 531.3599853515625,168.42999267578125 524.75,169.75 519.1400146484375,173.49000549316406 515.4000244140625,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="657.4400024414062,185.7100067138672 658.760009765625,192.32000732421875 662.5,197.92999267578125 668.1099853515625,201.67999267578125 674.719970703125,202.99000549316406 681.3300170898438,201.67999267578125 686.9400024414062,197.92999267578125 690.6799926757812,192.32000732421875 692.0,185.7100067138672 690.6799926757812,179.10000610351562 686.9400024414062,173.49000549316406 681.3300170898438,169.75 674.719970703125,168.42999267578125 668.1099853515625,169.75 662.5,173.49000549316406 658.760009765625,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="800.7999877929688,185.7100067138672 802.1199951171875,192.32000732421875 805.8599853515625,197.92999267578125 811.469970703125,201.67999267578125 818.0800170898438,202.99000549316406 824.6900024414062,201.67999267578125 830.2999877929688,197.92999267578125 834.0399780273438,192.32000732421875 835.3599853515625,185.7100067138672 834.0399780273438,179.10000610351562 830.2999877929688,173.49000549316406 824.6900024414062,169.75 818.0800170898438,168.42999267578125 811.469970703125,169.75 805.8599853515625,173.49000549316406 802.1199951171875,179.10000610351562" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<g transform="translate(267.55 361.9) rotate(0)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="267.55" y="365.9" class="id">01</text>
+<g transform="translate(508.45 361.9) rotate(-180)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="508.45" y="365.9" class="id">02</text>
+<g transform="translate(388 285.68) rotate(90)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="388" y="289.68" class="id">03</text>
+<g transform="translate(246.56 470.32) rotate(-38.53311795859992)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="246.56" y="474.32" class="id">04</text>
+<g transform="translate(529.44 474.42) rotate(-140.4658009905789)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="529.44" y="478.42" class="id">05</text>
+<g transform="translate(180.26 470.32) rotate(-28.466805654449914)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="180.26" y="474.32" class="id">06</text>
+<g transform="translate(595.74 474.42) rotate(-150.66739383073138)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="595.74" y="478.42" class="id">07</text>
+<g transform="translate(313.25 470.32) rotate(-56.430301581627546)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="313.25" y="474.32" class="id">08</text>
+<g transform="translate(462.75 474.42) rotate(-122.63350284678519)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="462.75" y="478.42" class="id">09</text>
+<g transform="translate(238.82 563.18) rotate(-54.02252379580277)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="238.82" y="567.18" class="id">10</text>
+<g transform="translate(537.18 567.28) rotate(-125.4415773843546)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="537.18" y="571.28" class="id">11</text>
+<g transform="translate(172.51 563.18) rotate(-43.641461461939606)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="172.51" y="567.18" class="id">12</text>
+<g transform="translate(603.49 567.28) rotate(-135.79356739649373)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="603.49" y="571.28" class="id">13</text>
+<g transform="translate(305.5 563.18) rotate(-68.12786640805577)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="305.5" y="567.18" class="id">14</text>
+<g transform="translate(470.5 567.28) rotate(-111.4839929664293)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="470.5" y="571.28" class="id">15</text>
+<g transform="translate(246.56 656.05) rotate(-64.63692077882601)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="246.56" y="660.05" class="id">16</text>
+<g transform="translate(529.44 660.14) rotate(-115.06200825579445)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="529.44" y="664.14" class="id">17</text>
+<g transform="translate(180.26 656.05) rotate(-55.1517518978734)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="180.26" y="660.05" class="id">18</text>
+<g transform="translate(595.74 660.14) rotate(-124.48278873223809)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="595.74" y="664.14" class="id">19</text>
+<g transform="translate(313.25 656.05) rotate(-75.93484263691337)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="313.25" y="660.05" class="id">20</text>
+</g>
+<text x="770" y="98" style="font-weight:bold">P01</text>
+<text x="818" y="98" class="small">付き添い</text>
+<text x="983" y="98" class="small">男・立</text>
+<text x="770" y="130" style="font-weight:bold">P02</text>
+<text x="818" y="130" class="small">付き添い</text>
+<text x="983" y="130" class="small">男・立</text>
+<text x="770" y="162" style="font-weight:bold">P03</text>
+<text x="818" y="162" class="small">司式者</text>
+<text x="983" y="162" class="small">男・立</text>
+<text x="770" y="194" style="font-weight:bold">P04</text>
+<text x="818" y="194" class="small">共同体の一員</text>
+<text x="983" y="194" class="small">男・立</text>
+<text x="770" y="226" style="font-weight:bold">P05</text>
+<text x="818" y="226" class="small">共同体の一員</text>
+<text x="983" y="226" class="small">男・立</text>
+<text x="770" y="258" style="font-weight:bold">P06</text>
+<text x="818" y="258" class="small">共同体の一員</text>
+<text x="983" y="258" class="small">男・立</text>
+<text x="770" y="290" style="font-weight:bold">P07</text>
+<text x="818" y="290" class="small">共同体の一員</text>
+<text x="983" y="290" class="small">男・立</text>
+<text x="770" y="322" style="font-weight:bold">P08</text>
+<text x="818" y="322" class="small">共同体の一員</text>
+<text x="983" y="322" class="small">男・立</text>
+<text x="770" y="354" style="font-weight:bold">P09</text>
+<text x="818" y="354" class="small">共同体の一員</text>
+<text x="983" y="354" class="small">男・立</text>
+<text x="770" y="386" style="font-weight:bold">P10</text>
+<text x="818" y="386" class="small">共同体の一員</text>
+<text x="983" y="386" class="small">男・立</text>
+<text x="770" y="418" style="font-weight:bold">P11</text>
+<text x="818" y="418" class="small">共同体の一員</text>
+<text x="983" y="418" class="small">男・立</text>
+<text x="770" y="450" style="font-weight:bold">P12</text>
+<text x="818" y="450" class="small">増員</text>
+<text x="983" y="450" class="small">男・立</text>
+<text x="770" y="482" style="font-weight:bold">P13</text>
+<text x="818" y="482" class="small">増員</text>
+<text x="983" y="482" class="small">男・立</text>
+<text x="770" y="514" style="font-weight:bold">P14</text>
+<text x="818" y="514" class="small">増員</text>
+<text x="983" y="514" class="small">男・立</text>
+<text x="770" y="546" style="font-weight:bold">P15</text>
+<text x="818" y="546" class="small">増員</text>
+<text x="983" y="546" class="small">男・立</text>
+<text x="770" y="578" style="font-weight:bold">P16</text>
+<text x="818" y="578" class="small">増員</text>
+<text x="983" y="578" class="small">男・立</text>
+<text x="770" y="610" style="font-weight:bold">P17</text>
+<text x="818" y="610" class="small">増員</text>
+<text x="983" y="610" class="small">男・立</text>
+<text x="770" y="642" style="font-weight:bold">P18</text>
+<text x="818" y="642" class="small">増員</text>
+<text x="983" y="642" class="small">男・立</text>
+<text x="770" y="674" style="font-weight:bold">P19</text>
+<text x="818" y="674" class="small">増員</text>
+<text x="983" y="674" class="small">男・立</text>
+<text x="770" y="706" style="font-weight:bold">P20</text>
+<text x="818" y="706" class="small">増員</text>
+<text x="983" y="706" class="small">男・立</text>
+<text x="770" y="765" >通常 11人　増員時 20人</text>
+<text x="770" y="805" class="small">灰は増員、茶は子ども</text>
+<text x="770" y="836" class="small">三角の向きが顔の正面</text>
+<text x="770" y="867" class="small">椅子・主要な道具を投影</text>
+<path d="M36 910v9h64v-9" stroke="#223436" fill="none" stroke-width="2"/>
+<text x="112" y="922" >1 m　｜　1マスは1 m</text>
+<text x="392" y="922" class="small">番号は配置ファイルの P 番号に対応</text>
+</svg>

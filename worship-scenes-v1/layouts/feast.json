@@ -1,0 +1,405 @@
+{
+  "key": "feast",
+  "case": {
+    "key": "feast",
+    "kind": "結婚",
+    "name": "一世紀の婚宴",
+    "world": "bible",
+    "era": "1世紀",
+    "setting": "ユダヤの婚宴",
+    "source": "第四福音書2章1–10節、第一福音書25章1–10節",
+    "distinction": "六つの石の水がめ、婚宴と灯。後世の定型の天蓋や西方の指輪交換を置かない",
+    "steps": "灯を用意→迎える→祝いの席に入る→飲み物を供する→食事",
+    "imagined": "二つの箇所を参考にした一例。二人の位置、花、祝いの衣"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "結婚する人",
+      "group": "woman",
+      "style": "bride",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -0.489,
+        1.272,
+        0.0
+      ],
+      "yaw_deg": -69,
+      "tone": 0,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "結婚する人",
+      "group": "man",
+      "style": "groom",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        0.487,
+        1.272,
+        0.0
+      ],
+      "yaw_deg": -111,
+      "tone": 7,
+      "scale": 0.9635016415385319,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.398,
+        0.9,
+        0.0
+      ],
+      "yaw_deg": 190,
+      "tone": 14,
+      "scale": 1.0054307401774387,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.387,
+        -0.15,
+        0.0
+      ],
+      "yaw_deg": 153,
+      "tone": 21,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -1.796,
+        0.0
+      ],
+      "yaw_deg": 41.071929477291405,
+      "tone": 28,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.21,
+        -1.86,
+        0.0
+      ],
+      "yaw_deg": 137.99846713969444,
+      "tone": 6,
+      "scale": 0.9936872022685908,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -3.246,
+        -1.796,
+        0.0
+      ],
+      "yaw_deg": 30.68259084159058,
+      "tone": 13,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -1.86,
+        0.0
+      ],
+      "yaw_deg": 148.4891112137892,
+      "tone": 20,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.168,
+        -1.796,
+        0.0
+      ],
+      "yaw_deg": 58.76577659236494,
+      "tone": 27,
+      "scale": 0.9669481047441837,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        1.168,
+        -1.86,
+        0.0
+      ],
+      "yaw_deg": 120.4101502037254,
+      "tone": 5,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.247,
+        0.0
+      ],
+      "yaw_deg": 55.384325766679495,
+      "tone": 12,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.331,
+        -3.311,
+        0.0
+      ],
+      "yaw_deg": 124.11447294534128,
+      "tone": 19,
+      "scale": 0.9666049371051201,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -3.367,
+        -3.247,
+        0.0
+      ],
+      "yaw_deg": 45.08495809240979,
+      "tone": 26,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P14",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.311,
+        0.0
+      ],
+      "yaw_deg": 134.3772443127937,
+      "tone": 4,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.289,
+        -3.247,
+        0.0
+      ],
+      "yaw_deg": 69.10815782565128,
+      "tone": 11,
+      "scale": 0.9931889147268022,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        1.289,
+        -3.311,
+        0.0
+      ],
+      "yaw_deg": 110.53597025386111,
+      "tone": 18,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -4.698,
+        0.0
+      ],
+      "yaw_deg": 65.40422845905545,
+      "tone": 25,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        2.21,
+        -4.7620000000000005,
+        0.0
+      ],
+      "yaw_deg": 114.31145267431818,
+      "tone": 3,
+      "scale": 1.005548670042853,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -3.246,
+        -4.698,
+        0.0
+      ],
+      "yaw_deg": 56.08595125799869,
+      "tone": 10,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -4.7620000000000005,
+        0.0
+      ],
+      "yaw_deg": 123.56555875288441,
+      "tone": 17,
+      "scale": 0.762,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      -1.412,
+      -0.452,
+      0.953
+    ],
+    [
+      1.412,
+      -0.452,
+      0.953
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "灯を用意"
+    },
+    {
+      "step": 2,
+      "label": "迎える"
+    },
+    {
+      "step": 3,
+      "label": "祝いの席に入る"
+    },
+    {
+      "step": 4,
+      "label": "飲み物を供する"
+    },
+    {
+      "step": 5,
+      "label": "食事"
+    }
+  ],
+  "normal": 12,
+  "capacity": 20
+}

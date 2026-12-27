@@ -1,0 +1,516 @@
+{
+  "key": "refectory",
+  "case": {
+    "key": "refectory",
+    "kind": "朗読",
+    "name": "修道院の食堂朗読",
+    "world": "medieval",
+    "era": "中世",
+    "setting": "修道院",
+    "source": "修道戒律38章",
+    "distinction": "当番の一人が読み、ほかは食卓で静かに聞く",
+    "steps": "当番への祝福→着席→一人が読む→合図→食後の祈り",
+    "imagined": "台の高さ、卓の方向、椀の個数"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "朗読者",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "read",
+      "base": [
+        0,
+        0.681,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 12,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        0.19,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 19,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        -0.764,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 26,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        -1.718,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 4,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        -2.672,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 11,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        -3.626,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 18,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.904,
+        -4.579999999999999,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 25,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        0.19,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 3,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        -0.764,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 10,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        -1.718,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 17,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        -2.672,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 24,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        -3.626,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 2,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.904,
+        -4.579999999999999,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 9,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -2.21,
+        -5.938,
+        0.0
+      ],
+      "yaw_deg": 69.98808944256426,
+      "tone": 16,
+      "scale": 0.9651339787512662,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -6.002,
+        0.0
+      ],
+      "yaw_deg": 109.8193875744456,
+      "tone": 23,
+      "scale": 0.9931889147268022,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -5.938,
+        0.0
+      ],
+      "yaw_deg": 61.85600846994901,
+      "tone": 1,
+      "scale": 0.9876939183402481,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        3.246,
+        -6.002,
+        0.0
+      ],
+      "yaw_deg": 117.89469512933928,
+      "tone": 8,
+      "scale": 0.9687119418095724,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -5.938,
+        0.0
+      ],
+      "yaw_deg": 79.10466730129755,
+      "tone": 15,
+      "scale": 1.005548670042853,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -6.002,
+        0.0
+      ],
+      "yaw_deg": 100.78429786756261,
+      "tone": 22,
+      "scale": 0.9637083788538073,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "共同体の一員",
+      "group": "man",
+      "style": "monk",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -2.331,
+        -7.388999999999999,
+        0.0
+      ],
+      "yaw_deg": 72.77579908744323,
+      "tone": 0,
+      "scale": 0.9959554567624652,
+      "default": false
+    }
+  ],
+  "seats": [
+    {
+      "person": "P02",
+      "point": [
+        -2.904,
+        0.19,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P03",
+      "point": [
+        -2.904,
+        -0.764,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P04",
+      "point": [
+        -2.904,
+        -1.718,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P05",
+      "point": [
+        -2.904,
+        -2.672,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P06",
+      "point": [
+        -2.904,
+        -3.626,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P07",
+      "point": [
+        -2.904,
+        -4.579999999999999,
+        0.44,
+        0
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P08",
+      "point": [
+        2.904,
+        0.19,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P09",
+      "point": [
+        2.904,
+        -0.764,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P10",
+      "point": [
+        2.904,
+        -1.718,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P11",
+      "point": [
+        2.904,
+        -2.672,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P12",
+      "point": [
+        2.904,
+        -3.626,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P13",
+      "point": [
+        2.904,
+        -4.579999999999999,
+        0.44,
+        180
+      ],
+      "foot_level": 0.0
+    }
+  ],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.6920000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.6920000000000002
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "当番への祝福"
+    },
+    {
+      "step": 2,
+      "label": "着席"
+    },
+    {
+      "step": 3,
+      "label": "一人が読む"
+    },
+    {
+      "step": 4,
+      "label": "合図"
+    },
+    {
+      "step": 5,
+      "label": "食後の祈り"
+    }
+  ],
+  "normal": 13,
+  "capacity": 20
+}

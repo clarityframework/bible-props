@@ -1,0 +1,399 @@
+{
+  "key": "porch",
+  "case": {
+    "key": "porch",
+    "kind": "結婚",
+    "name": "教会の戸口での誓い",
+    "world": "medieval",
+    "era": "中世",
+    "setting": "イングランドの西方教会",
+    "source": "サルム式手引「Ordo ad faciendum sponsalia」冒頭〜入堂",
+    "distinction": "教会の入口で同意を確かめ、指輪を伴う。入堂の前を描く",
+    "steps": "戸口に集う→同意を確かめる→誓い→指輪→堂内へ→祝福",
+    "imagined": "左右の位置、衣の色、家族の並び"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "司式者",
+      "group": "man",
+      "style": "priest",
+      "pose": "stand",
+      "action": "bless",
+      "base": [
+        0,
+        1.081,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 3,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "結婚する人",
+      "group": "woman",
+      "style": "bride",
+      "pose": "stand",
+      "action": "offer",
+      "base": [
+        -0.532,
+        -0.178,
+        0.0
+      ],
+      "yaw_deg": 10,
+      "tone": 10,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "結婚する人",
+      "group": "man",
+      "style": "groom",
+      "pose": "stand",
+      "action": "offer",
+      "base": [
+        0.532,
+        -0.178,
+        0.0
+      ],
+      "yaw_deg": 170,
+      "tone": 17,
+      "scale": 1.0054307401774387,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.94,
+        0.23,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 24,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.94,
+        0.23,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 2,
+      "scale": 0.9871489933950539,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -1.868,
+        0.0
+      ],
+      "yaw_deg": 42.11586404738532,
+      "tone": 9,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -1.9320000000000002,
+        0.0
+      ],
+      "yaw_deg": 136.98417258339586,
+      "tone": 16,
+      "scale": 0.9648561656379625,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -1.868,
+        0.0
+      ],
+      "yaw_deg": 31.613410855025847,
+      "tone": 23,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -1.9320000000000002,
+        0.0
+      ],
+      "yaw_deg": 147.57451633887482,
+      "tone": 1,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -1.868,
+        0.0
+      ],
+      "yaw_deg": 59.690101997749466,
+      "tone": 8,
+      "scale": 0.9902331365446705,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -1.9320000000000002,
+        0.0
+      ],
+      "yaw_deg": 119.52896605581176,
+      "tone": 15,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.319,
+        0.0
+      ],
+      "yaw_deg": 55.94728164008773,
+      "tone": 22,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -3.383,
+        0.0
+      ],
+      "yaw_deg": 123.56568375164586,
+      "tone": 0,
+      "scale": 1.0059613597473498,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -3.319,
+        0.0
+      ],
+      "yaw_deg": 45.689264565011165,
+      "tone": 7,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.383,
+        0.0
+      ],
+      "yaw_deg": 133.78431272438158,
+      "tone": 14,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -3.319,
+        0.0
+      ],
+      "yaw_deg": 69.50769970096577,
+      "tone": 21,
+      "scale": 0.9876939183402481,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -3.383,
+        0.0
+      ],
+      "yaw_deg": 110.14924144747184,
+      "tone": 28,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -4.7700000000000005,
+        0.0
+      ],
+      "yaw_deg": 65.72365364228745,
+      "tone": 6,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -4.8340000000000005,
+        0.0
+      ],
+      "yaw_deg": 113.99889035437755,
+      "tone": 13,
+      "scale": 0.9637083788538073,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -4.7700000000000005,
+        0.0
+      ],
+      "yaw_deg": 56.47755837977039,
+      "tone": 20,
+      "scale": 0.967,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.6920000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.6920000000000002
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "戸口に集う"
+    },
+    {
+      "step": 2,
+      "label": "同意を確かめる"
+    },
+    {
+      "step": 3,
+      "label": "誓い"
+    },
+    {
+      "step": 4,
+      "label": "指輪"
+    },
+    {
+      "step": 5,
+      "label": "堂内へ"
+    },
+    {
+      "step": 6,
+      "label": "祝福"
+    }
+  ],
+  "normal": 13,
+  "capacity": 20
+}

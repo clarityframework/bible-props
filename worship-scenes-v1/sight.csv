@@ -1,0 +1,49 @@
+scene,index,subject,first_hit_m,target_m
+altar,0,P01,6.042295,6.042294
+altar,1,Cup,2.364944,2.364944
+basin,0,P01,6.942163,6.942163
+basin,1,P01,2.284676,2.284676
+cemetery,0,Flowers,6.905127,6.905126
+cemetery,1,Petals,1.931992,1.931993
+cloister,0,Pall,6.73059,6.73059
+cloister,1,Pall cross,2.088303,2.088303
+family,0,Table top,7.319429,7.182956
+family,1,Open codex,2.530098,2.530098
+feast,0,Flowers,6.650617,6.650617
+feast,1,P01,3.450952,3.450952
+font,0,Baptismal water,7.31169,6.887777
+font,1,Font,3.248472,2.94489
+gather,0,P01,6.943677,6.862189
+gather,1,P01,3.207455,3.207456
+homecup,0,Table top,7.222147,7.197415
+homecup,1,Bread,1.899522,1.899522
+linen,0,Shroud,7.01796,6.923733
+linen,1,Shroud,2.407621,2.286388
+niche,0,Shroud,6.93336,6.910705
+niche,1,Binding,2.100498,2.100498
+octagon,0,P01,7.56192,7.56192
+octagon,1,P01,2.642725,2.642725
+office,0,Open codex,6.853539,6.853539
+office,1,P01,3.306478,2.889024
+pews,0,Open codex,6.853539,6.853539
+pews,1,P07,1.538933,1.538933
+plain,0,White linen,7.257506,6.887777
+plain,1,Bread,2.285412,2.28541
+porch,0,P01,6.406129,5.65462
+porch,1,P01,3.518916,3.518916
+prayer,0,P01,6.938457,6.859168
+prayer,1,P08,1.692269,1.692269
+pulpit,0,Open codex,7.017832,6.682155
+pulpit,1,Open codex,2.495332,2.495332
+refectory,0,Lectern,6.836119,6.836119
+refectory,1,P01,3.079903,2.659224
+roll,0,Scroll,7.269256,6.847214
+roll,1,Ruling,2.439708,2.439708
+stream,0,P01,6.839941,6.839941
+stream,1,P01,2.802334,2.802333
+supper,0,Table top,7.164135,6.937377
+supper,1,Bread,3.466957,3.466957
+todaycup,0,White linen,7.257506,6.887777
+todaycup,1,P01,2.740621,2.133978
+vows,0,P01,6.406129,5.65462
+vows,1,P01,3.518916,3.518916

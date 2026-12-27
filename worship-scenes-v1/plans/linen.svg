@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="940" viewBox="0 0 1080 940">
+<rect width="100%" height="100%" fill="#faf7f1"/>
+<style>text{font-family:sans-serif;fill:#223436;font-size:17px} .id{font:bold 13px sans-serif;fill:white;text-anchor:middle} .small{font-size:15px;fill:#475c60}</style>
+<defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" x="388" y="366"><path d="M0 64V0H64" fill="none" stroke="#d6d1c3" stroke-width="1.5"/></pattern>
+<clipPath id="view"><rect x="36" y="75" width="704" height="814"/></clipPath></defs>
+<rect x="36" y="75" width="704" height="814" fill="url(#grid)" stroke="#b2ac9d"/>
+<text x="36" y="46" style="font-size:29px;font-weight:bold">布に包んだ形と岩棚</text>
+<text x="525" y="43" >上からの配置　＋Y ↑</text>
+<text x="767" y="43" style="font-size:22px;font-weight:bold">位置と役割</text>
+<g clip-path="url(#view)">
+<polygon points="300.45001220703125,405.1000061035156 475.54998779296875,405.1000061035156 475.54998779296875,326.8999938964844 300.45001220703125,326.8999938964844" fill="#bdb8af" stroke="#947650" stroke-width="1"/>
+<polygon points="361.25,349.4200134277344 327.20001220703125,356.4700012207031 324.6400146484375,365.4700012207031 324.6400146484375,366.5299987792969 327.20001220703125,375.5199890136719 361.25,382.8800048828125 376.6700134277344,381.739990234375 420.260009765625,377.8500061035156 445.2200012207031,373.80999755859375 450.8500061035156,366.79998779296875 450.8500061035156,365.2099914550781 445.2200012207031,358.4599914550781 437.2799987792969,356.95001220703125 420.260009765625,354.6000061035156 376.6700134277344,350.1700134277344" fill="#fff2cb" stroke="#947650" stroke-width="1"/>
+<g transform="translate(267.55 361.9) rotate(0)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="267.55" y="365.9" class="id">01</text>
+<g transform="translate(508.45 361.9) rotate(-180)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="508.45" y="365.9" class="id">02</text>
+<g transform="translate(246.56 470.32) rotate(-38.53311795859992)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="246.56" y="474.32" class="id">03</text>
+<g transform="translate(529.44 474.42) rotate(-140.4658009905789)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="529.44" y="478.42" class="id">04</text>
+<g transform="translate(180.26 470.32) rotate(-28.466805654449914)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="180.26" y="474.32" class="id">05</text>
+<g transform="translate(595.74 474.42) rotate(-150.66739383073138)"><path d="M10 -7 25 0 10 7Z" fill="#a85626"/><circle r="16" stroke="#fff" stroke-width="2" fill="#a85626" /></g>
+<text x="595.74" y="478.42" class="id">06</text>
+<g transform="translate(313.25 470.32) rotate(-56.430301581627546)"><path d="M10 -7 25 0 10 7Z" fill="#11696c"/><circle r="16" stroke="#fff" stroke-width="2" fill="#11696c" /></g>
+<text x="313.25" y="474.32" class="id">07</text>
+<g transform="translate(462.75 474.42) rotate(-122.63350284678519)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="462.75" y="478.42" class="id">08</text>
+<g transform="translate(238.82 563.18) rotate(-54.02252379580277)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="238.82" y="567.18" class="id">09</text>
+<g transform="translate(537.18 567.28) rotate(-125.4415773843546)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="537.18" y="571.28" class="id">10</text>
+<g transform="translate(172.51 563.18) rotate(-43.641461461939606)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="172.51" y="567.18" class="id">11</text>
+<g transform="translate(603.49 567.28) rotate(-135.79356739649373)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="603.49" y="571.28" class="id">12</text>
+<g transform="translate(305.5 563.18) rotate(-68.12786640805577)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="305.5" y="567.18" class="id">13</text>
+<g transform="translate(470.5 567.28) rotate(-111.4839929664293)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="470.5" y="571.28" class="id">14</text>
+<g transform="translate(246.56 656.05) rotate(-64.63692077882601)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="246.56" y="660.05" class="id">15</text>
+<g transform="translate(529.44 660.14) rotate(-115.06200825579445)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="529.44" y="664.14" class="id">16</text>
+<g transform="translate(180.26 656.05) rotate(-55.1517518978734)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="180.26" y="660.05" class="id">17</text>
+<g transform="translate(595.74 660.14) rotate(-124.48278873223809)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="595.74" y="664.14" class="id">18</text>
+<g transform="translate(313.25 656.05) rotate(-75.93484263691337)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="313.25" y="660.05" class="id">19</text>
+<g transform="translate(462.75 660.14) rotate(-103.88210015240098)"><path d="M10 -7 25 0 10 7Z" fill="#788087"/><circle r="16" stroke="#fff" stroke-width="2" fill="#788087"  stroke-dasharray="4 3"/></g>
+<text x="462.75" y="664.14" class="id">20</text>
+</g>
+<text x="770" y="98" style="font-weight:bold">P01</text>
+<text x="818" y="98" class="small">付き添い</text>
+<text x="983" y="98" class="small">男・立</text>
+<text x="770" y="130" style="font-weight:bold">P02</text>
+<text x="818" y="130" class="small">付き添い</text>
+<text x="983" y="130" class="small">女・立</text>
+<text x="770" y="162" style="font-weight:bold">P03</text>
+<text x="818" y="162" class="small">参列者</text>
+<text x="983" y="162" class="small">女・立</text>
+<text x="770" y="194" style="font-weight:bold">P04</text>
+<text x="818" y="194" class="small">参列者</text>
+<text x="983" y="194" class="small">男・立</text>
+<text x="770" y="226" style="font-weight:bold">P05</text>
+<text x="818" y="226" class="small">参列者</text>
+<text x="983" y="226" class="small">女・立</text>
+<text x="770" y="258" style="font-weight:bold">P06</text>
+<text x="818" y="258" class="small">子ども</text>
+<text x="983" y="258" class="small">子・立</text>
+<text x="770" y="290" style="font-weight:bold">P07</text>
+<text x="818" y="290" class="small">参列者</text>
+<text x="983" y="290" class="small">男・立</text>
+<text x="770" y="322" style="font-weight:bold">P08</text>
+<text x="818" y="322" class="small">増員</text>
+<text x="983" y="322" class="small">女・立</text>
+<text x="770" y="354" style="font-weight:bold">P09</text>
+<text x="818" y="354" class="small">増員</text>
+<text x="983" y="354" class="small">女・立</text>
+<text x="770" y="386" style="font-weight:bold">P10</text>
+<text x="818" y="386" class="small">増員</text>
+<text x="983" y="386" class="small">男・立</text>
+<text x="770" y="418" style="font-weight:bold">P11</text>
+<text x="818" y="418" class="small">増員</text>
+<text x="983" y="418" class="small">女・立</text>
+<text x="770" y="450" style="font-weight:bold">P12</text>
+<text x="818" y="450" class="small">増員</text>
+<text x="983" y="450" class="small">子・立</text>
+<text x="770" y="482" style="font-weight:bold">P13</text>
+<text x="818" y="482" class="small">増員</text>
+<text x="983" y="482" class="small">男・立</text>
+<text x="770" y="514" style="font-weight:bold">P14</text>
+<text x="818" y="514" class="small">増員</text>
+<text x="983" y="514" class="small">女・立</text>
+<text x="770" y="546" style="font-weight:bold">P15</text>
+<text x="818" y="546" class="small">増員</text>
+<text x="983" y="546" class="small">女・立</text>
+<text x="770" y="578" style="font-weight:bold">P16</text>
+<text x="818" y="578" class="small">増員</text>
+<text x="983" y="578" class="small">男・立</text>
+<text x="770" y="610" style="font-weight:bold">P17</text>
+<text x="818" y="610" class="small">増員</text>
+<text x="983" y="610" class="small">女・立</text>
+<text x="770" y="642" style="font-weight:bold">P18</text>
+<text x="818" y="642" class="small">増員</text>
+<text x="983" y="642" class="small">子・立</text>
+<text x="770" y="674" style="font-weight:bold">P19</text>
+<text x="818" y="674" class="small">増員</text>
+<text x="983" y="674" class="small">男・立</text>
+<text x="770" y="706" style="font-weight:bold">P20</text>
+<text x="818" y="706" class="small">増員</text>
+<text x="983" y="706" class="small">女・立</text>
+<text x="770" y="765" >通常 7人　増員時 20人</text>
+<text x="770" y="805" class="small">灰は増員、茶は子ども</text>
+<text x="770" y="836" class="small">三角の向きが顔の正面</text>
+<text x="770" y="867" class="small">椅子・主要な道具を投影</text>
+<path d="M36 910v9h64v-9" stroke="#223436" fill="none" stroke-width="2"/>
+<text x="112" y="922" >1 m　｜　1マスは1 m</text>
+<text x="392" y="922" class="small">番号は配置ファイルの P 番号に対応</text>
+</svg>

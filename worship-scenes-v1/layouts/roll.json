@@ -1,0 +1,580 @@
+{
+  "key": "roll",
+  "case": {
+    "key": "roll",
+    "kind": "朗読",
+    "name": "会堂の巻物",
+    "world": "bible",
+    "era": "1世紀",
+    "setting": "ユダヤの会堂",
+    "source": "第三福音書4章16–21節",
+    "distinction": "立って巻物を広げ、返した後に座る。後世の印刷本や十字を置かない",
+    "steps": "立つ→巻物を受ける→広げる→読む→巻いて係に返す→座る",
+    "imagined": "台の形、会衆の内訳、子の位置"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "朗読者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "read",
+      "base": [
+        0,
+        0.681,
+        0.0
+      ],
+      "yaw_deg": -90,
+      "tone": 9,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -1.745,
+        1.062,
+        0.0
+      ],
+      "yaw_deg": -44,
+      "tone": 16,
+      "scale": 0.9635016415385319,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 23,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.21,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 1,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -3.246,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 8,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.246,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 15,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -1.168,
+        -1.584,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 22,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        1.168,
+        -1.6480000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 0,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 7,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.331,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 14,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -3.367,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 21,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P12",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.367,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 28,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -1.289,
+        -3.035,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 6,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        1.289,
+        -3.099,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 13,
+      "scale": 1.0,
+      "default": true
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 20,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        2.21,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 27,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -3.246,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 5,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        3.246,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 12,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        -1.168,
+        -4.486000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 19,
+      "scale": 1.0,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "sit",
+      "action": "fold",
+      "base": [
+        1.168,
+        -4.550000000000001,
+        0.0
+      ],
+      "yaw_deg": 90,
+      "tone": 26,
+      "scale": 1.0,
+      "default": false
+    }
+  ],
+  "seats": [
+    {
+      "person": "P03",
+      "point": [
+        -2.21,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P04",
+      "point": [
+        2.21,
+        -1.6480000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P05",
+      "point": [
+        -3.246,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P06",
+      "point": [
+        3.246,
+        -1.6480000000000001,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P07",
+      "point": [
+        -1.168,
+        -1.584,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P08",
+      "point": [
+        1.168,
+        -1.6480000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P09",
+      "point": [
+        -2.331,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P10",
+      "point": [
+        2.331,
+        -3.099,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P11",
+      "point": [
+        -3.367,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P12",
+      "point": [
+        3.367,
+        -3.099,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P13",
+      "point": [
+        -1.289,
+        -3.035,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P14",
+      "point": [
+        1.289,
+        -3.099,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P15",
+      "point": [
+        -2.21,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P16",
+      "point": [
+        2.21,
+        -4.550000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P17",
+      "point": [
+        -3.246,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P18",
+      "point": [
+        3.246,
+        -4.550000000000001,
+        0.33528,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P19",
+      "point": [
+        -1.168,
+        -4.486000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    },
+    {
+      "person": "P20",
+      "point": [
+        1.168,
+        -4.550000000000001,
+        0.44,
+        90
+      ],
+      "foot_level": 0.0
+    }
+  ],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.4240000000000002
+    ]
+  ],
+  "mode": 1,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "立つ"
+    },
+    {
+      "step": 2,
+      "label": "巻物を受ける"
+    },
+    {
+      "step": 3,
+      "label": "広げる"
+    },
+    {
+      "step": 4,
+      "label": "読む"
+    },
+    {
+      "step": 5,
+      "label": "巻いて係に返す"
+    },
+    {
+      "step": 6,
+      "label": "座る"
+    }
+  ],
+  "normal": 14,
+  "capacity": 20
+}

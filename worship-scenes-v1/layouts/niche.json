@@ -1,0 +1,405 @@
+{
+  "key": "niche",
+  "case": {
+    "key": "niche",
+    "kind": "葬り",
+    "name": "地下墓所の横穴",
+    "world": "bible",
+    "era": "3〜4世紀",
+    "setting": "ローマの共同墓所",
+    "source": "Catacombs of Rome「Typology」節の loculi の記述",
+    "distinction": "通路の壁に重ねた水平の墓穴と封板。開いた一段の前で立ち止まる",
+    "steps": "布に包む→地下へ運ぶ→横穴に納める→板で閉じる→記す",
+    "imagined": "待機用の広い墓室、ランプ、祈る順番"
+  },
+  "people": [
+    {
+      "id": "P01",
+      "role": "付き添い",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.882,
+        -1.148,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "tone": 20,
+      "scale": 0.9964147370392873,
+      "default": true
+    },
+    {
+      "id": "P02",
+      "role": "付き添い",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.882,
+        -1.148,
+        0.0
+      ],
+      "yaw_deg": 180,
+      "tone": 27,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P03",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -2.503,
+        0.0
+      ],
+      "yaw_deg": 49.99169215501384,
+      "tone": 5,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P04",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -2.567,
+        0.0
+      ],
+      "yaw_deg": 129.3321847434874,
+      "tone": 12,
+      "scale": 0.9691133967936093,
+      "default": true
+    },
+    {
+      "id": "P05",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -2.503,
+        0.0
+      ],
+      "yaw_deg": 39.047312101762714,
+      "tone": 19,
+      "scale": 0.967,
+      "default": true
+    },
+    {
+      "id": "P06",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -2.567,
+        0.0
+      ],
+      "yaw_deg": 140.27786677286346,
+      "tone": 26,
+      "scale": 0.762,
+      "default": true
+    },
+    {
+      "id": "P07",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -2.503,
+        0.0
+      ],
+      "yaw_deg": 66.07790425043557,
+      "tone": 4,
+      "scale": 0.9648561656379625,
+      "default": true
+    },
+    {
+      "id": "P08",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -2.567,
+        0.0
+      ],
+      "yaw_deg": 113.41617161750953,
+      "tone": 11,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P09",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.331,
+        -3.954,
+        0.0
+      ],
+      "yaw_deg": 60.28383308688372,
+      "tone": 18,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P10",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.331,
+        -4.018,
+        0.0
+      ],
+      "yaw_deg": 119.33413913192794,
+      "tone": 25,
+      "scale": 0.9902331365446705,
+      "default": false
+    },
+    {
+      "id": "P11",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.367,
+        -3.954,
+        0.0
+      ],
+      "yaw_deg": 50.49657371411983,
+      "tone": 3,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P12",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.367,
+        -4.018,
+        0.0
+      ],
+      "yaw_deg": 129.0668077933986,
+      "tone": 10,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P13",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.289,
+        -3.954,
+        0.0
+      ],
+      "yaw_deg": 72.48316062109616,
+      "tone": 17,
+      "scale": 1.0059613597473498,
+      "default": false
+    },
+    {
+      "id": "P14",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.289,
+        -4.018,
+        0.0
+      ],
+      "yaw_deg": 107.26274554048635,
+      "tone": 24,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P15",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        -2.21,
+        -5.405,
+        0.0
+      ],
+      "yaw_deg": 68.2342943753692,
+      "tone": 2,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P16",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        2.21,
+        -5.469,
+        0.0
+      ],
+      "yaw_deg": 111.53981095343903,
+      "tone": 9,
+      "scale": 0.9876939183402481,
+      "default": false
+    },
+    {
+      "id": "P17",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -3.246,
+        -5.405,
+        0.0
+      ],
+      "yaw_deg": 59.61051438522197,
+      "tone": 16,
+      "scale": 0.967,
+      "default": false
+    },
+    {
+      "id": "P18",
+      "role": "子ども",
+      "group": "child",
+      "style": "child",
+      "pose": "stand",
+      "action": "fold",
+      "base": [
+        3.246,
+        -5.469,
+        0.0
+      ],
+      "yaw_deg": 120.10285858725722,
+      "tone": 23,
+      "scale": 0.762,
+      "default": false
+    },
+    {
+      "id": "P19",
+      "role": "参列者",
+      "group": "man",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        -1.168,
+        -5.405,
+        0.0
+      ],
+      "yaw_deg": 78.08421648979213,
+      "tone": 1,
+      "scale": 0.9637083788538073,
+      "default": false
+    },
+    {
+      "id": "P20",
+      "role": "参列者",
+      "group": "woman",
+      "style": "guest",
+      "pose": "stand",
+      "action": "prayer",
+      "base": [
+        1.168,
+        -5.469,
+        0.0
+      ],
+      "yaw_deg": 101.78340806102717,
+      "tone": 8,
+      "scale": 0.967,
+      "default": false
+    }
+  ],
+  "seats": [],
+  "lamps": [
+    [
+      -2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      2.64,
+      2.578,
+      1.4240000000000002
+    ],
+    [
+      -1.211,
+      -0.867,
+      0.16399999999999998
+    ],
+    [
+      1.211,
+      -0.867,
+      0.16399999999999998
+    ]
+  ],
+  "mode": 3,
+  "sequence": [
+    {
+      "step": 1,
+      "label": "布に包む"
+    },
+    {
+      "step": 2,
+      "label": "地下へ運ぶ"
+    },
+    {
+      "step": 3,
+      "label": "横穴に納める"
+    },
+    {
+      "step": 4,
+      "label": "板で閉じる"
+    },
+    {
+      "step": 5,
+      "label": "記す"
+    }
+  ],
+  "normal": 7,
+  "capacity": 20
+}
