@@ -1,0 +1,20 @@
+{
+  "well": {
+    "keys": 121,
+    "moving_nodes": 5,
+    "sole_slide_mm": 0,
+    "arm_hand_changes": 0,
+    "head_range_deg": 7.754550499243511,
+    "max_step_deg": 0.4518888631605167,
+    "max_second_diff_deg": 0.4120434634953254
+  },
+  "cell": {
+    "keys": 121,
+    "moving_nodes": 6,
+    "sole_slide_mm": 0,
+    "arm_hand_changes": 0,
+    "head_range_deg": 3.3533192028785206,
+    "max_step_deg": 0.19541149632785304,
+    "max_second_diff_deg": 0.17818079542861343
+  }
+}

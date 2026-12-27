@@ -1,0 +1,18 @@
+{
+  "frames": 120,
+  "fps": 24,
+  "mean_range": [
+    0.548471987247467,
+    0.637188732624054
+  ],
+  "max_Y_step": 0.0012030601501464844,
+  "max_area_above_10pct": 0.0007248263888888889,
+  "max_saturated_red_area": 2.9296875e-05,
+  "max_one_frame_return_area": 0.00014539930555555554,
+  "max_mae_to_neighbors": 0.001024476601742208,
+  "peak_rgb_change": 0.0012803351177888757,
+  "flashes": 0,
+  "red_flashes": 0,
+  "returns": 0,
+  "jumps": 0
+}

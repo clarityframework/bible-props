@@ -1,0 +1,110 @@
+{
+  "well": {
+    "ready_s": 0.4022,
+    "bytes": 5417116,
+    "sole_mm": 0.0,
+    "centre": "Bottle",
+    "min_view_m": 2.2183,
+    "grips_mm": {},
+    "cast": [
+      {
+        "actor": "Actor_crook_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 0.0001
+      },
+      {
+        "actor": "Actor_crook_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 8e-05
+      }
+    ]
+  },
+  "cell": {
+    "ready_s": 0.1991,
+    "bytes": 5954024,
+    "sole_mm": 0.0,
+    "centre": "Wall",
+    "min_view_m": 3.5175,
+    "grips_mm": {
+      "stool": 0.6586
+    },
+    "cast": [
+      {
+        "actor": "Actor_seated_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 0.0001
+      },
+      {
+        "actor": "Actor_seated_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 0.0001
+      }
+    ]
+  },
+  "yard": {
+    "ready_s": 1.7445,
+    "bytes": 21060556,
+    "sole_mm": 0.0,
+    "centre": "Frame1",
+    "min_view_m": 4.857,
+    "grips_mm": {
+      "board-1": 0.8811,
+      "board1": 0.8407,
+      "grain": 0.5016
+    },
+    "cast": [
+      {
+        "actor": "Actor_meter_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 0.0001
+      },
+      {
+        "actor": "Actor_meter_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 0.0001
+      },
+      {
+        "actor": "Actor_caravan_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 9e-05
+      },
+      {
+        "actor": "Actor_caravan_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 9e-05
+      },
+      {
+        "actor": "Actor_pasture_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 9e-05
+      },
+      {
+        "actor": "Actor_pasture_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 9e-05
+      },
+      {
+        "actor": "Actor_crook_Robe_Soles",
+        "side": -1,
+        "points": 29,
+        "worst_mm": 9e-05
+      },
+      {
+        "actor": "Actor_crook_Robe_Soles",
+        "side": 1,
+        "points": 29,
+        "worst_mm": 9e-05
+      }
+    ]
+  }
+}

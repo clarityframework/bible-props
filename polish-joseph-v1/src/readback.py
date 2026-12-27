@@ -8,8 +8,6 @@ import numpy as np
 from PIL import Image
 
 
-
-
 def decode(path, angle=None, library=None):
     data = path.read_bytes()
     magic, version, total, n, typ = struct.unpack_from("<4sIII4s", data)
@@ -32,25 +30,27 @@ def decode(path, angle=None, library=None):
         )
         return x.reshape(a["count"], -1)
 
-    tracks={}
+    tracks = {}
     if angle is not None:
-        for seq in doc.get("animations",[]):
+        for seq in doc.get("animations", []):
             for ch in seq["channels"]:
-                assert ch["target"]["path"]=="rotation"
-                sm=seq["samplers"][ch["sampler"]]
-                times=read(sm["input"]).ravel()
-                q=read(sm["output"])
-                tracks[ch["target"]["node"]]=np.array([np.interp(angle,times,v) for v in q.T])
-    textures=[]
-    for tex in doc.get("textures",[]):
-        img=doc["images"][tex["source"]]
-        b=view(img["bufferView"])
+                assert ch["target"]["path"] == "rotation"
+                sm = seq["samplers"][ch["sampler"]]
+                times = read(sm["input"]).ravel()
+                q = read(sm["output"])
+                tracks[ch["target"]["node"]] = np.array(
+                    [np.interp(angle, times, v) for v in q.T]
+                )
+    textures = []
+    for tex in doc.get("textures", []):
+        img = doc["images"][tex["source"]]
+        b = view(img["bufferView"])
         if library is None:
-            im=Image.open(io.BytesIO(b)).convert("RGB")
-            assert im.width==im.height
+            im = Image.open(io.BytesIO(b)).convert("RGB")
+            assert im.width == im.height
             textures.append(np.array(im))
         else:
-            textures.append((img["mimeType"],b))
+            textures.append((img["mimeType"], b))
     materials = {}
     for m in doc["materials"]:
         pbr = m["pbrMetallicRoughness"]
@@ -70,7 +70,7 @@ def decode(path, angle=None, library=None):
         return p[:, [0, 2, 1]] * [1, -1, 1]
 
     nodes = {}
-    for idx,node in enumerate(doc["nodes"]):
+    for idx, node in enumerate(doc["nodes"]):
         if "mesh" not in node:
             continue
         name = node["name"]
@@ -81,27 +81,29 @@ def decode(path, angle=None, library=None):
             mat = doc["materials"][item["material"]]["name"]
             p = zup(d["POSITION"])
             n = zup(d["NORMAL"])
-            colors=d["COLOR_0"][:,:3]
-            rgb=colors/(255. if colors.dtype==np.uint8 else 1.)
-            color=doc["materials"][item["material"]]["pbrMetallicRoughness"].get("baseColorFactor",[1]*4)
-            rgb=rgb*color[:3]
+            colors = d["COLOR_0"][:, :3]
+            rgb = colors / (255.0 if colors.dtype == np.uint8 else 1.0)
+            color = doc["materials"][item["material"]]["pbrMetallicRoughness"].get(
+                "baseColorFactor", [1] * 4
+            )
+            rgb = rgb * color[:3]
             uv = d.get("TEXCOORD_0", np.zeros((len(p), 2)))
             t = d.get("TANGENT", np.tile([1, 0, 0, 1], (len(p), 1)))
             v = np.float32(np.c_[p, n, zup(t), t[:, 3], uv, rgb])
-            assert not ({"scale","matrix","children"} & node.keys())
+            assert not ({"scale", "matrix", "children"} & node.keys())
             if "rotation" in node:
-                q=tracks.get(idx,np.array(node["rotation"]))
-                x,z,y,w=q/np.linalg.norm(q)
-                y=-y
-                r=np.array([[0,-z,y],[z,0,-x],[-y,x,0]])
-                rot=np.eye(3)+2*(w*r+r@r)
-                for j in (0,3,6):
-                    v[:,j:j+3]=v[:,j:j+3]@rot.T
+                q = tracks.get(idx, np.array(node["rotation"]))
+                x, z, y, w = q / np.linalg.norm(q)
+                y = -y
+                r = np.array([[0, -z, y], [z, 0, -x], [-y, x, 0]])
+                rot = np.eye(3) + 2 * (w * r + r @ r)
+                for j in (0, 3, 6):
+                    v[:, j : j + 3] = v[:, j : j + 3] @ rot.T
             if "translation" in node:
-                v[:,:3]+=zup(np.array([node["translation"]]))
+                v[:, :3] += zup(np.array([node["translation"]]))
             f = read(item["indices"]).astype(np.int32).reshape(-1, 3)
             if mat in nodes[name]:
-                v0,f0=nodes[name][mat]
-                v,f=np.vstack([v0,v]),np.vstack([f0,f+len(v0)])
+                v0, f0 = nodes[name][mat]
+                v, f = np.vstack([v0, v]), np.vstack([f0, f + len(v0)])
             nodes[name][mat] = (v, f)
     return nodes, materials, textures

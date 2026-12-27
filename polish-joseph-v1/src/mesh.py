@@ -9,9 +9,10 @@ from math import cos, sin
 import numpy as np
 
 from pathlib import Path
+
 ROOT = Path(__file__).resolve().parents[1]
-MATS={}
-IMAGES={}
+MATS = {}
+IMAGES = {}
 
 rng = np.random.default_rng(747211)
 R = rng.uniform
@@ -63,7 +64,6 @@ pivots = {}
 markers = {}
 
 
-
 def save(path, lights, freeze=None):
     binfile = bytearray()
     doc = dict(
@@ -110,10 +110,8 @@ def save(path, lights, freeze=None):
 
     @lru_cache(None)
     def texture(name):
-        mime,data=IMAGES[name]
-        img = put(
-            "images", dict(name=name, mimeType=mime, bufferView=blob(data))
-        )
+        mime, data = IMAGES[name]
+        img = put("images", dict(name=name, mimeType=mime, bufferView=blob(data)))
         return put("textures", dict(source=img))
 
     @lru_cache(None)
@@ -158,8 +156,11 @@ def save(path, lights, freeze=None):
         mesh = put("meshes", dict(name=name, primitives=primitives))
         node = dict(name=name, mesh=mesh)
         if name in pivots:
-            (x,y,z), track=pivots[name]
-            node.update(translation=[x,z,-y],rotation=track[0 if freeze is None else freeze].tolist())
+            (x, y, z), track = pivots[name]
+            node.update(
+                translation=[x, z, -y],
+                rotation=track[0 if freeze is None else freeze].tolist(),
+            )
         doc["scenes"][0]["nodes"].append(put("nodes", node))
     for name, (x, y, z) in markers.items():
         doc["scenes"][0]["nodes"].append(
@@ -176,7 +177,9 @@ def save(path, lights, freeze=None):
                     dict(sampler=len(samplers), target=dict(node=i, path="rotation"))
                 )
                 samplers.append(dict(input=time, output=q, interpolation="LINEAR"))
-        doc["animations"] = [dict(name="Head inclination", channels=channels, samplers=samplers)]
+        doc["animations"] = [
+            dict(name="Head inclination", channels=channels, samplers=samplers)
+        ]
     if lights:
         doc["extensionsUsed"].append("KHR_lights_punctual")
         ls = []
