@@ -1,0 +1,59 @@
+{
+  "name": "street06",
+  "kind": "place",
+  "ja": "休みの並び戸",
+  "words": [
+    "休みの並び戸",
+    "street06",
+    "閉じた店の扉"
+  ],
+  "module": "reader.py",
+  "call": "read('street06')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.454
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.570278,
+        -4.832819,
+        0.974
+      ],
+      "look": [
+        1.053489,
+        0.342299,
+        1.532
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "休みの並び戸"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.334268,
+      0.565305,
+      0.754119
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "street08",
+  "kind": "place",
+  "ja": "施しを待つ高さ",
+  "words": [
+    "施しを待つ高さ",
+    "street08",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street08')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.854
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.436816,
+        -7.391778,
+        0.974
+      ],
+      "look": [
+        0.768824,
+        0.149444,
+        0.923
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "施しを待つ高さ"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.805194,
+      -0.412416,
+      0.426117
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

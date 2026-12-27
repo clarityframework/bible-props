@@ -1,0 +1,59 @@
+{
+  "name": "street09",
+  "kind": "place",
+  "ja": "塔の途中",
+  "words": [
+    "塔の途中",
+    "street09",
+    "未完成の塔"
+  ],
+  "module": "reader.py",
+  "call": "read('street09')",
+  "size_m": [
+    184.0,
+    180.0,
+    7.3532
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -2.25,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        9.656952,
+        -4.082482,
+        0.481
+      ],
+      "look": [
+        -0.526238,
+        0.844193,
+        3.056
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "塔の途中"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.579887,
+      0.050513,
+      0.81313
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

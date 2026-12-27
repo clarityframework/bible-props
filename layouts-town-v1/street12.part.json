@@ -1,0 +1,59 @@
+{
+  "name": "street12",
+  "kind": "place",
+  "ja": "町の外から見る煙",
+  "words": [
+    "町の外から見る煙",
+    "street12",
+    "煙の元の家"
+  ],
+  "module": "reader.py",
+  "call": "read('street12')",
+  "size_m": [
+    216.0,
+    191.0,
+    8.724
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        9.67954,
+        -15.437166,
+        6.321
+      ],
+      "look": [
+        2.843189,
+        5.008677,
+        3.745
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "町の外から見る煙"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.478534,
+      0.348479,
+      0.805957
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

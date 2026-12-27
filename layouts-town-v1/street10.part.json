@@ -1,0 +1,59 @@
+{
+  "name": "street10",
+  "kind": "place",
+  "ja": "帰る場所の跡",
+  "words": [
+    "帰る場所の跡",
+    "street10",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street10')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.744
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.148207,
+        -8.169918,
+        0.974
+      ],
+      "look": [
+        -1.214003,
+        -0.170617,
+        1.074
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "帰る場所の跡"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.787709,
+      -0.403461,
+      0.465546
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

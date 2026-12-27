@@ -1,0 +1,59 @@
+{
+  "name": "street07",
+  "kind": "place",
+  "ja": "兵に道を譲る",
+  "words": [
+    "兵に道を譲る",
+    "street07",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street07')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.688692
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.4124,
+        -7.266168,
+        3.09
+      ],
+      "look": [
+        -0.66128,
+        -0.12854,
+        1.283
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "兵に道を譲る"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.762478,
+      -0.390537,
+      0.515857
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

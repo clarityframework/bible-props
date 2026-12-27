@@ -1,0 +1,59 @@
+{
+  "name": "street04",
+  "kind": "place",
+  "ja": "屋上から見下ろす道",
+  "words": [
+    "屋上から見下ろす道",
+    "street04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street04')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.14546
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.752895,
+        -21.560099,
+        7.27
+      ],
+      "look": [
+        -1.368164,
+        0.047777,
+        1.33
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "屋上から見下ろす道"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.349365,
+      0.590837,
+      0.727224
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

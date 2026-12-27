@@ -1,0 +1,59 @@
+{
+  "name": "street05",
+  "kind": "place",
+  "ja": "通りの突き当たり",
+  "words": [
+    "通りの突き当たり",
+    "street05",
+    "通りの先の高台"
+  ],
+  "module": "reader.py",
+  "call": "read('street05')",
+  "size_m": [
+    184.0,
+    180.0,
+    15.6042
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.198499,
+        -6.772021,
+        0.481
+      ],
+      "look": [
+        2.578168,
+        4.645002,
+        3.981
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "通りの突き当たり"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.041447,
+      0.508217,
+      0.860231
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

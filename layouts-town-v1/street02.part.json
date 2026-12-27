@@ -1,0 +1,59 @@
+{
+  "name": "street02",
+  "kind": "place",
+  "ja": "肩をよける路地",
+  "words": [
+    "肩をよける路地",
+    "street02",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street02')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.454
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.942639,
+        -2.901146,
+        3.09
+      ],
+      "look": [
+        0.445612,
+        0.144788,
+        1.115
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "肩をよける路地"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.366264,
+      0.619417,
+      0.694387
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

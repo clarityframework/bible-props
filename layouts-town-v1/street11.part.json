@@ -1,0 +1,59 @@
+{
+  "name": "street11",
+  "kind": "place",
+  "ja": "昼の井戸端",
+  "words": [
+    "昼の井戸端",
+    "street11",
+    "広場の井戸"
+  ],
+  "module": "reader.py",
+  "call": "read('street11')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.369747
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.714484,
+        -1.245645,
+        6.321
+      ],
+      "look": [
+        -0.315498,
+        -0.434246,
+        1.287
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "昼の井戸端"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.352678,
+      0.596442,
+      0.721024
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

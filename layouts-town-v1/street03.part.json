@@ -1,0 +1,59 @@
+{
+  "name": "street03",
+  "kind": "place",
+  "ja": "市で立ち止まる",
+  "words": [
+    "市で立ち止まる",
+    "street03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('street03')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.184
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.193785,
+        -11.101935,
+        0.974
+      ],
+      "look": [
+        0.687416,
+        0.011999,
+        1.321
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "市で立ち止まる"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.74226,
+      -0.546738,
+      0.387464
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
