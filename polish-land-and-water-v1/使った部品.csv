@@ -1,0 +1,11 @@
+場面,枝,版,入力,用途
+湖の夜明け,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,examples/galilee.glb,丘と水際
+川と葦,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,examples/jordan.glb,川筋と河岸
+乾いた谷,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,examples/judean_desert.glb,荒れ野と谷
+湖の夜明け,delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,assets/basalt/talus.glb,玄武岩の転石
+乾いた谷,delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,assets/chalk/talus.glb,石灰岩の転石
+川と葦,delivery-olive-grove-v4,e41f8863e3778bf11b9788e8c8617ffaf5c170ab,assets/grove.glb,岸の植生
+全景,delivery-sky-v1,d1c468f5a6f81ccda2272af3501394eb0fc01294,sky.py,空と太陽
+湖と川,delivery-weather-events-v2,bca633a7b28b0efbe9af067188c6a71cae186364,src/action.hpp,波の動き
+湖の夜明け,delivery-air-and-light-v1,f114afb1cb42be247ac35564344cf2139419e029,air.cpp,低いもや
+全景,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,points/tell.npz,人物と衣
