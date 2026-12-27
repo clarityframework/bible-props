@@ -1,0 +1,14 @@
+scene,repo,branch,commit,source,role
+all,proofgauge/propmesh,delivery-cover-and-vertical-v1,82ecad3ba551a60a1eb07f7d20a611de15db3660,cover-and-vertical-v1/camera.py,縦撮影と投影検査
+candle,proofgauge/propmesh,delivery-word-surfaces-v1,e7cd38e63e88bc038930fa7118ec0f351c8bf8b5,word-surfaces-v1/surfaces.py + strokes.py,字の余白と除外領域の検証
+candle,proofgauge/propmesh,delivery-relics-close-v1,b7a98f14f67ccfdf833ec439195d7977643c84a8,relics-close-v1/models/tapers.glb,左の蝋燭の芯と炎
+tomb,clarityframework/bible-props,delivery-garden-tomb-1c-v1,c019b08122e2d67045c254c68fd499ed741b63ed,scenes/chamber.glb,室内と布
+tomb,clarityframework/bible-props,delivery-garden-tomb-1c-v1,c019b08122e2d67045c254c68fd499ed741b63ed,scenes/garden.glb,入口と円盤と道
+storm,clarityframework/bible-props,delivery-ships-v2,03a4a71a20ee3e1a0edfcfcc4fc503324279419d,ships-v2/models/trader.glb,商船と索と帆
+storm,clarityframework/bible-props,delivery-ships-v2,03a4a71a20ee3e1a0edfcfcc4fc503324279419d,ships-v2/models/quay.glb,岸壁と係留具
+candle,clarityframework/bible-props,delivery-reformation-v2,8fbe4b7d28eabb5db683a46ecdfd671f1d2db3f4,reformation-v2/scenes/cell.glb,小部屋と本と机と燭台と蝋
+tomb,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/wool.glb,毛の衣
+storm,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/linen.glb,作業着
+candle,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/black_monk_down.glb,黒い頭巾を下ろした修道服
+all,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/src/assemble.py,衣装に対応する立位と試着体
+storm,clarityframework/bible-props,delivery-ships-v2,03a4a71a20ee3e1a0edfcfcc4fc503324279419d,ships-v2/src/sea.hpp + field.hpp + shape.hpp,荒天の水面を2秒で評価して波高を変更
