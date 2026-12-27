@@ -1,0 +1,79 @@
+{
+  "name": "susa",
+  "kind": "place",
+  "ja": "スサの柱廊",
+  "words": [
+    "柱頭",
+    "宮殿",
+    "牛",
+    "Susa",
+    "capital",
+    "bulls"
+  ],
+  "module": "build.py",
+  "call": "build(\"susa\")",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    750.0,
+    750.0,
+    33.38421440124512
+  ],
+  "ground": "surface(x,y) -> z",
+  "stand": [
+    [
+      1.22,
+      -31.48,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        7.171,
+        -22.14,
+        18.07
+      ],
+      "look": [
+        4.842,
+        -14.203,
+        18.52
+      ],
+      "lens": 34.57767828548099,
+      "hour": "day",
+      "says": "梁の下の双牛"
+    },
+    {
+      "eye": [
+        10.31,
+        -18.88,
+        19.27
+      ],
+      "look": [
+        6.625,
+        -14.24,
+        19.04
+      ],
+      "lens": 45.69566212195753,
+      "hour": "day",
+      "says": "角と首の毛"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.606697767980972,
+      -0.5686758370175868,
+      0.5554508175520616
+    ],
+    "lamps": []
+  },
+  "never": [
+    "発掘測量図としての使用",
+    "地表全域の歩行判定"
+  ],
+  "from": "https://github.com/clarityframework/bible-props/tree/a1d90eda900e4702d1d009fecf4448c7f1898f6a/ot-places-v1 ・同一プロジェクト内再利用と自作形状。第三者向けの追加許諾なし。SOURCES.md"
+}

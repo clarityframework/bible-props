@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>形を見る</title>
+<style>
+body{margin:0 auto;max-width:1200px;padding:0 2vw 1.4em;background:#151617;color:#e9e3d7;font:16px/1.55 sans-serif}
+h1{font:500 23px serif}small{color:#a8bcc9}button,input{font:inherit;padding:.42em .7em;border:none;border-radius:4px}button{cursor:pointer;background:#f1d2a0}input{width:min(30em,85%);margin:.6em 0}img{display:block;width:100%;object-fit:contain;max-height:68vh}p{margin:.4em 0}
+</style>
+<h1 id="title">形を見る</h1>
+<img id="picture" alt="観察用の図">
+<form id="entry"><p>何に見えますか。最初に浮かんだ名前と印象を自由に書いてください。</p>
+<input id="name" required aria-label="見えたもの" autocomplete="off" maxlength="200"> <button>次へ</button></form>
+<div id="results"></div><small>この画面だけで動きます。入力は保存も送信もしません。</small>
+<script>
+"use strict";
+const find=id=>document.getElementById(id);
+const pool=[["susa_pair","柱頭の牛"],["babylon_lion","獅子"],["babylon_aurochs","牛"],["babylon_dragon","竜"],["temple_support","水盤の牛"],["tent_kneel","向かい合いひざをつく有翼の像"],["tent_curtain","翼を広げた織り模様"]];
+for(let i=pool.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+let index=0;
+function image(){
+ find("title").textContent="形を見る　"+(index+1)+" / "+pool.length;
+ find("picture").src="after/"+pool[index][0]+".jpg";
+}
+find("entry").onsubmit=e=>{
+ e.preventDefault();let text=find("name").value.trim();if(!text)return;
+ pool[index++].push(text);find("name").value="";
+ if(index<pool.length){image();find("name").focus();return}
+ find("picture").remove();find("entry").remove();find("title").textContent="見えたものと図の対応";
+ for(let [file,key,note] of pool){
+  let p=document.createElement("p");let a=document.createElement("a");a.href="after/"+file+".jpg";a.textContent=key;a.style.color="#f1d2a0";
+  p.textContent=note+"　／　";p.append(a);find("results").append(p);
+ }
+ let b=document.createElement("button");b.textContent="回答を消して交代";b.onclick=()=>location.reload();find("results").append(b);
+};image()
+</script></html>

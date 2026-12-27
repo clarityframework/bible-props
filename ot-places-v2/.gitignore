@@ -1,0 +1,6 @@
+work/
+__pycache__/
+.ruff_cache/
+.venv/
+output/
+libsun.so

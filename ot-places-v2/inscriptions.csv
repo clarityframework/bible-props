@@ -1,0 +1,17 @@
+scene,camera,original,reading,meaning,location,evidence,construction
+egypt1450 / egypt1250,left,𓊪𓏏𓇯,pt,空,正面 x=-12.63m 上 Q3 X1 N1,https://en.wiktionary.org/wiki/pt#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,left,𓇳𓏤,rꜥ,太陽,正面 x=-12.63m 下 N5 Z1,https://en.wiktionary.org/wiki/rꜥ#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,left,𓉐𓏤,pr,家,正面 x=-8.44m 上 O1 Z1,https://en.wiktionary.org/wiki/pr#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,left,𓊵𓏤,ḥtp,供物台,正面 x=-8.44m 下 R4 Z1,https://en.wiktionary.org/wiki/ḥtp#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,left,𓄣𓏤,jb,心臓・心,正面 x=-4.19m 上 F34 Z1,https://en.wiktionary.org/wiki/jb#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,left,𓄤,nfr,美しい,正面 x=-4.19m 下 F35,https://en.wiktionary.org/wiki/nfr#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓋹,ꜥnḫ,命,正面 x=4.19m 上 S34,https://en.wiktionary.org/wiki/ꜥnḫ#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓌀,wꜣs,支配力,正面 x=4.19m 下 S40,https://en.wiktionary.org/wiki/wꜣs#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓊹,nṯr,神,正面 x=8.44m 上 R8,https://en.wiktionary.org/wiki/nṯr#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓈗,mw,水,正面 x=8.44m 下 N35A,https://en.wiktionary.org/wiki/mw#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓎟𓏤,nb,主,正面 x=12.63m 上 V30 Z1,https://en.wiktionary.org/wiki/nb#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,columns,𓋹,ꜥnḫ,命,正面 x=12.63m 下 S34,https://en.wiktionary.org/wiki/ꜥnḫ#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,rear,𓊽,ḏd,安定,奥壁 x=0.0m 上 R11,https://en.wiktionary.org/wiki/ḏd#Egyptian,単語。字の形・位置と上下の組合せは試案
+egypt1450 / egypt1250,rear,𓌀,wꜣs,支配力,奥壁 x=0.0m 下 S40,https://en.wiktionary.org/wiki/wꜣs#Egyptian,単語。字の形・位置と上下の組合せは試案
+babylon,words,𒈗 𒆍𒀭𒊏𒆠,LUGAL KÁ.DINGIR.RA.KI / šar Bābili,バビロンの王,Babil 舗石銘の称号部分,https://www.gutenberg.org/ebooks/71398,地名の正規化は https://en.wikipedia.org/wiki/Babylon の表記。楔の異体と門上の位置は復元案
+susa,words,𐏋𐏐𐎺𐏀𐎼𐎣,XŠ vazraka / xšāyaθiya vazraka,大いなる王,DSf 古代ペルシャ語版第2段の最初の称号,https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dsf/,語区切りを含む正規化。壁面への配置は復元案

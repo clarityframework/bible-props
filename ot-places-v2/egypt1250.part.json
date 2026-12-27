@@ -1,0 +1,64 @@
+{
+  "name": "egypt1250",
+  "kind": "place",
+  "ja": "エジプトの多柱室 前1250年頃",
+  "words": [
+    "エジプト",
+    "刻字",
+    "石柱",
+    "Egypt",
+    "hieroglyphs",
+    "1250 BCE"
+  ],
+  "module": "build.py",
+  "call": "build(\"egypt1250\")",
+  "world": "bible",
+  "hours": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    560.0,
+    560.0,
+    26.33024311065674
+  ],
+  "ground": "surface(x,y) -> z",
+  "stand": [
+    [
+      -0.91,
+      -3.21,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        5.08,
+        -5.9,
+        4.05
+      ],
+      "look": [
+        6.424,
+        -2.4,
+        3.824
+      ],
+      "lens": 15.373452338342402,
+      "hour": "day",
+      "says": "右の壁の三列"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.606697767980972,
+      -0.5686758370175868,
+      0.5554508175520616
+    ],
+    "lamps": []
+  },
+  "never": [
+    "発掘測量図としての使用",
+    "地表全域の歩行判定"
+  ],
+  "from": "https://github.com/clarityframework/bible-props/tree/a1d90eda900e4702d1d009fecf4448c7f1898f6a/ot-places-v1 ・同一プロジェクト内再利用と自作形状。第三者向けの追加許諾なし。SOURCES.md"
+}
