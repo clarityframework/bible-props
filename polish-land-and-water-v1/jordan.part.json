@@ -1,0 +1,62 @@
+{
+ "name": "jordan",
+ "kind": "place",
+ "ja": "葦の間を流れる川",
+ "words": [
+  "河岸",
+  "流れ",
+  "葦",
+  "Jordan",
+  "reeds"
+ ],
+ "module": "banks.py",
+ "call": "jordan()",
+ "world": "bible",
+ "hours": [
+  "day"
+ ],
+ "size_m": [
+  6000.0,
+  6000.0,
+  327.1367492675781
+ ],
+ "ground": "bend(x,y) -> z",
+ "stand": [
+  [
+   -0.491,
+   4.722,
+   37.0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    -4.7,
+    -3.97,
+    2.22
+   ],
+   "look": [
+    0.156,
+    2.35,
+    0.808
+   ],
+   "lens": 27.19503348506822,
+   "hour": "day",
+   "says": "葦の間を流れる川"
+  }
+ ],
+ "light": {
+  "sun": [
+   0.6664987714513905,
+   -0.3024061031555977,
+   0.6814175932774507
+  ]
+ },
+ "never": [
+  "実在地点の測量資料",
+  "背後からの眺め",
+  "人物を抜かずに同じ所へ追加",
+  "立ち位置から31cmを超える地面の問い合わせ"
+ ],
+ "from": "terrain-v1, sky-v1, speaking-body-v1 and olive-grove-v4, weather-events-v2 / MIT and owner-authorized adaptations. See SOURCES.md"
+}

@@ -19,28 +19,34 @@ def load(s, t):
         typ, end = name.split("_")
         p = np.array(Image.open(io.BytesIO(raw)).convert("RGB"))
         keep.append(p)
-        lib.texture((MAPS + NAMES[17:]).index(typ) * 2 + (end == "normal"), p.shape[1],len(p),ptr(p))
+        lib.texture((MAPS + NAMES[17:]).index(typ) * 2 + (end == "normal"), p.shape[1], len(p), ptr(p))
     for n, m, v, f in s.world(t):
         k = NAMES.index(m)
         if k == 16:
             continue
+        v = np.ascontiguousarray(v, "f")
+        f = np.ascontiguousarray(f, "i")
+        assert v.shape[1] == 15 and f.shape[1] == 3 and f.min() >= 0 and f.max() < len(v)
         keep.extend([v, f])
         lib.geometry(len(v), len(f), k, ptr(v), ptr(f))
     lib.commit()
     s.keep = keep
-    s.waves=np.ascontiguousarray(np.loadtxt(ROOT/"sources/waves.txt",dtype="f").reshape(2,19,5)[min(s.i,1)])
-    lib.set_env(ptr(s.dome),s.dome.shape[1],ptr(s.waves))
+    s.waves = np.ascontiguousarray(
+        np.loadtxt(ROOT / "sources/waves.txt", dtype="f").reshape(2, 19, 5)[min(s.i, 1)]
+    )
+    lib.set_env(ptr(s.dome), s.dome.shape[1], ptr(s.waves))
+
 
 def prepare(s, w, n, ao, t=0):
     load(s, t)
     c = V([*s.eye, *s.look, s.fov], "f")
-    lib.prepare(w, w * 9 // 16, ao,n,0, ptr(c))
+    lib.prepare(w, w * 9 // 16, ao, n, 0, ptr(c))
 
 
 def paint(s, w, t=0, ns=3):
-    d,solar,amb,*_=s.light(t)
-    e=[.467,.781,.746][s.i]
-    a=V([*d,*solar,*amb,e,t],'f')
+    d, solar, amb, *_ = s.light(t)
+    e = [0.467, 0.781, 0.746][s.i]
+    a = V([*d, *solar, *amb, e, t], "f")
     out = np.empty((w * 9 // 16, w, 3), "B")
     lib.render(ptr(a), ns, ptr(out))
     return out

@@ -63,9 +63,6 @@ def glb(s, path, freeze=None):
                 mimeType="image/jpeg" if data[:2] == b"\xff\xd8" else "image/png",
             )
         )
-    if freeze is None:
-        for b, (o, *_) in s.pivots.items():
-            groups[b] = node(dict(name=b, translation=gl(o)))
     for n, m, v, f, placements, b, new in s.parts:
         k = NAMES.index(m)
         tex = m + "_base" in tx
@@ -87,12 +84,6 @@ def glb(s, path, freeze=None):
             mats.append(mat)
         p = v[:, :3].astype(float)
         norm = unit(v[:, 3:6])
-        if b:
-            o, M = s.move(b, freeze or 0)
-            p -= o
-            if freeze is not None:
-                p = p @ M + o
-                norm = norm @ M
         a = dict(
             POSITION=arr(gl(p).astype("f"), True),
             NORMAL=arr(gl(norm).astype("f")),
@@ -177,13 +168,10 @@ def glb(s, path, freeze=None):
             channels.append(dict(sampler=len(samplers), target=dict(node=i, path="rotation")))
             samplers.append(dict(input=track, output=arr(V(q, "f"))))
 
-        if s.i != 2:
-            animate(sun_id, [sun(u) for u in t])
-        for b, i in groups.items():
-            animate(i, [rotation(coord(s.move(b, u)[1])) for u in t])
+        animate(sun_id, [sun(u) for u in t])
         j["animations"] = [dict(name="Five", samplers=samplers, channels=channels)]
     if not images:
-        del j["images"],j["textures"]
+        del j["images"], j["textures"]
     while len(buf) % 4:
         buf.append(0)
     j["buffers"] = [dict(byteLength=len(buf))]
@@ -221,7 +209,7 @@ def layout(s):
         view=dict(eye=s.eye, look=s.look, lens=s.lens),
         light=s.light(0),
         origin_in_source=s.origin,
-        sky=s.key+"-sky.npz",
+        sky=s.key + "-sky.npz",
         lamps=s.lamps,
         seat=s.seats,
         stand=s.stands,

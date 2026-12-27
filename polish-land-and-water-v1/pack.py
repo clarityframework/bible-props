@@ -8,9 +8,9 @@ with zipfile.ZipFile(zpath, "w", compression=zipfile.ZIP_DEFLATED) as z:
             z.write(f"round{i}/{k}.jpg", f"{group}/{k}.jpg")
     for k in films:
         z.write(OUT / (k + ".mp4"), k + ".mp4")
-    for name in ["index.html","LICENSE","rights/air.txt"]:
+    for name in ["index.html", "LICENSE", "rights/air.txt", "rights/lake.txt"]:
         z.write(name)
 with zipfile.ZipFile(zpath) as z:
-    assert len(z.namelist())==11 and z.testzip() is None
+    assert len(z.namelist()) == 12 and z.testzip() is None
 print(zpath.stat().st_size)
 assert zpath.stat().st_size <= 25000000

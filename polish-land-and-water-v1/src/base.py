@@ -86,7 +86,11 @@ class Read:
         p = ungl(a["POSITION"])
         n = ungl(a["NORMAL"])
         f = s.array(pr["indices"]).reshape(-1, 3).astype("i")
-        c = a["COLOR_0"][:, :3] / np.iinfo(a["COLOR_0"].dtype).max if "COLOR_0" in a else V([0.401, 0.221, 0.075])
+        c = (
+            a["COLOR_0"][:, :3] / np.iinfo(a["COLOR_0"].dtype).max
+            if "COLOR_0" in a
+            else V([0.401, 0.221, 0.075])
+        )
         v = makeverts(p, f, c, n)
         if "TANGENT" in a:
             v[:, 6:8] = a["TEXCOORD_0"]

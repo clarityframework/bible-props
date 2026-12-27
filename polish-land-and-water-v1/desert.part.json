@@ -1,0 +1,62 @@
+{
+ "name": "desert",
+ "kind": "place",
+ "ja": "昼の枯れ谷",
+ "words": [
+  "枯れ谷",
+  "石灰岩",
+  "荒れ野",
+  "Judean",
+  "desert"
+ ],
+ "module": "banks.py",
+ "call": "desert()",
+ "world": "bible",
+ "hours": [
+  "day"
+ ],
+ "size_m": [
+  6000.0,
+  5802.24609375,
+  410.81536865234375
+ ],
+ "ground": "chalk(x,y) -> z",
+ "stand": [
+  [
+   7.182,
+   4.129,
+   72.0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    8.917,
+    -5.3,
+    4.179
+   ],
+   "look": [
+    9.486,
+    3.13,
+    1.978
+   ],
+   "lens": 28.80602152273891,
+   "hour": "day",
+   "says": "昼の枯れ谷"
+  }
+ ],
+ "light": {
+  "sun": [
+   -0.17767784016049218,
+   -0.4239046835645969,
+   0.8881077661905122
+  ]
+ },
+ "never": [
+  "実在地点の測量資料",
+  "背後からの眺め",
+  "人物を抜かずに同じ所へ追加",
+  "立ち位置から31cmを超える地面の問い合わせ"
+ ],
+ "from": "terrain-v1, sky-v1, speaking-body-v1 and mountains-rocks-v1 / MIT and owner-authorized adaptations. See SOURCES.md"
+}

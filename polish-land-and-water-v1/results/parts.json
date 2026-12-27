@@ -1,0 +1,47 @@
+[
+ {
+  "key": "galilee",
+  "load_s": 7.624,
+  "bytes": 21392696,
+  "slots": 1,
+  "sole_tests": 6,
+  "max_gap_mm": 0.0,
+  "wall_depth_m": [
+   17.8228
+  ],
+  "visible_meshes": 13,
+  "new_meshes": 0,
+  "input_share": 1.0,
+  "instances": 14
+ },
+ {
+  "key": "jordan",
+  "load_s": 8.552,
+  "bytes": 18091680,
+  "slots": 1,
+  "sole_tests": 6,
+  "max_gap_mm": 0.0,
+  "wall_depth_m": [
+   12.7261
+  ],
+  "visible_meshes": 22,
+  "new_meshes": 1,
+  "input_share": 0.8828057,
+  "instances": 374
+ },
+ {
+  "key": "desert",
+  "load_s": 6.597,
+  "bytes": 22548868,
+  "slots": 1,
+  "sole_tests": 6,
+  "max_gap_mm": 0.0,
+  "wall_depth_m": [
+   451.9956
+  ],
+  "visible_meshes": 12,
+  "new_meshes": 0,
+  "input_share": 1.0,
+  "instances": 13
+ }
+]

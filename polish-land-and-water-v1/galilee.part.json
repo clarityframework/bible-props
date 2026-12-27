@@ -1,0 +1,63 @@
+{
+ "name": "galilee",
+ "kind": "place",
+ "ja": "夜明けの湖岸",
+ "words": [
+  "湖",
+  "夜明け",
+  "玄武岩",
+  "Galilee",
+  "shore",
+  "dawn"
+ ],
+ "module": "banks.py",
+ "call": "galilee()",
+ "world": "bible",
+ "hours": [
+  "day"
+ ],
+ "size_m": [
+  24538.775390625,
+  22780.0,
+  459.67547607421875
+ ],
+ "ground": "beach(x,y) -> z",
+ "stand": [
+  [
+   -0.64,
+   4.21,
+   9.0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    -4.89,
+    -2.24,
+    1.87
+   ],
+   "look": [
+    3.182,
+    4.64,
+    0.751
+   ],
+   "lens": 26.68609743322932,
+   "hour": "day",
+   "says": "夜明けの湖岸"
+  }
+ ],
+ "light": {
+  "sun": [
+   0.9904488404155892,
+   0.03631013811593919,
+   0.1330137902227288
+  ]
+ },
+ "never": [
+  "実在地点の測量資料",
+  "背後からの眺め",
+  "人物を抜かずに同じ所へ追加",
+  "立ち位置から31cmを超える地面の問い合わせ"
+ ],
+ "from": "terrain-v1, sky-v1, speaking-body-v1 and mountains-rocks-v1, air-and-light-v1, weather-events-v2 / MIT and owner-authorized adaptations. See SOURCES.md"
+}

@@ -8,7 +8,7 @@ films = ["galilee", "jordan"]
 
 def movie(k):
     s = Room(k, 3)
-    prepare(s,W,2,6)
+    prepare(s, W, 2, 6)
     ini = time.perf_counter()
     with sp.Popen(
         [

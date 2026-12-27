@@ -309,6 +309,27 @@
    "source": "delivered"
   },
   {
+   "name": "Chips",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.379948526620865,
+    10.272359371185303,
+    1.1591814458370209
+   ],
+   "material": "cut",
+   "source": "delivered"
+  },
+  {
    "name": "Talus",
    "origin_m": [
     0,
