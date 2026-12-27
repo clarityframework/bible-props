@@ -1,0 +1,4 @@
+place,nodes,objects,people,group_pairs,intersections,stands,max_foot_error_mm,view_m
+cross,179,165,2,3,0,1,0.10914,28.1731
+oasis,32,25,1,1,0,1,0.0995,85.4319
+white,94,52,6,21,0,1,0.10957,53.1569
