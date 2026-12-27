@@ -1,0 +1,112 @@
+{
+  "name": "dusk",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Ridge",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Crest",
+        "DarkTimber",
+        "Detached",
+        "Earth",
+        "Lashing",
+        "Ledges",
+        "Olive",
+        "RockShelf",
+        "Sage",
+        "Talus",
+        "Thorn"
+      ]
+    },
+    {
+      "part": "Terraces",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "CityWall",
+        "Coping",
+        "Cornice",
+        "Enclosure",
+        "Porch",
+        "Portal",
+        "Roofs",
+        "Temple",
+        "Terrace0",
+        "Terrace1",
+        "Terrace2",
+        "WatchTower"
+      ]
+    }
+  ],
+  "people": [],
+  "camera": {
+    "eye": [
+      5.532,
+      -19.081,
+      1.847
+    ],
+    "look": [
+      0.854,
+      0.967,
+      3.519
+    ],
+    "lens": 32,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        -0.5031311145679037,
+        0.8615258811094242,
+        -0.06806054460764452
+      ],
+      "key": [
+        0,
+        0,
+        0
+      ],
+      "sky_fill": [
+        0.256,
+        0.36,
+        0.62
+      ],
+      "horizon": [
+        0.386,
+        0.218,
+        0.206
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.691,
+      "haze": 0.009,
+      "cloud": 0.402,
+      "glare": 0.877,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

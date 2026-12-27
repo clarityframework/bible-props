@@ -1,0 +1,313 @@
+{
+  "court": {
+    "ready_s": 0.7557,
+    "bytes": 5838300,
+    "sole_mm": 1.5711,
+    "centre": "ChairFrame",
+    "min_view_m": 3.1518,
+    "cast": [
+      {
+        "actor": "Watch",
+        "side": -1,
+        "nearest_mm": 1.5793,
+        "lowest_gap_mm": -2.4325,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Watch",
+        "side": 1,
+        "nearest_mm": 0.6275,
+        "lowest_gap_mm": -2.9173,
+        "within_cm": 0.9506
+      }
+    ]
+  },
+  "street": {
+    "ready_s": 0.9389,
+    "bytes": 13683340,
+    "sole_mm": 0.6722,
+    "centre": "Edge2Tunic",
+    "min_view_m": 1.4865,
+    "cast": [
+      {
+        "actor": "Line0",
+        "side": -1,
+        "nearest_mm": 0.4757,
+        "lowest_gap_mm": -0.8133,
+        "within_cm": 0.9691
+      },
+      {
+        "actor": "Line0",
+        "side": 1,
+        "nearest_mm": 0.3606,
+        "lowest_gap_mm": -1.2296,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line1",
+        "side": -1,
+        "nearest_mm": 0.1986,
+        "lowest_gap_mm": 0.1986,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line1",
+        "side": 1,
+        "nearest_mm": 0.3244,
+        "lowest_gap_mm": -2.288,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line2",
+        "side": -1,
+        "nearest_mm": 0.0448,
+        "lowest_gap_mm": 0.0448,
+        "within_cm": 0.8704
+      },
+      {
+        "actor": "Line2",
+        "side": 1,
+        "nearest_mm": 0.0044,
+        "lowest_gap_mm": -0.9932,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line3",
+        "side": -1,
+        "nearest_mm": 0.2729,
+        "lowest_gap_mm": 0.2729,
+        "within_cm": 0.9259
+      },
+      {
+        "actor": "Line3",
+        "side": 1,
+        "nearest_mm": 0.0177,
+        "lowest_gap_mm": -1.1499,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line4",
+        "side": -1,
+        "nearest_mm": 0.3021,
+        "lowest_gap_mm": -0.9944,
+        "within_cm": 0.9259
+      },
+      {
+        "actor": "Line4",
+        "side": 1,
+        "nearest_mm": 0.0467,
+        "lowest_gap_mm": 0.0467,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line5",
+        "side": -1,
+        "nearest_mm": 0.8884,
+        "lowest_gap_mm": -1.5578,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Line5",
+        "side": 1,
+        "nearest_mm": 1.4479,
+        "lowest_gap_mm": -2.7542,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge0",
+        "side": -1,
+        "nearest_mm": 0.0006,
+        "lowest_gap_mm": -1.677,
+        "within_cm": 0.9136
+      },
+      {
+        "actor": "Edge0",
+        "side": 1,
+        "nearest_mm": 0.0067,
+        "lowest_gap_mm": -0.9156,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge1",
+        "side": -1,
+        "nearest_mm": 0.0216,
+        "lowest_gap_mm": -1.9033,
+        "within_cm": 0.9383
+      },
+      {
+        "actor": "Edge1",
+        "side": 1,
+        "nearest_mm": 0.003,
+        "lowest_gap_mm": -0.2283,
+        "within_cm": 0.9506
+      },
+      {
+        "actor": "Edge2",
+        "side": -1,
+        "nearest_mm": 1.7862,
+        "lowest_gap_mm": -2.6671,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge2",
+        "side": 1,
+        "nearest_mm": 0.2698,
+        "lowest_gap_mm": -1.361,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge3",
+        "side": -1,
+        "nearest_mm": 1.3607,
+        "lowest_gap_mm": -2.404,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge3",
+        "side": 1,
+        "nearest_mm": 1.1447,
+        "lowest_gap_mm": -2.6196,
+        "within_cm": 0.9383
+      },
+      {
+        "actor": "Edge4",
+        "side": -1,
+        "nearest_mm": 0.0603,
+        "lowest_gap_mm": -1.9162,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Edge4",
+        "side": 1,
+        "nearest_mm": 0.5393,
+        "lowest_gap_mm": -2.4253,
+        "within_cm": 0.8025
+      }
+    ]
+  },
+  "noon": {
+    "ready_s": 0.3888,
+    "bytes": 10396580,
+    "sole_mm": 0.0,
+    "centre": "Sky",
+    "min_view_m": 10.4657,
+    "cast": [
+      {
+        "actor": "Witness",
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Witness",
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Companion",
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Companion",
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      }
+    ]
+  },
+  "veil": {
+    "ready_s": 0.3512,
+    "bytes": 9015336,
+    "sole_mm": 0.8672,
+    "centre": "Back",
+    "min_view_m": 12.5422,
+    "cast": [
+      {
+        "actor": "Keeper",
+        "side": -1,
+        "nearest_mm": 0.6304,
+        "lowest_gap_mm": 0.6304,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Keeper",
+        "side": 1,
+        "nearest_mm": 0.348,
+        "lowest_gap_mm": -0.3615,
+        "within_cm": 0.9383
+      }
+    ]
+  },
+  "carry": {
+    "ready_s": 0.3813,
+    "bytes": 8695224,
+    "sole_mm": 0.0,
+    "centre": "WatchTower",
+    "min_view_m": 5.8319,
+    "grips_mm": [
+      0.9872,
+      0.9872,
+      0.9872,
+      0.9872
+    ],
+    "cast": [
+      {
+        "actor": "Bearer0",
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Bearer0",
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Bearer1",
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Bearer1",
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Follower",
+        "side": -1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      },
+      {
+        "actor": "Follower",
+        "side": 1,
+        "nearest_mm": 0.0,
+        "lowest_gap_mm": -0.0,
+        "within_cm": 1.0
+      }
+    ]
+  },
+  "dusk": {
+    "ready_s": 0.1487,
+    "bytes": 8795640,
+    "sole_mm": 0.0,
+    "centre": "Detached",
+    "min_view_m": 9.9065,
+    "cast": []
+  }
+}

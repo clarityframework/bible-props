@@ -1,0 +1,250 @@
+{
+  "name": "carry",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Valley",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Earth",
+        "Olive",
+        "Stone",
+        "Thorn"
+      ]
+    },
+    {
+      "part": "Terraces",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "CityWall",
+        "Coping",
+        "Cornice",
+        "Enclosure",
+        "Porch",
+        "Portal",
+        "Roofs",
+        "Temple",
+        "Terrace0",
+        "Terrace1",
+        "Terrace2",
+        "WatchTower"
+      ]
+    },
+    {
+      "part": "Tomb",
+      "xyz_m": [
+        4.21,
+        1.583,
+        0
+      ],
+      "yaw_deg": -18,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Chamber",
+        "Jamb",
+        "Lintel",
+        "Quarry",
+        "StoneDisc"
+      ]
+    },
+    {
+      "part": "Bearer0",
+      "xyz_m": [
+        -1.169,
+        0,
+        0
+      ],
+      "yaw_deg": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "Bearer0Arm",
+        "Bearer0Beard",
+        "Bearer0Belt",
+        "Bearer0Eye",
+        "Bearer0Face",
+        "Bearer0Finger",
+        "Bearer0Foot",
+        "Bearer0Hair",
+        "Bearer0Hand",
+        "Bearer0Head",
+        "Bearer0Leg",
+        "Bearer0Neck",
+        "Bearer0Sandals",
+        "Bearer0Skin",
+        "Bearer0Sleeve",
+        "Bearer0Thumb",
+        "Bearer0Tunic"
+      ]
+    },
+    {
+      "part": "Bearer1",
+      "xyz_m": [
+        1.169,
+        0,
+        0
+      ],
+      "yaw_deg": 90,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nodes": [
+        "Bearer1Arm",
+        "Bearer1Belt",
+        "Bearer1Eye",
+        "Bearer1Face",
+        "Bearer1Finger",
+        "Bearer1Foot",
+        "Bearer1Hair",
+        "Bearer1Hand",
+        "Bearer1Head",
+        "Bearer1Leg",
+        "Bearer1Neck",
+        "Bearer1Sandals",
+        "Bearer1Skin",
+        "Bearer1Sleeve",
+        "Bearer1Thumb",
+        "Bearer1Tunic",
+        "Bearer1Veil"
+      ]
+    },
+    {
+      "part": "Bier",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Linen",
+        "Rail",
+        "Reeds"
+      ]
+    },
+    {
+      "part": "Follower",
+      "xyz_m": [
+        -2.693,
+        0.652,
+        0
+      ],
+      "yaw_deg": 95,
+      "scale": [
+        0.9223529411764706,
+        0.9223529411764706,
+        0.9223529411764706
+      ],
+      "nodes": [
+        "FollowerArm",
+        "FollowerBelt",
+        "FollowerCloak",
+        "FollowerEye",
+        "FollowerFace",
+        "FollowerFinger",
+        "FollowerFoot",
+        "FollowerHair",
+        "FollowerHand",
+        "FollowerHead",
+        "FollowerLeg",
+        "FollowerNeck",
+        "FollowerSandals",
+        "FollowerSash",
+        "FollowerSkin",
+        "FollowerSleeve",
+        "FollowerThumb",
+        "FollowerTunic",
+        "FollowerVeil"
+      ]
+    }
+  ],
+  "people": [
+    "Bearer0",
+    "Bearer1",
+    "Follower"
+  ],
+  "camera": {
+    "eye": [
+      -1.736,
+      -9.767,
+      1.294
+    ],
+    "look": [
+      0.515,
+      0.581,
+      1.238
+    ],
+    "lens": 36,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        0.18987908863851322,
+        0.9737389160949396,
+        0.1256123201762472
+      ],
+      "key": [
+        4.946,
+        2.248,
+        0.879
+      ],
+      "sky_fill": [
+        0.617,
+        0.609,
+        0.66
+      ],
+      "horizon": [
+        1.096,
+        0.468,
+        0.233
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.481,
+      "haze": 0.008,
+      "cloud": 0.148,
+      "glare": 0.924,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

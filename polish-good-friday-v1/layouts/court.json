@@ -1,0 +1,214 @@
+{
+  "name": "court",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Plaza",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Awning",
+        "Colonnade",
+        "Gate",
+        "Header",
+        "Knocker",
+        "Lintel",
+        "Plaza",
+        "Rear",
+        "RearEast"
+      ]
+    },
+    {
+      "part": "Bema",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Ledge",
+        "Steps"
+      ]
+    },
+    {
+      "part": "Seat",
+      "xyz_m": [
+        0,
+        0,
+        0.474
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "ChairFrame",
+        "Ferrule",
+        "Finials",
+        "Inset",
+        "Studs"
+      ]
+    },
+    {
+      "part": "Watch",
+      "xyz_m": [
+        3.778,
+        0.177,
+        0
+      ],
+      "yaw_deg": -77,
+      "scale": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "nodes": [
+        "WatchArm",
+        "WatchBelt",
+        "WatchCloak",
+        "WatchEye",
+        "WatchFace",
+        "WatchFinger",
+        "WatchFoot",
+        "WatchHair",
+        "WatchHand",
+        "WatchHead",
+        "WatchHelmet",
+        "WatchLeg",
+        "WatchNeck",
+        "WatchSandals",
+        "WatchSash",
+        "WatchSkin",
+        "WatchSleeve",
+        "WatchThumb",
+        "WatchTunic"
+      ]
+    },
+    {
+      "part": "BronzeBasin",
+      "xyz_m": [
+        -1.066,
+        -0.363,
+        0.474
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Basin",
+        "Stand"
+      ]
+    },
+    {
+      "part": "Screen",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Lattice",
+        "SunScreen"
+      ]
+    },
+    {
+      "part": "Evidence",
+      "xyz_m": [
+        0.88,
+        0.284,
+        0.474
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Roll",
+        "SideTable",
+        "Thread",
+        "Wine"
+      ]
+    }
+  ],
+  "people": [
+    "Watch"
+  ],
+  "camera": {
+    "eye": [
+      2.781,
+      -4.381,
+      1.151
+    ],
+    "look": [
+      0.283,
+      -0.143,
+      0.998
+    ],
+    "lens": 41,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        0.5914272041263973,
+        -0.7348523299227171,
+        0.33197276307912216
+      ],
+      "key": [
+        3.663,
+        2.379,
+        1.323
+      ],
+      "sky_fill": [
+        0.607,
+        0.768,
+        0.899
+      ],
+      "horizon": [
+        0.829,
+        1.228,
+        1.812
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.529,
+      "haze": 0.006,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}

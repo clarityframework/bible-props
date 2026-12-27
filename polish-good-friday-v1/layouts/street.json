@@ -1,0 +1,515 @@
+{
+  "name": "street",
+  "metres_per_unit": 1,
+  "up": "Z",
+  "version": 3,
+  "placement": [
+    {
+      "part": "Street",
+      "xyz_m": [
+        0,
+        0,
+        0
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Bed",
+        "Braid",
+        "Doors",
+        "Frame",
+        "Home0",
+        "Home1",
+        "Home2",
+        "Home3",
+        "Home4",
+        "Home5",
+        "Jars",
+        "Ring",
+        "Step",
+        "Street",
+        "Sunshade",
+        "Ties",
+        "TimberEave",
+        "Upper0",
+        "Upper1",
+        "Upper2",
+        "Upper3",
+        "Upper4",
+        "Upper5"
+      ]
+    },
+    {
+      "part": "Window",
+      "xyz_m": [
+        0,
+        -3.034,
+        -0.331
+      ],
+      "yaw_deg": 0,
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "nodes": [
+        "Beam",
+        "LowWall",
+        "Reveals",
+        "Shutter",
+        "Sill",
+        "WindowJug"
+      ]
+    },
+    {
+      "part": "Line0",
+      "xyz_m": [
+        -2.963,
+        0.134,
+        0
+      ],
+      "yaw_deg": 93,
+      "scale": [
+        1.0170588235294118,
+        1.0170588235294118,
+        1.0170588235294118
+      ],
+      "nodes": [
+        "Line0Arm",
+        "Line0Belt",
+        "Line0Cloak",
+        "Line0Eye",
+        "Line0Face",
+        "Line0Finger",
+        "Line0Foot",
+        "Line0Hair",
+        "Line0Hand",
+        "Line0Head",
+        "Line0Helmet",
+        "Line0Leg",
+        "Line0Neck",
+        "Line0Sandals",
+        "Line0Sash",
+        "Line0Skin",
+        "Line0Sleeve",
+        "Line0Thumb",
+        "Line0Tunic"
+      ]
+    },
+    {
+      "part": "Line1",
+      "xyz_m": [
+        -1.641,
+        0.428,
+        0
+      ],
+      "yaw_deg": 97,
+      "scale": [
+        0.9705882352941176,
+        0.9705882352941176,
+        0.9705882352941176
+      ],
+      "nodes": [
+        "Line1Arm",
+        "Line1Belt",
+        "Line1Cloak",
+        "Line1Eye",
+        "Line1Face",
+        "Line1Finger",
+        "Line1Foot",
+        "Line1Hair",
+        "Line1Hand",
+        "Line1Head",
+        "Line1Leg",
+        "Line1Neck",
+        "Line1Sandals",
+        "Line1Sash",
+        "Line1Skin",
+        "Line1Sleeve",
+        "Line1Thumb",
+        "Line1Tunic",
+        "Line1Veil"
+      ]
+    },
+    {
+      "part": "Line2",
+      "xyz_m": [
+        -0.409,
+        0.076,
+        0
+      ],
+      "yaw_deg": 101,
+      "scale": [
+        1.0241176470588236,
+        1.0241176470588236,
+        1.0241176470588236
+      ],
+      "nodes": [
+        "Line2Arm",
+        "Line2Beard",
+        "Line2Belt",
+        "Line2Cloak",
+        "Line2Eye",
+        "Line2Face",
+        "Line2Finger",
+        "Line2Foot",
+        "Line2Hair",
+        "Line2Hand",
+        "Line2Head",
+        "Line2Leg",
+        "Line2Neck",
+        "Line2Sandals",
+        "Line2Sash",
+        "Line2Skin",
+        "Line2Sleeve",
+        "Line2Thumb",
+        "Line2Tunic"
+      ]
+    },
+    {
+      "part": "Line3",
+      "xyz_m": [
+        0.877,
+        0.218,
+        0
+      ],
+      "yaw_deg": 93,
+      "scale": [
+        1.025294117647059,
+        1.025294117647059,
+        1.025294117647059
+      ],
+      "nodes": [
+        "Line3Arm",
+        "Line3Belt",
+        "Line3Cloak",
+        "Line3Eye",
+        "Line3Face",
+        "Line3Finger",
+        "Line3Foot",
+        "Line3Hair",
+        "Line3Hand",
+        "Line3Head",
+        "Line3Helmet",
+        "Line3Leg",
+        "Line3Neck",
+        "Line3Sandals",
+        "Line3Sash",
+        "Line3Skin",
+        "Line3Sleeve",
+        "Line3Thumb",
+        "Line3Tunic"
+      ]
+    },
+    {
+      "part": "Line4",
+      "xyz_m": [
+        2.183,
+        0.174,
+        0
+      ],
+      "yaw_deg": 97,
+      "scale": [
+        0.9970588235294118,
+        0.9970588235294118,
+        0.9970588235294118
+      ],
+      "nodes": [
+        "Line4Arm",
+        "Line4Belt",
+        "Line4Cloak",
+        "Line4Eye",
+        "Line4Face",
+        "Line4Finger",
+        "Line4Foot",
+        "Line4Hair",
+        "Line4Hand",
+        "Line4Head",
+        "Line4Leg",
+        "Line4Neck",
+        "Line4Sandals",
+        "Line4Sash",
+        "Line4Skin",
+        "Line4Sleeve",
+        "Line4Thumb",
+        "Line4Tunic",
+        "Line4Veil"
+      ]
+    },
+    {
+      "part": "Line5",
+      "xyz_m": [
+        3.457,
+        0.318,
+        0
+      ],
+      "yaw_deg": 101,
+      "scale": [
+        1.0341176470588236,
+        1.0341176470588236,
+        1.0341176470588236
+      ],
+      "nodes": [
+        "Line5Arm",
+        "Line5Belt",
+        "Line5Cloak",
+        "Line5Eye",
+        "Line5Face",
+        "Line5Finger",
+        "Line5Foot",
+        "Line5Hair",
+        "Line5Hand",
+        "Line5Head",
+        "Line5Helmet",
+        "Line5Leg",
+        "Line5Neck",
+        "Line5Sandals",
+        "Line5Sash",
+        "Line5Skin",
+        "Line5Sleeve",
+        "Line5Thumb",
+        "Line5Tunic"
+      ]
+    },
+    {
+      "part": "Edge0",
+      "xyz_m": [
+        -2.391,
+        1.527,
+        0
+      ],
+      "yaw_deg": -53,
+      "scale": [
+        0.8882352941176471,
+        0.8882352941176471,
+        0.8882352941176471
+      ],
+      "nodes": [
+        "Edge0Arm",
+        "Edge0Belt",
+        "Edge0Cloak",
+        "Edge0Eye",
+        "Edge0Face",
+        "Edge0Finger",
+        "Edge0Foot",
+        "Edge0Hair",
+        "Edge0Hand",
+        "Edge0Head",
+        "Edge0Leg",
+        "Edge0Neck",
+        "Edge0Sandals",
+        "Edge0Sash",
+        "Edge0Skin",
+        "Edge0Sleeve",
+        "Edge0Thumb",
+        "Edge0Tunic",
+        "Edge0Veil"
+      ]
+    },
+    {
+      "part": "Edge1",
+      "xyz_m": [
+        -1.431,
+        1.527,
+        0
+      ],
+      "yaw_deg": -25,
+      "scale": [
+        0.9123529411764706,
+        0.9123529411764706,
+        0.9123529411764706
+      ],
+      "nodes": [
+        "Edge1Arm",
+        "Edge1Belt",
+        "Edge1Cloak",
+        "Edge1Eye",
+        "Edge1Face",
+        "Edge1Finger",
+        "Edge1Foot",
+        "Edge1Hair",
+        "Edge1Hand",
+        "Edge1Head",
+        "Edge1Leg",
+        "Edge1Neck",
+        "Edge1Sandals",
+        "Edge1Sash",
+        "Edge1Skin",
+        "Edge1Sleeve",
+        "Edge1Thumb",
+        "Edge1Tunic",
+        "Edge1Veil"
+      ]
+    },
+    {
+      "part": "Edge2",
+      "xyz_m": [
+        0.413,
+        1.527,
+        0
+      ],
+      "yaw_deg": 3,
+      "scale": [
+        0.9364705882352942,
+        0.9364705882352942,
+        0.9364705882352942
+      ],
+      "nodes": [
+        "Edge2Arm",
+        "Edge2Belt",
+        "Edge2Cloak",
+        "Edge2Eye",
+        "Edge2Face",
+        "Edge2Finger",
+        "Edge2Foot",
+        "Edge2Hair",
+        "Edge2Hand",
+        "Edge2Head",
+        "Edge2Leg",
+        "Edge2Neck",
+        "Edge2Sandals",
+        "Edge2Sash",
+        "Edge2Skin",
+        "Edge2Sleeve",
+        "Edge2Thumb",
+        "Edge2Tunic",
+        "Edge2Veil"
+      ]
+    },
+    {
+      "part": "Edge3",
+      "xyz_m": [
+        1.511,
+        1.527,
+        0
+      ],
+      "yaw_deg": 31,
+      "scale": [
+        0.9605882352941176,
+        0.9605882352941176,
+        0.9605882352941176
+      ],
+      "nodes": [
+        "Edge3Arm",
+        "Edge3Belt",
+        "Edge3Cloak",
+        "Edge3Eye",
+        "Edge3Face",
+        "Edge3Finger",
+        "Edge3Foot",
+        "Edge3Hair",
+        "Edge3Hand",
+        "Edge3Head",
+        "Edge3Leg",
+        "Edge3Neck",
+        "Edge3Sandals",
+        "Edge3Sash",
+        "Edge3Skin",
+        "Edge3Sleeve",
+        "Edge3Thumb",
+        "Edge3Tunic",
+        "Edge3Veil"
+      ]
+    },
+    {
+      "part": "Edge4",
+      "xyz_m": [
+        3.582,
+        1.527,
+        0
+      ],
+      "yaw_deg": 59,
+      "scale": [
+        0.9847058823529412,
+        0.9847058823529412,
+        0.9847058823529412
+      ],
+      "nodes": [
+        "Edge4Arm",
+        "Edge4Belt",
+        "Edge4Cloak",
+        "Edge4Eye",
+        "Edge4Face",
+        "Edge4Finger",
+        "Edge4Foot",
+        "Edge4Hair",
+        "Edge4Hand",
+        "Edge4Head",
+        "Edge4Leg",
+        "Edge4Neck",
+        "Edge4Sandals",
+        "Edge4Sash",
+        "Edge4Skin",
+        "Edge4Sleeve",
+        "Edge4Thumb",
+        "Edge4Tunic",
+        "Edge4Veil"
+      ]
+    }
+  ],
+  "people": [
+    "Line0",
+    "Line1",
+    "Line2",
+    "Line3",
+    "Line4",
+    "Line5",
+    "Edge0",
+    "Edge1",
+    "Edge2",
+    "Edge3",
+    "Edge4"
+  ],
+  "camera": {
+    "eye": [
+      -0.516,
+      -4.498,
+      2.986
+    ],
+    "look": [
+      0.122,
+      0.328,
+      0.938
+    ],
+    "lens": 23,
+    "sensor_width": 36
+  },
+  "lamps": [],
+  "lighting": [
+    {
+      "sun": [
+        0.6837170251476893,
+        -0.2862241507845252,
+        0.6712724968527098
+      ],
+      "key": [
+        3.144,
+        2.751,
+        2.143
+      ],
+      "sky_fill": [
+        0.646,
+        0.809,
+        1.063
+      ],
+      "horizon": [
+        0.839,
+        1.135,
+        1.683
+      ],
+      "oil": 1,
+      "ember": 0,
+      "glow": 0,
+      "exposure": 0.482,
+      "haze": 0.009,
+      "cloud": 0,
+      "glare": 0,
+      "seconds": 3.5,
+      "edition": 3
+    }
+  ]
+}
