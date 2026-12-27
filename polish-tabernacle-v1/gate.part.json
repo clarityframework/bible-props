@@ -1,0 +1,58 @@
+{
+  "name": "gate",
+  "kind": "place",
+  "ja": "釉薬の門を抜ける列",
+  "words": [
+    "釉薬の門を抜ける列",
+    "gate"
+  ],
+  "module": "scenes.py",
+  "call": "make('gate')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    322.0,
+    104.0,
+    11.632000923156738
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.741,
+      -6.048,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -3.01,
+        -13.412,
+        1.459
+      ],
+      "look": [
+        0.411,
+        0,
+        4.269
+      ],
+      "lens": 21,
+      "hour": "day",
+      "says": "釉薬の門を抜ける列"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.4357440002659676,
+      -0.7861029855528102,
+      0.4383711467890774
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/gate.glb, procedural forms. MIT licence."
+}

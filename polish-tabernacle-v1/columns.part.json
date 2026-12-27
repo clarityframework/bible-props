@@ -1,0 +1,58 @@
+{
+  "name": "columns",
+  "kind": "place",
+  "ja": "柱の広間と遠い高座",
+  "words": [
+    "柱の広間と遠い高座",
+    "columns"
+  ],
+  "module": "scenes.py",
+  "call": "make('columns')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    22.0,
+    30.0,
+    10.174026489257812
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.412,
+      2.176,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.014,
+        -1.883,
+        1.42
+      ],
+      "look": [
+        0.342,
+        11.71,
+        3.416
+      ],
+      "lens": 26,
+      "hour": "day",
+      "says": "柱の広間と遠い高座"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.8876159753616067,
+      -0.07765633540864632,
+      0.45399049973954675
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/columns.glb, procedural forms. MIT licence."
+}

@@ -1,0 +1,58 @@
+{
+  "name": "camp",
+  "kind": "place",
+  "ja": "荒れ野の天幕と囲い",
+  "words": [
+    "荒れ野の天幕と囲い",
+    "camp"
+  ],
+  "module": "scenes.py",
+  "call": "make('camp')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    340.0,
+    145.0,
+    10.682029724121094
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0,
+      -6.03,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        22.138,
+        -24.316,
+        13.784
+      ],
+      "look": [
+        0.467,
+        15.98,
+        1.132
+      ],
+      "lens": 33,
+      "hour": "day",
+      "says": "荒れ野の天幕と囲い"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.6694681293040762,
+      0.7179166742244495,
+      0.1908089953765448
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "背景の山の歩行"
+  ],
+  "from": "assets/camp.glb, procedural forms. MIT licence."
+}
