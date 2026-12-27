@@ -1,0 +1,7 @@
+scene,moved,fixed,first_crossing_within_mm
+study,quill,writer,0.15674
+study,stool,writer,0.04907
+cell,quill,writer,0.15674
+cell,stool,writer,0.04907
+workshop,lifted-sheet,printer,0.16479
+parcel,bundle,packer,0.21094

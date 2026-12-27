@@ -1,0 +1,204 @@
+{
+  "name": "kitchen",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "walls",
+      "role": "architecture",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "board",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.69,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "reader-folio",
+      "role": "prop",
+      "at": [
+        -0.057,
+        0.597,
+        0.781
+      ],
+      "yaw_deg": -4,
+      "scale": 1.0
+    },
+    {
+      "name": "candlestick",
+      "role": "prop",
+      "at": [
+        0.639,
+        0.619,
+        0.781
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "wick",
+      "role": "fire",
+      "at": [
+        0.639,
+        0.619,
+        1.149
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "food",
+      "role": "prop",
+      "at": [
+        -0.493,
+        0.875,
+        0.781
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "hearth",
+      "role": "prop",
+      "at": [
+        -1.373,
+        2.448,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "pitcher",
+      "role": "prop",
+      "at": [
+        0.718,
+        0.916,
+        0.781
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "reader",
+      "role": "person",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 0.99
+    },
+    {
+      "name": "listener0",
+      "role": "person",
+      "at": [
+        0.944,
+        1.537,
+        0.0
+      ],
+      "yaw_deg": 153,
+      "scale": 1.027
+    },
+    {
+      "name": "listener1",
+      "role": "person",
+      "at": [
+        -0.161,
+        1.528,
+        0.0
+      ],
+      "yaw_deg": -170,
+      "scale": 0.709
+    },
+    {
+      "name": "listener2",
+      "role": "person",
+      "at": [
+        -1.433,
+        0.202,
+        0.0
+      ],
+      "yaw_deg": -89,
+      "scale": 0.946
+    }
+  ],
+  "camera": {
+    "eye": [
+      2.415,
+      -2.117,
+      1.584
+    ],
+    "look": [
+      -0.158,
+      0.825,
+      1.185
+    ],
+    "lens": 31
+  },
+  "sky": "supper",
+  "light": {
+    "sun": [
+      -0.958349775772093,
+      -0.23894343561846604,
+      0.15643446504023087
+    ],
+    "lamps": [
+      [
+        0.639,
+        0.619,
+        1.1892
+      ]
+    ],
+    "key": [
+      0.421,
+      0.249,
+      0.149
+    ],
+    "fill": [
+      0.18,
+      0.199,
+      0.229
+    ],
+    "strength": 0.569
+  },
+  "haze": 0.013,
+  "stand": [
+    [
+      1.16,
+      -0.216,
+      156
+    ]
+  ]
+}

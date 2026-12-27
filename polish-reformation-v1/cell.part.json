@@ -1,0 +1,58 @@
+{
+  "name": "cell",
+  "kind": "place",
+  "ja": "格子の下での筆記",
+  "words": [
+    "格子の下での筆記",
+    "cell"
+  ],
+  "module": "scenes.py",
+  "call": "make('cell')",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.411,
+      1.076,
+      180
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.526,
+        -0.304,
+        1.432
+      ],
+      "look": [
+        -0.376,
+        0.502,
+        1.087
+      ],
+      "lens": 37,
+      "hour": "day",
+      "says": "格子の下での筆記"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.9775517396441024,
+      0.034136858966368124,
+      0.20791169081775934
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "年代を確定する用途"
+  ],
+  "from": "assets/cell.glb, procedural forms. MIT licence."
+}

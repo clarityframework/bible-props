@@ -1,0 +1,215 @@
+{
+  "name": "study",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "walls",
+      "role": "architecture",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "desk",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.817,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "stool",
+      "role": "prop",
+      "at": [
+        0.0,
+        -0.066,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "folio",
+      "role": "prop",
+      "at": [
+        -0.341,
+        0.761,
+        0.751
+      ],
+      "yaw_deg": 7,
+      "scale": 1.0
+    },
+    {
+      "name": "candlestick",
+      "role": "prop",
+      "at": [
+        -0.551,
+        1.111,
+        0.751
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "wick",
+      "role": "fire",
+      "at": [
+        -0.551,
+        1.111,
+        1.119
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "leaf",
+      "role": "prop",
+      "at": [
+        0.158,
+        0.622,
+        0.751
+      ],
+      "yaw_deg": -4,
+      "scale": 1.0
+    },
+    {
+      "name": "quill",
+      "role": "prop",
+      "at": [
+        0.01,
+        0.52455,
+        0.7524
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "inkpot",
+      "role": "prop",
+      "at": [
+        0.522,
+        0.693,
+        0.751
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "writer",
+      "role": "person",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1
+    },
+    {
+      "name": "books",
+      "role": "prop",
+      "at": [
+        0.555,
+        0.996,
+        0.751
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "register",
+      "role": "prop",
+      "at": [
+        -0.671,
+        0.586,
+        0.751
+      ],
+      "yaw_deg": -8,
+      "scale": 1.0
+    },
+    {
+      "name": "wax-pot",
+      "role": "prop",
+      "at": [
+        0.464,
+        0.485,
+        0.751
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    }
+  ],
+  "camera": {
+    "eye": [
+      -1.051,
+      -0.306,
+      1.794
+    ],
+    "look": [
+      -0.149,
+      0.618,
+      0.827
+    ],
+    "lens": 38
+  },
+  "sky": "candle",
+  "light": {
+    "sun": [
+      -0.9487397904213919,
+      -0.06634234890812242,
+      0.3090169943749474
+    ],
+    "lamps": [
+      [
+        -0.551,
+        1.111,
+        1.1592
+      ]
+    ],
+    "key": [
+      0.164,
+      0.246,
+      0.481
+    ],
+    "fill": [
+      0.142,
+      0.162,
+      0.246
+    ],
+    "strength": 0.232
+  },
+  "haze": 0.006,
+  "stand": [
+    [
+      -1.14,
+      0.24,
+      90
+    ]
+  ]
+}

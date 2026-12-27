@@ -1,0 +1,132 @@
+{
+  "name": "door",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    11.0,
+    10.0,
+    4.266373157501221
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "church",
+      "role": "architecture",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "notice",
+      "role": "prop",
+      "at": [
+        0.36,
+        0.893,
+        1.514
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "reader0",
+      "role": "person",
+      "at": [
+        -1.46,
+        -0.43,
+        0.0
+      ],
+      "yaw_deg": -36,
+      "scale": 0.988
+    },
+    {
+      "name": "reader1",
+      "role": "person",
+      "at": [
+        -0.478,
+        -0.123,
+        0.0
+      ],
+      "yaw_deg": -29,
+      "scale": 1.03
+    },
+    {
+      "name": "reader2",
+      "role": "person",
+      "at": [
+        0.791,
+        -0.816,
+        0.0
+      ],
+      "yaw_deg": 15,
+      "scale": 0.947
+    },
+    {
+      "name": "reader3",
+      "role": "person",
+      "at": [
+        1.736,
+        -0.151,
+        0.0
+      ],
+      "yaw_deg": 34,
+      "scale": 0.973
+    }
+  ],
+  "camera": {
+    "eye": [
+      -0.572,
+      -3.972,
+      1.419
+    ],
+    "look": [
+      0.13,
+      0.72,
+      1.623
+    ],
+    "lens": 32
+  },
+  "sky": "afternoon",
+  "light": {
+    "sun": [
+      -0.5963597219149837,
+      -0.5758978892003679,
+      0.5591929034707469
+    ],
+    "lamps": [],
+    "key": [
+      1.317,
+      1.05,
+      0.79
+    ],
+    "fill": [
+      0.437,
+      0.479,
+      0.583
+    ],
+    "strength": 0.25
+  },
+  "haze": 0.011,
+  "stand": [
+    [
+      -1.78,
+      -1.939,
+      90
+    ]
+  ]
+}

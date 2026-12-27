@@ -1,0 +1,154 @@
+{
+  "name": "workshop",
+  "version": 3,
+  "unit": "m",
+  "up": "Z",
+  "front": "+Y",
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "items": [
+    {
+      "name": "floor",
+      "role": "ground",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "walls",
+      "role": "architecture",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "bed",
+      "role": "prop",
+      "at": [
+        0.0,
+        1.051,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "screw-press",
+      "role": "prop",
+      "at": [
+        0.0,
+        1.105,
+        0.803
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "type",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.645,
+        0.803
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "lifted-sheet",
+      "role": "prop",
+      "at": [
+        0.0,
+        0.82997,
+        0.877
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "line",
+      "role": "rack",
+      "at": [
+        0.0,
+        2.296,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "stack",
+      "role": "prop",
+      "at": [
+        -0.476,
+        0.626,
+        0.803
+      ],
+      "yaw_deg": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "printer",
+      "role": "person",
+      "at": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0,
+      "scale": 1
+    }
+  ],
+  "camera": {
+    "eye": [
+      -2.116,
+      -1.031,
+      1.49
+    ],
+    "look": [
+      0.084,
+      0.73,
+      1.243
+    ],
+    "lens": 29
+  },
+  "sky": "window",
+  "light": {
+    "sun": [
+      -0.9549941735309524,
+      -0.050049123863000956,
+      0.29237170472273677
+    ],
+    "lamps": [],
+    "key": [
+      2.317,
+      1.632,
+      1.181
+    ],
+    "fill": [
+      0.413,
+      0.47,
+      0.625
+    ],
+    "strength": 0.4
+  },
+  "haze": 0.017,
+  "stand": [
+    [
+      -1.326,
+      0.284,
+      0
+    ]
+  ]
+}

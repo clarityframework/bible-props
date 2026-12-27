@@ -1,0 +1,58 @@
+{
+  "name": "workshop",
+  "kind": "place",
+  "ja": "版から紙をはがす",
+  "words": [
+    "版から紙をはがす",
+    "workshop"
+  ],
+  "module": "scenes.py",
+  "call": "make('workshop')",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.326,
+      0.284,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.116,
+        -1.031,
+        1.49
+      ],
+      "look": [
+        0.084,
+        0.73,
+        1.243
+      ],
+      "lens": 29,
+      "hour": "day",
+      "says": "版から紙をはがす"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.9549941735309524,
+      -0.050049123863000956,
+      0.29237170472273677
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "年代を確定する用途"
+  ],
+  "from": "assets/workshop.glb, procedural forms. MIT licence."
+}

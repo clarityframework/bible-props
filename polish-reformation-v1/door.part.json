@@ -1,0 +1,58 @@
+{
+  "name": "door",
+  "kind": "place",
+  "ja": "戸口で掲示を読む",
+  "words": [
+    "戸口で掲示を読む",
+    "door"
+  ],
+  "module": "scenes.py",
+  "call": "make('door')",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    11.0,
+    10.0,
+    4.266373157501221
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.78,
+      -1.939,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.572,
+        -3.972,
+        1.419
+      ],
+      "look": [
+        0.13,
+        0.72,
+        1.623
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "戸口で掲示を読む"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.5963597219149837,
+      -0.5758978892003679,
+      0.5591929034707469
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実在の遺構の測量",
+    "年代を確定する用途"
+  ],
+  "from": "assets/door.glb, procedural forms. MIT licence."
+}

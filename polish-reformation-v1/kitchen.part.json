@@ -1,0 +1,64 @@
+{
+  "name": "kitchen",
+  "kind": "place",
+  "ja": "食卓の朗読",
+  "words": [
+    "食卓の朗読",
+    "kitchen"
+  ],
+  "module": "scenes.py",
+  "call": "make('kitchen')",
+  "world": "medieval",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    6.800000190734863,
+    7.0,
+    3.7200000286102295
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      1.16,
+      -0.216,
+      156
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.415,
+        -2.117,
+        1.584
+      ],
+      "look": [
+        -0.158,
+        0.825,
+        1.185
+      ],
+      "lens": 31,
+      "hour": "night",
+      "says": "食卓の朗読"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.958349775772093,
+      -0.23894343561846604,
+      0.15643446504023087
+    ],
+    "lamps": [
+      [
+        0.639,
+        0.619,
+        1.1892
+      ]
+    ]
+  },
+  "never": [
+    "実在の遺構の測量",
+    "年代を確定する用途"
+  ],
+  "from": "assets/kitchen.glb, procedural forms. MIT licence."
+}
