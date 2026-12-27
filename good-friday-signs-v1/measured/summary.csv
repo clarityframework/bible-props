@@ -1,0 +1,7 @@
+name,frames,peak_transition_pct,peak_saturated_red_pct,global_reversals,peak_step,code_max_drop_pct,sky_code_max_drop_pct,floor_code_max_drop_pct,linear_max_drop_pct,sky_linear_max_drop_pct,floor_linear_max_drop_pct,input_drop_pct
+whole,168,0.28784,0.00452,0,0.0001644,,,,,,,
+threads,168,1.25084,0.13503,0,0.0009426,,,,,,,
+noon,2880,0.0,0.00693,0,0.0009356,1.357054,1.308086,1.445187,2.634326,2.652229,2.813235,2.358541
+split,144,2.3552,0.0003,0,0.0005472,,,,,,,
+fixed,144,0.7707,0.02924,0,0.0004021,,,,,,,
+moving,144,6.07066,0.14618,0,0.000762,,,,,,,

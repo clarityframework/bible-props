@@ -1,0 +1,63 @@
+{
+  "name": "noon",
+  "kind": "sky",
+  "ja": "三段階の日中の暗がり",
+  "words": [
+    "空",
+    "光",
+    "影",
+    "灯",
+    "昼",
+    "darkness",
+    "noon",
+    "sky"
+  ],
+  "module": "movie.py",
+  "call": "evaluate(name='noon', t=0.0, level=2, seed=87)",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    552.0,
+    160.39299535751343,
+    38.4732232093811
+  ],
+  "views": [
+    {
+      "eye": [
+        1.31,
+        -4.9,
+        1.195
+      ],
+      "look": [
+        0.425,
+        2.5,
+        1.165
+      ],
+      "lens": 32.0,
+      "hour": "day",
+      "says": "三段階の日中の暗がり"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.5894784008965479,
+      -0.4169943671936995,
+      0.6918315637531832
+    ],
+    "lamps": [
+      [
+        1.592,
+        -2.0,
+        1.2610000000000001
+      ]
+    ]
+  },
+  "never": [
+    "現存建物の実測復元や人体の接写に使わない",
+    "動いている座面に人を固定しない",
+    "時間を短縮せず再編集時は明滅を再計測する"
+  ],
+  "from": "Procedural set and deterministic motion. Repository terms. See notes/gateway.md."
+}

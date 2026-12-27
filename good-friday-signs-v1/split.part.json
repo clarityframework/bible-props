@@ -1,0 +1,56 @@
+{
+  "name": "split",
+  "kind": "act",
+  "ja": "石灰岩の破断と砂ぼこり",
+  "words": [
+    "岩",
+    "小石",
+    "亀裂",
+    "土ぼこり",
+    "rock",
+    "dust",
+    "fracture"
+  ],
+  "module": "movie.py",
+  "call": "evaluate(name='split', t=0.0, level=2, seed=87)",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    70.0,
+    41.461727142333984,
+    22.85965919494629
+  ],
+  "views": [
+    {
+      "eye": [
+        2.31,
+        -6.74,
+        1.31
+      ],
+      "look": [
+        0.14,
+        0.14,
+        1.207
+      ],
+      "lens": 37.0,
+      "hour": "day",
+      "says": "石灰岩の破断と砂ぼこり"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6952301756939352,
+      -0.5439603132901998,
+      0.4698533604964507
+    ],
+    "lamps": []
+  },
+  "never": [
+    "現存建物の実測復元や人体の接写に使わない",
+    "動いている座面に人を固定しない",
+    "時間を短縮せず再編集時は明滅を再計測する"
+  ],
+  "from": "Procedural set and deterministic motion. Repository terms. See notes/gateway.md."
+}

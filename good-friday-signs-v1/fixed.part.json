@@ -1,0 +1,64 @@
+{
+  "name": "fixed",
+  "kind": "act",
+  "ja": "室内の揺れと固定カメラ",
+  "words": [
+    "灯",
+    "水がめ",
+    "人",
+    "椅子",
+    "固定",
+    "lamp",
+    "water",
+    "tremor",
+    "locked"
+  ],
+  "module": "movie.py",
+  "call": "evaluate(name='fixed', t=0.0, level=2, seed=87)",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    12.0,
+    11.380094528198242,
+    4.799999952316284
+  ],
+  "views": [
+    {
+      "eye": [
+        0,
+        -4.251,
+        2.13
+      ],
+      "look": [
+        0.015,
+        0,
+        0.884
+      ],
+      "lens": 38.0,
+      "hour": "day",
+      "says": "室内の揺れと固定カメラ"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.6227718880711058,
+      -0.6728006547028568,
+      0.39936756811208035
+    ],
+    "lamps": [
+      [
+        -0.754,
+        -0.173,
+        1.4309999999999998
+      ]
+    ]
+  },
+  "never": [
+    "現存建物の実測復元や人体の接写に使わない",
+    "動いている座面に人を固定しない",
+    "時間を短縮せず再編集時は明滅を再計測する"
+  ],
+  "from": "Procedural set and deterministic motion. Repository terms. See notes/gateway.md."
+}
