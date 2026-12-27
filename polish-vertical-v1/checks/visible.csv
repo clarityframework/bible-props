@@ -1,0 +1,184 @@
+scene,node,source,visible_pixels
+tomb,stone.Inner jamb.000,chamber.glb,654348
+tomb,stone.West.001,chamber.glb,0
+tomb,stone.South.002,chamber.glb,0
+tomb,stone.Floor.003,chamber.glb,282462
+tomb,stone.Ceiling.004,chamber.glb,118261
+tomb,stone.Step.005,chamber.glb,15
+tomb,stone.Spandrel.006,chamber.glb,138763
+tomb,stone.Arcosolium.007,chamber.glb,0
+tomb,stone.Recess.008,chamber.glb,0
+tomb,stone.Bench.009,chamber.glb,197348
+tomb,stone.Sill.010,chamber.glb,95270
+tomb,stone.Linen.011,chamber.glb,126497
+tomb,Scarp.012,garden.glb,790
+tomb,Wheel.013,garden.glb,0
+tomb,Reveal.014,garden.glb,192311
+tomb,Channel.015,garden.glb,12840
+tomb,Apron.016,garden.glb,15433
+tomb,Lip.017,garden.glb,180
+tomb,Runner.018,garden.glb,1476
+tomb,Outcrop.019,garden.glb,0
+tomb,Returns.020,garden.glb,0
+tomb,ground.021,garden.glb,0
+tomb,east.022,garden.glb,16772
+tomb,west.023,garden.glb,4091
+tomb,north.024,garden.glb,893
+tomb,south.025,garden.glb,0
+tomb,Enclosure.026,garden.glb,4286
+tomb,olive.027,garden.glb,1537
+tomb,robe.Tunic.028,wool.glb,10642
+tomb,robe.Neckline.029,wool.glb,10
+tomb,robe.Turn.030,wool.glb,168
+tomb,robe.Belt.031,wool.glb,164
+tomb,robe.Soles.032,wool.glb,0
+tomb,robe.Straps.033,wool.glb,123
+tomb,robe.Sleeves.034,wool.glb,5027
+tomb,robe.FoldedWool.035,wool.glb,9033
+tomb,robe.Tufts.036,wool.glb,129
+tomb,robe.Tassels.037,wool.glb,38
+tomb,robe.Knot.038,wool.glb,8
+tomb,robe.Cap.039,wool.glb,333
+tomb,robe.Kerchief.040,wool.glb,1532
+tomb,robe.RolledHem.041,wool.glb,186
+tomb,robe.Cord.042,wool.glb,416
+tomb,Body.torso.043,assemble.build wool,0
+tomb,Body.leg.044,assemble.build wool,951
+tomb,Body.foot.045,assemble.build wool,512
+tomb,Body.head.046,assemble.build wool,167
+tomb,Body.neck.047,assemble.build wool,90
+tomb,Body.arm.048,assemble.build wool,0
+tomb,Body.hand.049,assemble.build wool,449
+tomb,Body.beard.050,assemble.build wool,39
+storm,wharf.quay.000,quay.glb,10584
+storm,wharf.mooring-stones.001,quay.glb,17389
+storm,wharf.round-turn.002,quay.glb,2931
+storm,wharf.hawser.003,quay.glb,14201
+storm,wharf.end-of-rope.004,quay.glb,1094
+storm,wharf.pier.005,quay.glb,1
+storm,wharf.paving.006,quay.glb,262848
+storm,vessel.lining.007,trader.glb storm 2s,408
+storm,vessel.strakes.008,trader.glb storm 2s,26
+storm,vessel.strakes.009,trader.glb storm 2s,1973
+storm,vessel.wale.010,trader.glb storm 2s,912
+storm,vessel.stem.011,trader.glb storm 2s,35
+storm,vessel.keel.012,trader.glb storm 2s,0
+storm,vessel.bow-mark.013,trader.glb storm 2s,17
+storm,vessel.iris.014,trader.glb storm 2s,6
+storm,vessel.bow-binding.015,trader.glb storm 2s,10
+storm,vessel.horse-stem.016,trader.glb storm 2s,110
+storm,vessel.ears.017,trader.glb storm 2s,2
+storm,vessel.amphorae.018,trader.glb storm 2s,39
+storm,vessel.handles.019,trader.glb storm 2s,20
+storm,vessel.steering-sweep.020,trader.glb storm 2s,24
+storm,vessel.tiller.021,trader.glb storm 2s,7
+storm,vessel.mast.022,trader.glb storm 2s,371
+storm,vessel.mast.023,trader.glb storm 2s,0
+storm,vessel.shrouds.024,trader.glb storm 2s,140
+storm,vessel.deadeyes.025,trader.glb storm 2s,15
+storm,vessel.stay.026,trader.glb storm 2s,174
+storm,vessel.yard.027,trader.glb storm 2s,55
+storm,vessel.yard.028,trader.glb storm 2s,4
+storm,vessel.lifts.029,trader.glb storm 2s,12
+storm,vessel.binding.030,trader.glb storm 2s,2
+storm,vessel.hawser.031,trader.glb storm 2s,0
+storm,vessel.sail.032,trader.glb storm 2s,1668
+storm,vessel.brails.033,trader.glb storm 2s,80
+storm,vessel.reef-points.034,trader.glb storm 2s,6
+storm,vessel.sheet.035,trader.glb storm 2s,47
+storm,vessel.edge.036,trader.glb storm 2s,106
+storm,vessel.lower-rope.037,trader.glb storm 2s,15
+storm,vessel.deck.038,trader.glb storm 2s,4
+storm,vessel.locker.039,trader.glb storm 2s,0
+storm,vessel.rowlocks.040,trader.glb storm 2s,20
+storm,vessel.paddle.041,trader.glb storm 2s,0
+storm,vessel.frames.042,trader.glb storm 2s,143
+storm,water.043,sea.hpp storm 2s + steep fronts,515986
+storm,robe.Tunic.044,linen.glb,3188
+storm,robe.Neckline.045,linen.glb,0
+storm,robe.Turn.046,linen.glb,7
+storm,robe.Turn.047,linen.glb,0
+storm,robe.Soles.048,linen.glb,395
+storm,robe.Straps.049,linen.glb,97
+storm,robe.Sleeves.050,linen.glb,4194
+storm,robe.Kilt.051,linen.glb,5527
+storm,robe.Pleats.052,linen.glb,0
+storm,robe.Binding.053,linen.glb,319
+storm,robe.Join.054,linen.glb,0
+storm,robe.Cap.055,linen.glb,526
+storm,robe.Kerchief.056,linen.glb,1093
+storm,robe.RolledHem.057,linen.glb,88
+storm,robe.Cord.058,linen.glb,236
+storm,Body.torso.059,assemble.build linen,0
+storm,Body.leg.060,assemble.build linen,2273
+storm,Body.foot.061,assemble.build linen,353
+storm,Body.head.062,assemble.build linen,0
+storm,Body.neck.063,assemble.build linen,0
+storm,Body.arm.064,assemble.build linen,0
+storm,Body.hand.065,assemble.build linen,210
+candle,room.peg.000,cell.glb,746
+candle,room.knocker.001,cell.glb,0
+candle,room.mattress.002,cell.glb,0
+candle,room.blanket.003,cell.glb,22384
+candle,room.furniture-post.004,cell.glb,39027
+candle,room.binding.005,cell.glb,1938
+candle,room.edge.006,cell.glb,0
+candle,room.leaves.007,cell.glb,10417
+candle,room.text.008,cell.glb,4939
+candle,room.text.009,cell.glb,4781
+candle,room.base.010,cell.glb,4491
+candle,room.loop.011,cell.glb,481
+candle,room.wax.012,cell.glb,2841
+candle,room.drip.013,cell.glb,254
+candle,room.pillow.014,cell.glb,10366
+candle,room.planks.015,cell.glb,167263
+candle,room.floor.016,cell.glb,0
+candle,room.lime.017,cell.glb,575662
+candle,room.tie.018,cell.glb,107296
+candle,room.stud.019,cell.glb,193424
+candle,room.window-wall.020,cell.glb,0
+candle,room.spandrel.021,cell.glb,0
+candle,room.jamb.022,cell.glb,0
+candle,room.sill.023,cell.glb,0
+candle,room.mullion.024,cell.glb,0
+candle,room.transom.025,cell.glb,0
+candle,room.lead.026,cell.glb,0
+candle,room.beam.027,cell.glb,199535
+candle,room.ceiling.028,cell.glb,134396
+candle,room.brace.029,cell.glb,40098
+candle,room.skirting.030,cell.glb,0
+candle,room.door.031,cell.glb,0
+candle,room.frame.032,cell.glb,0
+candle,room.hinge.033,cell.glb,0
+candle,room.cot.034,cell.glb,5805
+candle,room.board.035,cell.glb,91286
+candle,room.rail.036,cell.glb,11684
+candle,room.back.037,cell.glb,267268
+candle,room.stool.038,cell.glb,0
+candle,candle.coal.039,tapers.glb,0
+candle,Flame.040,tapers.glb,258
+candle,robe.Tunic.041,black_monk_down.glb,83368
+candle,robe.Neckline.042,black_monk_down.glb,0
+candle,robe.Turn.043,black_monk_down.glb,773
+candle,robe.Belt.044,black_monk_down.glb,916
+candle,robe.Buckle.045,black_monk_down.glb,74
+candle,robe.Panel.046,black_monk_down.glb,13971
+candle,robe.Hose.047,black_monk_down.glb,0
+candle,robe.Soles.048,black_monk_down.glb,1643
+candle,robe.Heel.049,black_monk_down.glb,0
+candle,robe.BootRim.050,black_monk_down.glb,0
+candle,robe.Shoes.051,black_monk_down.glb,4527
+candle,robe.Welt.052,black_monk_down.glb,202
+candle,robe.Sleeves.053,black_monk_down.glb,25487
+candle,robe.Cowl.054,black_monk_down.glb,26332
+candle,robe.Cowl.055,black_monk_down.glb,1306
+candle,robe.HoodFold.056,black_monk_down.glb,3542
+candle,robe.Facing.057,black_monk_down.glb,237
+candle,Body.torso.058,assemble.build black_monk_down,0
+candle,Body.leg.059,assemble.build black_monk_down,0
+candle,Body.foot.060,assemble.build black_monk_down,575
+candle,Body.head.061,assemble.build black_monk_down,4894
+candle,Body.hair.062,assemble.build black_monk_down,6217
+candle,Body.neck.063,assemble.build black_monk_down,1
+candle,Body.arm.064,assemble.build black_monk_down,0
+candle,Body.hand.065,assemble.build black_monk_down,2895

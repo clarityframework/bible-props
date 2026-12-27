@@ -1,0 +1,58 @@
+{
+  "name": "upright-candle",
+  "kind": "act",
+  "ja": "一灯の小部屋",
+  "words": [
+    "ろうそく",
+    "灯",
+    "机",
+    "本",
+    "修道士",
+    "flame",
+    "cell",
+    "book"
+  ],
+  "module": "stage.py",
+  "call": "make('candle')",
+  "world": "medieval",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    4.294500350952148,
+    10.133000373840332,
+    3.4509999752044678
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.37,
+        -0.97,
+        1.34
+      ],
+      "look": [
+        -0.661,
+        0.658,
+        1.32
+      ],
+      "lens": 38,
+      "hour": "night",
+      "says": "一灯の小部屋"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        -0.6500049829483032,
+        0.7650014162063599,
+        1.1029959688186646
+      ]
+    ]
+  },
+  "never": [
+    "個別の遺構の同定",
+    "無人の場所への人物追加",
+    "16世紀より前の室内"
+  ],
+  "from": "使った部品.csv and 資料.md. New code MIT. Source terms apply to the models."
+}

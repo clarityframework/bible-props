@@ -1,0 +1,56 @@
+{
+  "name": "upright-storm",
+  "kind": "act",
+  "ja": "波間の小さな商船",
+  "words": [
+    "波",
+    "商船",
+    "嵐",
+    "岸",
+    "sea",
+    "storm",
+    "ship"
+  ],
+  "module": "stage.py",
+  "call": "make('storm')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    184.0,
+    151.53400001525878,
+    16.54836498737335
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.08,
+        9.62,
+        5.64
+      ],
+      "look": [
+        -0.25,
+        -5,
+        8.31
+      ],
+      "lens": 30.0,
+      "hour": "day",
+      "says": "波間の小さな商船"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.37588772941824206,
+      -0.890260411780047,
+      0.2571863411809025
+    ],
+    "lamps": []
+  },
+  "never": [
+    "個別の遺構の同定",
+    "無人の場所への人物追加",
+    "実際の気象の記録"
+  ],
+  "from": "使った部品.csv and 資料.md. New code MIT. Source terms apply to the models."
+}

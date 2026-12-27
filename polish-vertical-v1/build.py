@@ -66,6 +66,18 @@ def rebuild(key, base, rev=1):
     if key == "tomb":
         p = base / "garden-tomb-1c-v1" / "scenes"
         for n, m, v, f in decode(p / "chamber.glb"):
+            if rev >= 3 and n == "Spandrel":
+                # Connect the east slab to the arch surround across the full reveal.
+                from scipy.sparse import csr_matrix
+                from scipy.sparse.csgraph import connected_components
+
+                edges = csr_matrix(
+                    (np.ones(f.size), (f.ravel(), np.roll(f, -1, axis=1).ravel())),
+                    shape=(len(v), len(v)),
+                )
+                _, group = connected_components(edges, directed=False)
+                east = group == group[v[:, 0].argmax()]
+                v[east, 0] -= 0.045 * np.clip((-0.52 - v[east, 0]) / 0.295, 0, 1)
             if n not in ["Lamp", "Oil", "Wick", "Flame"]:
                 put("stone." + n, m, v, f, "chamber.glb")
         choose = [
@@ -86,7 +98,7 @@ def rebuild(key, base, rev=1):
         for n, m, v, f in decode(p / "garden.glb", only=choose):
             if n == "Wheel":
                 v[:, :3] -= [0.1505, -1.36, 0.65]
-                motion = action.keys(p / "garden.glb")
+                motion = action.keys(p / "garden.glb", rev)
             if n == "Path":
                 z = height(v, f, x, y)
                 q = v[f, :3].mean(1)
@@ -156,7 +168,7 @@ def rebuild(key, base, rev=1):
             v[:, :3] += offset
             if n == "emitter":
                 pivot = v[v[:, 2] < v[:, 2].min() + 0.00005, :3].mean(0)
-                motion = action.flicker(pivot)
+                motion = action.flicker(pivot, rev)
                 lamps = [(pivot + [0, 0, 0.026]).tolist()]
                 v[:, :3] -= pivot
                 n = "Flame"

@@ -1,0 +1,56 @@
+{
+  "name": "upright-tomb",
+  "kind": "act",
+  "ja": "岩窟墓の内から朝日を見る",
+  "words": [
+    "墓",
+    "朝",
+    "入口",
+    "岩",
+    "tomb",
+    "rolling stone",
+    "dawn"
+  ],
+  "module": "stage.py",
+  "call": "make('tomb')",
+  "world": "bible",
+  "hours": [
+    "dawn"
+  ],
+  "size_m": [
+    46.290000915527344,
+    62.0,
+    4.40118932723999
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.78,
+        -0.28,
+        0.222
+      ],
+      "look": [
+        0.09,
+        0.036,
+        0.64
+      ],
+      "lens": 36.0,
+      "hour": "dawn",
+      "says": "岩窟墓の内から朝日を見る"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.8951866314027213,
+      0.055501571146968715,
+      0.44222219591294426
+    ],
+    "lamps": []
+  },
+  "never": [
+    "個別の遺構の同定",
+    "無人の場所への人物追加",
+    "実際の気象の記録"
+  ],
+  "from": "使った部品.csv and 資料.md. New code MIT. Source terms apply to the models."
+}

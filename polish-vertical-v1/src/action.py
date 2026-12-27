@@ -5,7 +5,7 @@ import numpy as np
 from .burn import weights
 
 
-def keys(source):
+def keys(source, rev):
     b = source.read_bytes()
     n = struct.unpack_from("<I", b, 12)[0]
     doc = json.loads(b[20 : 20 + n])
@@ -20,20 +20,30 @@ def keys(source):
 
     out = {}
     seq = next(a for a in doc["animations"] if a["name"] == "Dawn")
+    sample = np.linspace(0, 4, 120)
+    if rev >= 3:
+        # The source holds the last pose for one frame. Ease out over 24 frames.
+        i = 95
+        u = np.arange(25) / 24
+        a = sample[i]
+        sample[i:] = a + (95 / 24 - a) * u * u * (3 - 2 * u) + (4 - a) * u * (1 - u) ** 2
     for ch in seq["channels"]:
         s = seq["samplers"][ch["sampler"]]
         t = arr(s["input"]).ravel()
         x = arr(s["output"])
-        out[ch["target"]["path"]] = np.array([np.interp(np.linspace(0, 4, 120), t, r) for r in x.T]).T
+        out[ch["target"]["path"]] = np.array([np.interp(sample, t, r) for r in x.T]).T
     out["rotation"] /= np.linalg.norm(out["rotation"], axis=1)[:, None]
     return {k: v.tolist() for k, v in out.items()}
 
 
-def flicker(p):
+def flicker(p, rev):
     t = np.linspace(1.73, 3.16, 120)
     bend = np.array([weights(i)[2] for i in t])
     a = 0.037 * np.sin(t * 11.4) - 0.41 * bend
     stretch = np.array([np.ones(120), 1 - 0.33 * bend, np.ones(120)]).T
+    if rev >= 3:
+        a = a * 1.76
+        stretch[:, 1] = 1 - 0.57 * bend
     spin = np.array([np.zeros(120), np.zeros(120), np.sin(a / 2), np.cos(a / 2)]).T
     return dict(
         scale=stretch.tolist(),

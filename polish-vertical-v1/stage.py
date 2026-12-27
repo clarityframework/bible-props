@@ -69,6 +69,10 @@ class Stage:
                 kind = 8
             if m == "skin":
                 kind = 9
+            if n.startswith("room.text."):
+                kind = 10
+            if n.startswith(("room.edge.", "room.leaves.")):
+                kind = 11
             assert v.flags.c_contiguous and f.flags.c_contiguous
             lib.add(kind, len(v), ptr(v), len(f), ptr(f))
         lib.ready()
