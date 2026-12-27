@@ -139,6 +139,47 @@ def make_screen(shapes):
   plants.append((v,f))
  return {'return':combine(plants)}
 
+def borders(source,shapes,round_no):
+ # Transplant complete grass blades from the river bank. Root every blade on a ray-traced triangle.
+ rng=np.random.default_rng(5089)
+ src,mat=next((v,m) for _,n,v,m in layers(source/'eden-v1/assets/valley.glb') if n=='Herbs')
+ blades=src[np.unique(mat['Grass'])].reshape(-1,4,9)
+ assert np.array_equal(mat['Grass'][::2,0],np.unique(mat['Grass'])[::4])
+ def tuft(seeds,gain,n):
+  a,b,c=seeds.T
+  q=blades[rng.integers(0,len(blades),len(a)*n)].copy()
+  d=q[:,:,:3]-q[:,0:1,:3]
+  stretch=rng.uniform(.73,1.46,(len(q),1,1))*gain
+  q[:,:,:3]=d*stretch
+  # Widen the lamina across its midrib, keep both endpoints.
+  half=(d[:,2]-d[:,1])*stretch[:,0,:]
+  q[:,1,:3]-=half*.64
+  q[:,2,:3]+=half*.64
+  q[:,:,:3]+=np.repeat(seeds,n,axis=0)[:,None,:]
+  color=rng.uniform(.5,1.09,(len(a),1,1))*[.845,1.14,.73]
+  q[:,:,6:9]*=np.repeat(color,n,axis=0)
+  tri=(np.arange(len(q))[:,None,None]*4+np.array([[[0,1,2],[1,3,2]]])).reshape(-1,3).astype('i')
+  return q.reshape(-1,9),faces({'Grass':tri})
+ for k in ('laneW','laneE'):
+  y=rng.uniform(2.02,15.6,6021)
+  s=-1 if k=='laneW' else 1
+  a=rng.uniform(-1,1,len(y))
+  x=s*(.966+1.18*a*a+.54*rng.random(len(y))+.177*np.cos(y*2.76))-.35*np.sin(y*.85)
+  idx=.48+np.sin(x*4.1+y*.778)*.35+np.cos(5.3*y+11*x)*.25>rng.uniform(.0,1,len(y))
+  v,f=tuft(np.c_[x[idx],y[idx],np.full(idx.sum(),-.003)],1.47,5)
+  shapes[k]['grasses-'+k]=(v,f)
+ for key in RIVER:
+  v,f=shapes[key]['surface-'+key]
+  tri=v[f[:,:3],:3]
+  a,b,c=tri.mean(1).T
+  shore=tri[(c>.044)&(c<.317)&(b>-20)&(b<12)&(abs(a)<16)&(np.sin(a*3+b)*.4+np.cos(b*4.3-a)*.38>-.26)]
+  if not len(shore):continue
+  where=rng.random((len(shore)*2,3))
+  points=np.einsum('ik,ikj->ij',where/where.sum(1,keepdims=True),np.repeat(shore,2,axis=0))
+  points[:,2]-=.004
+  if len(points)>3900:points=points[rng.choice(len(points),3900,replace=False)]
+  shapes[key]['rushes-'+key]=tuft(points,1.61,6)
+
 def prepare(source,out=DATA,round_no=1):
  out.mkdir(exist_ok=True,parents=True)
  shapes=river(source,round_no)
@@ -152,8 +193,11 @@ def prepare(source,out=DATA,round_no=1):
  for kind in ['fallen','gravel']:
   v,f=grove[kind]
   group=groups(len(v),f)
-  edge=np.full(group.max()+1,1e5)
-  np.minimum.at(edge,group,v[:,1])
+  height=np.full(group.max()+1,1e5)
+  np.minimum.at(height,group,v[:,2])
+  anchor=v[:,2]==height[group]
+  edge=np.zeros(len(height))
+  edge[group[anchor]]=v[anchor,1]
   far=edge[group[f[:,0]]]>15.7
   if far.any():
    shapes['coppice'][kind+'-return']=compact(v,f[far])
@@ -170,6 +214,7 @@ def prepare(source,out=DATA,round_no=1):
    else:
     g=groups(len(v),f);avg=np.bincount(g,v[:,0])/np.bincount(g)
     shapes[tag][key+'-'+tag]=compact(v,f[(avg[g[f[:,0]]]>0)==side])
+ if round_no>=2:borders(source,shapes,round_no)
  for name,d in shapes.items():
   for layer in d:
    if layer.startswith(('surface-','path-','land-return')):

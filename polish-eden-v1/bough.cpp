@@ -79,17 +79,17 @@ struct Scene {
   V skylight=mode==0?V{.38,.534,.693}:V{.507,.679,.811};
   float spec=0;
   if(m.k==10){
-   float u=fb(p.x*1.74f,p.y*4.7f,4);
+   float u=fb(p.x*1.11f,p.y*3.725f,4);
    float v=fb(p.x*6.28f+u,p.y*20.59f+1.41f*u,4);
-   n=unit({(u-.508f)*.217f+.063f*(v-.5f),.223f*(v-.48f)+.041f*sinf(p.y*8.1f+p.x*2+21*u),1});
+   n=unit({(u-.508f)*.217f+.063f*(v-.5f),.155f*(v-.48f)+.033f*sinf(p.y*8.1f+p.x*2+12*u),1});
    V ray=unit(d-n*(2*dot(n,d)));ray.z=abs(ray.z);
    Sample h;
    V refl=cast(p,ray,h,75)?h.c*(skylight*.396f+W*(.58f*sat(dot(h.n,sun))*clear(h.p,sun))):skyColor(ray);
    float t=cast(p,-Z,h,2)?h.t:2;
-   V tint=mix(V{.117,.157,.104},V{.028,.139,.155},ramp(0,.53,t))*(.82f+.373f*u);
-   float f=.16f+.795f*powf(1-sat(-dot(n,d)),3.25f);
-   ambient=mix(tint*.451f,refl,f);
-   if(mode==0)ambient=ambient+V{.42,.215,.048}*(.72f*ramp(-5,11,p.y)*(.367f+.76f*u));
+   V tint=mix(V{.117,.157,.104},V{.028,.192,.213},ramp(0,.53,t))*(.82f+.373f*u);
+   float f=(.089f+.082f*ramp(.08f,.44f,t))+.786f*powf(1-sat(-dot(n,d)),3.25f);
+   ambient=mix(tint*.492f,refl,f);
+   if(mode==0)ambient=ambient+V{.63,.264,.058}*(.72f*ramp(-5,11,p.y)*(.367f+.76f*u));
    direct=tint*((1-f)*.418f*lit);
    spec=lit*powf(sat(dot(ray,sun)),348)*.517f;
   }else{
@@ -97,6 +97,11 @@ struct Scene {
     float x=p.x,y=p.y,z=p.z;
     float grain=fb(21*x+13*z,23*y+36*z,3),fleck=noise(193*x+207*z,y*211);
     float broad=fb(2.13f*x+z,1.37f*y-1.14f*z);
+    if(m.k==9 && mode!=2){
+      float rim=ramp(-.032f,.154f,z+.052f*(grain-.5f));
+      c=mix(V{.225,.177,.114},c,rim);
+      c=c*(.713f+.498f*ridge(9*x,8*y,5));
+    }
     if(m.k==9 && mode==2){
       float edge=fabsf(x+.35f*sinf(.85f*y)+.74f*(broad-.5f));
       float verge=ramp(.81f,2.55f,edge+grain*.67f);
@@ -104,7 +109,11 @@ struct Scene {
     }
     if(m.k==0){
       float cut=ridge((x+1.243f*y)*36+fb(x*5,y*4)*6,z*4.717f,4);
-      c=c*(.36f+.813f*cut);
+      c=c*(.32f+.86f*cut);
+      float plait=fb(16*x+7.6f*y+1.983f*broad,z*.984f,5);
+      float fissure=ramp(.42f,.61f,plait);
+      n=unit(n+V{fissure-.38f,.44f-fissure,0}*.362f);
+      c=c*(.67f+.624f*fissure);
     }
     c=c*(.34f+.511f*grain+.412f*fleck+.336f*broad);
     n=unit(n+V{grain-.5f,fleck-.5f,0}*.596f);
@@ -117,12 +126,13 @@ struct Scene {
     occ+=clear(shift,q,i?1.92f:.45f)?.5f:0;
    }
    float skyc=(.36f+.337f*n.z)*(.271f+.729f*occ);
-   ambient=c*(skylight*skyc+V{.142,.104,.063}*((1-n.z)*(.247f+.716f*occ)));
+   ambient=c*(skylight*skyc+V{.142,.104,.063}*((1-n.z)*(.271f+.82f*occ)));
    float nd=dot(n,key);
    V through=leaf?V{.755,.882,.296}*sat(-nd):V{};
    direct=c*(W*sat(nd)+through)*lit;
    spec=lit*powf(sat(dot(n,unit(key-d))),leaf?36:25)*(leaf?.043f:.012f);
-   if(m.k==3)ambient=ambient+c*.288f;
+   if(m.k==3)ambient=ambient+c*.471f;
+   if(m.k==0 && mode==1)ambient=ambient+c*V{.102,.08,.047}*occ;
   }
   float forward=sat(dot(d,sun));
   float haze=1-expf(-m.t*(mode==0?.0027f:mode==1?.0101f:.0104f)-.026f*bank(eye.z,p.z,m.t,.44f));
@@ -130,6 +140,7 @@ struct Scene {
   float phi=powf(forward,8);
   V fog=mix(V{.355,.423,.515},V{.915,.742,.447},phi);
   if(mode==2)fog=mix(fog,V{.382,.378,.312},ramp(16,23,m.t));
+  if(mode==1 && m.t>32)haze=mix(haze,.411f,ramp(32,48,m.t));
   ambient=mix(ambient,fog,haze);direct=(direct+W*spec)*(1-haze);
   float path=0;
   if(mode!=0&&forward>.4f){
@@ -139,7 +150,7 @@ struct Scene {
      if(clear(eye+d*t,sun))path+=expf(-.073f*t)*span/3;
    }
   }
-  V shaft=V{1,.861,.653}*((mode==2?.0088f:.0051f)*path*phi);
+  V shaft=V{1,.861,.653}*((mode==2?.0131f:.0086f)*path*phi);
   return {p,ambient,direct,shaft,m.k==10?1.f:0.f};
  }
  void setup(int width,int aa,float* opt){
