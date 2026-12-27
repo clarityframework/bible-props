@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>１秒の見分け試験</title>
+<style>
+body{margin:9vh auto;background:#1c2023;color:#eee8dc;max-width:32rem;text-align:center;font:16px/1.7 sans-serif}
+canvas{display:block;margin:24px auto;background:#111}
+button{background:#f4bc6a;color:#212326;font:600 16px sans-serif;border:0;padding:12px 20px;border-radius:6px}
+button:disabled{opacity:.4}
+</style>
+<h1>１秒の見分け試験</h1>
+<p>絵が消えたら、主役がどこにいたかを口頭で答えます。<br>判定する人が答えを表示し、記録してください。</p>
+<canvas id="stage" width="320" height="180"></canvas>
+<p id="status" aria-live="polite"></p>
+<button id="next">開始</button>
+<script>
+const rows=[{"file": "01.jpg", "role": "炎", "rect": [0.2890625, 0.2777777777777778, 0.4078125, 0.5777777777777777]}, {"file": "02.jpg", "role": "分けるパン", "rect": [0.359375, 0.525, 0.5140625, 0.6166666666666667]}, {"file": "03.jpg", "role": "ほつれ目を探す人", "rect": [0.571875, 0.4083333333333333, 0.734375, 0.7972222222222223]}, {"file": "04.jpg", "role": "風に向かう人", "rect": [0.296875, 0.24444444444444444, 0.48125, 0.8972222222222223]}, {"file": "05.jpg", "role": "引き上げた水を前に息を継ぐ人", "rect": [0.2703125, 0.18888888888888888, 0.428125, 0.8055555555555556]}, {"file": "06.jpg", "role": "値を張る人", "rect": [0.2359375, 0.21944444444444444, 0.3875, 0.8916666666666667]}, {"file": "07.jpg", "role": "針を止めた人", "rect": [0.309375, 0.33055555555555555, 0.50625, 0.875]}, {"file": "08.jpg", "role": "戻る群れを数える人", "rect": [0.6015625, 0.32222222222222224, 0.7234375, 0.8083333333333333]}, {"file": "09.jpg", "role": "木目を読む職人", "rect": [0.5609375, 0.19166666666666668, 0.721875, 0.7527777777777778]}, {"file": "10.jpg", "role": "久しぶりに戸を出た人", "rect": [0.5859375, 0.2361111111111111, 0.7421875, 0.9416666666666667]}, {"file": "11.jpg", "role": "落ち穂を拾う人", "rect": [0.2625, 0.37222222222222223, 0.6046875, 0.8083333333333333]}, {"file": "12.jpg", "role": "安息日にともす灯", "rect": [0.4359375, 0.4777777777777778, 0.4515625, 0.5833333333333334]}];
+for(let i=rows.length-1;i>0;i--){
+ const j=Math.floor(Math.random()*(i+1));
+ [rows[i],rows[j]]=[rows[j],rows[i]];
+}
+const ctx=document.querySelector('#stage').getContext('2d');
+const next=document.querySelector('#next'), msg=document.querySelector('#status');
+let score=0,idx=0;
+function clear(){ctx.clearRect(0,0,320,180)}
+function step(){
+ clear();
+ msg.textContent=(idx+1)+' / '+rows.length;
+ next.disabled=true;
+ const a=rows[idx], pic=new Image();
+ pic.onload=()=>{
+ requestAnimationFrame(()=>{
+ ctx.drawImage(pic,0,0,320,180);
+ setTimeout(()=>{
+ clear();next.textContent='答えを確認';next.disabled=false;
+ next.onclick=()=>{
+ ctx.drawImage(pic,0,0,320,180);
+ const [x,y,u,v]=a.rect;
+ ctx.strokeStyle='#ffd263';ctx.lineWidth=2;
+ ctx.strokeRect(x*320,y*180,(u-x)*320,(v-y)*180);
+ msg.textContent=a.role;
+ next.textContent='正解';
+ const miss=document.createElement('button');
+ miss.textContent='不正解';miss.style.marginLeft='1em';next.after(miss);
+ const record=correct=>{
+ score+=correct;idx++;miss.remove();clear();
+ if(idx===rows.length){
+ msg.textContent=score+' / '+rows.length+'　'+(score*100/idx).toFixed(1)+' %　この回の正答率';
+ next.textContent='初めから';next.onclick=()=>location.reload()
+ }else{next.textContent='次の絵';next.onclick=step;msg.textContent='準備ができたら次へ'}
+ };
+ next.onclick=()=>record(1);miss.onclick=()=>record(0)
+ };
+ },1000)
+ })
+ };
+ pic.onerror=()=>{msg.textContent='画像と同じフォルダで開いてください'};
+ pic.src=a.file
+}
+next.onclick=step;
+</script>
+</html>
