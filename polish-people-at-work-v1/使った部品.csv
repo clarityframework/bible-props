@@ -1,0 +1,14 @@
+scene,repository,branch,commit,source,use
+knead,bible-props,delivery-daily-places-v1,a604d0b22e2c479f9e8d336826f694c04a2ffa7e,assets/judea/house.glb,石敷と壁と窓
+pour,bible-props,delivery-daily-places-v1,a604d0b22e2c479f9e8d336826f694c04a2ffa7e,assets/judea/meal.glb,食堂の壁と天井
+stitch,bible-props,delivery-daily-places-v1,a604d0b22e2c479f9e8d336826f694c04a2ffa7e,assets/judea/tent.glb,仕立ての店と布
+knead+pour,bible-props,delivery-galilee-village-v1,a28851a386bbef535d52e62c0997b3ab0ff82d2a,models/basalt.glb,水がめ
+stitch,morphstage,delivery-hands-on-things-v2,8e18080999acf4718538d315a93eef84618c70bf,motion/mend.npz,手と網と針の点列と人物
+pour,morphstage,delivery-table-meal-motion-v1,258c423df81826586de980e422efad44e1581458,points/decant/meal.npz,両手と水差しと杯
+pour,morphstage,delivery-table-meal-motion-v1,258c423df81826586de980e422efad44e1581458,points/decant/liquid.csv,水の落ちる位置
+knead,morphstage,delivery-motion-people-v4,94acdb0a1a26249dee9663269b0b294f056fb095,motion.py knead,体と服と作業台と生地
+stitch,morphstage,delivery-seated-cloth-v1,f059bff951f40032b95535ce802a2e418a30f173,dress.outfit first chair,腰掛け
+stitch,morphstage,delivery-robe-1c-v6,86ccac07b4f048a5a5e0c76da66a06301f09e190,dress.run child --mesh,子どもの長衣と体
+knead,propmesh,delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,near/12.glb,焼いたパン
+stitch,propmesh,delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,near/08.glb,小かご
+pour,propmesh,delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,near/05.glb,油の小壺
