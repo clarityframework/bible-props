@@ -1,0 +1,81 @@
+{
+  "name": "modern-02e",
+  "kind": "place",
+  "ja": "病院の廊下の長椅子",
+  "words": [
+    "病院の廊下の長椅子",
+    "corridor",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"02e\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    10.23
+  ],
+  "ground": "level(load(\"02e\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.527157,
+        -3.079656,
+        0.954
+      ],
+      "look": [
+        -0.132816,
+        -0.049158,
+        0.844728
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "病院の廊下の長椅子"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.213384,
+      0.30616,
+      0.927757
+    ],
+    "lamps": [
+      [
+        -2.17,
+        2.188,
+        2.39346
+      ],
+      [
+        -2.17,
+        7.616,
+        2.39346
+      ],
+      [
+        -2.17,
+        13.044,
+        2.39346
+      ],
+      [
+        0.851,
+        7.831,
+        2.84746
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

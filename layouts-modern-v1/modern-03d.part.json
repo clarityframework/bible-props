@@ -1,0 +1,66 @@
+{
+  "name": "modern-03d",
+  "kind": "place",
+  "ja": "式を終えた車内",
+  "words": [
+    "式を終えた車内",
+    "after",
+    "現代",
+    "modern",
+    "dusk"
+  ],
+  "module": "reader.py",
+  "call": "load(\"03d\")",
+  "world": "modern",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.53802
+  ],
+  "ground": "level(load(\"03d\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.744041,
+        -2.844875,
+        1.574
+      ],
+      "look": [
+        -0.058001,
+        0.049706,
+        1.147846
+      ],
+      "lens": 35,
+      "hour": "dusk",
+      "says": "式を終えた車内"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": [
+      [
+        0.007,
+        -0.295,
+        1.11046
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

@@ -1,0 +1,60 @@
+{
+  "name": "modern-04b",
+  "kind": "place",
+  "ja": "引っ越し箱と祖母の本",
+  "words": [
+    "引っ越し箱と祖母の本",
+    "packing",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"04b\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    11.23
+  ],
+  "ground": "level(load(\"04b\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.260454,
+        -1.644443,
+        1.574
+      ],
+      "look": [
+        0.079298,
+        0.060131,
+        0.332272
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "引っ越し箱と祖母の本"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

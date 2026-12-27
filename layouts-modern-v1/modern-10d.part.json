@@ -1,0 +1,66 @@
+{
+  "name": "modern-10d",
+  "kind": "place",
+  "ja": "雨の墓地",
+  "words": [
+    "雨の墓地",
+    "rain",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"10d\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    7.445568
+  ],
+  "ground": "level(load(\"10d\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.498397,
+        -3.352168,
+        0.954
+      ],
+      "look": [
+        -0.360999,
+        -0.482583,
+        0.575002
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "雨の墓地"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": [
+      [
+        -1.484,
+        -1.108,
+        1.77446
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

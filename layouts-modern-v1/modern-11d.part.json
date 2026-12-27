@@ -1,0 +1,71 @@
+{
+  "name": "modern-11d",
+  "kind": "place",
+  "ja": "空席のままの夜の机",
+  "words": [
+    "空席のままの夜の机",
+    "overtime",
+    "現代",
+    "modern",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"11d\")",
+  "world": "modern",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    11.23
+  ],
+  "ground": "level(load(\"11d\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.118837,
+        -2.104226,
+        3.26
+      ],
+      "look": [
+        -0.559672,
+        0.204015,
+        1.06412
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "空席のままの夜の机"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": [
+      [
+        0.3694,
+        0.161146,
+        1.279159
+      ],
+      [
+        -0.945,
+        -1.976,
+        1.75846
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

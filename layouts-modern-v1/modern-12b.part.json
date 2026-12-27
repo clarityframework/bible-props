@@ -1,0 +1,60 @@
+{
+  "name": "modern-12b",
+  "kind": "place",
+  "ja": "二世代の歩幅",
+  "words": [
+    "二世代の歩幅",
+    "path",
+    "現代",
+    "modern",
+    "dusk"
+  ],
+  "module": "reader.py",
+  "call": "load(\"12b\")",
+  "world": "modern",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    7.566849
+  ],
+  "ground": "level(load(\"12b\"), x, y) -> z",
+  "stand": [
+    [
+      0.0,
+      -5.146,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.100846,
+        -5.663364,
+        3.26
+      ],
+      "look": [
+        0.403292,
+        -0.097571,
+        0.957194
+      ],
+      "lens": 50,
+      "hour": "dusk",
+      "says": "二世代の歩幅"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

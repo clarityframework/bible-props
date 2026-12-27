@@ -1,0 +1,66 @@
+{
+  "name": "modern-05e",
+  "kind": "place",
+  "ja": "学校の図書室の一冊",
+  "words": [
+    "学校の図書室の一冊",
+    "library",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"05e\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    11.23
+  ],
+  "ground": "level(load(\"05e\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.034245,
+        -1.961878,
+        1.574
+      ],
+      "look": [
+        0.290822,
+        -0.023015,
+        0.801188
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "学校の図書室の一冊"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.463385,
+      0.842518,
+      0.274661
+    ],
+    "lamps": [
+      [
+        -0.326031,
+        0.278467,
+        1.084159
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

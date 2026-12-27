@@ -1,0 +1,60 @@
+{
+  "name": "modern-08e",
+  "kind": "place",
+  "ja": "答えを待つ子",
+  "words": [
+    "答えを待つ子",
+    "question",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"08e\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    11.23
+  ],
+  "ground": "level(load(\"08e\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.098088,
+        -5.468743,
+        3.26
+      ],
+      "look": [
+        0.268001,
+        -0.517849,
+        1.120069
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "答えを待つ子"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

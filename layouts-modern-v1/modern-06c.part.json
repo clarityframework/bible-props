@@ -1,0 +1,60 @@
+{
+  "name": "modern-06c",
+  "kind": "place",
+  "ja": "朝の車窓に浮かぶ顔",
+  "words": [
+    "朝の車窓に浮かぶ顔",
+    "train",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"06c\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.53802
+  ],
+  "ground": "level(load(\"06c\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.44643,
+        -1.489263,
+        1.574
+      ],
+      "look": [
+        -0.011191,
+        0.919611,
+        1.259561
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "朝の車窓に浮かぶ顔"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.213384,
+      0.30616,
+      0.927757
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

@@ -1,0 +1,66 @@
+{
+  "name": "modern-01d",
+  "kind": "place",
+  "ja": "夜の台所で開く聖書",
+  "words": [
+    "夜の台所で開く聖書",
+    "kitchen",
+    "現代",
+    "modern",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"01d\")",
+  "world": "modern",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    11.23
+  ],
+  "ground": "level(load(\"01d\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.513597,
+        -5.645632,
+        3.26
+      ],
+      "look": [
+        -0.337691,
+        -0.147823,
+        1.008217
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "夜の台所で開く聖書"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": [
+      [
+        -0.381,
+        0.099,
+        1.21946
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

@@ -1,0 +1,66 @@
+{
+  "name": "modern-09d",
+  "kind": "place",
+  "ja": "展示室の写本と人",
+  "words": [
+    "展示室の写本と人",
+    "exhibit",
+    "現代",
+    "modern",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"09d\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    7.23
+  ],
+  "ground": "level(load(\"09d\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.509948,
+        -6.538639,
+        5.91
+      ],
+      "look": [
+        -0.337852,
+        0.192103,
+        1.077054
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "展示室の写本と人"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.213384,
+      0.30616,
+      0.927757
+    ],
+    "lamps": [
+      [
+        0.247,
+        -0.244,
+        1.71146
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

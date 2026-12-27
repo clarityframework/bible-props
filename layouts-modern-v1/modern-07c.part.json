@@ -1,0 +1,66 @@
+{
+  "name": "modern-07c",
+  "kind": "place",
+  "ja": "扉の外に立つ人",
+  "words": [
+    "扉の外に立つ人",
+    "threshold",
+    "現代",
+    "modern",
+    "dusk"
+  ],
+  "module": "reader.py",
+  "call": "load(\"07c\")",
+  "world": "modern",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    6.671
+  ],
+  "ground": "level(load(\"07c\"), x, y) -> z",
+  "stand": [
+    [
+      -4.768,
+      -5.695,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.602488,
+        -3.179063,
+        5.91
+      ],
+      "look": [
+        0.887847,
+        0.912833,
+        2.224013
+      ],
+      "lens": 24,
+      "hour": "dusk",
+      "says": "扉の外に立つ人"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.17927,
+      -0.919334,
+      0.350266
+    ],
+    "lamps": [
+      [
+        0.0,
+        4.981,
+        0.18946
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}
