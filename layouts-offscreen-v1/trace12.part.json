@@ -1,0 +1,59 @@
+{
+  "name": "trace12",
+  "kind": "place",
+  "ja": "野の朝",
+  "words": [
+    "野の朝",
+    "trace12",
+    "残された盾"
+  ],
+  "module": "reader.py",
+  "call": "read('trace12')",
+  "size_m": [
+    193.320007,
+    180.0,
+    7.8483
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.627311,
+        -1.939354,
+        2.791
+      ],
+      "look": [
+        0.55749,
+        0.46779,
+        0.584
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "野の朝"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.446392,
+      0.754927,
+      0.480437
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

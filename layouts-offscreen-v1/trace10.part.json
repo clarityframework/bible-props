@@ -1,0 +1,59 @@
+{
+  "name": "trace10",
+  "kind": "place",
+  "ja": "小さな履物",
+  "words": [
+    "小さな履物",
+    "trace10",
+    "小さな履物"
+  ],
+  "module": "reader.py",
+  "call": "read('trace10')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.554
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.05305,
+        -3.424406,
+        1.162
+      ],
+      "look": [
+        -0.066646,
+        0.136684,
+        0.126
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "小さな履物"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

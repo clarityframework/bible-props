@@ -1,0 +1,59 @@
+{
+  "name": "trace08",
+  "kind": "place",
+  "ja": "通り過ぎる裾",
+  "words": [
+    "通り過ぎる裾",
+    "trace08",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('trace08')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.244
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.143997,
+        -2.059253,
+        0.32
+      ],
+      "look": [
+        -0.090738,
+        -0.006345,
+        0.182
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "通り過ぎる裾"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "trace04",
+  "kind": "place",
+  "ja": "主を失った剣",
+  "words": [
+    "主を失った剣",
+    "trace04",
+    "鞘入りの剣"
+  ],
+  "module": "reader.py",
+  "call": "read('trace04')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.244
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.405074,
+        -1.905722,
+        1.123
+      ],
+      "look": [
+        -0.311183,
+        0.066144,
+        0.235
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "主を失った剣"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

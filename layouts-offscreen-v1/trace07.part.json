@@ -1,0 +1,59 @@
+{
+  "name": "trace07",
+  "kind": "place",
+  "ja": "足音が届く前",
+  "words": [
+    "足音が届く前",
+    "trace07",
+    "道端の目印"
+  ],
+  "module": "reader.py",
+  "call": "read('trace07')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.11358
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -10.62516,
+        -14.100064,
+        1.517
+      ],
+      "look": [
+        1.467269,
+        -1.105667,
+        0.954
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "足音が届く前"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.101811,
+      0.133324,
+      0.985829
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "trace02",
+  "kind": "place",
+  "ja": "開いたままの戸",
+  "words": [
+    "開いたままの戸",
+    "trace02",
+    "開いた戸"
+  ],
+  "module": "reader.py",
+  "call": "read('trace02')",
+  "size_m": [
+    184.0,
+    180.0,
+    5.876148
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.802643,
+        -15.315336,
+        2.791
+      ],
+      "look": [
+        -0.941756,
+        -0.049355,
+        1.246
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "開いたままの戸"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.414899,
+      0.701667,
+      0.579242
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

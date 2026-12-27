@@ -1,0 +1,59 @@
+{
+  "name": "trace03",
+  "kind": "place",
+  "ja": "丘の先の煙",
+  "words": [
+    "丘の先の煙",
+    "trace03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('trace03')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.86418
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.193127,
+        -9.064232,
+        0.361
+      ],
+      "look": [
+        1.448715,
+        2.025287,
+        2.319
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "丘の先の煙"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.078965,
+      0.350477,
+      0.933237
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

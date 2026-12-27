@@ -1,0 +1,59 @@
+{
+  "name": "trace06",
+  "kind": "place",
+  "ja": "割れた印",
+  "words": [
+    "割れた印",
+    "trace06",
+    "踏み跡のある紙"
+  ],
+  "module": "reader.py",
+  "call": "read('trace06')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.244
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.437786,
+        -2.76407,
+        1.123
+      ],
+      "look": [
+        -0.179179,
+        0.028379,
+        0.143
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "割れた印"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

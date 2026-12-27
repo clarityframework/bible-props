@@ -1,0 +1,59 @@
+{
+  "name": "trace01",
+  "kind": "place",
+  "ja": "壁の向こう",
+  "words": [
+    "壁の向こう",
+    "trace01",
+    "壁に映る人影"
+  ],
+  "module": "reader.py",
+  "call": "read('trace01')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.098
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        5.242134,
+        -8.96902,
+        1.517
+      ],
+      "look": [
+        -0.358921,
+        0.699158,
+        1.462
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "壁の向こう"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.118774,
+      -0.992585,
+      -0.025837
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
