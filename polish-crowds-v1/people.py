@@ -98,9 +98,10 @@ def places(name):
         yield 2.32,-3.53,0,29,False,False,'apart'
     else:
         for r,(n,rad) in enumerate([(6,1.46),(11,2.68),(13,3.91)]):
-            for i,h in enumerate(np.linspace(-1.87,1.87,n)+rng.uniform(-.021,.021,n)):
-                x=sin(h)*rad
-                y=-2.095-cos(h)*rad
+            for i,h in enumerate(np.linspace(-1.87,1.87,n)+rng.uniform(-.047,.047,n)):
+                radius=rad+.097*sin(7*h+1.52*r)
+                x=sin(h)*radius
+                y=-2.095-cos(h)*radius
                 yield x,y,0,np.degrees(h)+rng.uniform(-14,14),False,(i+2*r)%3==0,'watch'
 
 
@@ -141,6 +142,9 @@ def dress(name,root,bowl,revision):
         face=role=='apart' or (name=='apart' and k%3==0) or role=='speaker'
         R=yaw(bearing)
         pos=np.array([x,y,z])
+        if revision>=2:
+            a[19:22]*=np.array([.87,.79,.73])*(.88+.25*cos(a[33]))
+            a[22:25]*=.79+.32*sin(a[33])
         if revision>=1:
             for slot in [19,22]:
                 tint=a[slot:slot+3]

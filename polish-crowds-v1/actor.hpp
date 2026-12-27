@@ -112,7 +112,7 @@ struct Actor{
         int variant=int(a.variation);
         bool shawl=!seated&&(a.outer||variant%3!=1);
         float H=scale;
-        float bottom=seated?(mood==0?.009f:.126f):max(.13f,clamp(1.33f-a.drop*1.61f,.132f,.27f)*H);
+        float bottom=seated?(mood==0?.009f:.126f):max(.073f,clamp(1.255f-a.drop*1.61f,.075f,.204f)*H+.017f*cosf(a.seed));
         float size=clamp(a.clothWidth,.82f,1.08f);
         skin(m,n,ny,Garment,[&](int i,int j){
             float u=float(i)/n,v=float(j)/ny,phi=tau*u,s=sinf(phi),c=cosf(phi);
@@ -149,20 +149,24 @@ struct Actor{
                 float z=mix(bottom,collar.z,v);
                 float k=smooth((v-.257f)*1.76f);
                 float shoulderBand=smooth((v-.668f)*4.92f);
-                float width0=.239f*size+.016f*sinf(a.phase+2*v);
+                float width0=.221f*size+.014f*sinf(a.phase+2*v);
                 w=mix(width0,.161f,k)*width+.069f*shoulderBand*width;
                 w=min(w,(.182f+.062f*(1-smooth((v-.09f)*2.81f))+.061f*smooth((v-.554f)*3.6f))*width);
                 float lift=walk?max(p.foot[0].z,p.foot[1].z):0;
                 float swingSide=mix(p.foot[0].y,p.foot[1].y,smooth(.5f+s*1.71f));
-                w=max(w,.238f*(1-smooth((v-.129f)*4.93f)));
-                d=(.167f-.038f*k+.024f*shoulderBand)*width+.095f*lower;
+                w=max(w,.206f*(1-smooth((v-.129f)*4.93f)));
+                d=(.167f-.038f*k+.024f*shoulderBand)*width+.052f*lower;
                 base={collar.x*k+.021f*p.sway*(1-k),collar.y*k+lower*swingSide*.81f,z+lower*lift};
             }
             float edge=smooth((v-.819f)/.181f);
             w=mix(w,.076f*width,edge);d=mix(d,.067f,edge);
             float wrinkle=F*(.59f+lower*.78f)+(.003f+.004f*lower)*sinf(19*phi+v*3+1.25f*p.sway);
             float h=lower*(.014f*sinf(7*phi+a.seed+v*4)+.008f*cosf(17*phi+3*v));
-            wrinkle*=.41f+.59f*smooth(v*4.2f);
+            if(!seated){
+               h+=lower*(.023f*sinf(2*phi+a.seed+v)+.009f*c);
+               wrinkle+=.009f*cosf(9*phi+a.seed+1.45f*v)*lower;
+            }
+            wrinkle*=.72f+.28f*smooth(v*4.2f);
             if(!seated)wrinkle*=1-.459f*smooth((v-.151f)*6)*smooth((.642f-v)*6);
             if(seated){
                 h*=1-smooth((v-.21f)*8);
@@ -342,12 +346,12 @@ struct Actor{
             skin(m,strap,8,Garment,[&](int i,int j){
                 float u=float(i)/strap, q=j/8.f,ang=tau*u,c=cosf(ang),b=sinf(ang);
                 float fold=.012f*sinf(ang*6+1.68f*q+a.seed);
-                float drape=(.29f+.074f*sinf(ang*3+a.seed)-.097f*b*slip)*sq(q);
+                float drape=seated?(.266f+.053f*sinf(ang*3+a.seed)-.071f*b*slip)*sq(q):(.327f+.107f*cosf(a.seed)+.047f*sinf(ang*3+a.seed)-.089f*b*slip+.043f*c)*sq(q);
                 float span=.074f+.175f*sinf(1.61f*q)+fold;
                 V delta=rotate({b*span,c*(.074f+.128f*sinf(1.56f*q)+fold),
                                 .023f-.107f*q-drape},p.twist);
                 delta.x-=q*collar.x*.34f;
-                V shade=j==7?a.band:a.mantle*(.941f+.132f*cosf(7*ang-.93f*q));
+                V shade=j==7?mix(a.band,a.mantle,.54f):a.mantle*(.941f+.132f*cosf(7*ang-.93f*q));
                 return Vertex{collar+delta,{},shade,0};
             });
         }

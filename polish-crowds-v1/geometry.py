@@ -170,7 +170,7 @@ def export(path,layers,tracks=None,actors=None):
         for k,q in enumerate(actors):
             pts=np.array(q["joints"])@BASIS
             pins={"hips":0,"neck":18}
-            for i,side in enumerate(["right","left"]):
+            for i,side in enumerate(["left","right"]):
                 pins.update({side+"_arm":6+i,side+"_elbow":8+i,side+"_hand":10+i,side+"_foot":14+i})
                 if len(pts)>19:
                     pins[side+"_knee"]=51+i

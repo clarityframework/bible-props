@@ -1,0 +1,61 @@
+{
+  "name": "apart",
+  "kind": "place",
+  "ja": "門前の輪から離れて立つ人",
+  "words": [
+    "門前",
+    "石畳",
+    "離れる",
+    "gate",
+    "circle",
+    "apart"
+  ],
+  "module": "render.py",
+  "call": "load('apart')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    92.0,
+    64.0,
+    35.22542953491211
+  ],
+  "ground": "cards.ground(x,y,'apart')",
+  "stand": [
+    [
+      0,
+      -3,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.375,
+        -11.43,
+        3.21
+      ],
+      "look": [
+        -0.2894942534498662,
+        3.140434075229904,
+        1.2108159959316256
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "門前の輪から離れて立つ人"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.5423616361317121,
+      -0.6458275482553002,
+      0.5373552210289578
+    ],
+    "lamps": []
+  },
+  "never": [
+    "顔の接写、群衆全体の歩行、人物や遺構の特定"
+  ],
+  "from": "See 使った部品.csv and SOURCES.md for assembly rights, CMU and MIT notices."
+}

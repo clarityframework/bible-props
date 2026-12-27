@@ -1,6 +1,7 @@
 """Re-group existing geometry. Keep local coordinates near the audience."""
 import numpy as np
-from parts import load_glb,unit,yaw
+from parts import load_glb,unit
+from sprigs import branches
 from geometry import compact,combine
 from collections import defaultdict
 
@@ -57,6 +58,12 @@ def setting(root,name):
     bundles=defaultdict(list)
     # Survey axes of the gate, village and farm are parallel.
     dy=9.4 if gate else 9.6 if hill else 5.92
+    wood={}
+    def foliage(v,f,stem):
+        if stem.startswith(('Olive-','Vine-')):
+            if f[0,3]==2:wood[stem]=v.copy()
+            elif f[0,3]==3:return branches(v,f,wood[stem],int(stem.split('-')[-1])+83)
+        return v,f
     for key in p.nodes:
         stem=key.split('#')[0]
         if gate:
@@ -80,6 +87,7 @@ def setting(root,name):
             if stem.startswith('Barley') and (int(stem.split('-')[-1])%4==0 or p.region(key)[:,1].mean()<-4.6):continue
             if stem.startswith(('Olive-','Barley','Terrace','Field_step','Vine-','Lookout','Shade')):
                 v,f=shape(p,key)
+                v,f=foliage(v,f,stem)
                 group='harvest' if stem.startswith(('Barley','Vine')) else 'row' if stem.startswith('Olive-') else 'field'
                 if stem.startswith('Olive-'):
                     k=int(stem.split('-')[-1])
@@ -93,6 +101,8 @@ def setting(root,name):
         else:
             if not stem.startswith(('House_', 'Repair_panel','Clay_roof','Palm_joist','Spare_reeds','Olive-','Water_jar','Well_coping','House_Stairs')):continue
             v,f=shape(p,key)
+            v,f=foliage(v,f,stem)
+            if key=="House_Rooms#2":v[:,1]-=.007
             group='tree' if stem.startswith('Olive-') else 'courtyard'
             if stem=='Palm_joist': v[:,1]+=.006
             if stem.startswith('Olive-') and (abs(v[:,0].mean())<6 and v[:,1].mean()<-5):continue

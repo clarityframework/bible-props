@@ -31,6 +31,6 @@ if __name__=='__main__':
     p.add_argument('root',type=Path)
     p.add_argument('names',nargs='*')
     p.add_argument('--out',type=Path,default=DATA)
-    p.add_argument('--revision',type=int,default=1)
+    p.add_argument('--revision',type=int,default=2)
     a=p.parse_args()
     for k in a.names or camera:create(a.root,k,a.out,a.revision)

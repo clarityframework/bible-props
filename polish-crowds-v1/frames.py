@@ -24,7 +24,7 @@ def inspect(path):
         ok, im = cap.read()
         if not ok:
             break
-        assert im.shape == (468, 832, 3)
+        assert im.shape == (540, 960, 3)
         rgb = im[:, :, ::-1].astype("f") / 255
         Y = rgb @ np.array([0.2126, 0.7152, 0.0722], "f")
         R = rgb[:, :, 0] - np.maximum(rgb[:, :, 1], rgb[:, :, 2])

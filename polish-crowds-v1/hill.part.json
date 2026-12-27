@@ -1,0 +1,62 @@
+{
+  "name": "hill",
+  "kind": "place",
+  "ja": "丘に座って聞く百人",
+  "words": [
+    "丘",
+    "聞く",
+    "斜面",
+    "百人",
+    "hillside",
+    "listeners",
+    "crowd"
+  ],
+  "module": "render.py",
+  "call": "load('hill')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    52.0,
+    46.400001525878906,
+    18.247974395751953
+  ],
+  "ground": "cards.ground(x,y,'hill')",
+  "stand": [
+    [
+      0,
+      1.2,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.55,
+        -17.9,
+        7.63
+      ],
+      "look": [
+        0,
+        -1.04,
+        0.92
+      ],
+      "lens": 30,
+      "hour": "day",
+      "says": "丘に座って聞く百人"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.7925880228323051,
+      0.482030696578301,
+      0.373430895372913
+    ],
+    "lamps": []
+  },
+  "never": [
+    "顔の接写、群衆全体の歩行、人物や遺構の特定"
+  ],
+  "from": "See 使った部品.csv and SOURCES.md for assembly rights, CMU and MIT notices."
+}

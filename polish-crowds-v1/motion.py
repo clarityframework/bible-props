@@ -89,11 +89,11 @@ if __name__ == "__main__":
     import csv
 
     paths = [Path(p) for p in sys.argv[1:]] or [
-        Path("work") / (k + ".mp4") for k in ["first", "fruit", "cool", "field"]
+        Path("work") / (k + ".mp4") for k in ["apart","lamps"]
     ]
     rows = [check(p, 5) for p in paths]
-    if len(rows) == 4:
-        with open("video.csv", "w") as f:
+    if len(rows) == 2:
+        with open(paths[0].parent/"video.csv", "w") as f:
             w = csv.writer(f, lineterminator="\n")
             w.writerow(
                 [
