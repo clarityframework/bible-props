@@ -178,6 +178,11 @@ static V shade(Params& l,V d,unsigned& seed,int ao,int k,int spp){
     contact/=ao;openness/=ao;
     float bounce=(.275f+.488f*openness+.106f*max(0.f,n.z)+.14f*n.dot(l.sun));
     V diffuse=l.ambient*(max(.064f,bounce)*contact*contact);
+    if(l.version>1.5f && l.fog==0.f){
+        V v=V{-2.977f,.135f,2.45f}-p;
+        float sheen=max(0.f,n.dot(v.unit()));
+        diffuse=diffuse+V{.461f,.542f,.819f}*((.21f+.79f*sheen)*contact/(1.f+v.len2()*.209f));
+    }
     V spec{};
     float shine=.033f+.29f*m.metal;
     float specpow=2.4f/(m.rough*m.rough);

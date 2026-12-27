@@ -91,8 +91,15 @@ class Model:
         author="Actor_"+{"wool":"seated","linen":"meter"}.get(style,style)+"_"
         def edit(name,p,n,rgb):
             if style=="linen" and name in ("Body.arm","Body.hand","Sleeves"):
-                pitch(p,[0,-.011626,1.36983],np.where(p[:,0]<0,-.6929,-.32),n)
-                p[:,0]-=np.where(p[:,0]<0,.028,0)
+                pitch(p,[0,-.011626,1.36983],(-.827 if self.r>=2 else np.where(p[:,0]<0,-.6929,-.32)),n)
+                if self.r>=2:
+                    p[:,0]+=np.sign(p[:,0])*.031
+                else:p[:,0]-=np.where(p[:,0]<0,.028,0)
+            if self.r>=2 and name=="Body.hair":
+                w=np.clip((p[:,2]-1.658)/.025,0.,1.)
+                p[:,2]+=w*.0048
+                p[:,1]+=w*np.clip((p[:,1]+.033)*.085,0,.009)
+                rgb*=np.array([.5,.43,.393])
             if "Fillet" in form and name in ("Fillet","Cord"):
                 p[:,:2]=(p[:,:2]-[0,-.039])*.891+[0,-.032]
             if name in ("Chevron","Selvedge"):
@@ -113,13 +120,26 @@ class Model:
             self.groups[-1].update(incline=dict(pivot=pivot,nodes=rotating,source='22_04',seconds=5,keys=121))
 
     def well(self):
-        self.place("camp",take("GRAIN","camp",["Bottle","Rim","Chips","Line","Loose","Brush"]))
+        def wear(name,p,n,rgb):
+            if self.r<2:return
+            if name in ("Bottle","Chips","Line"):
+                # Distance below the throat limits the solid angle of the sky.
+                d=np.maximum(-p[:,2],0)
+                rgb[:]*=(.27+.73/(1+1.36*d))[:,None]
+            if name in ("Rim","Loose"):
+                w=.77+.14*np.sin(21*p[:,0]+7*p[:,1])+.065*np.cos(6*p[:,1])
+                rgb[:]*=w[:,None]
+        self.place("camp",take("GRAIN","camp",["Bottle","Rim","Chips","Line","Loose","Brush"]),edit=wear)
         self.actor("crook",-1.267,.146,82,animate=True)
         self.stand=[[1.574,-.804,-104]]
     def cell(self):
         def adjust(name,p,n,rgb):
             if name in ("Shackle","Stocks"):p[:,2]-=.019694
             if name=="Straw":p[:,2]-=.0176
+            if self.r>=2:
+                if name=="Jar":p[:,:2]+=[-.61,.259]
+                if name=="Bowl":p[:,:2]+=[-.457,.258]
+                if name=="Ground":rgb*=[.63,.519,.467]
         self.place("cell",take("GRAIN","cell"),edit=adjust)
         self.place("house",take("GRAIN","house",["Sideboard"]),[.339,.69,0],-90,[.39,.538,.711],[2.038,4.041,0])
         self.actor("wool",.21,.69,-90,animate=True)
@@ -137,6 +157,9 @@ class Model:
             p=base[k]["Timber"][0]
             p[:,2]-=p[:,2].min()
             p[:,1]-=.13551
+        if self.r>=2:
+            strip={"Strike":base.pop("Strike")}
+            self.place("famine",strip,[-.147,-2.286,.98452],-9.54,[1.201,1,1],[-1.01,-2.618,.691])
         self.place("famine",base)
         cup=take("GRAIN","plenty",["Measure"])
         for mat,rows,count in (("Timber",8,47),("Seed",4,36)):
@@ -149,7 +172,7 @@ class Model:
                 f=np.vstack([f,fan[:,::sign]])
                 v=np.vstack([v,c.astype("f")])
             cup["Measure"][mat]=(v,f)
-        self.place("plenty",cup)
+        self.place("plenty",cup,[.354,.081,0] if self.r>=2 else [0,0,0])
         group=take("GRANARY","egypt1450",["magazines"])
         for name,(v,f) in group["magazines"].items():
             use=f[(v[f,1].max(1)<-10.9)]
