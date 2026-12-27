@@ -1,0 +1,47 @@
+[
+ {
+  "key": "aula",
+  "load_s": 4.573,
+  "bytes": 11866776,
+  "slots": 16,
+  "sole_tests": 96,
+  "max_gap_mm": 2.2386,
+  "wall_depth_m": [
+   9.3202
+  ],
+  "visible_meshes": 104,
+  "new_meshes": 0,
+  "input_share": 1.0,
+  "instances": 575
+ },
+ {
+  "key": "scribe",
+  "load_s": 3.148,
+  "bytes": 10909272,
+  "slots": 2,
+  "sole_tests": 12,
+  "max_gap_mm": 0.0,
+  "wall_depth_m": [
+   5.372
+  ],
+  "visible_meshes": 41,
+  "new_meshes": 0,
+  "input_share": 1.0,
+  "instances": 68
+ },
+ {
+  "key": "shore",
+  "load_s": 3.464,
+  "bytes": 6445180,
+  "slots": 1,
+  "sole_tests": 6,
+  "max_gap_mm": 0.0,
+  "wall_depth_m": [
+   9.6186
+  ],
+  "visible_meshes": 27,
+  "new_meshes": 1,
+  "input_share": 0.9595978,
+  "instances": 69
+ }
+]

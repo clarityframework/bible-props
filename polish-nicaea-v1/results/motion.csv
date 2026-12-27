@@ -1,0 +1,3 @@
+scene,frames,max_abs_delta,opposite8,opposite1,max_Y_per_second,max_RGB_per_second,cycles_in_1s,flashes,jumps
+aula,120,0.0017725,0.0003849,1.19e-05,0.0209142,0.0085408,0,0,0
+scribe,120,0.0002981,0.0003662,9.16e-05,0.0007741,0.0007077,0,0,0
