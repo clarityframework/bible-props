@@ -2,7 +2,7 @@
 
 ![月明かりの中庭と炭火](preview/court_night.jpg)
 
-[立体を開く](House.glb) ・ [比較画像と接写のZIP](preview/jerusalem-house-1c-v1.zip) ・ [資料と推定寸法](SOURCES.md) ・ [実測と所要時間](CHECKS.md)
+[立体を開く](House.glb) ・ [比較画像と接写のZIP](preview/jerusalem-house-1c-v1.zip) ・ [資料と推定寸法](SOURCES.md) ・ [実測と所要時間](CHECKS.md) ・ [直し方](直し方.md)
 
 ## 立体を使う
 
