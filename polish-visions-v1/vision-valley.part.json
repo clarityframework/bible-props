@@ -1,0 +1,68 @@
+{
+ "name": "vision-valley",
+ "kind": "place",
+ "ja": "乾いた骨の谷",
+ "words": [
+  "谷",
+  "骨",
+  "静寂",
+  "bones",
+  "valley"
+ ],
+ "module": "stage.py",
+ "call": "make('valley')",
+ "world": "bible",
+ "hours": [
+  "day"
+ ],
+ "size_m": [
+  270.0,
+  157.0,
+  26.342389
+ ],
+ "ground": "ground(x,y) -> z",
+ "stand": [
+  [
+   -2.86,
+   -2.13,
+   0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    0.18,
+    -6.91,
+    1.08
+   ],
+   "look": [
+    0.733,
+    3.143,
+    0.481
+   ],
+   "lens": 29,
+   "hour": "day",
+   "says": "乾いた骨が散らばる谷を見渡す"
+  }
+ ],
+ "light": {
+  "sun": [
+   0.7995261341909778,
+   0.48475206561185274,
+   0.3546454505991477
+  ],
+  "lamps": [
+   [
+    4,
+    3,
+    10
+   ]
+  ]
+ },
+ "never": [
+  "考古学的復元",
+  "実在の景観",
+  "座に人物を置く構図"
+ ],
+ "from": "models/valley.glb, generated. New parts MIT. See 資料.md."
+}

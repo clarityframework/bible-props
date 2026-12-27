@@ -1,0 +1,78 @@
+{
+ "name": "vision-wheels",
+ "kind": "place",
+ "ja": "火と目のある輪",
+ "words": [
+  "火",
+  "目",
+  "車輪",
+  "wheel",
+  "fire"
+ ],
+ "module": "stage.py",
+ "call": "make('wheels')",
+ "world": "bible",
+ "hours": [
+  "dusk"
+ ],
+ "size_m": [
+  94.0,
+  80.0,
+  4.844
+ ],
+ "ground": "ground(x,y) -> z",
+ "stand": [
+  [
+   -1.43,
+   -4.31,
+   0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    0.31,
+    -8.877,
+    1.504
+   ],
+   "look": [
+    0.47,
+    1.32,
+    2.096
+   ],
+   "lens": 30,
+   "hour": "dusk",
+   "says": "雲と火の中から輪とその縁の目が現れる"
+  }
+ ],
+ "light": {
+  "sun": [
+   0.3700907740088872,
+   0.7126619776427545,
+   0.595941041224567
+  ],
+  "lamps": [
+   [
+    0.43,
+    0.48,
+    1.057
+   ],
+   [
+    -4,
+    3,
+    3
+   ],
+   [
+    4,
+    3,
+    3
+   ]
+  ]
+ },
+ "never": [
+  "考古学的復元",
+  "実在の景観",
+  "座に人物を置く構図"
+ ],
+ "from": "models/wheels.glb, generated. New parts MIT. See 資料.md."
+}

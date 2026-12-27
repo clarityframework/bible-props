@@ -1,0 +1,68 @@
+{
+ "name": "vision-deep",
+ "kind": "place",
+ "ja": "海から立つ影",
+ "words": [
+  "荒海",
+  "波",
+  "影",
+  "sea",
+  "storm"
+ ],
+ "module": "stage.py",
+ "call": "make('deep')",
+ "world": "bible",
+ "hours": [
+  "dusk"
+ ],
+ "size_m": [
+  138.0,
+  128.0,
+  12.078067
+ ],
+ "ground": "ground(x,y) -> z",
+ "stand": [
+  [
+   -2.85,
+   -5.56,
+   0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    0.78,
+    -9.368,
+    2.46
+   ],
+   "look": [
+    0.2,
+    9.0,
+    3.22
+   ],
+   "lens": 29,
+   "hour": "dusk",
+   "says": "荒波を割って立つ、輪郭の途切れた影"
+  }
+ ],
+ "light": {
+  "sun": [
+   -0.2138904237562331,
+   0.9352844893340738,
+   0.2819464676786709
+  ],
+  "lamps": [
+   [
+    -2,
+    31,
+    13
+   ]
+  ]
+ },
+ "never": [
+  "考古学的復元",
+  "実在の景観",
+  "座に人物を置く構図"
+ ],
+ "from": "models/deep.glb, generated. New parts MIT. See 資料.md."
+}

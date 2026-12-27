@@ -1,0 +1,891 @@
+{
+ "name": "glass",
+ "says": "誰も座らない御座と七つの灯が映る",
+ "person": [
+  [
+   -3.77,
+   -9.02,
+   0
+  ],
+  -16
+ ],
+ "eye": [
+  -0.85,
+  -16.45,
+  1.23
+ ],
+ "look": [
+  0,
+  4.6,
+  2.317
+ ],
+ "lens": 29,
+ "gain": 0.93,
+ "hour": "day",
+ "stand": [
+  [
+   -4.42,
+   -9.19,
+   0
+  ]
+ ],
+ "lamps": [
+  [
+   0,
+   5.61,
+   7.21,
+   1,
+   0.81,
+   0.472,
+   76
+  ],
+  [
+   -6,
+   -4,
+   10,
+   0.34,
+   0.72,
+   1,
+   58
+  ]
+ ],
+ "metres": 1,
+ "up": "Z",
+ "file": "models/glass.glb",
+ "objects": [
+  {
+   "name": "Long coat.linen",
+   "material": "linen",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.465225,
+    0.443802,
+    1.378946
+   ],
+   "center_m": [
+    -3.773237,
+    -9.024595,
+    0.737527
+   ]
+  },
+  {
+   "name": "Mantle cloak.linen",
+   "material": "linen",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.511598,
+    0.447929,
+    1.090891
+   ],
+   "center_m": [
+    -3.770643,
+    -9.046119,
+    0.914554
+   ]
+  },
+  {
+   "name": "Neck.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13652,
+    0.149976,
+    0.190296
+   ],
+   "center_m": [
+    -3.761042,
+    -8.988759,
+    1.445
+   ]
+  },
+  {
+   "name": "Head.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.187178,
+    0.235959,
+    0.248
+   ],
+   "center_m": [
+    -3.757596,
+    -8.968797,
+    1.559
+   ]
+  },
+  {
+   "name": "Head hair.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.217541,
+    0.247988,
+    0.222671
+   ],
+   "center_m": [
+    -3.767062,
+    -9.008051,
+    1.588664
+   ]
+  },
+  {
+   "name": "Scarf.linen",
+   "material": "linen",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.324179,
+    0.263061,
+    0.12
+   ],
+   "center_m": [
+    -3.768117,
+    -9.013787,
+    1.418
+   ]
+  },
+  {
+   "name": "Sandals.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.357143,
+    0.323341,
+    0.076
+   ],
+   "center_m": [
+    -3.755667,
+    -8.970014,
+    0.038
+   ]
+  },
+  {
+   "name": "Ankle skin.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.308535,
+    0.144972,
+    0.160051
+   ],
+   "center_m": [
+    -3.77,
+    -9.02,
+    0.1195
+   ]
+  },
+  {
+   "name": "Sleeve.linen",
+   "material": "linen",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.561858,
+    0.297693,
+    0.618311
+   ],
+   "center_m": [
+    -3.774961,
+    -9.014133,
+    1.084845
+   ]
+  },
+  {
+   "name": "Hand.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -3.77,
+    -9.02,
+    0.0
+   ],
+   "yaw_deg": -16.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.49206,
+    0.226265,
+    0.163413
+   ],
+   "center_m": [
+    -3.748064,
+    -8.946225,
+    0.735382
+   ]
+  },
+  {
+   "name": "Promontory.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.1,
+    4.719,
+    1.360167
+   ],
+   "center_m": [
+    -4.318,
+    -10.031,
+    -0.619916
+   ]
+  },
+  {
+   "name": "Outcrop.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.39564,
+    6.564636,
+    1.524278
+   ],
+   "center_m": [
+    -4.334659,
+    -9.972731,
+    -0.79813
+   ]
+  },
+  {
+   "name": "Fans.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.772221,
+    0.180507,
+    1.604192
+   ],
+   "center_m": [
+    0.0,
+    3.885569,
+    4.675645
+   ]
+  },
+  {
+   "name": "Back pillar.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.337603,
+    0.943603,
+    5.381
+   ],
+   "center_m": [
+    0.0,
+    6.128,
+    4.6685
+   ]
+  },
+  {
+   "name": "Back pillar.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.238352,
+    0.844352,
+    4.740661
+   ],
+   "center_m": [
+    0.0,
+    6.128,
+    4.811097
+   ]
+  },
+  {
+   "name": "Uprights.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.212188,
+    0.818188,
+    3.18
+   ],
+   "center_m": [
+    0.0,
+    3.637,
+    3.546
+   ]
+  },
+  {
+   "name": "Uprights.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.126128,
+    0.732128,
+    2.80158
+   ],
+   "center_m": [
+    0.0,
+    3.637,
+    3.63027
+   ]
+  },
+  {
+   "name": "Finial.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.806,
+    0.412,
+    0.412
+   ],
+   "center_m": [
+    0.0,
+    3.637,
+    5.218
+   ]
+  },
+  {
+   "name": "Feathering.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.831204,
+    0.052919,
+    0.651765
+   ],
+   "center_m": [
+    0.0,
+    3.3995,
+    4.108
+   ]
+  },
+  {
+   "name": "Lamps.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.817845,
+    1.827685,
+    1.453
+   ],
+   "center_m": [
+    0.0,
+    1.24292,
+    0.5875
+   ]
+  },
+  {
+   "name": "Lamps.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.791776,
+    1.801616,
+    1.292047
+   ],
+   "center_m": [
+    0.0,
+    1.24292,
+    0.620028
+   ]
+  },
+  {
+   "name": "Bowl.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.026,
+    2.035839,
+    0.379
+   ],
+   "center_m": [
+    0.0,
+    1.24292,
+    1.2795
+   ]
+  },
+  {
+   "name": "Light.wick",
+   "material": "wick",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.756366,
+    1.748003,
+    0.759
+   ],
+   "center_m": [
+    -0.019534,
+    1.211792,
+    1.6145
+   ]
+  },
+  {
+   "name": "Emerald arch.sunstone",
+   "material": "sunstone",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.446807,
+    0.133148,
+    10.447404
+   ],
+   "center_m": [
+    0.000597,
+    7.96,
+    4.85
+   ]
+  },
+  {
+   "name": "Sea of glass.water",
+   "material": "water",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    193.100006,
+    159.52,
+    1.044
+   ],
+   "center_m": [
+    0.0,
+    17.000002,
+    -0.607
+   ]
+  },
+  {
+   "name": "Stair.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.4,
+    6.012,
+    2.107
+   ],
+   "center_m": [
+    0.0,
+    5.041,
+    0.948
+   ]
+  },
+  {
+   "name": "Gold edges.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.422,
+    1.637,
+    1.876
+   ],
+   "center_m": [
+    0.0,
+    2.8155,
+    1.027
+   ]
+  },
+  {
+   "name": "Seat.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.261,
+    2.79,
+    1.41
+   ],
+   "center_m": [
+    0.0,
+    5.14,
+    2.636
+   ]
+  },
+  {
+   "name": "Carving.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.74,
+    2.172,
+    4.645141
+   ],
+   "center_m": [
+    -0.001,
+    4.8055,
+    4.512591
+   ]
+  },
+  {
+   "name": "Cushion.linen",
+   "material": "linen",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.027,
+    2.676,
+    0.234
+   ],
+   "center_m": [
+    0.0,
+    5.0,
+    3.363
+   ]
+  },
+  {
+   "name": "Dorsal.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.415,
+    0.495,
+    5.161
+   ],
+   "center_m": [
+    0.0,
+    6.11,
+    4.588
+   ]
+  },
+  {
+   "name": "Armrest.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.826,
+    2.871,
+    2.846
+   ],
+   "center_m": [
+    0.0,
+    5.017,
+    3.412
+   ]
+  },
+  {
+   "name": "Back arch.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.938502,
+    0.511,
+    2.479309
+   ],
+   "center_m": [
+    0.0,
+    6.14,
+    8.257345
+   ]
+  }
+ ],
+ "sun": [
+  -0.5656128974689227,
+  0.6318558494247425,
+  0.5299436156465582
+ ],
+ "units": "m",
+ "angle": "degrees about Z",
+ "clock": "GLB rest pose",
+ "animated": []
+}

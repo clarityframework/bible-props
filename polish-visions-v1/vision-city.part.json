@@ -1,0 +1,70 @@
+{
+ "name": "vision-city",
+ "kind": "place",
+ "ja": "光の都",
+ "words": [
+  "天",
+  "都",
+  "下る",
+  "光",
+  "飛来",
+  "city",
+  "light"
+ ],
+ "module": "stage.py",
+ "call": "make('city')",
+ "world": "bible",
+ "hours": [
+  "dusk"
+ ],
+ "size_m": [
+  876.0,
+  528.424988,
+  152.524534
+ ],
+ "ground": "ground(x,y) -> z",
+ "stand": [
+  [
+   0.816,
+   -2.847,
+   0
+  ]
+ ],
+ "views": [
+  {
+   "eye": [
+    0.18,
+    -7.947,
+    1.359
+   ],
+   "look": [
+    0,
+    71,
+    10.9
+   ],
+   "lens": 28,
+   "hour": "dusk",
+   "says": "山の向こう、雲を分けて降りてくる黄金の城壁"
+  }
+ ],
+ "light": {
+  "sun": [
+   -0.2216905829214847,
+   0.9282088319712598,
+   0.298800350894175
+  ],
+  "lamps": [
+   [
+    0,
+    258,
+    152
+   ]
+  ]
+ },
+ "never": [
+  "考古学的復元",
+  "実在の景観",
+  "座に人物を置く構図"
+ ],
+ "from": "models/city.glb, generated. New parts MIT. See 資料.md."
+}

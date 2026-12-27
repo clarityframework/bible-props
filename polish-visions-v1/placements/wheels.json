@@ -1,0 +1,704 @@
+{
+ "name": "wheels",
+ "says": "雲と火の中から輪とその縁の目が現れる",
+ "person": [
+  [
+   -1.834,
+   -3.612,
+   0
+  ],
+  -19
+ ],
+ "eye": [
+  0.31,
+  -8.877,
+  1.504
+ ],
+ "look": [
+  0.47,
+  1.32,
+  2.096
+ ],
+ "lens": 30,
+ "gain": 0.89,
+ "hour": "dusk",
+ "stand": [
+  [
+   -1.43,
+   -4.31,
+   0
+  ]
+ ],
+ "lamps": [
+  [
+   0.43,
+   0.48,
+   1.057,
+   1,
+   0.226,
+   0.027,
+   15
+  ],
+  [
+   -4,
+   3,
+   3,
+   1,
+   0.464,
+   0.078,
+   22
+  ],
+  [
+   4,
+   3,
+   3,
+   1,
+   0.452,
+   0.07,
+   18
+  ]
+ ],
+ "metres": 1,
+ "up": "Z",
+ "file": "models/wheels.glb",
+ "objects": [
+  {
+   "name": "Long coat.linen",
+   "material": "linen",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.469942,
+    0.437634,
+    1.378895
+   ],
+   "center_m": [
+    -1.838181,
+    -3.611753,
+    0.737553
+   ]
+  },
+  {
+   "name": "Mantle cloak.linen",
+   "material": "linen",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.522831,
+    0.451534,
+    1.090997
+   ],
+   "center_m": [
+    -1.832207,
+    -3.63835,
+    0.914502
+   ]
+  },
+  {
+   "name": "Neck.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.135427,
+    0.14752,
+    0.190296
+   ],
+   "center_m": [
+    -1.823419,
+    -3.581271,
+    1.445
+   ]
+  },
+  {
+   "name": "Head.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.187544,
+    0.232808,
+    0.248
+   ],
+   "center_m": [
+    -1.819349,
+    -3.561993,
+    1.559
+   ]
+  },
+  {
+   "name": "Head hair.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.218762,
+    0.246775,
+    0.222671
+   ],
+   "center_m": [
+    -1.830578,
+    -3.599887,
+    1.588664
+   ]
+  },
+  {
+   "name": "Scarf.linen",
+   "material": "linen",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.321986,
+    0.265656,
+    0.12
+   ],
+   "center_m": [
+    -1.831255,
+    -3.605719,
+    1.418
+   ]
+  },
+  {
+   "name": "Sandals.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.366262,
+    0.307483,
+    0.076
+   ],
+   "center_m": [
+    -1.81707,
+    -3.562833,
+    0.038
+   ]
+  },
+  {
+   "name": "Ankle skin.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.309362,
+    0.132145,
+    0.160051
+   ],
+   "center_m": [
+    -1.834,
+    -3.612,
+    0.1195
+   ]
+  },
+  {
+   "name": "Sleeve.linen",
+   "material": "linen",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.557196,
+    0.318633,
+    0.618311
+   ],
+   "center_m": [
+    -1.839018,
+    -3.606315,
+    1.084845
+   ]
+  },
+  {
+   "name": "Hand.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -1.834,
+    -3.612,
+    0.0
+   ],
+   "yaw_deg": -19.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.487553,
+    0.246437,
+    0.163413
+   ],
+   "center_m": [
+    -1.807934,
+    -3.539809,
+    0.735382
+   ]
+  },
+  {
+   "name": "Outcrop.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    20.940668,
+    17.324343,
+    0.68424
+   ],
+   "center_m": [
+    0.458849,
+    10.304406,
+    -0.011008
+   ]
+  },
+  {
+   "name": "Bronze rim.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.274736,
+    12.132831,
+    4.082
+   ],
+   "center_m": [
+    0.627329,
+    6.080856,
+    2.003
+   ]
+  },
+  {
+   "name": "Inner rim.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.058736,
+    13.529808,
+    3.963946
+   ],
+   "center_m": [
+    0.901698,
+    5.755122,
+    2.000393
+   ]
+  },
+  {
+   "name": "Fillet.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.293379,
+    12.190131,
+    4.036
+   ],
+   "center_m": [
+    0.63755,
+    6.087922,
+    2.003
+   ]
+  },
+  {
+   "name": "Inner fillet.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.095516,
+    13.567623,
+    3.917946
+   ],
+   "center_m": [
+    0.909262,
+    5.760564,
+    2.000393
+   ]
+  },
+  {
+   "name": "Eyes.down",
+   "material": "down",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.12293,
+    13.362282,
+    3.978693
+   ],
+   "center_m": [
+    0.593883,
+    5.691257,
+    2.000346
+   ]
+  },
+  {
+   "name": "Iris.pelt",
+   "material": "pelt",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.0445,
+    13.313177,
+    3.910693
+   ],
+   "center_m": [
+    0.575187,
+    5.6645,
+    2.000346
+   ]
+  },
+  {
+   "name": "Pupil.ribs",
+   "material": "ribs",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.98783,
+    13.259208,
+    3.864693
+   ],
+   "center_m": [
+    0.566484,
+    5.652045,
+    2.000346
+   ]
+  },
+  {
+   "name": "Lid.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.114593,
+    13.378658,
+    3.982656
+   ],
+   "center_m": [
+    0.580852,
+    5.672473,
+    2.000486
+   ]
+  },
+  {
+   "name": "Glint.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.939446,
+    13.214394,
+    3.818693
+   ],
+   "center_m": [
+    0.55907,
+    5.641434,
+    2.023346
+   ]
+  },
+  {
+   "name": "Fire trace.torrent",
+   "material": "torrent",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.781001,
+    13.051074,
+    3.568
+   ],
+   "center_m": [
+    0.63269,
+    5.761061,
+    2.003
+   ]
+  },
+  {
+   "name": "Near flame.torrent",
+   "material": "torrent",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    2.124428,
+    1.776715,
+    1.728256
+   ],
+   "center_m": [
+    0.726167,
+    0.773876,
+    0.668128
+   ]
+  },
+  {
+   "name": "Outer fire.torrent",
+   "material": "torrent",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.644661,
+    7.580102,
+    1.751003
+   ],
+   "center_m": [
+    0.752779,
+    8.508868,
+    0.679502
+   ]
+  },
+  {
+   "name": "Fire bed.torrent",
+   "material": "torrent",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    7.030514,
+    5.582797,
+    1.632729
+   ],
+   "center_m": [
+    0.497851,
+    4.560865,
+    0.763365
+   ]
+  },
+  {
+   "name": "Smouldering earth.basalt",
+   "material": "basalt",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    94.0,
+    80.0,
+    0.8
+   ],
+   "center_m": [
+    0.0,
+    17.0,
+    -0.4
+   ]
+  }
+ ],
+ "sun": [
+  0.3700907740088872,
+  0.7126619776427545,
+  0.595941041224567
+ ],
+ "units": "m",
+ "angle": "degrees about Z",
+ "clock": "GLB rest pose",
+ "animated": [
+  "Mantle cloak.linen",
+  "Near flame.torrent",
+  "Outer fire.torrent"
+ ]
+}

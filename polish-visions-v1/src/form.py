@@ -138,15 +138,9 @@ class Scene:
             p,
             u,
             v,
-            (
-                c
-                * (
-                    1
-                    - 0.12 * np.exp(-w * 12)
-                    + 0.043 * sin(6 * u - 3 * v)
-                    + 0.035 * cos(17 * v + u)
-                )
-            )[..., None],
+            (c * (1 - 0.12 * np.exp(-w * 12) + 0.043 * sin(6 * u - 3 * v) + 0.035 * cos(17 * v + u)))[
+                ..., None
+            ],
         )
 
     def solid(self, name, k, o, dims, ang=0, c=1.0, rounding=0.17, rough=0.055, n=4):
@@ -223,9 +217,7 @@ class Scene:
                 componentType={"f": 5126, "H": 5123, "I": 5125, "B": 5121}[dtype],
                 type="SCALAR" if b.ndim == 1 else "VEC" + str(b.shape[1]),
                 count=len(b),
-                bufferView=view(
-                    b.tobytes(), 0 if motion else (34963 if b.ndim == 1 else 34962)
-                ),
+                bufferView=view(b.tobytes(), 0 if motion else (34963 if b.ndim == 1 else 34962)),
             )
             if dtype == "B":
                 desc.update(normalized=True)
@@ -266,9 +258,7 @@ class Scene:
                 if k == 6:
                     m["emissiveFactor"] = [1.0, 0.43, 0.06]
                 materials[k] = push("materials", m)
-            cols = np.round(
-                np.column_stack([np.clip(v[:, 8:11], 0, 1), np.ones(len(v))]) * 255
-            )
+            cols = np.round(np.column_stack([np.clip(v[:, 8:11], 0, 1), np.ones(len(v))]) * 255)
             if k in (20, 21, 27):
                 cols[:, 3] = np.rint(255 * np.clip(v[:, 6], 0, 1))
             a = dict(
@@ -304,9 +294,7 @@ class Scene:
         j += b" " * (-len(j) % 4)
         file = (directory or ROOT / "models") / (file + ".glb")
         file.write_bytes(
-            struct.pack(
-                "<4s4I", b"glTF", 2, 28 + len(j) + len(data), len(j), 0x4E4F534A
-            )
+            struct.pack("<4s4I", b"glTF", 2, 28 + len(j) + len(data), len(j), 0x4E4F534A)
             + j
             + struct.pack("<2I", len(data), 0x004E4942)
             + data

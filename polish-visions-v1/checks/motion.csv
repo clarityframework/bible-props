@@ -1,0 +1,3 @@
+scene,samples,channels,max_second_difference,foot_travel_m
+doors,121,9,0.0003281,0
+wheels,121,3,0.0021055,0

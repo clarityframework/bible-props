@@ -1,0 +1,5 @@
+set,source,frames,fps,max_mean_change,max_pixel_mae,max_return,max_reversal_area,flashes,jumps
+doors,png,120,24,0.35122,0.60507,0.44313,0.001536,0,0
+wheels,png,120,24,1.45782,1.68648,0.49249,0.000114,0,0
+doors,mp4,120,24,0.44293,0.76565,0.53076,0.001472,0,0
+wheels,mp4,120,24,1.66592,1.95356,0.76769,0.000107,0,0

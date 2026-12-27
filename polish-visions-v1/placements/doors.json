@@ -1,0 +1,901 @@
+{
+ "name": "doors",
+ "says": "階段を見上げる人の先で両扉が開く",
+ "person": [
+  [
+   -2.13,
+   -8.25,
+   0
+  ],
+  -24
+ ],
+ "eye": [
+  0.54,
+  -12.67,
+  1.396
+ ],
+ "look": [
+  0,
+  1.32,
+  4.244
+ ],
+ "lens": 25,
+ "gain": 0.96,
+ "hour": "day",
+ "stand": [
+  [
+   -0.96,
+   -8.3,
+   0
+  ]
+ ],
+ "lamps": [
+  [
+   0,
+   4.88,
+   4.92,
+   1,
+   0.65,
+   0.29,
+   108
+  ],
+  [
+   -5,
+   -5,
+   6,
+   0.4,
+   0.6,
+   1,
+   16
+  ]
+ ],
+ "metres": 1,
+ "up": "Z",
+ "file": "models/doors.glb",
+ "objects": [
+  {
+   "name": "Long coat.linen",
+   "material": "linen",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.46264,
+    0.433666,
+    1.378972
+   ],
+   "center_m": [
+    -2.128076,
+    -8.252656,
+    0.737514
+   ]
+  },
+  {
+   "name": "Mantle cloak.linen",
+   "material": "linen",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.51989,
+    0.4593,
+    1.090948
+   ],
+   "center_m": [
+    -2.12427,
+    -8.270214,
+    0.914526
+   ]
+  },
+  {
+   "name": "Neck.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.135227,
+    0.145518,
+    0.190296
+   ],
+   "center_m": [
+    -2.116781,
+    -8.22031,
+    1.445
+   ]
+  },
+  {
+   "name": "Head.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.190682,
+    0.228894,
+    0.248
+   ],
+   "center_m": [
+    -2.111697,
+    -8.202943,
+    1.559
+   ]
+  },
+  {
+   "name": "Head hair.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.219542,
+    0.243274,
+    0.222671
+   ],
+   "center_m": [
+    -2.125754,
+    -8.237699,
+    1.588664
+   ]
+  },
+  {
+   "name": "Scarf.linen",
+   "material": "linen",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.318077,
+    0.269834,
+    0.12
+   ],
+   "center_m": [
+    -2.126687,
+    -8.242908,
+    1.418
+   ]
+  },
+  {
+   "name": "Sandals.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.380118,
+    0.281839,
+    0.076
+   ],
+   "center_m": [
+    -2.10885,
+    -8.202496,
+    0.038
+   ]
+  },
+  {
+   "name": "Ankle skin.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.310782,
+    0.111976,
+    0.160051
+   ],
+   "center_m": [
+    -2.13,
+    -8.25,
+    0.1195
+   ]
+  },
+  {
+   "name": "Sleeve.linen",
+   "material": "linen",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.549026,
+    0.351565,
+    0.618311
+   ],
+   "center_m": [
+    -2.133589,
+    -8.244653,
+    1.084845
+   ]
+  },
+  {
+   "name": "Hand.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.13,
+    -8.25,
+    0.0
+   ],
+   "yaw_deg": -24.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.478066,
+    0.279189,
+    0.163413
+   ],
+   "center_m": [
+    -2.097709,
+    -8.181214,
+    0.735382
+   ]
+  },
+  {
+   "name": "Jamb.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    7.319532,
+    1.173532,
+    5.211
+   ],
+   "center_m": [
+    0.0,
+    2.669,
+    5.2275
+   ]
+  },
+  {
+   "name": "Jamb.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    7.196096,
+    1.050096,
+    4.590891
+   ],
+   "center_m": [
+    0.0,
+    2.669,
+    5.365592
+   ]
+  },
+  {
+   "name": "Door west.gold",
+   "material": "gold",
+   "origin_m": [
+    -2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": 54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.528735,
+    2.071354,
+    4.7365
+   ],
+   "center_m": [
+    -1.752188,
+    3.582994,
+    5.12425
+   ]
+  },
+  {
+   "name": "Door west.bronze",
+   "material": "bronze",
+   "origin_m": [
+    -2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": 54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.466126,
+    1.92502,
+    4.882
+   ],
+   "center_m": [
+    -1.707529,
+    3.547269,
+    5.165
+   ]
+  },
+  {
+   "name": "Pillar.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.512358,
+    7.012358,
+    2.545
+   ],
+   "center_m": [
+    0.0,
+    -3.186,
+    1.6765
+   ]
+  },
+  {
+   "name": "Pillar.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.475296,
+    6.975296,
+    2.464913
+   ],
+   "center_m": [
+    0.0,
+    -3.186,
+    1.694334
+   ]
+  },
+  {
+   "name": "Lamp bowl.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.495568,
+    6.997417,
+    2.028
+   ],
+   "center_m": [
+    0.001853,
+    -3.186,
+    2.012
+   ]
+  },
+  {
+   "name": "Wick.wick",
+   "material": "wick",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.342774,
+    6.803068,
+    2.219
+   ],
+   "center_m": [
+    0.003046,
+    -3.213909,
+    2.2025
+   ]
+  },
+  {
+   "name": "Door east.gold",
+   "material": "gold",
+   "origin_m": [
+    2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": -54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.528735,
+    2.071354,
+    4.7365
+   ],
+   "center_m": [
+    1.752188,
+    3.582994,
+    5.12425
+   ]
+  },
+  {
+   "name": "Door east.bronze",
+   "material": "bronze",
+   "origin_m": [
+    2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": -54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.466126,
+    1.92502,
+    4.882
+   ],
+   "center_m": [
+    1.707529,
+    3.547269,
+    5.165
+   ]
+  },
+  {
+   "name": "Pierced rim.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    6.298343,
+    0.070552,
+    3.14964
+   ],
+   "center_m": [
+    0.0,
+    2.203,
+    9.30918
+   ]
+  },
+  {
+   "name": "Flight.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.663,
+    9.447,
+    2.696
+   ],
+   "center_m": [
+    0.0,
+    -2.631,
+    1.304
+   ]
+  },
+  {
+   "name": "Treads.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.645,
+    9.402,
+    2.524
+   ],
+   "center_m": [
+    0.0,
+    -2.631,
+    1.41
+   ]
+  },
+  {
+   "name": "Nosing.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.686,
+    8.932,
+    2.557
+   ],
+   "center_m": [
+    0.0,
+    -2.923,
+    1.361
+   ]
+  },
+  {
+   "name": "Curb.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.596,
+    9.429,
+    2.702
+   ],
+   "center_m": [
+    0.0,
+    -2.631,
+    1.456
+   ]
+  },
+  {
+   "name": "Footing.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.444,
+    5.461,
+    0.814
+   ],
+   "center_m": [
+    0.0,
+    -10.0,
+    -0.407
+   ]
+  },
+  {
+   "name": "Sill.cut",
+   "material": "cut",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    9.211,
+    2.133,
+    2.812
+   ],
+   "center_m": [
+    0.0,
+    3.12,
+    1.25
+   ]
+  },
+  {
+   "name": "Door west.cedar",
+   "material": "cedar",
+   "origin_m": [
+    -2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": 54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.668514,
+    2.207502,
+    4.964
+   ],
+   "center_m": [
+    -1.843152,
+    3.639727,
+    5.133
+   ]
+  },
+  {
+   "name": "Door west.plaster",
+   "material": "plaster",
+   "origin_m": [
+    -2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": 54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.367608,
+    1.83639,
+    4.591
+   ],
+   "center_m": [
+    -1.697591,
+    3.539046,
+    5.133
+   ]
+  },
+  {
+   "name": "Hinges.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    6.424,
+    0.427,
+    3.966
+   ],
+   "center_m": [
+    0.0,
+    2.44,
+    4.929
+   ]
+  },
+  {
+   "name": "Door east.cedar",
+   "material": "cedar",
+   "origin_m": [
+    2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": -54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.668514,
+    2.207502,
+    4.964
+   ],
+   "center_m": [
+    1.843152,
+    3.639727,
+    5.133
+   ]
+  },
+  {
+   "name": "Door east.plaster",
+   "material": "plaster",
+   "origin_m": [
+    2.61,
+    2.59,
+    2.659
+   ],
+   "yaw_deg": -54.029920080836625,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.367608,
+    1.83639,
+    4.591
+   ],
+   "center_m": [
+    1.697591,
+    3.539046,
+    5.133
+   ]
+  },
+  {
+   "name": "Crown arch.plaster",
+   "material": "plaster",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    6.778975,
+    0.88,
+    3.400266
+   ],
+   "center_m": [
+    0.0,
+    2.651,
+    9.407867
+   ]
+  }
+ ],
+ "sun": [
+  -0.4801607337606358,
+  0.5573294231150236,
+  0.6773696065551825
+ ],
+ "units": "m",
+ "angle": "degrees about Z",
+ "clock": "GLB rest pose",
+ "animated": [
+  "Mantle cloak.linen",
+  "Door west.gold",
+  "Door west.bronze",
+  "Door east.gold",
+  "Door east.bronze",
+  "Door west.cedar",
+  "Door west.plaster",
+  "Door east.cedar",
+  "Door east.plaster"
+ ]
+}

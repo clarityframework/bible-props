@@ -59,8 +59,7 @@ class Model(Scene):
             n = N @ a
             uv = (
                 np.sum(
-                    local[:, :, None, :]
-                    * np.repeat(D[:, :2, :], 4, axis=0)[None, :, :, :],
+                    local[:, :, None, :] * np.repeat(D[:, :2, :], 4, axis=0)[None, :, :, :],
                     axis=3,
                 )
                 / SPAN[k]
@@ -80,7 +79,7 @@ class Model(Scene):
         super().ball(label, k, o, radii, c, n=n)
 
     def profile(self, name, o, rz, c, k=FLAT, n=16, flute=0, offset=0):
-        rz=[(0.00007,rz[0][1]),*rz,(0.00007,rz[-1][1])]
+        rz = [(0.00007, rz[0][1]), *rz, (0.00007, rz[-1][1])]
         r, z = V(rz).T
         a, h = np.meshgrid(lin(0, 2 * pi, n) + offset, z)
         radius = r[:, None] * (1 + flute * cos(16 * a))
@@ -100,7 +99,11 @@ class Model(Scene):
         p = V(start) + z[..., None] * (V(end) - start)
         radius = r if r2 is None else (r + (r2 - r) * z)[..., None]
         p = p + (cos(a)[..., None] * u + sin(a)[..., None] * np.cross(e, u)) * radius
-        p=np.concatenate([V(start)+.00004*(p[0:1]-V(start)),p,V(end)+.00004*(p[-1:]-V(end))]);a=np.vstack([a[:1],a,a[1:]]);z=np.vstack([z[:1],z,z[1:]])
+        p = np.concatenate(
+            [V(start) + 0.00004 * (p[0:1] - V(start)), p, V(end) + 0.00004 * (p[-1:] - V(end))]
+        )
+        a = np.vstack([a[:1], a, a[1:]])
+        z = np.vstack([z[:1], z, z[1:]])
         self.grid(name, k, p, a * r, z * np.linalg.norm(V(end) - start), c)
 
     def band(self, name, o, r, z, t, c, k=GOLD, n=12):
@@ -141,11 +144,7 @@ class Model(Scene):
         for j in range(ry):
             l = -w / 2
             for i in range(rx):
-                r = (
-                    -w / 2 + (i + 1 + self.r.uniform(-0.22, 0.22)) * w / rx
-                    if i < rx - 1
-                    else w / 2
-                )
+                r = -w / 2 + (i + 1 + self.r.uniform(-0.22, 0.22)) * w / rx if i < rx - 1 else w / 2
                 self.brick(
                     label,
                     [
@@ -173,6 +172,4 @@ class Model(Scene):
             axes=R,
         )
         m = self.r.uniform(0.069, 0.107)
-        self.brick(
-            name, V(p) + e * 0.0105, [w - m * 2, 0.024, h - m * 2], c, kind, axes=R
-        )
+        self.brick(name, V(p) + e * 0.0105, [w - m * 2, 0.024, h - m * 2], c, kind, axes=R)

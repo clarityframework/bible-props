@@ -1,0 +1,807 @@
+{
+ "name": "city",
+ "says": "山の向こう、雲を分けて降りてくる黄金の城壁",
+ "person": [
+  [
+   1.85,
+   -3.17,
+   0
+  ],
+  21
+ ],
+ "eye": [
+  0.18,
+  -7.947,
+  1.359
+ ],
+ "look": [
+  0,
+  71,
+  10.9
+ ],
+ "lens": 28,
+ "gain": 0.87,
+ "hour": "dusk",
+ "stand": [
+  [
+   0.816,
+   -2.847,
+   0
+  ]
+ ],
+ "lamps": [
+  [
+   0,
+   258,
+   152,
+   1,
+   0.57,
+   0.17,
+   24243
+  ]
+ ],
+ "metres": 1,
+ "up": "Z",
+ "file": "models/city.glb",
+ "objects": [
+  {
+   "name": "Long coat.linen",
+   "material": "linen",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.46505,
+    0.461715,
+    1.378936
+   ],
+   "center_m": [
+    1.847794,
+    -3.171446,
+    0.737532
+   ]
+  },
+  {
+   "name": "Mantle cloak.linen",
+   "material": "linen",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.513041,
+    0.465776,
+    1.090913
+   ],
+   "center_m": [
+    1.850167,
+    -3.198999,
+    0.914543
+   ]
+  },
+  {
+   "name": "Neck.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.134493,
+    0.145657,
+    0.190296
+   ],
+   "center_m": [
+    1.838353,
+    -3.139659,
+    1.445
+   ]
+  },
+  {
+   "name": "Head.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.187935,
+    0.231036,
+    0.248
+   ],
+   "center_m": [
+    1.833873,
+    -3.12116,
+    1.559
+   ]
+  },
+  {
+   "name": "Head hair.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.217516,
+    0.245355,
+    0.222671
+   ],
+   "center_m": [
+    1.845398,
+    -3.157679,
+    1.588664
+   ]
+  },
+  {
+   "name": "Scarf.linen",
+   "material": "linen",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.320034,
+    0.267572,
+    0.12
+   ],
+   "center_m": [
+    1.848298,
+    -3.163541,
+    1.418
+   ]
+  },
+  {
+   "name": "Sandals.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.294378,
+    0.436021,
+    0.076
+   ],
+   "center_m": [
+    1.831365,
+    -3.121454,
+    0.038
+   ]
+  },
+  {
+   "name": "Ankle skin.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.237768,
+    0.261003,
+    0.160051
+   ],
+   "center_m": [
+    1.85,
+    -3.17,
+    0.1195
+   ]
+  },
+  {
+   "name": "Sleeve.linen",
+   "material": "linen",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.554434,
+    0.332111,
+    0.618311
+   ],
+   "center_m": [
+    1.854451,
+    -3.164445,
+    1.084845
+   ]
+  },
+  {
+   "name": "Hand.plaster",
+   "material": "plaster",
+   "origin_m": [
+    1.85,
+    -3.17,
+    0.0
+   ],
+   "yaw_deg": 21.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.484033,
+    0.259683,
+    0.163413
+   ],
+   "center_m": [
+    1.821334,
+    -3.099059,
+    0.735382
+   ]
+  },
+  {
+   "name": "Promontory.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    13.741,
+    7.32,
+    18.761417
+   ],
+   "center_m": [
+    1.901,
+    -3.026,
+    -9.296291
+   ]
+  },
+  {
+   "name": "Outcrop.ledge",
+   "material": "ledge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    15.258202,
+    9.073521,
+    1.495184
+   ],
+   "center_m": [
+    1.794813,
+    -3.055592,
+    -0.795887
+   ]
+  },
+  {
+   "name": "Valley bed.gravel",
+   "material": "gravel",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    876.0,
+    269.0,
+    77.076534
+   ],
+   "center_m": [
+    0.0,
+    120.5,
+    20.538267
+   ]
+  },
+  {
+   "name": "Roof.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    132.066093,
+    112.127136,
+    60.248901
+   ],
+   "center_m": [
+    0.326664,
+    404.2117,
+    103.723083
+   ]
+  },
+  {
+   "name": "Carved pier.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    217.756737,
+    217.770264,
+    18.799999
+   ],
+   "center_m": [
+    -0.01363,
+    404.0,
+    69.171
+   ]
+  },
+  {
+   "name": "Column of light.scattering",
+   "material": "scattering",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    187.0,
+    179.0,
+    60.812
+   ],
+   "center_m": [
+    0.0,
+    404.0,
+    11.802
+   ]
+  },
+  {
+   "name": "Foundation.sunstone",
+   "material": "sunstone",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    213.710007,
+    213.710022,
+    15.743
+   ],
+   "center_m": [
+    0.0,
+    404.0,
+    48.768999
+   ]
+  },
+  {
+   "name": "Foundation.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    217.710007,
+    217.709991,
+    17.305
+   ],
+   "center_m": [
+    0.0,
+    403.999985,
+    51.112
+   ]
+  },
+  {
+   "name": "Pearl wall.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    216.940002,
+    216.939972,
+    19.679001
+   ],
+   "center_m": [
+    0.0,
+    403.999985,
+    69.459999
+   ]
+  },
+  {
+   "name": "Turret.bronze",
+   "material": "bronze",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    220.199997,
+    220.199982,
+    24.116997
+   ],
+   "center_m": [
+    0.0,
+    403.999985,
+    71.689999
+   ]
+  },
+  {
+   "name": "Turret crown.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    220.850006,
+    220.849976,
+    1.682999
+   ],
+   "center_m": [
+    0.0,
+    404.0,
+    83.900002
+   ]
+  },
+  {
+   "name": "Portal.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    217.830002,
+    217.829987,
+    8.776382
+   ],
+   "center_m": [
+    0.0,
+    403.999985,
+    74.791809
+   ]
+  },
+  {
+   "name": "Gateway.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    211.889999,
+    211.890015,
+    12.343002
+   ],
+   "center_m": [
+    0.0,
+    404.0,
+    65.690002
+   ]
+  },
+  {
+   "name": "Crenellation.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    217.164993,
+    217.165009,
+    2.244949
+   ],
+   "center_m": [
+    0.0,
+    404.000015,
+    79.690002
+   ]
+  },
+  {
+   "name": "Dwellings.aureole",
+   "material": "aureole",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    196.024742,
+    195.308105,
+    73.768429
+   ],
+   "center_m": [
+    0.334637,
+    403.945068,
+    95.757326
+   ]
+  },
+  {
+   "name": "Windows.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    193.665352,
+    188.704132,
+    57.06115
+   ],
+   "center_m": [
+    0.035023,
+    400.504745,
+    95.352779
+   ]
+  },
+  {
+   "name": "Dwellings.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    196.242882,
+    196.335388,
+    70.837826
+   ],
+   "center_m": [
+    -0.184025,
+    403.94693,
+    94.295626
+   ]
+  },
+  {
+   "name": "Coping.gold",
+   "material": "gold",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    196.475883,
+    196.613373,
+    61.501236
+   ],
+   "center_m": [
+    -0.184025,
+    403.946945,
+    99.516914
+   ]
+  },
+  {
+   "name": "Parapet.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    132.050247,
+    111.770477,
+    55.842903
+   ],
+   "center_m": [
+    0.325912,
+    404.203049,
+    103.470089
+   ]
+  },
+  {
+   "name": "Stone frieze.radiance",
+   "material": "radiance",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    217.634995,
+    217.63501,
+    14.643002
+   ],
+   "center_m": [
+    0.0,
+    404.0,
+    70.529001
+   ]
+  }
+ ],
+ "sun": [
+  -0.2216905829214847,
+  0.9282088319712598,
+  0.298800350894175
+ ],
+ "units": "m",
+ "angle": "degrees about Z",
+ "clock": "GLB rest pose",
+ "animated": []
+}

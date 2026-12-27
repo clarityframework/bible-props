@@ -1,0 +1,7 @@
+scene,eye_x,eye_y,eye_z,look_x,look_y,look_z,lens,first_hit,distance_m,aim_m
+doors,0.54,-12.67,1.396,0,1.32,4.244,25,sky,2000.0,14.28716
+deep,0.78,-9.368,2.46,0.2,9.0,3.22,29,Shape.basalt,22.14865,18.39286
+wheels,0.31,-8.877,1.504,0.47,1.32,2.096,30,Inner rim.bronze,18.25374,10.21542
+glass,-0.85,-16.45,1.23,0,4.6,2.317,29,Seat.ledge,20.23834,21.09518
+valley,0.18,-6.91,1.08,0.733,3.143,0.481,29,Valley bed.gravel,18.1852,10.086
+city,0.18,-7.947,1.359,0,71,10.9,28,Column of light.scattering,324.79404,79.52164
