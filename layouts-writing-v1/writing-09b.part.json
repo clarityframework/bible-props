@@ -1,0 +1,60 @@
+{
+  "name": "writing-09b",
+  "kind": "place",
+  "ja": "石を刻む手",
+  "words": [
+    "石を刻む手",
+    "carve",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"09b\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    6.789607
+  ],
+  "ground": "level(load(\"09b\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.054411,
+        -1.58011,
+        1.574
+      ],
+      "look": [
+        -0.221742,
+        0.246633,
+        1.367387
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "石を刻む手"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

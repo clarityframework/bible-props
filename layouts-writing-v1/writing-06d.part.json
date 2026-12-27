@@ -1,0 +1,60 @@
+{
+  "name": "writing-06d",
+  "kind": "place",
+  "ja": "自分の言葉で読む",
+  "words": [
+    "自分の言葉で読む",
+    "reader",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"06d\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.44
+  ],
+  "ground": "level(load(\"06d\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.515414,
+        -3.6382,
+        3.26
+      ],
+      "look": [
+        0.091061,
+        0.097015,
+        1.506422
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "自分の言葉で読む"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

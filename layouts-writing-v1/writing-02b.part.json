@@ -1,0 +1,60 @@
+{
+  "name": "writing-02b",
+  "kind": "place",
+  "ja": "書き取る列と読み手",
+  "words": [
+    "書き取る列と読み手",
+    "chorus",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"02b\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    10.07
+  ],
+  "ground": "level(load(\"02b\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.357658,
+        -3.422408,
+        3.26
+      ],
+      "look": [
+        -0.576856,
+        2.220479,
+        1.512526
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "書き取る列と読み手"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

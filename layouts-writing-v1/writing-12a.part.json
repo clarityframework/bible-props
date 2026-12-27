@@ -1,0 +1,60 @@
+{
+  "name": "writing-12a",
+  "kind": "place",
+  "ja": "机だけが残る部屋",
+  "words": [
+    "机だけが残る部屋",
+    "years",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"12a\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.44
+  ],
+  "ground": "level(load(\"12a\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.151309,
+        -4.296745,
+        1.574
+      ],
+      "look": [
+        -0.720249,
+        0.171776,
+        1.008647
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "机だけが残る部屋"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

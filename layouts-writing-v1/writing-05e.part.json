@@ -1,0 +1,60 @@
+{
+  "name": "writing-05e",
+  "kind": "place",
+  "ja": "焦げ残った一枚",
+  "words": [
+    "焦げ残った一枚",
+    "ember",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"05e\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.44
+  ],
+  "ground": "level(load(\"05e\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.179553,
+        -1.085296,
+        1.574
+      ],
+      "look": [
+        0.125844,
+        -0.057541,
+        0.872645
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "焦げ残った一枚"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.463385,
+      0.842518,
+      0.274661
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

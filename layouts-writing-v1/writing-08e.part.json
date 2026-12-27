@@ -1,0 +1,60 @@
+{
+  "name": "writing-08e",
+  "kind": "place",
+  "ja": "父の声を聞く子",
+  "words": [
+    "父の声を聞く子",
+    "listen",
+    "書く",
+    "writing",
+    "dusk"
+  ],
+  "module": "reader.py",
+  "call": "load(\"08e\")",
+  "world": "medieval",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    10.07
+  ],
+  "ground": "level(load(\"08e\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        1.070284,
+        -4.882122,
+        3.26
+      ],
+      "look": [
+        -0.113196,
+        -0.359414,
+        0.951511
+      ],
+      "lens": 50,
+      "hour": "dusk",
+      "says": "父の声を聞く子"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

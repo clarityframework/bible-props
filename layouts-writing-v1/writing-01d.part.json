@@ -1,0 +1,60 @@
+{
+  "name": "writing-01d",
+  "kind": "place",
+  "ja": "止まった羽根ペン",
+  "words": [
+    "止まった羽根ペン",
+    "quill",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"01d\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    8.44
+  ],
+  "ground": "level(load(\"01d\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.097466,
+        -6.136221,
+        3.26
+      ],
+      "look": [
+        -0.276541,
+        0.001108,
+        1.224318
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "止まった羽根ペン"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

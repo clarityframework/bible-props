@@ -1,0 +1,60 @@
+{
+  "name": "writing-10c",
+  "kind": "place",
+  "ja": "刷り紙を干す部屋",
+  "words": [
+    "刷り紙を干す部屋",
+    "press",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"10c\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    12.44
+  ],
+  "ground": "level(load(\"10c\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.452234,
+        -5.169058,
+        0.446
+      ],
+      "look": [
+        -0.98041,
+        0.046652,
+        1.837932
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "刷り紙を干す部屋"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

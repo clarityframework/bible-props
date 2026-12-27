@@ -1,0 +1,66 @@
+{
+  "name": "writing-07b",
+  "kind": "place",
+  "ja": "灯の下の二冊",
+  "words": [
+    "灯の下の二冊",
+    "compare",
+    "書く",
+    "writing",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"07b\")",
+  "world": "medieval",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    10.07
+  ],
+  "ground": "level(load(\"07b\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.71543,
+        -3.878036,
+        3.26
+      ],
+      "look": [
+        -0.164612,
+        0.128466,
+        1.082077
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "灯の下の二冊"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": [
+      [
+        0.076158,
+        0.249844,
+        0.985311
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

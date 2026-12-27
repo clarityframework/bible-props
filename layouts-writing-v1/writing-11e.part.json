@@ -1,0 +1,60 @@
+{
+  "name": "writing-11e",
+  "kind": "place",
+  "ja": "砂地で開く壺",
+  "words": [
+    "砂地で開く壺",
+    "vessel",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"11e\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    4.99717
+  ],
+  "ground": "level(load(\"11e\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.969507,
+        -5.719862,
+        5.91
+      ],
+      "look": [
+        0.418729,
+        -0.152489,
+        1.096743
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "砂地で開く壺"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819358,
+      -0.417873,
+      0.392473
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

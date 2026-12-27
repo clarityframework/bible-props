@@ -1,0 +1,60 @@
+{
+  "name": "writing-03e",
+  "kind": "place",
+  "ja": "旅支度の手紙",
+  "words": [
+    "旅支度の手紙",
+    "parcel",
+    "書く",
+    "writing",
+    "dusk"
+  ],
+  "module": "reader.py",
+  "call": "load(\"03e\")",
+  "world": "medieval",
+  "hours": [
+    "dusk"
+  ],
+  "size_m": [
+    90.0,
+    86.0,
+    10.07
+  ],
+  "ground": "level(load(\"03e\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.571106,
+        -4.092871,
+        3.26
+      ],
+      "look": [
+        0.256923,
+        -0.114648,
+        1.076907
+      ],
+      "lens": 85,
+      "hour": "dusk",
+      "says": "旅支度の手紙"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

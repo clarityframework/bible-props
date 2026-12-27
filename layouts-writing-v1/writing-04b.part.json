@@ -1,0 +1,60 @@
+{
+  "name": "writing-04b",
+  "kind": "place",
+  "ja": "床下から戻る本",
+  "words": [
+    "床下から戻る本",
+    "cache",
+    "書く",
+    "writing",
+    "day"
+  ],
+  "module": "reader.py",
+  "call": "load(\"04b\")",
+  "world": "medieval",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    53.638,
+    28.0,
+    10.158
+  ],
+  "ground": "level(load(\"04b\"), x, y) -> z",
+  "stand": [
+    [
+      -2.42,
+      -2.84,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.100106,
+        -4.010691,
+        1.574
+      ],
+      "look": [
+        0.499304,
+        0.409555,
+        0.500369
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "床下から戻る本"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.799007,
+      -0.50814,
+      0.32153
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}
