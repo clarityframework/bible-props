@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>道具と部屋</title>
+<style>
+*{box-sizing:border-box}body{max-width:1370px;margin:auto;padding:2vw 4vw;background:#eee3cf;color:#382519;font:1rem/1.55 system-ui}h1,h2,summary{font:1.64em serif;margin:.8em 0}h2{border-bottom:1px solid #76532f55;padding:.35em 0;font-size:1.26em}summary{cursor:pointer;color:#83352c}img,video{width:100%;display:block}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:1vw}a{color:inherit}video{max-height:74vh}
+</style>
+<h1>道具と部屋</h1>
+<p>いつごろの、何をする場所でしょう。手掛かりにしたものを二つ選んでみてください。</p>
+<a href="shop-0.jpg"><img alt="第一図" src="shop-0.jpg"></a>
+<details><summary>答えと動き</summary>
+<h2>初期の活版印刷所</h2><p>木ねじの下の圧板、活字の仕切り箱、インク玉、頭上の干し紙が手掛かりです。動画は紙にインクが移るまでと、はがす手順です。</p>
+<video controls preload="none" src="pull.mp4" poster="press-0.jpg"></video>
+<div id="gallery"></div>
+</details>
+<script>
+function group(name,keys){
+  let h=document.createElement('h2');h.textContent=name
+  let row=document.createElement('section')
+  for(const k of keys){
+    let link=document.createElement('a');link.href=k+'.jpg'
+    let pic=document.createElement('img');pic.alt=name;pic.src=link.href;pic.loading='lazy'
+    link.append(pic);row.append(link)
+  }
+  document.getElementById('gallery').append(h,row)
+}
+group('作業場と活字',['shop-1','case'])
+group('英語の紙面',['en','en-detail'])
+group('独語の紙面',['de','de-detail'])
+for (const [key,name] of Object.entries({press:'木製印刷機',cell:'小部屋',lecture:'講義室',tower:'城の書斎',supper:'商家の食卓',gaol:'牢',steps:'木戸と石段',market:'広場',wharf:'川港と布の荷',spectacles:'めがね',glass:'砂時計',quill:'羽根ペン',candle:'ろうそく',seal:'封の印',letter:'手紙',pocket:'携帯本',chain:'鎖付きの大判本'}))group(name,[key+'-0',key+'-1'])
+</script>
+</html>
