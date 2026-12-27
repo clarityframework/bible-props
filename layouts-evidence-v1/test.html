@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一秒の試写</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#1c2324;color:#f1eada;padding:3vw;margin:0;font:17px/1.75 system-ui,sans-serif}
+main{max-width:750px;margin:3vw auto}h1{font-size:30px;letter-spacing:.09em;font-family:serif}
+#stage{margin:2em auto;width:320px;height:180px;max-width:100%;background:#121718;display:grid;place-items:center}
+img{display:block;width:320px;max-width:100%}button,input{font:inherit;border:none;padding:.6em .9em;border-radius:.4em}
+button{background:#abd4c5;color:#1a2827;cursor:pointer}button:disabled{opacity:.45}input{width:min(100%,380px);margin-right:.8em}
+form{text-align:center}span{color:#abd4c5}article{padding:1em 0;border-top:1px solid #485252}article p{margin:.4em 0;overflow-wrap:anywhere}
+article button{font-size:15px;margin-right:.65em;background:#364746;color:white}
+article button[aria-pressed=true]{background:#e9ba7a;color:#1c2324;font-weight:bold}
+#score{padding-top:1.1em}#score p{white-space:pre-line;font-variant-numeric:tabular-nums}
+#answer{max-width:100%;margin:0 auto .6em}
+</style>
+<main>
+<h1>一秒の試写</h1>
+<span id="count"></span>
+<p id="note">絵は1枚ずつ、1秒だけ出ます。消えたら、いちばん目に入った物を一つ書いてください。分からない時は「不明」で進めます。12枚を見終わるまで題名は出ません。</p>
+<div id="stage"></div>
+<form><input hidden id="answer" aria-label="目に入った物" autocomplete="off" maxlength="60"><button id="button" disabled>準備中</button></form>
+<div id="result"></div>
+<section id="score" hidden><button id="record" disabled>判定を集計</button><p></p><button hidden id="next">次の人へ</button></section>
+<p>名前や連絡先は書かないでください。回答と集計は送信されません。次の人に替わると回答文は消えます。再読み込みで集計も消えます。</p>
+</main>
+<script>
+const by=id=>document.getElementById(id)
+const titles= ["開いた本と欠けた皿", "掘り出した壺", "二枚の写本の一字", "銀貨三十枚", "地図の上の小石", "封を切った手紙", "すり切れたサンダル", "名を削った石", "巻物のない一区画", "印石と粘土の跡", "二つに割れた冠", "一行にだけ差す光"]
+const order=titles.map((_,i)=>i),rows=[]
+const urls= ["01D.jpg", "02B.jpg", "03E.jpg", "04E.jpg", "05B.jpg", "06D.jpg", "07E.jpg", "08B.jpg", "09D.jpg", "10E.jpg", "11C.jpg", "12A.jpg"]
+const pics=urls.map(url=>{const im=new Image();im.src="preview/"+url;im.alt="試写";return im})
+const s=by('stage'),btn=by('button'),answer=by('answer')
+let step=0,people=0
+const sum=titles.map(()=>0),marks=titles.map(()=>null)
+const intro=by('note').textContent,score=by('score'),rec=by('record'),next=by('next')
+function shuffle(){
+ for(let k=order.length-1;k>0;k--){const m=Math.floor(Math.random()*(k+1));[order[k],order[m]]=[order[m],order[k]]}
+}
+shuffle()
+function ready(){
+ by('count').textContent=(step+1)+' / 12'
+ s.textContent='＋'
+ btn.disabled=false;btn.textContent="1秒見る";answer.hidden=true
+}
+Promise.all(pics.map(x=>x.decode())).then(ready).catch(()=>by('note').textContent='preview フォルダを隣に置いてください。')
+function finish(){
+ by('note').textContent='進行役が題と回答を照らし、同じ物を表す別の言葉も含めて判定します。一度見た人は重ねて数えません。'
+ by('count').textContent="12 / 12";s.style.display='none';btn.hidden=true;answer.hidden=true
+ for(const [i,r] of rows){
+  const t=document.createElement('article'),p=document.createElement('p')
+  t.textContent=String(i+1).padStart(2,"0")+'　'+titles[i]
+  p.textContent='回答　'+r
+  t.append(p);by('result').append(t)
+  const options=['違う・不明','主役が伝わった'].map((label,k)=>{
+   const b=document.createElement('button')
+   b.textContent=label;b.setAttribute('aria-pressed',false)
+   b.onclick=()=>{
+    marks[i]=k
+    options.forEach((el,j)=>el.setAttribute('aria-pressed',k===j))
+    rec.disabled=marks.includes(null)
+   }
+   t.append(b)
+   return b
+  })
+ }
+ score.hidden=false
+}
+rec.onclick=()=>{
+ if(marks.includes(null)||rec.disabled)return
+ rec.disabled=true;people++
+ document.querySelectorAll('article button').forEach(b=>b.disabled=true)
+ const lines=titles.map((name,i)=>{
+  sum[i]+=marks[i]
+  return [String(i+1).padStart(2,"0"),name,sum[i]+'/'+people,(100*sum[i]/people).toFixed(1)+'%',5*sum[i]>=4*people?'8割以上':'8割未満'].join('　')
+ })
+ score.querySelector('p').textContent='回答者 '+people+' 人　各場面の正答数と割合\n'+lines.join('\n')
+ next.hidden=false
+}
+next.onclick=()=>{
+ if(next.hidden)return
+ rows.length=0;marks.fill(null);step=0
+ by('note').textContent=intro;by('result').replaceChildren()
+ next.hidden=true;score.hidden=true;score.querySelector('p').textContent=''
+ btn.hidden=false;s.style.display='grid'
+ shuffle();ready();window.scrollTo(0,0)
+}
+document.querySelector('form').onsubmit=e=>{
+ e.preventDefault()
+ if(btn.disabled||step===12)return
+ if(answer.hidden){
+  const pic=pics[order[step]]
+  btn.disabled=true
+  requestAnimationFrame(start=>{
+   s.replaceChildren(pic)
+   function end(now){
+    if(now-start<1000){requestAnimationFrame(end);return}
+    s.textContent="＋";btn.disabled=false;answer.hidden=false;answer.focus();btn.textContent="記録する"
+   }
+   requestAnimationFrame(end)
+  })
+ }else if(answer.value.trim()){
+  rows.push([order[step],answer.value.trim()]);answer.value='';step++
+  if(step<12)ready();else finish()
+ }
+}
+</script>
+</html>
