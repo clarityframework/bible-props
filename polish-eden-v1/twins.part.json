@@ -1,0 +1,61 @@
+{
+  "name": "twins",
+  "kind": "place",
+  "ja": "木の実と水辺の二本の木",
+  "words": [
+    "果実",
+    "木",
+    "水辺",
+    "fig",
+    "fruit",
+    "trees"
+  ],
+  "module": "render.py",
+  "call": "load('twins')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    73.60099029541016,
+    69.20000457763672,
+    19.016847610473633
+  ],
+  "ground": "cards.ground(x,y,'twins')",
+  "stand": [
+    [
+      7.7,
+      12.72,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.236,
+        -7.69,
+        1.652
+      ],
+      "look": [
+        0.35,
+        3.67,
+        2.492
+      ],
+      "lens": 28,
+      "hour": "day",
+      "says": "木の実と水辺の二本の木"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.22834372720948212,
+      0.9396861202036301,
+      0.2546549385751838
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実際の地理や樹種の根拠、水上の歩行、人物の提示"
+  ],
+  "from": "Generated assets and lighting adapted under MIT. See SOURCES.md."
+}

@@ -1,0 +1,61 @@
+{
+  "name": "fork",
+  "kind": "place",
+  "ja": "四筋に分かれる夜明けの川",
+  "words": [
+    "川",
+    "分岐",
+    "夜明け",
+    "four",
+    "rivers",
+    "dawn"
+  ],
+  "module": "render.py",
+  "call": "load('fork')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    73.60099029541016,
+    69.20000457763672,
+    19.016847610473633
+  ],
+  "ground": "cards.ground(x,y,'fork')",
+  "stand": [
+    [
+      7.7,
+      12.72,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.51,
+        -27.64,
+        24.435
+      ],
+      "look": [
+        0,
+        -6.67,
+        0.212
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "四筋に分かれる夜明けの川"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.49544864564551744,
+      0.8162563893776724,
+      0.2970793603200133
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実際の地理や樹種の根拠、水上の歩行、人物の提示"
+  ],
+  "from": "Generated assets and lighting adapted under MIT. See SOURCES.md."
+}

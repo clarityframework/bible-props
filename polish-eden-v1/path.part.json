@@ -1,0 +1,60 @@
+{
+  "name": "path",
+  "kind": "place",
+  "ja": "木漏れ日の小道",
+  "words": [
+    "小道",
+    "木漏れ日",
+    "olive",
+    "path",
+    "sunbeams"
+  ],
+  "module": "render.py",
+  "call": "load('path')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    36.00347137451172,
+    38.212764739990234,
+    10.364336967468262
+  ],
+  "ground": "cards.ground(x,y,'path')",
+  "stand": [
+    [
+      0,
+      3,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.37,
+        1.013,
+        1.241
+      ],
+      "look": [
+        0.405,
+        10.589,
+        1.12
+      ],
+      "lens": 31,
+      "hour": "day",
+      "says": "木漏れ日の小道"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.40871791768841603,
+      0.8004059221398148,
+      0.4385202658531964
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実際の地理や樹種の根拠、水上の歩行、人物の提示"
+  ],
+  "from": "Generated assets and lighting adapted under MIT. See SOURCES.md."
+}

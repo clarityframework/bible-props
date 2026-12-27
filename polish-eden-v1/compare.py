@@ -55,6 +55,9 @@ body{background:#141716;color:#eee;font:17px/1.65 sans-serif;margin:4vw;max-widt
         for n in [1, 2, 3]:
             for f in ("比較.md", "compare.jpg", "cameras.json"):
                 z.write(ROOT / f"round{n}" / f, f"round{n}/" + f)
+        for key in keys:
+            z.write(DATA / (key + ".json"), "models/" + key + ".json")
+            z.write(ROOT / (key + ".part.json"), key + ".part.json")
         for f in (
             "README.md",
             "直し方.md",
@@ -63,7 +66,13 @@ body{background:#141716;color:#eee;font:17px/1.65 sans-serif;margin:4vw;max-widt
             "検査.md",
             "LICENSE",
         ):
-            z.write(ROOT / f, f)
+            if f == "README.md":
+                z.writestr(
+                    f,
+                    (ROOT / f).read_text().replace("preview/garden.zip", "index.html"),
+                )
+            else:
+                z.write(ROOT / f, f)
     with ZipFile(path) as z:
         assert z.testzip() is None and path.stat().st_size <= 25000000
         print(path.name, len(z.namelist()), path.stat().st_size)

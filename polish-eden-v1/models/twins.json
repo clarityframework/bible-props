@@ -1,0 +1,86 @@
+{
+ "id": "twins",
+ "revision": 3,
+ "metres": 1,
+ "up": "Z",
+ "parts": [
+  {
+   "model": "west.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0,
+   "scale": 1
+  },
+  {
+   "model": "fig.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0,
+   "scale": 1
+  },
+  {
+   "model": "plane.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0,
+   "scale": 1
+  },
+  {
+   "model": "east.glb",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0,
+   "scale": 1
+  }
+ ],
+ "camera": {
+  "eye": [
+   -1.236,
+   -7.69,
+   1.652
+  ],
+  "look": [
+   0.35,
+   3.67,
+   2.492
+  ],
+  "lens": 28
+ },
+ "light": {
+  "sun": [
+   0.22834372720948212,
+   0.9396861202036301,
+   0.2546549385751838
+  ],
+  "columns": [
+   "red",
+   "green",
+   "blue",
+   "front_m",
+   "half_width_m",
+   "seconds"
+  ],
+  "keys": [
+   [
+    3.41,
+    2.19,
+    1.193,
+    0.0,
+    1.0,
+    0.0
+   ]
+  ]
+ }
+}
