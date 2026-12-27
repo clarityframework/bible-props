@@ -1,0 +1,296 @@
+{
+ "judean_desert": {
+  "build_s": 2.089,
+  "frame_s": 2.0499,
+  "max_grade": 0.21637,
+  "house_count": 7,
+  "stones": 1501,
+  "max_house_to_road_m": 21.378,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 7,
+   "grass": 39,
+   "wheat": 0
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 357086,
+   "sinks": 4115,
+   "largest_basin_km2": 0.2511,
+   "min_drop_m": 6.016988180590488e-05
+  }
+ },
+ "dead_sea": {
+  "build_s": 1.6237,
+  "frame_s": 1.7108,
+  "max_grade": 0.20735,
+  "house_count": 19,
+  "stones": 1683,
+  "max_house_to_road_m": 30.463,
+  "max_house_to_well_m": 31.241,
+  "planting": {
+   "trees": 15,
+   "grass": 48,
+   "wheat": 0
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 320728,
+   "sinks": 40473,
+   "largest_basin_km2": 0.4189,
+   "min_drop_m": 3.552713678800501e-15
+  }
+ },
+ "jericho": {
+  "build_s": 1.3306,
+  "frame_s": 2.6226,
+  "max_grade": 0.19814,
+  "house_count": 19,
+  "stones": 1847,
+  "max_house_to_road_m": 30.411,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 587,
+   "grass": 1266,
+   "wheat": 3621
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 357428,
+   "sinks": 3773,
+   "largest_basin_km2": 0.5239,
+   "min_drop_m": 2.2948026689562084e-05
+  }
+ },
+ "galilee": {
+  "build_s": 1.4492,
+  "frame_s": 1.9223,
+  "max_grade": 0.21637,
+  "house_count": 19,
+  "stones": 1182,
+  "max_house_to_road_m": 29.252,
+  "max_house_to_well_m": 35.0,
+  "planting": {
+   "trees": 868,
+   "grass": 3880,
+   "wheat": 970
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 358952,
+   "sinks": 2249,
+   "largest_basin_km2": 2.4859,
+   "min_drop_m": 1.1118657283759603e-07
+  }
+ },
+ "carmel": {
+  "build_s": 1.3347,
+  "frame_s": 1.9708,
+  "max_grade": 0.21049,
+  "house_count": 19,
+  "stones": 1564,
+  "max_house_to_road_m": 23.324,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 1322,
+   "grass": 5814,
+   "wheat": 85
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 299329,
+   "sinks": 61872,
+   "largest_basin_km2": 0.1819,
+   "min_drop_m": 6.518438055991282e-08
+  }
+ },
+ "jordan": {
+  "build_s": 1.4249,
+  "frame_s": 1.761,
+  "max_grade": 0.20701,
+  "house_count": 19,
+  "stones": 681,
+  "max_house_to_road_m": 30.463,
+  "max_house_to_well_m": 31.765,
+  "planting": {
+   "trees": 214,
+   "grass": 444,
+   "wheat": 60
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 357658,
+   "sinks": 3543,
+   "largest_basin_km2": 2.5066,
+   "min_drop_m": 8.553623715101821e-05
+  }
+ },
+ "samaria": {
+  "build_s": 1.4052,
+  "frame_s": 1.745,
+  "max_grade": 0.19036,
+  "house_count": 19,
+  "stones": 1512,
+  "max_house_to_road_m": 30.463,
+  "max_house_to_well_m": 30.463,
+  "planting": {
+   "trees": 1282,
+   "grass": 5705,
+   "wheat": 881
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 358140,
+   "sinks": 3061,
+   "largest_basin_km2": 0.1471,
+   "min_drop_m": 2.530920681920179e-05
+  }
+ },
+ "sinai": {
+  "build_s": 1.1092,
+  "frame_s": 1.7871,
+  "max_grade": 0.20527,
+  "house_count": 7,
+  "stones": 1774,
+  "max_house_to_road_m": 21.378,
+  "max_house_to_well_m": 24.331,
+  "planting": {
+   "trees": 9,
+   "grass": 21,
+   "wheat": 0
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 356334,
+   "sinks": 4867,
+   "largest_basin_km2": 0.1432,
+   "min_drop_m": 6.478452684177682e-05
+  }
+ },
+ "nile": {
+  "build_s": 1.4033,
+  "frame_s": 1.6163,
+  "max_grade": 0.21637,
+  "house_count": 19,
+  "stones": 1779,
+  "max_house_to_road_m": 31.752,
+  "max_house_to_well_m": 31.765,
+  "planting": {
+   "trees": 448,
+   "grass": 497,
+   "wheat": 3621
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 357015,
+   "sinks": 4186,
+   "largest_basin_km2": 0.1676,
+   "min_drop_m": 2.2118782032620743e-06
+  }
+ },
+ "babylon": {
+  "build_s": 1.3935,
+  "frame_s": 1.7245,
+  "max_grade": 0.20527,
+  "house_count": 19,
+  "stones": 1751,
+  "max_house_to_road_m": 29.0,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 481,
+   "grass": 382,
+   "wheat": 3621
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 357651,
+   "sinks": 3550,
+   "largest_basin_km2": 0.2054,
+   "min_drop_m": 7.993605777301127e-15
+  }
+ },
+ "asia_minor": {
+  "build_s": 1.2651,
+  "frame_s": 2.0994,
+  "max_grade": 0.2112,
+  "house_count": 19,
+  "stones": 1243,
+  "max_house_to_road_m": 25.0,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 482,
+   "grass": 2694,
+   "wheat": 417
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 358836,
+   "sinks": 2365,
+   "largest_basin_km2": 3.0099,
+   "min_drop_m": 6.181721801112872e-11
+  }
+ },
+ "rome": {
+  "build_s": 1.5215,
+  "frame_s": 2.1802,
+  "max_grade": 0.20856,
+  "house_count": 19,
+  "stones": 1769,
+  "max_house_to_road_m": 31.752,
+  "max_house_to_well_m": 31.765,
+  "planting": {
+   "trees": 838,
+   "grass": 2541,
+   "wheat": 2323
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 358346,
+   "sinks": 2855,
+   "largest_basin_km2": 0.2053,
+   "min_drop_m": 1.610889009384664e-05
+  }
+ },
+ "alps": {
+  "build_s": 1.4679,
+  "frame_s": 1.9029,
+  "max_grade": 0.21637,
+  "house_count": 19,
+  "stones": 1774,
+  "max_house_to_road_m": 26.41,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 1427,
+   "grass": 6379,
+   "wheat": 42
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 356466,
+   "sinks": 4735,
+   "largest_basin_km2": 0.6246,
+   "min_drop_m": 0.00016174929214685108
+  }
+ },
+ "north_germany": {
+  "build_s": 1.6527,
+  "frame_s": 2.3286,
+  "max_grade": 0.20527,
+  "house_count": 19,
+  "stones": 1768,
+  "max_house_to_road_m": 28.636,
+  "max_house_to_well_m": 36.878,
+  "planting": {
+   "trees": 1500,
+   "grass": 5176,
+   "wheat": 1768
+  },
+  "drainage": {
+   "cells": 361201,
+   "links": 358598,
+   "sinks": 2603,
+   "largest_basin_km2": 0.4717,
+   "min_drop_m": 2.7386518198113663e-05
+  }
+ }
+}

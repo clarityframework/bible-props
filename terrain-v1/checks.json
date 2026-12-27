@@ -1,0 +1,147 @@
+{
+ "models": {
+  "judean_desert": {
+   "bytes": 22259540,
+   "triangles": {
+    "Land": 694364,
+    "Clods": 2472,
+    "LooseStone": 22515,
+    "Footprints": 2184,
+    "Hamlet": 420
+   },
+   "stage_max_error_mm": 0.007459,
+   "road_max_error_mm": 0.011911,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "dead_sea": {
+   "bytes": 23198436,
+   "triangles": {
+    "Land": 694364,
+    "Water": 20384,
+    "Clods": 2558,
+    "LooseStone": 25245,
+    "Footprints": 2184,
+    "Hamlet": 970
+   },
+   "stage_max_error_mm": 0.001924,
+   "road_max_error_mm": 0.008391,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "galilee": {
+   "bytes": 22224880,
+   "triangles": {
+    "Land": 694364,
+    "Water": 20384,
+    "Clods": 484,
+    "LooseStone": 17730,
+    "Footprints": 2184,
+    "Hamlet": 930
+   },
+   "stage_max_error_mm": 0.003882,
+   "road_max_error_mm": 0.013135,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "jordan": {
+   "bytes": 21457624,
+   "triangles": {
+    "Land": 694364,
+    "Water": 20384,
+    "Clods": 1054,
+    "LooseStone": 10215,
+    "Footprints": 2184,
+    "Hamlet": 940
+   },
+   "stage_max_error_mm": 0.000138,
+   "road_max_error_mm": 0.006449,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "samaria": {
+   "bytes": 22188476,
+   "triangles": {
+    "Land": 694364,
+    "Clods": 606,
+    "LooseStone": 22680,
+    "Footprints": 2184,
+    "Hamlet": 910
+   },
+   "stage_max_error_mm": 0.00396,
+   "road_max_error_mm": 0.011989,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "sinai": {
+   "bytes": 22719316,
+   "triangles": {
+    "Land": 694364,
+    "Clods": 2660,
+    "LooseStone": 26610,
+    "Footprints": 2184,
+    "Hamlet": 450
+   },
+   "stage_max_error_mm": 0.003629,
+   "road_max_error_mm": 0.008552,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "nile": {
+   "bytes": 23192252,
+   "triangles": {
+    "Land": 694364,
+    "Water": 20384,
+    "Clods": 402,
+    "LooseStone": 26685,
+    "Footprints": 2184,
+    "Hamlet": 990
+   },
+   "stage_max_error_mm": 0.000378,
+   "road_max_error_mm": 0.00639,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  },
+  "alps": {
+   "bytes": 23157512,
+   "triangles": {
+    "Land": 694364,
+    "Water": 20384,
+    "Clods": 370,
+    "LooseStone": 26610,
+    "Footprints": 2184,
+    "Hamlet": 766
+   },
+   "stage_max_error_mm": 0.003617,
+   "road_max_error_mm": 0.010888,
+   "near_step_m": 0.1897,
+   "far_step_m": 52.2227
+  }
+ },
+ "mean_abs_difference_255_min": 19.9133,
+ "most_similar": [
+  "rome",
+  "babylon"
+ ],
+ "movies": {
+  "judean_desert": {
+   "width": 960,
+   "height": 540,
+   "r_frame_rate": "24/1",
+   "duration": "4.000000",
+   "nb_frames": "96",
+   "max_mean_step": 0.27004,
+   "max_patch_second_difference": 6.57778
+  },
+  "galilee": {
+   "width": 960,
+   "height": 540,
+   "r_frame_rate": "24/1",
+   "duration": "4.000000",
+   "nb_frames": "96",
+   "max_mean_step": 0.17859,
+   "max_patch_second_difference": 1.12986
+  }
+ },
+ "preview_bytes": 10095016
+}

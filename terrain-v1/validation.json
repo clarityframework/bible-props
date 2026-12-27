@@ -1,0 +1,66 @@
+{
+  "alps.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "dead_sea.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "galilee.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "jordan.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "judean_desert.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "nile.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "samaria.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  },
+  "sinai.glb": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "notes": [
+      "NODE_EMPTY"
+    ]
+  }
+}
