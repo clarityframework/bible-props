@@ -1,0 +1,70 @@
+{
+  "name": "doors",
+  "kind": "place",
+  "ja": "天の戸と降る星",
+  "words": [
+    "開く",
+    "扉",
+    "雲",
+    "門",
+    "door",
+    "clouds",
+    "stars",
+    "gate"
+  ],
+  "module": "render.py",
+  "call": "make('doors')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    25.3094,
+    27.775,
+    14.714
+  ],
+  "ground": "ground('doors',x,y) -> z",
+  "stand": [
+    [
+      -3.036,
+      -7.701,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.037,
+        -19.768546136811942,
+        2.4247860494963516
+      ],
+      "look": [
+        0,
+        2.1,
+        6.023
+      ],
+      "lens": 24.774875,
+      "hour": "day",
+      "says": "天の戸と降る星"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        0.0,
+        6.409999847412109,
+        7.369999885559082
+      ],
+      [
+        -6.849999904632568,
+        -6.0,
+        8.760000228881836
+      ]
+    ]
+  },
+  "never": [
+    "特定の人の肖像",
+    "実在の建物の復元"
+  ],
+  "from": "Procedural geometry based on delivery-visions-v1. Same project reuse, no additional third-party licence. 文と形.md"
+}

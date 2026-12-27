@@ -1,0 +1,73 @@
+{
+  "name": "six",
+  "kind": "place",
+  "ja": "六翼",
+  "words": [
+    "セラフィム",
+    "翼",
+    "羽",
+    "seraphim",
+    "six",
+    "wings"
+  ],
+  "module": "render.py",
+  "call": "make('six')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    21.0,
+    18.0,
+    8.17654037475586
+  ],
+  "ground": "ground('six',x,y) -> z",
+  "stand": [
+    [
+      -3.092,
+      -0.254,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.244,
+        -14.392,
+        2.411
+      ],
+      "look": [
+        0,
+        0,
+        2.71
+      ],
+      "lens": 32.47286,
+      "hour": "day",
+      "says": "六翼"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        0.0,
+        -0.8259999752044678,
+        3.134999990463257
+      ],
+      [
+        -2.0999999046325684,
+        -3.609999895095825,
+        4.870999813079834
+      ],
+      [
+        0.4099999964237213,
+        2.2899999618530273,
+        5.4730000495910645
+      ]
+    ]
+  },
+  "never": [
+    "特定の人の肖像",
+    "実在の建物の復元"
+  ],
+  "from": "Procedural geometry based on delivery-visions-v1. Same project reuse, no additional third-party licence. 文と形.md"
+}
