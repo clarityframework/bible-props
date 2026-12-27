@@ -5,7 +5,7 @@ from PIL import Image
 lib=C.CDLL(str(ROOT/'work/light.so'))
 def ptr(a):return C.c_void_p(a.ctypes.data)
 def load(s,t):
- lib.start()
+ lib.start();lib.revision(s.r,s.i)
  keep=[]
  for name,raw in s.tex.items():
   typ,end=name.split('_')
@@ -31,6 +31,12 @@ def still(key,r,w=1280,n=4,ao=9,folder=None):
  prepare(s,w,n,ao)
  prep=time.perf_counter()-start
  im=paint(s,w,0,4)
+ parts=[new for _,m,*_,new in s.parts if NAMES.index(m)!=16]
+ counts=np.zeros(len(parts),'i')
+ lib.counts(ptr(counts))
+ share=1-counts[np.array(parts)].sum()/counts.sum()
+ assert share>.8 and prep<60
+ print(f'Original samples {share:.6%}, visible meshes {sum(counts>0)}, new {sum((counts>0)&parts)}')
  path=ROOT/(folder or f'round{r}');path.mkdir(exist_ok=True)
  Image.fromarray(im).save(path/(key+'.jpg'),quality=96,subsampling=0)
  print(key,r,round(prep,3),round(time.perf_counter()-start,3),flush=True)

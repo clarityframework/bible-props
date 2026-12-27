@@ -90,10 +90,12 @@ extern "C" int clear(int n, V *p, float h) {
       ++count;
   return count;
 }
+int pass=1,place=0;
+extern "C" void revision(int i,int j){pass=i;place=j;}
 struct Sample {
   V p, n, c, d;
   float dist, ao, sky;
-  int k;
+  int k, object;
 };
 void material(Sample &s, int k, float u, float v, V n, V T, V c, float sign) {
   float facing = dot(n, s.d);
@@ -146,6 +148,7 @@ Sample trace(V o, V d, int seed, int quality, bool indoor) {
     s.dist = 4900;
     return s;
   }
+  s.object=int(ray.hit.geomID);
   Shape h = objects[ray.hit.geomID];
   Tri f = h.f[ray.hit.primID];
   Vert a = h.v[f.i], b = h.v[f.j], c = h.v[f.k];
@@ -204,6 +207,9 @@ extern "C" void prepare(int width, int height, int quality, int samples,
                    U * ((H * .5f - j - b) * scale));
         buf[id] = trace(eye, d, id, quality, interior);
       }
+}
+extern "C" void counts(int *out) {
+ for(auto &h:buf) if(h.k>=0) ++out[h.object];
 }
 struct Light {
   V sun, solar, ambient, zenith, horizon;
@@ -275,6 +281,11 @@ V shade(Sample s, Light &l, int ns) {
   if (s.k == 9 && room) c = c * 1.21f;
   V col = c * (l.ambient * ((.65f + .41f * sat(n.z)) * a) +
                V{.18f, .12f, .076f} * (ao * (1 - n.z) * l.ambient.x));
+  if(pass>=2 && room) {
+    V window = place==1? V{.181f,.297f,.599f}:V{.274f,.322f,.421f};
+    col=col+c*window*((.146f+.891f*sat(dot(n,unit(V{-1,-.21f,.57f}))))*ao);
+    if(s.k==13) col=col+window*(.092f*powf(1.f-sat(-dot(n,s.d)),3.f)*ao);
+  }
   col = col + c * l.solar * (sh * nd * .805f);
   if (room && l.mode != 3) {
     float cold = l.mode == 1 ? .157f : (l.mode == 0 ? .091f : .045f);
@@ -307,6 +318,13 @@ V shade(Sample s, Light &l, int ns) {
                .041f * cosf(16 * p.y + 3 * p.x + 2 * sinf(4 * p.x - 2 * p.y) +
                             sinf(p.x + 12 * p.y)),
                0});
+    if(pass>=2) {
+     float t=6.41f*p.x+3.72f*p.y+sin(2.2f*p.y)+.35f*sin(9.32f*p.x-12.32f*p.y);
+     float width=sat(15.f/s.dist);
+     n=unit(s.n+V{.0135f*sin(t)+.008f*cos(t*2.72f+2.7f*p.y)*width,
+       .019f*cos(.933f*t-12.3f*p.y)+.016f*sin(21.27f*p.y-3.82f*p.x)*width,0});
+     col=mix(col,V{.061f,.171f,.196f}*(.31f+.65f*sh),.81f);
+    }
     V refl = unit(s.d - n * (2 * dot(s.d, n)));
     Sample q = trace(p + n * .002f, refl, 5, 0, inside);
     V sky = air(refl, l);
@@ -316,6 +334,7 @@ V shade(Sample s, Light &l, int ns) {
                 : mix(q.c * (l.ambient + l.solar * (.76f * sat(dot(q.n, d)))),
                       sky, sat(q.dist * .00077f));
     float f = .137f + .72f * powf(1.f - sat(-dot(n, s.d)), 3.f);
+    if(pass>=2) f=.072f+.764f*powf(1.f-sat(-dot(n,s.d)),4.2f);
     col = mix(col, env, f) + l.solar * (spec * .379f * sh);
   }
   if (s.k == 12 && l.mode == 3)

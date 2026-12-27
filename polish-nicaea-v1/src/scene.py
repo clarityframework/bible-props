@@ -22,7 +22,19 @@ class Room:
   with np.load(ROOT/'sources'/(key+'.npz'),allow_pickle=False) as src:
    s.tex={k[4:]:src[k].tobytes() for k in src if k.startswith('tex_')}
    for j,(name,m,poses) in enumerate(json.loads(str(src['inventory']))):
+    if r>=2 and key=='scribe' and name=='Dittography':continue
     s.add(name,m,src['v'+str(j)],src['f'+str(j)],[pose(*q) for q in poses])
+  if r>=2:
+   for n,m,v,f,poses,b,new in s.parts:
+    if key=='scribe':
+     if n=='Clean copy':v[:,0]-=.256
+     if n=='Archives':
+      v[:,8:11]*=(.68+.22*cos(12*v[:,0]+6*v[:,2]))[:,None]
+     if n in ('Pen','Nib'):v[:,0]+=.274
+     if n=='Oil lamp':
+      v[:,8:11]*=V([.79,.716,.524])
+    if key=='shore' and n in ('Roll 0','Roll 1'):
+     poses[0][0][:2]+=[-.266,-.041]
   [s.council,s.pair,s.depart][s.i]()
  def add(s,name,m,v,f,poses,bone=None,new=False):
   assert len(f)>0
@@ -42,10 +54,23 @@ class Room:
    for n in [k[:-2] for k in sample if k.endswith('_p')]:
     p=sample[n+'_p'].astype(float);f=sample[n+'_f'];c=sample[n+'_c']*(.86+.23*sin(9*i+1))
     if n=='mantle':c=c*V([.89+.28*cos(i*2.179),1.31+.27*sin(i*1.863),1.56+.43*cos(i*2)])
+    if s.r>=2:
+     if n=='robe':
+      c=c*V([(1.16,1.3,1.66),(.369,.348,.382),(.884,.662,.576),(.588,.746,.98),(.701,.54,.31),(1.29,1.47,1.97),(.354,.202,.142)])[(5*i+i//3)%7]
+     if n=='mantle':
+      c=c*V([(.69,.9,1.1),(.265,1.1,2.71),(.751,.71,.74),(.68,1.82,2.81),(1.38,3.62,5.28)])[(i*3+i//4)%5]
+     if n.startswith('hair'):
+      c=np.minimum(.726,c*(1.04+.61*sin(i*5.328))+V([.26,.235,.186])*(max(0,sin(i*9.87))**3))
+     # Shift around the lumbar region without moving the seat or feet.
+     u=np.maximum(0,p[:,2]-.735)
+     p[:,1]+=u*(.101*cos(4.32*i)-.06)
+     p[:,0]+=u*.068*sin(1.6*i)
     p[:,0]*=extent
     p[:,2]+=(height-1)*np.maximum(p[:,2]-.45,0)
     # Transfer the measured upper body turn gradually above the waist.
     phi=np.deg2rad(twist)*np.clip((p[:,2]-.66)/.57,0,1)
+    if s.r>=2:
+     phi+=np.deg2rad(-7+11*sin(i*1.32))*np.clip((p[:,2]-1.094)/.193,0,1)
     p[:,:2]=np.c_[p[:,0]*cos(phi)-(p[:,1]+.124)*sin(phi),p[:,0]*sin(phi)+(p[:,1]+.124)*cos(phi)-.124]
     m={'body':'plaster','robe':'linen','mantle':'linen','hair':'pigment','hair2':'pigment'}[n]
     s.add(n+'_'+str(i),m,makeverts(p,f,c),f,[pose([x,y,.002],-90)])
@@ -66,6 +91,8 @@ class Room:
    if g=='robe16':
     hem=(local[:,2]<.62)&(np.linalg.norm(local[:,:2],axis=1)>.169)
     local[hem,:2]*=(1-.186*np.clip((.61-local[hem,2])/.415,0,1))[:,None]
+   if s.r>=2 and g=='robe16':
+    c=c*V([1.19,1.33,1.24] if j==0 else [.42,.59,.888])
    p=tr(local)
    m='linen' if 'robe' in g else ('plaster' if 'body' in g else 'pigment')
    b=k if g.startswith('look_') and s.i==1 else None
@@ -78,8 +105,8 @@ class Room:
    if part[-1].isdigit() and part[:-1] in ('index','middle','ring','little'):label=part[:-1].replace('little','pinky')+'_'+str(int(part[-1])+1)
    if label:s.joints.append((str(j)+'_'+('left_' if n[-1]=='L' else 'right_')+label,p))
  def pair(s):
-  s.figure(0,[-.553,-.343,0],-42,.187)
-  s.figure(1,[.609,-.316,0],49,.268)
+  s.figure(0,[-.553,-.343,0],-42,.187) if s.r==1 else s.figure(0,[-.536,-.328,0],-48,.305)
+  s.figure(1,[.609,-.316,0],49,.268) if s.r==1 else s.figure(1,[.535,-.558,0],27,.313)
  def depart(s):
   s.figure(0,[-13.66,.796,-.008],67,.044)
   s.skiff()
@@ -97,6 +124,19 @@ class Room:
    for a,b,c in [(0,1,13),(13,1,12),(1,2,12),(12,2,11),(2,3,11),(11,3,10),(3,4,10),(10,4,9),(4,5,9),(9,5,8),(5,6,8),(8,6,7)]:f.append([i+a,i+b,i+c][::1 if i==0 else -1])
   p=V(p);f=V(f,'i');c=np.broadcast_to(rgb('81502e'),p.shape).copy()
   c[(np.arange(len(p))%n==0)|(np.arange(len(p))%n==6)]=rgb('bc884f')
+  if s.r>=2:
+   c[:]=rgb('62361f')
+   c[np.arange(len(p))%n==0]=rgb('c58f4a')
+   c[np.arange(len(p))%n==6]=rgb('c58f4a')
+   c[np.arange(len(p))%n==10]=rgb('362b22')
+   c*= (.94+.05*cos(p[:,1:2]*4))
+   for j in [-1.37,-.405,.56,1.45]:
+    # Each thwart rests inside the curved strakes just below the rim.
+    z=.427+.24*(j/2.35)**4
+    s0=len(p)
+    r=V([[a*(.619*(1-.921*(y/2.35)**2)),y,z+dz] for dz in [0,.044] for y in [j-.099,j+.099] for a in [-1,1]])
+    faces=V([[0,2,3],[0,3,1],[4,5,7],[4,7,6],[0,1,5],[0,5,4],[2,6,7],[2,7,3],[0,4,6],[0,6,2],[1,3,7],[1,7,5]],'i')
+    p=np.vstack([p,r]);f=np.vstack([f,faces+s0]);c=np.vstack([c,np.tile(rgb('a47444'),(8,1))])
   s.add('Skiff','cedar',makeverts(p,f,c),f,[pose([-18.211,-1.26,-.835],-11)],new=True)
  def move(s,b,t):
   p,track,a,j=s.pivots[b]
@@ -112,6 +152,13 @@ class Room:
   if s.i==2:
    a=[.46,.558,.669];w=[2.42,1.564,.796];hz=[1.14,.85,.677]
   if s.i==2:d=[-.927,.789,.314]
+  if s.r>=2:
+   if s.i==0:
+    d=[1.,-.248+.017*t,.514+.0027*t];w=[3.218,1.742,.778];a=[.53,.631,.805]
+   if s.i==1:
+    a=[.194,.29,.543];e=.674;hz=[.019,.026,.079]
+   if s.i==2:
+    a=[.416,.526,.659];w=[2.69,1.698,.862];hz=[1.239,.835,.544]
   return [unit(V(d)),w,a,zen,hz,e,h]
  def world(s,t):
   for n,m,v,f,poses,b,new in s.parts:
