@@ -1,0 +1,4 @@
+out/
+tests/
+*.so
+.ruff_cache/

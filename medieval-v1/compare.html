@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二つの教会</title><style>
+body{max-width:1300px;margin:3vw auto;padding:1rem;background:#202020;color:#fff4d9;font:17px/1.7 sans-serif}
+div{display:flex;gap:8px}figure{margin:0;width:50%}img{width:100%}
+button{font:inherit;background:#ffecbf;color:#15181e;border:0;padding:.55em 1em;margin:.3em}
+@media(max-width:660px){div{display:block}figure{width:100%}}</style>
+<h1>どちらの教会が古く見えますか</h1>
+<p>二つの時代に分かれるか、同じ頃に見えるか、建物だけで判断してください。画像を押すと大きくなります。</p>
+<div><figure>A<a target="_blank"><img alt="A"></a></figure><figure>B<a target="_blank"><img alt="B"></a></figure></div>
+<p id="buttons"><button>A が古い</button><button>B が古い</button><button>同じ頃・判断できない</button></p>
+<p id="result" aria-live="polite"></p>
+<script>
+const files=[['gallery/u4.jpg','gallery/h8.jpg'],['gallery/k6.jpg','light/p3.jpg']];
+const views=files[Math.floor(Math.random()*2)];
+const old=Math.random()<.5?0:1;
+document.querySelectorAll("img").forEach((im,i)=>{im.src=im.parentElement.href=views[i===old?0:1]});
+document.querySelectorAll("button").forEach((b,i)=>b.addEventListener("click",()=>{
+ document.getElementById("result").textContent="選択　"+b.textContent+"。　"+'AB'[old]+" が1100年頃の丸いアーチ、"+'AB'[1-old]+" が1250年頃の尖頭アーチと色ガラスの想定です。記録の送信や保存はしません。";
+ document.getElementById("buttons").hidden=true;
+}));
+</script></html>
