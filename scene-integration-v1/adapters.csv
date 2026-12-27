@@ -1,0 +1,72 @@
+key,path,axis,scale,yaw,origin_m,gain,omit,label
+Jcamp,jerusalem-1c-v2/models/camp.glb,Y,1,0,-359 546 20.483,1,Passer*,都 camp
+Jcourt,jerusalem-1c-v2/models/court.glb,Y,1,0,-395 -258 7,1,Passer*,都 court
+Jgate,jerusalem-1c-v2/models/gate.glb,Y,1,0,-402 474 19,1,Passer*,都 gate
+Jlane,jerusalem-1c-v2/models/lane.glb,Y,1,0,-42 -508 -37.312,1,Passer*,都 lane
+Ncourt,last-night-v1/assets/court.glb,Y,1,0,0 0 0,1,,広間 court
+Nservice,last-night-v1/assets/service.glb,Y,1,0,0 0 0,1,,広間 service
+Nupper,last-night-v1/assets/upper.glb,Y,1,0,0 0 3.12,1,,広間 upper
+Gbasalt,galilee-village-v1/models/basalt.glb,Y,1,0,0 0 0,1,Scale_170*|Seated_170*|Draw_170*,湖 basalt
+Gchalk,galilee-village-v1/models/chalk.glb,Y,1,0,0 0 0,1,Scale_170*|Seated_170*|Draw_170*,湖 chalk
+Ghall,galilee-village-v1/models/hall.glb,Y,1,0,0 0 0,1,Scale_170*|Seated_170*|Draw_170*,湖 hall
+Gquay,galilee-village-v1/models/quay.glb,Y,1,0,0 0 0,1,Scale_170*|Seated_170*|Draw_170*,湖 quay
+Eentry,seven-century-rest-v1/models/entry.glb,Y,1,0,0 0 0,1,,都城 entry
+Egate,seven-century-rest-v1/models/gate.glb,Y,1,0,0 0 0,1,,都城 gate
+Eloft,seven-century-rest-v1/models/loft.glb,Y,1,0,0 0 0,1,,都城 loft
+Eprison,seven-century-rest-v1/models/prison.glb,Y,1,0,0 0 0,1,,都城 prison
+Estudy,seven-century-rest-v1/models/study.glb,Y,1,0,0 0 0,1,,都城 study
+Mclassroom,modern-places-v1/models/classroom.glb,Y,1,0,0 0 0,1,,現代 classroom
+Mcorridor,modern-places-v1/models/corridor.glb,Y,1,0,0 0 0,1,,現代 corridor
+Mdining,modern-places-v1/models/dining.glb,Y,1,0,0 0 0,1,Posy,現代 dining
+Mlibrary,modern-places-v1/models/library.glb,Y,1,0,0 0 0,1,,現代 library
+Mlounge,modern-places-v1/models/lounge.glb,Y,1,0,0 0 0,1,,現代 lounge
+Moffice,modern-places-v1/models/office.glb,Y,1,0,0 0 0,1,,現代 office
+Myard,modern-places-v1/models/yard.glb,Y,1,0,0 0 0,1,,現代 yard
+H03,household-v2/near/03.glb,Y,1,0,0 0 0,1,,こね鉢
+H04,household-v2/near/04.glb,Y,1,0,0 0 0,1,,水がめ
+H05,household-v2/near/05.glb,Y,1,0,0 0 0,1,,油つぼ
+H06,household-v2/near/06.glb,Y,1,0,0 0 0,1,,皿
+H07,household-v2/near/07.glb,Y,1,0,0 0 0,1,,片手杯
+H08,household-v2/near/08.glb,Y,1,0,0 0 0,1,,小かご
+H11,household-v2/near/11.glb,Y,1,0,0 0 0,1,,塩袋
+H12,household-v2/near/12.glb,Y,1,0,0 0 0,1,,パン
+H13,household-v2/near/13.glb,Y,1,0,0 0 0,1,,いちじくの鉢
+H14,household-v2/near/14.glb,Y,1,0,0 0 0,1,,ぶどうといちじくの鉢
+H15,household-v2/near/15.glb,Y,1,0,0 0 0,1,,土の灯・1世紀
+H16,household-v2/near/16.glb,Y,1,0,0 0 0,1,,土の灯・7世紀型
+H17,household-v2/near/17.glb,Y,1,0,0 0 0,1,,灯台
+H19,household-v2/near/19.glb,Y,1,0,0 0 0,1,,炭かご
+H20,household-v2/near/20.glb,Y,1,0,0 0 0,1,,低い食卓
+H21,household-v2/near/21.glb,Y,1,0,0 0 0,1,,腰かけ
+H22,household-v2/near/22.glb,Y,1,0,0 0 0,1,,木箱
+H27,household-v2/near/27.glb,Y,1,0,0 0 0,1,,漁網
+H29,household-v2/near/29.glb,Y,1,0,0 0 0,1,,縄
+H32,household-v2/near/32.glb,Y,1,0,0 0 0,1,,荷袋
+H41,household-v2/near/41.glb,Y,1,0,0 0 0,1,,オリーブの鉢
+H44,household-v2/near/44.glb,Y,1,0,0 0 0,1,,薪の束
+H55,household-v2/near/55.glb,Y,1,0,0 0 0,1,,貨幣の袋
+H59,household-v2/near/59.glb,Y,1,0,0 0 0,1,,巻物入れ
+H66,household-v2/near/66.glb,Y,1,0,0 0 0,1,,めがね
+H67,household-v2/near/67.glb,Y,1,0,0 0 0,1,,電話
+H68,household-v2/near/68.glb,Y,1,0,0 0 0,1,,コップ
+H69,household-v2/near/69.glb,Y,1,0,0 0 0,1,,やかん
+H70,household-v2/near/70.glb,Y,1,0,0 0 0,1,,鍵
+H72,household-v2/near/72.glb,Y,1,0,0 0 0,1,,紙袋
+H73,household-v2/near/73.glb,Y,1,0,0 0 0,1,,写真立て
+H74,household-v2/near/74.glb,Y,1,0,0 0 0,1,,鉢植え
+H75,household-v2/near/75.glb,Y,1,0,0 0 0,1,,水差し
+H76,household-v2/near/76.glb,Y,1,0,0 0 0,1,,小びん
+H99,household-v2/near/99.glb,Y,1,0,0 0 0,1,,手桶
+Wcodex,writing-v1/assets/codex.glb,Y,1,0,0 0 0,1,,文具 codex
+Wletter,writing-v1/assets/letter.glb,Y,1,0,0 0 0,1,,文具 letter
+Wpapyrus,writing-v1/assets/papyrus.glb,Y,1,0,0 0 0,1,,文具 papyrus
+Wsealed,writing-v1/assets/sealed.glb,Y,1,0,0 0 0,1,,文具 sealed
+Wsherd,writing-v1/assets/sherd.glb,Y,1,0,0 0 0,1,,文具 sherd
+Wskin,writing-v1/assets/skin.glb,Y,1,0,0 0 0,1,,文具 skin
+Wtools,writing-v1/assets/tools.glb,Y,1,0,0 0 0,1,,文具 tools
+Wwax,writing-v1/assets/wax.glb,Y,1,0,0 0 0,1,,文具 wax
+Dmarket,daily-places-v1/assets/judea/market.glb,Y,1,0,0 0 0,1,,生活 market
+Dinn,daily-places-v1/assets/roman/inn.glb,Y,1,0,0 0 0,1,,生活 inn
+Dhouse,daily-places-v1/assets/east/house.glb,Y,1,0,0 0 0,1,,生活 house
+Dpotter,daily-places-v1/assets/judea/potter.glb,Y,1,0,0 0 0,1,,生活 potter
+Dvilla,daily-places-v1/assets/judea/villa.glb,Y,1,0,0 0 0,1,,生活 villa

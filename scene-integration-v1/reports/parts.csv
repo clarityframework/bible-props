@@ -1,0 +1,41 @@
+key,path,ids,size_m,triangles,max_shift_scene,patch,part,shift_mm,max_error_mm,crossings,frame_white_pct,scale
+Jlane,jerusalem-1c-v2/models/lane.glb,02,50 76 16.2245,443052,02,Steep lane,gauge0.foot1,13.37019,0.0015,0,0.0,1
+H04,household-v2/near/04.glb,01 02 04 05 06 07 10 11 12 16,0.2961296 0.2868741 0.4636053,9840,02,Steep lane,water,5.69477,0.0015,0,0.0,1
+Ncourt,last-night-v1/assets/court.glb,05 06,13.32 12.73527 7.228836,81818,06,waiting-area,gauge1.foot-1,5.50158,0.0015,0,0.0,1
+Wletter,writing-v1/assets/letter.glb,03,0.2230893 0.1667594 0.007238559,35376,03,grain,slip,-4.53914,0.001504,0,0.0,1
+H99,household-v2/near/99.glb,02,0.1402669 0.1426483 0.1863633,5064,02,Steep lane,pail,3.94778,0.0015,0,0.0,1
+Gbasalt,galilee-village-v1/models/basalt.glb,07,8700 8700 628.0107,439834,07,Court,urn,-3.4985,0.0015,0,0.0,1
+H32,household-v2/near/32.glb,01 06 07 10 11 13,0.3899298 0.1655934 0.3628886,13066,07,Court,sack,-3.4985,0.0015,0,0.0,1
+Dinn,daily-places-v1/assets/roman/inn.glb,11,18.21548 15.358 6.975797,539698,11,inn,gauge0.foot-1,3.3015,0.0015,0,0.0,1
+H15,household-v2/near/15.glb,03 15,0.1372628 0.09014878 0.04712631,10066,03,worn,oil,-3.28239,0.001493,0,0.0,1
+Ghall,galilee-village-v1/models/hall.glb,09,8700 8700 628.0107,413346,09,Centre_floor,roll,-2.4985,0.0015,0,0.0,1
+H05,household-v2/near/05.glb,09 12 14,0.1139045 0.09490621 0.1621068,13802,09,Centre_floor,flask,-2.4985,0.0015,0,0.0,1
+H59,household-v2/near/59.glb,09,0.6251201 0.07147942 0.06282184,4290,09,Centre_floor,roll,-2.4985,0.0015,0,0.0,1
+Gquay,galilee-village-v1/models/quay.glb,08,8700 8700 1506.871,322948,08,Quay,gauge0.foot1,-2.33968,0.001529,0,0.0,1
+Dmarket,daily-places-v1/assets/judea/market.glb,10,94 38 8.81542,377198,10,Street,gauge1.foot-1,2.27484,0.0015,0,0.0,1
+H22,household-v2/near/22.glb,05 08 10,0.1505936 0.07378456 0.05389275,8202,08,Quay,box,-1.64975,0.001512,0,0.0,1
+Jgate,jerusalem-1c-v2/models/gate.glb,01,92 64 35.22543,97460,01,Flagstones,bag,-1.55005,0.0015,0,0.0,1
+Jcourt,jerusalem-1c-v2/models/court.glb,03,60 57 11.604,78440,03,Flagstones,table,-1.29859,0.0015,0,0.0,1
+H20,household-v2/near/20.glb,03,0.6313927 0.3141575 0.4537808,5444,03,Flagstones,table,-1.29859,0.0015,0,0.0,1
+Estudy,seven-century-rest-v1/models/study.glb,14,11.01214 18.81271 5.20572,174590,14,Desk,letter,-1.22664,0.0015,0,0.0,1
+Wsealed,writing-v1/assets/sealed.glb,14,0.02825402 0.1666506 0.03361197,42964,14,Desk,letter,-1.22664,0.001474,0,0.0,1
+Eloft,seven-century-rest-v1/models/loft.glb,15,17.00275 17.00267 6.655196,51282,15,Floor,gauge0.foot-1,0.8804,0.001528,0,0.0,1
+Wcodex,writing-v1/assets/codex.glb,15,0.3422734 0.204 0.03103122,81452,15,LowBoard,book,0.45917,0.001528,0,0.0,1
+H29,household-v2/near/29.glb,08,0.6305167 0.1846304 0.03919422,27174,08,Quay,cord,-0.37669,0.001485,0,0.0,1
+H69,household-v2/near/69.glb,20,0.2689271 0.2103409 0.1756972,4746,20,edge,pot,0.34655,0.00149,0,0.0,1
+H68,household-v2/near/68.glb,20,0.07939135 0.08048752 0.07383642,4470,20,edge,cup,0.34655,0.00149,0,0.0,1
+Mdining,modern-places-v1/models/dining.glb,20,3.904426 5.284876 2.90851,104566,20,Desk,board,0.34507,0.0015,0,0.0,1
+tile:oak,materials-v2/materials oak,20,0.536 0.31 0.019,640,20,Desk,board,0.34507,0.001486,0,0.0,1
+Mlibrary,modern-places-v1/models/library.glb,18,9.543344 8.9263 3.632316,173580,18,Floor,gauge0.foot1,0.30434,0.0015,0,0.0,1
+Eentry,seven-century-rest-v1/models/entry.glb,16,18.00331 20.6989 5.589511,47744,16,Floor,gauge0.foot1,0.27186,0.0015,0,0.0,1
+Mclassroom,modern-places-v1/models/classroom.glb,19,8.208243 8.937366 3.344186,62940,19,Joint,gauge0.foot1,0.2577,0.0015,0,0.0,1
+Moffice,modern-places-v1/models/office.glb,17,8.028314 7.373294 3.043146,65220,17,Joint,gauge0.foot-1,0.25618,0.001507,0,0.0,1
+H70,household-v2/near/70.glb,18,0.08610635 0.02510476 0.005061855,2498,18,Desk,keys,0.08895,0.001484,0,0.0,1
+H72,household-v2/near/72.glb,17 18 19,0.2734995 0.1287382 0.3258922,6912,18,Floor,bag,0.06988,0.0015,0,0.0,1
+H67,household-v2/near/67.glb,17,0.1952185 0.1031511 0.05777391,11096,17,Desk,phone,0.06341,0.001507,0,0.0,1
+H16,household-v2/near/16.glb,13 16,0.104727 0.06081485 0.03747817,6592,16,Floor,flask,0.02539,0.0015,0,0.0,1
+H74,household-v2/near/74.glb,19,0.2026078 0.1970069 0.3970115,5206,19,Floor,plant,-0.0198,0.0015,0,0.0,1
+Dhouse,daily-places-v1/assets/east/house.glb,13,15.512 19.8005 5.57605,214234,13,Paving,ink,0.0015,0.0015,0,0.0,1
+Dpotter,daily-places-v1/assets/judea/potter.glb,12,26 18 4.736594,175828,12,Paving,pot,0.0015,0.0015,0,0.0,1
+Nupper,last-night-v1/assets/upper.glb,04,15.54068 16.40818 7.357133,226744,04,flags-312,jug,0.00139,0.0015,0,0.0,1
+H03,household-v2/near/03.glb,04,0.3324618 0.3342563 0.2126658,3744,04,flags-312,pail,0.00139,0.0015,0,0.0,1

@@ -1,0 +1,6 @@
+work/
+store/
+*.so
+__pycache__/
+.venv/
+.ruff_cache/
