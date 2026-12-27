@@ -1,0 +1,3 @@
+*.so
+work/
+__pycache__/
