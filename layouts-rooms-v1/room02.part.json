@@ -1,0 +1,59 @@
+{
+  "name": "room02",
+  "kind": "place",
+  "ja": "押し殺した言い合い",
+  "words": [
+    "押し殺した言い合い",
+    "room02",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room02')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        3.9146,
+        -7.964362,
+        2.63
+      ],
+      "look": [
+        -0.292821,
+        -0.137371,
+        1.337
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "押し殺した言い合い"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "room10",
+  "kind": "place",
+  "ja": "旅支度の朝",
+  "words": [
+    "旅支度の朝",
+    "room10",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room10')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.478243,
+        -4.320735,
+        2.63
+      ],
+      "look": [
+        0.153412,
+        -0.224567,
+        0.771
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "旅支度の朝"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

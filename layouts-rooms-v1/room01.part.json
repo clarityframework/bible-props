@@ -1,0 +1,65 @@
+{
+  "name": "room01",
+  "kind": "place",
+  "ja": "夜の手紙",
+  "words": [
+    "夜の手紙",
+    "room01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room01')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.917884,
+        -7.514244,
+        1.514
+      ],
+      "look": [
+        -0.365704,
+        -0.058612,
+        0.805
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "夜の手紙"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": [
+      [
+        -0.326,
+        -0.484,
+        0.809
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

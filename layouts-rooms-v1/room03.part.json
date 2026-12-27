@@ -1,0 +1,59 @@
+{
+  "name": "room03",
+  "kind": "place",
+  "ja": "敷居の手前",
+  "words": [
+    "敷居の手前",
+    "room03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room03')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.490896,
+        -3.5377,
+        0.965
+      ],
+      "look": [
+        -0.484661,
+        0.067252,
+        1.12
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "敷居の手前"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

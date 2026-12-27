@@ -1,0 +1,65 @@
+{
+  "name": "room05",
+  "kind": "place",
+  "ja": "残り火",
+  "words": [
+    "残り火",
+    "room05",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room05')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -7.442277,
+        -5.388157,
+        1.514
+      ],
+      "look": [
+        -0.208445,
+        0.312223,
+        0.686
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "残り火"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": [
+      [
+        0.128,
+        -0.613,
+        0.504
+      ]
+    ]
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "room12",
+  "kind": "place",
+  "ja": "窓の向こうの声",
+  "words": [
+    "窓の向こうの声",
+    "room12",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room12')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -3.846726,
+        -4.5611,
+        0.965
+      ],
+      "look": [
+        0.457391,
+        -0.370804,
+        1.22
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "窓の向こうの声"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

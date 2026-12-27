@@ -1,0 +1,59 @@
+{
+  "name": "room04",
+  "kind": "place",
+  "ja": "力の抜けた膝",
+  "words": [
+    "力の抜けた膝",
+    "room04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('room04')",
+  "size_m": [
+    64.0,
+    84.0,
+    5.9063
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -2.38,
+      -1.83,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.790412,
+        -4.498162,
+        2.63
+      ],
+      "look": [
+        0.316875,
+        0.074692,
+        1.095
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "力の抜けた膝"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
