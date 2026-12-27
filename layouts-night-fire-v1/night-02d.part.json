@@ -1,0 +1,65 @@
+{
+  "name": "night-02d",
+  "kind": "place",
+  "ja": "焚き火の向こう側",
+  "words": [
+    "焚き火の向こう側",
+    "fire",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"02d\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    9.132323
+  ],
+  "ground": "level(load(\"02d\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.672843,
+        -5.449085,
+        0.446
+      ],
+      "look": [
+        0.432183,
+        0.556385,
+        0.958748
+      ],
+      "lens": 50,
+      "hour": "night",
+      "says": "焚き火の向こう側"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.463385,
+      0.842518,
+      0.274661
+    ],
+    "lamps": [
+      [
+        0.000282,
+        -0.000914,
+        0.42882
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

@@ -1,0 +1,65 @@
+{
+  "name": "night-01b",
+  "kind": "place",
+  "ja": "ひとつの油灯と大きな影",
+  "words": [
+    "ひとつの油灯と大きな影",
+    "room",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"01b\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    8.23
+  ],
+  "ground": "level(load(\"01b\"), x, y) -> z",
+  "stand": [
+    [
+      1.57,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.227326,
+        -4.662468,
+        0.954
+      ],
+      "look": [
+        0.266017,
+        1.708081,
+        1.45643
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "ひとつの油灯と大きな影"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.463385,
+      0.842518,
+      0.274661
+    ],
+    "lamps": [
+      [
+        0.666379,
+        -1.43321,
+        0.714023
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

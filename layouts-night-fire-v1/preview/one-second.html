@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一秒の観察</title>
+<style>body{background:#10151e;color:#f4eee5;font:17px/1.7 system-ui;margin:8vh auto;max-width:46rem;text-align:center}#frame{width:320px;height:180px;margin:2rem auto;background:#070a0e;display:grid;place-items:center}button,input{font:inherit;padding:.5rem .9rem;background:#fcdb9c;border:0;border-radius:.25rem}input{background:white;max-width:55vw}li{text-align:left;margin-bottom:1.1em}p{padding:0 1em}</style>
+<h1>一秒の観察</h1><div id="frame">＋</div>
+<p id="label">画像が消えた後、最初に目に入ったものを短く書いてください。全部で12枚です。答えは外に送りません。</p>
+<form id="test"><input id="answer" aria-label="最初に見えたもの" maxlength="150" autocomplete="off" hidden> <button id="next" disabled>準備中</button></form><ol id="report"></ol>
+<script>
+const trials=[["01b.jpg", "壁に落ちる大きな人影"], ["02d.jpg", "焚き火の向こうの人影"], ["03c.jpg", "一つだけ明るい窓"], ["04b.jpg", "丘を下る松明の列"], ["05e.jpg", "夜明け前の地平と道"], ["06d.jpg", "四角い月光"], ["07b.jpg", "火の跡に残る煙"], ["08d.jpg", "炭火にかざす手"], ["09b.jpg", "物陰の向こうの灯"], ["10a.jpg", "連なるろうそく"], ["11c.jpg", "嵐のあとに残る暗い野と木"], ["12b.jpg", "戸のすき間の光"]], el=t=>document.getElementById(t), next=el('next'),box=el('answer'),frame=el('frame'),label=el('label');
+let i=0,live=false,showing=false,timer;
+for(let a=trials.length-1;a>0;a--){let b=Math.floor(Math.random()*(a+1));[trials[a],trials[b]]=[trials[b],trials[a]]}
+Promise.all(trials.map(async row=>{const im=new Image(320,180);im.src=row[0];await im.decode();row.push(im)})).then(()=>{next.disabled=false;next.textContent='始める'}).catch(()=>{label.textContent='先にZIPを展開し、12枚と同じ所から開いてください。'});
+function finish(){el('test').hidden=true;frame.hidden=true;label.textContent='終了です。左があなたの答え、右が意図した主役です。同じ意味の答えも数えます。';for(const [file,goal,img,reply] of trials){let item=document.createElement('li');item.textContent=file.slice(0,3)+'　'+reply+'　／　'+goal;el('report').append(item)}}
+function reset(){showing=false;frame.textContent='＋';box.hidden=true;box.value='';next.textContent='次を表示';next.disabled=false;label.textContent=(i+1)+' / 12'}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&showing){clearTimeout(timer);reset();label.textContent='画面が隠れました。この回は集計から外してください。'}});
+el('test').onsubmit=e=>{e.preventDefault();if(next.disabled)return;
+if(!box.hidden){if(!box.value.trim())return;trials[i].push(box.value.trim());if(++i===trials.length){finish();return}reset();return}
+next.disabled=true;label.textContent=(i+1)+' / 12';showing=true;
+requestAnimationFrame(()=>{if(!showing)return;frame.replaceChildren(trials[i][2]);
+timer=setTimeout(()=>{showing=false;frame.textContent='＋';box.hidden=false;box.focus();next.disabled=false;next.textContent='記録';label.textContent='最初に見えたものは？　分からないときは「不明」。'},1000)});
+};
+</script></html>

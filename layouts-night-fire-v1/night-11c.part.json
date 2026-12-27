@@ -1,0 +1,59 @@
+{
+  "name": "night-11c",
+  "kind": "place",
+  "ja": "稲光の消えた野",
+  "words": [
+    "稲光の消えた野",
+    "storm",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"11c\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    9.132323
+  ],
+  "ground": "level(load(\"11c\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.848346,
+        -14.653471,
+        1.574
+      ],
+      "look": [
+        3.866873,
+        -1.378947,
+        3.021651
+      ],
+      "lens": 24,
+      "hour": "night",
+      "says": "稲光の消えた野"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.213384,
+      0.30616,
+      0.927757
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

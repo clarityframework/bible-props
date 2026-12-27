@@ -1,0 +1,65 @@
+{
+  "name": "night-09b",
+  "kind": "place",
+  "ja": "物陰に近づく灯",
+  "words": [
+    "物陰に近づく灯",
+    "hidden",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"09b\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    9.37
+  ],
+  "ground": "level(load(\"09b\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        0.407609,
+        -4.314028,
+        1.574
+      ],
+      "look": [
+        0.077469,
+        -0.422651,
+        1.595826
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "物陰に近づく灯"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.920747,
+      -0.227712,
+      0.316816
+    ],
+    "lamps": [
+      [
+        0.611816,
+        -0.417531,
+        2.013977
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

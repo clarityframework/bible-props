@@ -1,0 +1,59 @@
+{
+  "name": "night-07b",
+  "kind": "place",
+  "ja": "消した火の名残",
+  "words": [
+    "消した火の名残",
+    "smoke",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"07b\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    7.23
+  ],
+  "ground": "level(load(\"07b\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        6.228389,
+        -6.828478,
+        3.26
+      ],
+      "look": [
+        -0.311181,
+        -0.358978,
+        1.534081
+      ],
+      "lens": 85,
+      "hour": "night",
+      "says": "消した火の名残"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.9146,
+      0.123471,
+      0.385047
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

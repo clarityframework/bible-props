@@ -1,0 +1,65 @@
+{
+  "name": "night-12b",
+  "kind": "place",
+  "ja": "戸の向こうの明かり",
+  "words": [
+    "戸の向こうの明かり",
+    "slit",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"12b\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    8.23
+  ],
+  "ground": "level(load(\"12b\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.982963,
+        -7.618893,
+        3.26
+      ],
+      "look": [
+        0.47764,
+        -0.154695,
+        0.73761
+      ],
+      "lens": 50,
+      "hour": "night",
+      "says": "戸の向こうの明かり"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.9146,
+      0.123471,
+      0.385047
+    ],
+    "lamps": [
+      [
+        -0.448,
+        0.637,
+        1.57046
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

@@ -1,0 +1,59 @@
+{
+  "name": "night-05e",
+  "kind": "place",
+  "ja": "明け方を待つ道",
+  "words": [
+    "明け方を待つ道",
+    "dawn",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"05e\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    9.132323
+  ],
+  "ground": "level(load(\"05e\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        7.011041,
+        -28.11975,
+        1.574
+      ],
+      "look": [
+        3.976501,
+        0.569884,
+        4.721263
+      ],
+      "lens": 35,
+      "hour": "night",
+      "says": "明け方を待つ道"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.463385,
+      0.842518,
+      0.274661
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

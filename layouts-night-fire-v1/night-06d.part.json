@@ -1,0 +1,59 @@
+{
+  "name": "night-06d",
+  "kind": "place",
+  "ja": "月明かりの四角",
+  "words": [
+    "月明かりの四角",
+    "moon",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"06d\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    9.22997
+  ],
+  "ground": "level(load(\"06d\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.268162,
+        -7.679149,
+        3.26
+      ],
+      "look": [
+        0.932152,
+        -0.067914,
+        0.057173
+      ],
+      "lens": 50,
+      "hour": "night",
+      "says": "月明かりの四角"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.571088,
+      0.591379,
+      0.569324
+    ],
+    "lamps": []
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}

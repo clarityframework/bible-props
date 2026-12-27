@@ -1,0 +1,65 @@
+{
+  "name": "night-03c",
+  "kind": "place",
+  "ja": "眠る町の一窓",
+  "words": [
+    "眠る町の一窓",
+    "village",
+    "夜",
+    "night"
+  ],
+  "module": "reader.py",
+  "call": "load(\"03c\")",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    210.0,
+    162.0,
+    8.450999
+  ],
+  "ground": "level(load(\"03c\"), x, y) -> z",
+  "stand": [
+    [
+      -1.74,
+      -1.95,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -5.627293,
+        -6.069533,
+        0.954
+      ],
+      "look": [
+        1.492091,
+        -1.864655,
+        3.166591
+      ],
+      "lens": 24,
+      "hour": "night",
+      "says": "眠る町の一窓"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.49433,
+      0.737806,
+      0.459653
+    ],
+    "lamps": [
+      [
+        0.0,
+        -0.46,
+        3.25346
+      ]
+    ]
+  },
+  "never": [
+    "実測復元、光量の実測値、時代の確証には使わない"
+  ],
+  "from": "Procedural placements under MIT. Models retain their original terms. See LICENSE and 資料.md."
+}
