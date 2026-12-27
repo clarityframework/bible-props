@@ -1,6 +1,0 @@
-venv/
-nets/
-__pycache__/
-/*.png
-/*.jpg
-*.log
