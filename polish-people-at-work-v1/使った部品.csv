@@ -7,7 +7,7 @@ stitch,morphstage,delivery-hands-on-things-v2,8e18080999acf4718538d315a93eef8461
 pour,morphstage,delivery-table-meal-motion-v1,258c423df81826586de980e422efad44e1581458,points/decant/meal.npz,両手と水差しと杯
 pour,morphstage,delivery-table-meal-motion-v1,258c423df81826586de980e422efad44e1581458,points/decant/liquid.csv,水の落ちる位置
 knead,morphstage,delivery-motion-people-v4,94acdb0a1a26249dee9663269b0b294f056fb095,motion.py knead,体と服と作業台と生地
-stitch,morphstage,delivery-seated-cloth-v1,f059bff951f40032b95535ce802a2e418a30f173,dress.outfit first chair,腰掛け
+pour+stitch,morphstage,delivery-seated-cloth-v1,f059bff951f40032b95535ce802a2e418a30f173,dress.outfit first chair,腰掛け
 stitch,morphstage,delivery-robe-1c-v6,86ccac07b4f048a5a5e0c76da66a06301f09e190,dress.run child --mesh,子どもの長衣と体
 knead,propmesh,delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,near/12.glb,焼いたパン
 stitch,propmesh,delivery-household-v2,3246449f5a46a5837a1b1e1c2e9d44b4b097c24d,near/08.glb,小かご
