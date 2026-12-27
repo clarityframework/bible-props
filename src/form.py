@@ -104,13 +104,13 @@ class Scene:
             data.extend(raw)
             data.extend(bytes(-len(data)%4))
             return push('bufferViews',desc)
-        def acc(a,dtype='f',pos=False):
+        def acc(a,dtype='f',pos=False,motion=False):
             b=np.ascontiguousarray(a,dtype=dtype)
             desc=dict(componentType={'f':5126,'H':5123,'I':5125,'B':5121}[dtype],
                 type='SCALAR' if b.ndim==1 else 'VEC'+str(b.shape[1]),count=len(b),
-                bufferView=view(b.tobytes(),34963 if b.ndim==1 else 34962))
+                bufferView=view(b.tobytes(),0 if motion else (34963 if b.ndim==1 else 34962)))
             if dtype=='B':desc.update(normalized=True)
-            if pos:desc.update(min=b.min(0).tolist(),max=b.max(0).tolist())
+            if pos:desc.update(min=b.reshape(len(b),-1).min(0).tolist(),max=b.reshape(len(b),-1).max(0).tolist())
             return push('accessors',desc)
         def tex(name):
             i=push('images',dict(name=name,mimeType='image/jpeg',bufferView=view((ROOT/'textures'/(name+'.jpg')).read_bytes())))
@@ -148,6 +148,22 @@ class Scene:
                 t=dict(name=name+('-%03d'%i if len(places)>1 else ''),mesh=mesh,translation=gl(o).tolist(),
                        rotation=[0.,sin(angle/2),0.,cos(angle/2)],scale=[scale]*3)
                 D['scenes'][0]['nodes'].append(push('nodes',t))
+        if 'Wheel' in self.place:
+            node=next(i for i,n in enumerate(D['nodes']) if n['name']=='Wheel')
+            D['animations']=[]
+            frames=np.arange(97)
+            time=acc(frames/24,pos=True,motion=True)
+            t=(frames/95).clip(0,1)
+            smooth=t*t*(3-2*t)
+            for key,shift in [('Close',1.36*(1-smooth)),('Dawn',.246+1.114*(.70*t+.30*smooth))]:
+                half=(shift-1.36)/1.5
+                pos=xyz(.1505,.65,shift)
+                q=np.column_stack([sin(half),np.zeros((len(t),2)),cos(half)])
+                channels=[];samplers=[]
+                for j,(path,values) in enumerate([('translation',pos),('rotation',q)]):
+                    samplers.append(dict(input=time,output=acc(values,motion=True),interpolation='LINEAR'))
+                    channels.append(dict(sampler=j,target=dict(node=node,path=path)))
+                push('animations',dict(name=key,channels=channels,samplers=samplers))
         D['buffers']=[dict(byteLength=len(data))]
         j=json.dumps(D,separators=(',',':'),allow_nan=False).encode()
         j+=b' '*(-len(j)%4)

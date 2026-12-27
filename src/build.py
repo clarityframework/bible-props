@@ -28,18 +28,18 @@ def door(s,x,inside):
         cuts=np.maximum(0,1.-abs(w)*65)
         relief=(.004*sin(15*y+2*z)+.003*cos(z*44+y)+rng.normal(0,.002,y.shape))
         if inside:return x+relief*1.7*e
-        face=(relief-.005)*e-.005*cuts
+        face=(relief-.005)*e-.011*cuts
         face-=(.019+.04*rng.random(y.shape)**4)*np.maximum(0,1-(hi-z)*13)
         return x+np.minimum(0,face)
     u=sculpt()
-    chip=rng.random(y.shape)**4*.015
+    chip=rng.random(y.shape)**4*.026
     bevel=(1-np.clip(abs(d)*30,0,1))*(chip+.006)
     u+=bevel*(1 if inside else -1)
     p=xyz(u,y,z)
-    tone=.98-.18*np.exp(-np.abs(w)*75)-.27*np.exp(-abs(z)*4)+.05*sin(y*5+z*8)
+    tone=.98-.30*np.exp(-np.abs(w)*65)-.27*np.exp(-abs(z)*4)+.05*sin(y*5+z*8)
     if not inside:
         runoff=.5+.21*sin(y*17)+.16*sin(y*73)+.12*sin(y*199+z)
-        tone-=(.12+.25*runoff)*np.exp(-abs(hi-z)*2.45)
+        tone-=(.13+.315*runoff)*np.exp(-abs(hi-z)*2.45)
         tone-=.08*np.clip((z-1.2)*runoff*3-1.,0,1)
     v,f=surface(p,xyz(y,z)/1.7,tone[...,None])
     f=f[d.ravel()[f].min(1)>-1.e-6]
@@ -50,35 +50,42 @@ def door(s,x,inside):
 def wheel(s):
     # Parallel faces, slightly eased rim. The axle is the local X axis.
     for sign in [-1,1]:
-        a,t=np.meshgrid(lin(0,2*pi,176),lin(.00003,.727,36))
+        a,t=np.meshgrid(lin(0,2*pi,176),lin(.0000005,.727,36))
         y=t*cos(a);z=t*sin(a)
         x=sign*(.149+(.001*cos(13*y)*sin(25*z)+.001*sin(32*y+5*z))*(1-t/.73))
         if sign<0:x=-.15+0*y
-        tone=(.86+.047*cos(10*y+4*z)-.1*np.exp(-abs(t-.719)*52))
+        tone=(.763+.089*cos(7*y+3*z)-.145*np.exp(-abs(t-.719)*52))
         v,f=surface(xyz(x,y,z),xyz(y,z)/1.7+.3,tone[...,None]*[1,.988,.951])
         if sign==1:f=f[:,::-1];v[:,3:6]*=-1
         s.add('Wheel',0,(v,f))
-    a,x=np.meshgrid(lin(0,2*pi,176),[-.15,-.143,-.13,-.105,-.05,.02,.09,.125,.145,.149])
+    a,x=np.meshgrid(lin(0,2*pi,176),[-.15,-.143,-.13,-.105,-.05,0.,.09,.125,.145,.149])
     r=np.interp(x,[-.15,-.142,-.13,.125,.145,.149],[.727,.743,.75,.75,.74,.727])
     r-=.0018*(.8+.5*cos(38*a)+.3*cos(119*a))*(abs(x)<.149)
     r-=.012*np.maximum(0,cos(15*a+.7)+sin(47*a)-1.36)*np.exp(-(.147-abs(x))*40)*(abs(x)<.149)
+    r[x==0]=R
     s.grid('Wheel',0,xyz(x,r*cos(a),r*sin(a)),a*.75,x,.76)
     s.at('Wheel',(CX,CY,CZ))
 def exterior():
     s=Scene(132)
     door(s,0,False);wheel(s)
     for y in [-DOOR,DOOR]:
-        s.plane('Reveal',0,(FRONT-.012,y,-.003),(.535,0,0),(0,0,1.309),.021,.003,.88)
+        s.plane('Reveal',0,(FRONT-.044,y,-.003),(.564,0,0),(0,0,1.309),.021,.003,.88)
     for z in [0,SILL]:
-        s.plane('Reveal',0,(FRONT-.008,-DOOR-.007,z),(.529,0,0),(0,2*DOOR+.014,0),.018,.003,.93)
+        s.plane('Reveal',0,(FRONT-.044,-DOOR-.007,z),(.564,0,0),(0,2*DOOR+.014,0),.018,.003,.93)
     # The header and rebate are cut from the cliff, not masonry.
     s.plane('Channel',0,(-.008,-2.29,-.1),(.40,0,0),(0,3.24,0),.029,.001,.56)
     s.plane('Channel',0,(.353,.96,-.11),(0,-3.28,0),(0,0,.127),.029,.003,.68)
     for y in [-2.29,.95]:
         s.plane('Channel',0,(-.023,y,-.12),(.414,0,0),(0,0,.162),.029,.004,.65)
-    s.plane('Apron',0,(.353,-2.46,.007),(1.6,0,0),(0,3.82,0),.035,.011,.91,.005)
+    s.plane('Apron',0,(.353,-2.46,.007),(1.6,0,0),(0,3.82,0),.035,.011,.69,.005)
+    s.plane('Lip',0,(1.942,-2.47,-.18),(0,3.84,0),(0,0,.191),.023,.006,.68)
+    for y in [-2.444,1.349]:
+        s.plane('Lip',0,(.334,y,-.18),(1.616,0,0),(0,0,.19),.033,.008,.74)
     for y,w in [(-2.54,.249),(.955,.795)]:
         s.plane('Apron',0,(-.005,y,.014),(.48,0,0),(0,w,0),.027,.015,.87)
+    # Spalled kerbs on both sides of the guide slot.
+    for y,d in [(-1.142,1.53),(.7,.59)]:
+        s.solid('Runner',0,(.417,y,.046),(.139,d,.103),0,.72,.14,.032,6)
     crag(s)
     garden(s)
     return s
@@ -106,6 +113,9 @@ def room():
         s.plane('Bench',0,(x,.086,-.21),(0,.39,0),(0,0,.585),.017,.006,.8)
     s.plane('Bench',0,(-2.868,.101,-.21),(2.058,0,0),(0,0,.584),.02,.014,.86,.004)
     s.plane('Bench',0,(-2.875,.085,SLAB),(2.073,0,0),(0,1.065,0),.014,.004,.98,.007)
+    # Solid leading edge below the threshold.
+    s.plane('Sill',0,(FRONT-.018,-.353,-.20),(0,.707,0),(0,0,.207),.014,.002,.69)
+    s.plane('Sill',0,(FRONT-.02,-.35,.006),(.046,0,0),(0,.70,0),.012,.002,.74)
     linen(s);lamp(s)
     return s
 
@@ -133,7 +143,7 @@ def linen(s):
     for j in range(3):
         x=-2.48+.319*u+.014*sin(8*v)+.013*j+.016*sin(u*7+v*4)
         y=.246+.44*v+.03*u+.025*sin(u*4)+j*.008
-        z=.456+.009*j+.023*sin(pi*u)+.005*cos(18*v+u*3)+.004*sin(19*u+9*v)+.006*cos(5*pi*u+2*v)
+        z=.433+.009*j+.023*sin(pi*u)+.005*cos(18*v+u*3)+.004*sin(19*u+9*v)+.006*cos(5*pi*u+2*v)
         z-=.032*np.exp(-np.minimum(u,1-u)*20)
         s.grid('Linen',3,xyz(x,y,z),u*.319,v*.44,[.94,.92,.88])
 def lamp(s):
@@ -195,7 +205,7 @@ def plant(s,species,pos,height,angle,seed=7):
     name=species+str(seed)
     if (name,5) not in s.parts:
         import plant as trees
-        meshes,nodes,scale=trees.generate(species,seed=seed,height=1,lod='far',wind=0)
+        meshes,nodes,scale=trees.generate(species,seed=seed,height=1,lod='near' if species=='spring_grass' else 'far',wind=0)
         for index,(m,o,a,z,_) in enumerate(nodes):
             v,f=meshes[m]
             if not len(f):continue
@@ -209,7 +219,7 @@ def plant(s,species,pos,height,angle,seed=7):
 
 def trail(x):return -.52*sin((x-1.6)*.7)+.16*(x-2.)
 def soil(x,y):
-    return -.034+np.clip((x-1.5)*.42+np.maximum(0,abs(y)-2.62),0,1)*(
+    return -.011+np.clip((x-1.5)*.42+np.maximum(0,abs(y)-2.62),0,1)*(
       .079*sin(1.15*x+.34*y)+.069*cos(y*1.3-.79*x)+.023*sin(4*x+2*y)+.015*cos(7*y+5*x)+
       .14*np.clip(abs(y-trail(x))-.52,0,1))
 def pebbles(s,samples):
@@ -242,8 +252,8 @@ def garden(s):
     c=(.64+.28*np.exp(-abs(y-trail(x))**4)+.068*cos(x*3-y))
     s.grid('Path',2,xyz(x,y,z),x,y,c[...,None]*[1,.99,.974])
     masonry(s)
-    for i,(x,y,h) in enumerate([(1.84,2.94,3.65),(2.81,-3.56,4.23),(6.2,-4.6,3.47),(6.61,3.83,4.33),
-                                  (10.21,-2.38,3.85),(12,4.35,4.13),(-1.94,-3.04,3.14),(-2.84,4.1,3.65)]):
+    for i,(x,y,h) in enumerate([(1.84,3.18,3.65),(2.81,-3.56,4.23),(6.2,-4.6,3.47),(6.61,3.83,4.33),
+                                  (10.21,-3.56,3.85),(12,4.35,4.13),(-1.94,-3.04,3.14),(-2.84,4.1,3.65)]):
         plant(s,'olive' if i in (0,1,4,7) else 'fig',(x,y,soil(x,y)-.065 if x>0 else 2.65),h,1.25*i)
     for i in range(288):
         x,y=r.uniform([.84,-5.5],[12,6.8])
@@ -285,12 +295,12 @@ def distant(s,city):
 def city_wall(s):
     r=s.r
     # Horizon city seen looking west, broken skyline and a recessed gate.
-    for j in range(92):
-        x=r.uniform(-61,-40);y=r.uniform(-50,50)
+    for j in range(147):
+        x=r.uniform(-61,-40);y=r.uniform(-80,80)
         w=r.uniform(2.8,6.3);h=r.uniform(5,10)+(-x-39)*.19+2.4*cos(y/12)
         s.solid('Roofscape',1,(x,y,h*.5),(w,w*.88,h),r.uniform(-.17,.17),r.uniform(.68,.96),.06,.009,2)
         if j%3==0:s.solid('Roofscape',1,(x,y,h+.73),(w*.65,w*.69,1.62),0,.88,.04,.009,2)
-    for j in range(-8,9):
+    for j in range(-14,14):
         y=j*6
         if j==1:continue
         h=7.05+.38*sin(y*.19)
@@ -303,6 +313,17 @@ def city_wall(s):
             for i in range(4):
                 s.solid('Merlon',0,(-30.86,y+i*1.42-2.16,9.72),(.83,.782,.86),0,.89,.036,.007,1)
                 s.solid('Merlon',0,(-31.89-i*1.32,y-2.36,9.72),(.83,.782,.86),0,.89,.036,.007,1)
+    # Split limestone courses on the sunward face. Slight setbacks break up grazing shadows.
+    for j in range(-6,13):
+        if j==1:continue
+        tower=(j%4==0 or j==2)
+        for row in range(15 if tower else 11):
+            for col in range(4):
+                w=1.394 if tower else 1.495
+                x=-30.422 if tower else -33.49
+                y=j*6+(col-1.5)*w
+                z=.272+row*.592
+                s.solid('Courses',0,(x,y,z),(.214,w-.018,.58),0,r.uniform(.662,.95),.083,.021,2)
     for side in [-1,1]:
         s.solid('Gate',0,(-35,6+side*2.42,3.71),(3,1.75,7.52),0,.96,.04,.004,2)
     u,h=np.meshgrid(lin(0,pi,31),lin(0,1,8))
@@ -317,7 +338,7 @@ def hill():
     yy=np.unique(np.r_[lin(-88,-9,41),lin(-9,9,195),lin(9,88,41)])
     x,y=np.meshgrid(xx,yy)
     z=ridge(x,y)
-    t=.78+.072*cos(x*4+y*3)+.088*sin(x*.64-y*1.1)+.058*cos(y*6-x*2)
+    t=.67+.093*cos(x*4+y*3)+.088*sin(x*.64-y*1.1)+.058*cos(y*6-x*2)
     s.grid('Rise',1,xyz(x,y,z),x,y,t[...,None]*[1,.96,.88])
     for i in range(218):
         x,y=r.uniform([-9,-6],[8,7])
@@ -325,18 +346,47 @@ def hill():
         d=np.hypot(x*.8,y)
         w=r.uniform(.41,2.43)
         s.solid('Strata',1,(x,y,ridge(x,y)-.071),
-           (w,r.uniform(.6,1.8),r.uniform(.16,.66)),.37+r.normal(0,.22),
-           r.uniform(.65,.97),.39,.123,6 if i%3 else 9)
+           (w,r.uniform(.6,1.8),r.uniform(.31,.77)),.37+r.normal(0,.22),
+           r.uniform(.49,.90),.37,.088,9 if i%3 else 10)
+        # Let strata follow the rise partway. Chips break the broad planar faces.
+        chunks=s.parts['Strata',1]
+        chunks[-6:]=[merge(chunks[-6:])]
+        v,_=chunks[-1]
+        X,Y,H=v[:,0].copy(),v[:,1].copy(),v[:,2].copy()
+        dH=ridge(X,Y)-ridge(x,y)
+        v[:,2]+=.65*dH
+        chip=.011*sin(28*X+5*Y)*sin(39*Y+17*H)+.006*cos(52*X-56*Y)*sin(23*H)
+        v[:,2]+=chip
+        v[:,8:]*=(.893+.06*cos(6*X+4*Y)+.045*sin(14*Y-2*H)+.074*sin(35*H+Y))[:,None]
+        m=10 if i%3 else 11
+        p=v[:,:3].reshape(6,m,m,3)
+        n=unit(np.cross(np.gradient(p,axis=2),np.gradient(p,axis=1)))
+        v[:,3:6]=n.reshape(-1,3)
+        # Parameterise by the actual local distances, including the battered edges.
+        uv=v[:,6:8].reshape(6,m,m,2)
+        for axis in [1,2]:
+            arc=np.linalg.norm(np.diff(p,axis=axis),axis=-1)
+            offset=np.zeros_like(uv[...,0])
+            if axis==1:offset[:,1:]=arc.cumsum(axis)
+            else:offset[:,:,1:]=arc.cumsum(axis)
+            uv[...,2-axis]=uv[:,0:1,0:1,2-axis]+offset/2.1
     def samples():
         for j in range(1913):
             x,y=r.uniform([-8,-6],[7,6])
             yield x,y,ridge(x,y)+.002,r.uniform(.022,.176)
     pebbles(s,samples())
-    for j in range(189):
-        x,y=r.uniform([-13,-9],[11,9])
+    for j in range(275):
+        x,y=r.uniform([-9,-7],[9,7])
         if abs(x)<1.52 and abs(y)<1.7:continue
-        plant(s,'dry_grass',(x,y,ridge(x,y)-.028),r.uniform(.165,.40),r.uniform(0,6.28))
-    city_wall(s);distant(s,True)
+        plant(s,'dry_grass',(x,y,ridge(x,y)-.028),r.uniform(.20,.46),r.uniform(0,6.28))
+    city_wall(s)
+    for name,k in list(s.parts):
+        if name in ['Roofscape','Rampart','Merlon','Bastion','Coping','Gate','Courses']:
+            for v,_ in s.parts[name,k]:
+                v[:,0]-=22
+                v[:,1]+=6
+                v[:,8:]*=[.76,.727,.70]
+    distant(s,True)
     return s
 
 if __name__=='__main__':
