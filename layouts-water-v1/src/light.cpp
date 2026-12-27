@@ -110,18 +110,22 @@ bool block(V p, V d, float far) {
   return r.tfar < 0;
 }
 V sun;
-float strength,rough,haze,level,skyweight;
-V amber,aircolor,hot,high;
-V air(V d){
- float sunray=sat(dot(d,sun));
- float t=sat(d.z);
- float amp=fBm(d.x*4.6f+5*d.z,6*d.y+4*d.z);
- float cum=fBm(6*d.x+1.5f*amp,15*d.z+4*d.y+2*amp);
- float ripple=field(11*d.x+5*cum,38*d.z+3*amp);
- float cover=ease(1.93f*(cum*.7f+.43f*amp+.14f*ripple+skyweight-.6f));
- V sky=mix(hot,high,sat(sqrtf(t)*1.34f));
- V c=mix(sky,sky*V{.46f,.54f,.65f}*(.17f+.53f*cum),cover*sat(.22f+5*t));
- return c+amber*((.32f*powf(sunray,26)+1.15f*powf(sunray,480)+7*ease((sunray-.99994f)*30000))*(1-.7f*cover));
+float strength, rough, haze, level, skyweight;
+V amber, aircolor, hot, high;
+V air(V d) {
+  float sunray = sat(dot(d, sun));
+  float t = sat(d.z);
+  float amp = fBm(d.x * 4.6f + 5 * d.z, 6 * d.y + 4 * d.z);
+  float cum = fBm(6 * d.x + 1.5f * amp, 15 * d.z + 4 * d.y + 2 * amp);
+  float ripple = field(11 * d.x + 5 * cum, 38 * d.z + 3 * amp);
+  float cover =
+      ease(1.93f * (cum * .7f + .43f * amp + .14f * ripple + skyweight - .6f));
+  V sky = mix(hot, high, sat(sqrtf(t) * 1.34f));
+  V c = mix(sky, sky * V{.46f, .54f, .65f} * (.17f + .53f * cum),
+            cover * sat(.22f + 5 * t));
+  return c + amber * ((.32f * powf(sunray, 26) + 1.15f * powf(sunray, 480) +
+                       7 * ease((sunray - .99994f) * 30000)) *
+                      (1 - .7f * cover));
 }
 V shade(V o, V d, int seed, int bounce = 0) {
   RTCRayHit rh{};
@@ -146,43 +150,54 @@ V shade(V o, V d, int seed, int bounce = 0) {
   V s = {cosf(phi) * sqrtf(r), sinf(phi) * sqrtf(r), sqrtf(1 - r)};
   V h = p + n * max(.0009f, .000025f * t);
 
- V fog=mix(hot,aircolor,.38f);
- float fogAmount=1-expf(-haze*t);
- if(q.k==1){
-  float a=fBm(1.7f*x+z,7.f*y+.32f*x+3*z)-.48f;
-  float b=fBm(.87f*x+y*.23f,2.75f*y+z+a)-.48f;
-  V norm=unit(n+V{a+.26f*b,b*1.31f+.23f*a,0}*rough);
-  if(dot(norm,d)>0)norm=norm*-1;
-  V dir=d-norm*(2*dot(norm,d));
-  V reflected=bounce?air(dir):shade(p+norm*.0025f,dir,seed,1);
-  float fresnel=.085f+.81f*powf(1-sat(-dot(d,norm)),3.4f);
-  float spec=powf(sat(dot(dir,sun)),rough<.15f?1300:460);
-  float sunlight=block(h,sun,1500)?.21f:1;
-  float glow=powf(sat(dot(dir,sun)),28);
-  V c=mix(base*(.52f+.52f*sat(norm.z)+.54f*b),reflected,fresnel);
-  c=c*sunlight+amber*(sunlight*strength*(spec*4.05f+glow*.058f));
-  if(rough>.6f){
-    float foam=sat((z-level+1.56f*a-1.39f)*1.58f)*sat(2.5f*b+.7f);
-    float breaking=fBm(x*11+2.3f*a,8*y+3.6f*z+b*1.6f);
-    foam=sat(foam*(.6f+breaking)+sat((breaking+.28f*a-.687f)*5.8f)*.76f);
-    c=mix(c,V{.82,.82,.73}*sunlight*(.65f+.34f*s.z),foam);
+  V fog = mix(hot, aircolor, .38f);
+  float fogAmount = 1 - expf(-haze * t);
+  if (q.k == 1) {
+    float a = fBm(1.7f * x + z, 7.f * y + .32f * x + 3 * z) - .48f;
+    float b = fBm(.87f * x + y * .23f, 2.75f * y + z + a) - .48f;
+    V norm = unit(n + V{a + .26f * b, b * 1.31f + .23f * a, 0} * rough);
+    if (dot(norm, d) > 0)
+      norm = norm * -1;
+    V dir = d - norm * (2 * dot(norm, d));
+    V reflected = bounce ? air(dir) : shade(p + norm * .0025f, dir, seed, 1);
+    float fresnel = .085f + .81f * powf(1 - sat(-dot(d, norm)), 3.4f);
+    float spec = powf(sat(dot(dir, sun)), rough < .15f ? 1300 : 460);
+    float sunlight = block(h, sun, 1500) ? .21f : 1;
+    float glow = powf(sat(dot(dir, sun)), 28);
+    V c =
+        mix(base * (.52f + .52f * sat(norm.z) + .54f * b), reflected, fresnel);
+    c = c * sunlight +
+        amber * (sunlight * strength * (spec * 4.05f + glow * .058f));
+    if (rough > .6f) {
+      float foam =
+          sat((z - level + 1.56f * a - 1.39f) * 1.58f) * sat(2.5f * b + .7f);
+      float breaking = fBm(x * 11 + 2.3f * a, 8 * y + 3.6f * z + b * 1.6f);
+      foam = sat(foam * (.6f + breaking) +
+                 sat((breaking + .28f * a - .687f) * 5.8f) * .76f);
+      c = mix(c, V{.82, .82, .73} * sunlight * (.65f + .34f * s.z), foam);
+    }
+    return mix(c, fog, fogAmount * .68f);
   }
-  return mix(c,fog,fogAmount*.68f);
- }
- V axis=unit(cross(n,abs(n.z)>.85f?V{1,0,0}:V{0,0,1}));
- V dir=axis*s.x+cross(n,axis)*s.y+n*s.z;
- float ao=block(h,dir,.55f)?.61f:1.f;
- float bright=sat(dot(n,sun));
- if(bright>0&&block(h,unit(sun+s*.004f),3000))bright=0;
- float rim=(1+dot(n,d));
- float edge=powf(sat(dot(sun,d)),7)*rim*rim;
- V lit=aircolor*(ao*(.46f+.41f*sat(n.z+.26f)))+amber*(strength*bright);
- if(q.k==3)base=base*(.66f+.67f*fBm(x*4.4f+y*1.7f,3*z+y*3.3f));
- if(q.k==4)base=base*(.75f+.48f*field(x*3+y,34*z+3*x));
- if(q.k==6)lit=lit+amber*(.33f*sq(dot(n,sun)));
- V radiance=base*lit+amber*edge*.37f;
- if(q.k==7)radiance=radiance+base*2.45f;
- return mix(radiance,fog,sat(fogAmount*.82f));
+  V axis = unit(cross(n, abs(n.z) > .85f ? V{1, 0, 0} : V{0, 0, 1}));
+  V dir = axis * s.x + cross(n, axis) * s.y + n * s.z;
+  float ao = block(h, dir, .55f) ? .61f : 1.f;
+  float bright = sat(dot(n, sun));
+  if (bright > 0 && block(h, unit(sun + s * .004f), 3000))
+    bright = 0;
+  float rim = (1 + dot(n, d));
+  float edge = powf(sat(dot(sun, d)), 7) * rim * rim;
+  V lit = aircolor * (ao * (.46f + .41f * sat(n.z + .26f))) +
+          amber * (strength * bright);
+  if (q.k == 3)
+    base = base * (.66f + .67f * fBm(x * 4.4f + y * 1.7f, 3 * z + y * 3.3f));
+  if (q.k == 4)
+    base = base * (.75f + .48f * field(x * 3 + y, 34 * z + 3 * x));
+  if (q.k == 6)
+    lit = lit + amber * (.33f * sq(dot(n, sun)));
+  V radiance = base * lit + amber * edge * .37f;
+  if (q.k == 7)
+    radiance = radiance + base * 2.45f;
+  return mix(radiance, fog, sat(fogAmount * .82f));
 }
 float rgb(float x) {
   x = max(0.f, x);
@@ -194,12 +209,15 @@ extern "C" void paint(int w, int h, int spp, V *camera, int version,
   V o = camera[0], d = unit(camera[1] - o);
   V side = unit(cross(d, {0, 0, 1})), up = cross(side, d);
   sun = camera[2];
-  strength=camera[3].y;
-  rough=camera[3].z;
-  amber=camera[4];
-  aircolor=camera[5]; hot=camera[6];
-  level=camera[7].x;haze=camera[7].y;skyweight=camera[7].z;
-  high=camera[8];
+  strength = camera[3].y;
+  rough = camera[3].z;
+  amber = camera[4];
+  aircolor = camera[5];
+  hot = camera[6];
+  level = camera[7].x;
+  haze = camera[7].y;
+  skyweight = camera[7].z;
+  high = camera[8];
   float focus = w * camera[3].x / 36;
 #pragma omp parallel for schedule(dynamic, 2)
   for (int y = 0; y < h; y++)
