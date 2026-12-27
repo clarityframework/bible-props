@@ -1,0 +1,12348 @@
+{
+ "unit_m": 1,
+ "up": "Z",
+ "view": {
+  "eye": [
+   4.92,
+   9.272,
+   1.711
+  ],
+  "look": [
+   2.452,
+   13.281,
+   1.017
+  ],
+  "lens": 26.68609743322932
+ },
+ "light": [
+  [
+   0.8857882391037265,
+   -0.23916282455800617,
+   0.3977189193575732
+  ],
+  [
+   3.82,
+   1.773,
+   0.572
+  ],
+  [
+   0.423,
+   0.539,
+   0.765
+  ],
+  [
+   0.19,
+   0.234,
+   0.421
+  ],
+  [
+   1.317,
+   0.814,
+   0.619
+  ],
+  0.68,
+  0.00047
+ ],
+ "lamps": [
+  [
+   -2.4700000286102295,
+   15.970000267028809,
+   1.1829999685287476
+  ],
+  [
+   2.4700000286102295,
+   15.970000267028809,
+   1.1829999685287476
+  ]
+ ],
+ "seat": [
+  [
+   2.38,
+   12.57,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   13.25,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   13.93,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   14.61,
+   0.44,
+   180
+  ],
+  [
+   3.548,
+   12.57,
+   0.44,
+   180
+  ],
+  [
+   3.548,
+   13.25,
+   0.44,
+   180
+  ],
+  [
+   3.548,
+   13.93,
+   0.44,
+   180
+  ],
+  [
+   3.548,
+   14.61,
+   0.44,
+   180
+  ],
+  [
+   4.715999999999999,
+   12.57,
+   0.44,
+   180
+  ],
+  [
+   4.715999999999999,
+   13.25,
+   0.44,
+   180
+  ],
+  [
+   4.715999999999999,
+   13.93,
+   0.44,
+   180
+  ],
+  [
+   4.715999999999999,
+   14.61,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   9.55,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   10.23,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   10.91,
+   0.44,
+   180
+  ],
+  [
+   2.38,
+   11.59,
+   0.44,
+   180
+  ]
+ ],
+ "stand": [],
+ "individuals": [
+  {
+   "id": 0,
+   "source": "seat1",
+   "audience_row": 0,
+   "frame": 18,
+   "turn_deg": -2.0815978050231934
+  },
+  {
+   "id": 1,
+   "source": "seat3",
+   "audience_row": 1,
+   "frame": 23,
+   "turn_deg": 3.2755048274993896
+  },
+  {
+   "id": 2,
+   "source": "seat0",
+   "audience_row": 2,
+   "frame": 28,
+   "turn_deg": -7.752615451812744
+  },
+  {
+   "id": 3,
+   "source": "seat2",
+   "audience_row": 3,
+   "frame": 33,
+   "turn_deg": -1.0377435684204102
+  },
+  {
+   "id": 4,
+   "source": "seat3",
+   "audience_row": 4,
+   "frame": 38,
+   "turn_deg": -3.706498384475708
+  },
+  {
+   "id": 5,
+   "source": "seat1",
+   "audience_row": 5,
+   "frame": 43,
+   "turn_deg": 0.45802995562553406
+  },
+  {
+   "id": 6,
+   "source": "seat2",
+   "audience_row": 6,
+   "frame": 48,
+   "turn_deg": -4.104374885559082
+  },
+  {
+   "id": 7,
+   "source": "seat0",
+   "audience_row": 7,
+   "frame": 53,
+   "turn_deg": -1.0806406736373901
+  },
+  {
+   "id": 8,
+   "source": "seat0",
+   "audience_row": 8,
+   "frame": 58,
+   "turn_deg": 2.9906275272369385
+  },
+  {
+   "id": 9,
+   "source": "seat2",
+   "audience_row": 9,
+   "frame": 63,
+   "turn_deg": -2.408334255218506
+  },
+  {
+   "id": 10,
+   "source": "seat1",
+   "audience_row": 10,
+   "frame": 68,
+   "turn_deg": 11.2680025100708
+  },
+  {
+   "id": 11,
+   "source": "seat3",
+   "audience_row": 11,
+   "frame": 73,
+   "turn_deg": 0.1677938848733902
+  },
+  {
+   "id": 12,
+   "source": "seat0",
+   "audience_row": 12,
+   "frame": 78,
+   "turn_deg": -0.15038467943668365
+  },
+  {
+   "id": 13,
+   "source": "seat1",
+   "audience_row": 13,
+   "frame": 83,
+   "turn_deg": 11.943394660949707
+  },
+  {
+   "id": 14,
+   "source": "seat3",
+   "audience_row": 14,
+   "frame": 88,
+   "turn_deg": 14.0
+  },
+  {
+   "id": 15,
+   "source": "seat2",
+   "audience_row": 15,
+   "frame": 93,
+   "turn_deg": 14.0
+  }
+ ],
+ "parts": [
+  {
+   "name": "Porphyry disc",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8579999804496765,
+    34.858001708984375,
+    0.0007000002078711987
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Spandrel_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5899999737739563,
+    3.5999999046325684,
+    0.8499999046325684
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Fascia_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8560000061988831,
+    3.5927999019622803,
+    3.9050002098083496
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Clerestory pier_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5099999904632568,
+    3.6010000705718994,
+    3.042999744415283
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.625,
+    2.0329999923706055,
+    2.5279998779296875
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434446,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434446,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434446,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434446,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Transom_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.0820000022649765,
+    1.8539999723434448,
+    2.60599946975708
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447385,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447385,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447385,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447385,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Sill_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649999976158142,
+    1.9220000505447388,
+    3.1059999465942383
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Dentil_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.703000009059906,
+    3.374000072479248,
+    0.10800027847290039
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.599999904632569,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.599999904632568,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    5.781000095419586
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.599999904632569,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.599999904632568,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Reveal_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4700000286102295,
+    3.5999999046325684,
+    2.0199999809265137
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.142999887466431,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.14299988746643,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Inset revetment_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.13199996948242188,
+    3.1429998874664307,
+    1.5079999566078186
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.589199781417847,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178462,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Flank cornice_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.17600011825561523,
+    3.5891997814178467,
+    4.866000102949329
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.5690000057220461,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.5690000057220461,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.5690000057220457,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.5690000057220457,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Grille_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.07999992370605469,
+    1.569000005722046,
+    2.0230002403259277
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.582000017166138,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661386,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 180.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bay / Lean to_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.3499998822808266,
+    3.5820000171661377,
+    0.12299966812133789
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979188,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Jointed planks_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3881455361843109,
+    2.735437273979187,
+    0.05031067132949829
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201295,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Turned supports_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.34154292941093445,
+    2.318000078201294,
+    0.38999998569488525
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281129,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Ferrule_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3400000035762787,
+    2.313999891281128,
+    0.006999999284744263
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.2428255081176767,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Dowel_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.30104511976242065,
+    2.242825508117676,
+    0.02399998903274536
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.239021301269532,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Peg_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.24209022521972656,
+    2.2390213012695312,
+    0.003800004720687866
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.500000000000001,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Under rail_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2919999957084656,
+    2.5,
+    0.09400001168251038
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_0",
+   "origin_m": [
+    -2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_1",
+   "origin_m": [
+    -3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_2",
+   "origin_m": [
+    -4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_3",
+   "origin_m": [
+    -2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_4",
+   "origin_m": [
+    -3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_5",
+   "origin_m": [
+    -4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_6",
+   "origin_m": [
+    -2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_7",
+   "origin_m": [
+    -3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_8",
+   "origin_m": [
+    -4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_9",
+   "origin_m": [
+    2.38,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_10",
+   "origin_m": [
+    3.548,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_11",
+   "origin_m": [
+    4.715999999999999,
+    7.55,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.2650001049041757,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_12",
+   "origin_m": [
+    2.38,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_13",
+   "origin_m": [
+    3.548,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_14",
+   "origin_m": [
+    4.715999999999999,
+    10.57,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_15",
+   "origin_m": [
+    2.38,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_16",
+   "origin_m": [
+    3.548,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Bench / Brace_17",
+   "origin_m": [
+    4.715999999999999,
+    13.59,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.23899999260902405,
+    2.265000104904175,
+    0.0429999977350235
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_0",
+   "origin_m": [
+    -5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_1",
+   "origin_m": [
+    -5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_2",
+   "origin_m": [
+    -5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_3",
+   "origin_m": [
+    -5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_4",
+   "origin_m": [
+    -5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.1807999610900877,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_5",
+   "origin_m": [
+    -5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.1807999610900877,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_6",
+   "origin_m": [
+    -5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_7",
+   "origin_m": [
+    -5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_8",
+   "origin_m": [
+    -5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_9",
+   "origin_m": [
+    -5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_10",
+   "origin_m": [
+    5.65,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_11",
+   "origin_m": [
+    5.65,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_12",
+   "origin_m": [
+    5.65,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_13",
+   "origin_m": [
+    5.65,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_14",
+   "origin_m": [
+    5.65,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.1807999610900877,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_15",
+   "origin_m": [
+    5.65,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.1807999610900877,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_16",
+   "origin_m": [
+    5.65,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_17",
+   "origin_m": [
+    5.65,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_18",
+   "origin_m": [
+    5.65,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Peristyle / Order_19",
+   "origin_m": [
+    5.65,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.180799961090088,
+    1.180799961090088,
+    5.501639803012949
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_0",
+   "origin_m": [
+    0.0,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_1",
+   "origin_m": [
+    0.0,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_2",
+   "origin_m": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_3",
+   "origin_m": [
+    0.0,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_4",
+   "origin_m": [
+    0.0,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_5",
+   "origin_m": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_6",
+   "origin_m": [
+    0.0,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_7",
+   "origin_m": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_8",
+   "origin_m": [
+    0.0,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Tie beam_9",
+   "origin_m": [
+    0.0,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.270000457763672,
+    0.3199999928474426,
+    0.35000038146972656
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_0",
+   "origin_m": [
+    0.0,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_1",
+   "origin_m": [
+    0.0,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_2",
+   "origin_m": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_3",
+   "origin_m": [
+    0.0,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_4",
+   "origin_m": [
+    0.0,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_5",
+   "origin_m": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_6",
+   "origin_m": [
+    0.0,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_7",
+   "origin_m": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_8",
+   "origin_m": [
+    0.0,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Pendant_9",
+   "origin_m": [
+    0.0,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.3100000023841858,
+    0.28999999165534973,
+    2.7300004959106445
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_0",
+   "origin_m": [
+    0.0,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_1",
+   "origin_m": [
+    0.0,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_2",
+   "origin_m": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_3",
+   "origin_m": [
+    0.0,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_4",
+   "origin_m": [
+    0.0,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_5",
+   "origin_m": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_6",
+   "origin_m": [
+    0.0,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_7",
+   "origin_m": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_8",
+   "origin_m": [
+    0.0,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Principal rafter_9",
+   "origin_m": [
+    0.0,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.926769256591797,
+    0.26600000262260437,
+    2.8336315155029297
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_0",
+   "origin_m": [
+    0.0,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_1",
+   "origin_m": [
+    0.0,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_2",
+   "origin_m": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_3",
+   "origin_m": [
+    0.0,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_4",
+   "origin_m": [
+    0.0,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_5",
+   "origin_m": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_6",
+   "origin_m": [
+    0.0,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_7",
+   "origin_m": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_8",
+   "origin_m": [
+    0.0,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Clasp_9",
+   "origin_m": [
+    0.0,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.557000160217285,
+    0.3529999852180481,
+    0.40799999237060547
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_0",
+   "origin_m": [
+    0.0,
+    -16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_1",
+   "origin_m": [
+    0.0,
+    -12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_2",
+   "origin_m": [
+    0.0,
+    -9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_3",
+   "origin_m": [
+    0.0,
+    -5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_4",
+   "origin_m": [
+    0.0,
+    -1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_5",
+   "origin_m": [
+    0.0,
+    1.8,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_6",
+   "origin_m": [
+    0.0,
+    5.4,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_7",
+   "origin_m": [
+    0.0,
+    9.0,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_8",
+   "origin_m": [
+    0.0,
+    12.6,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "King post / Ceiling batten_9",
+   "origin_m": [
+    0.0,
+    16.2,
+    0.0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.793999671936035,
+    3.5999999046325684,
+    2.2639999389648438
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Tympanum",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.267720222473145,
+    36.130001068115234,
+    2.683314323425293
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Ridge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.25200000405311584,
+    36.45399856567383,
+    0.2519998550415039
+   ],
+   "material": "cut",
+   "source": "delivered"
+  },
+  {
+   "name": "Studs",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.052114009857178,
+    0.03742218017578125,
+    2.4968119859695435
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Order",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.620479583740234,
+    0.7804794311523438,
+    5.438084203764447
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Candelabrum",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.360000133514404,
+    0.4200000762939453,
+    1.003999948501587
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Fillets",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.078000068664551,
+    0.1379995346069336,
+    0.6560000330209732
+   ],
+   "material": "bronze",
+   "source": "delivered"
+  },
+  {
+   "name": "Oil lamp",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.22599983215332,
+    0.28165626525878906,
+    0.10500001907348633
+   ],
+   "material": "cut",
+   "source": "delivered"
+  },
+  {
+   "name": "Light",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    4.98898720741272,
+    0.049490928649902344,
+    0.13999998569488525
+   ],
+   "material": "wick",
+   "source": "delivered"
+  },
+  {
+   "name": "Bossed bases",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6059200167655945,
+    0.4739208221435547,
+    0.3030000110156834
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "Collars",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5799999833106995,
+    0.4479999542236328,
+    0.12999999523162842
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "Beads",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5649232864379883,
+    0.47466278076171875,
+    0.021999984979629517
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "Rim",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6519818603992462,
+    0.48655128479003906,
+    0.08010900020599365
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "Seat pad",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.607706606388092,
+    0.4423360824584961,
+    0.03662785887718201
+   ],
+   "material": "flax",
+   "source": "delivered"
+  },
+  {
+   "name": "Bedding",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    18.0,
+    36.0,
+    0.13200000720098615
+   ],
+   "material": "mortar",
+   "source": "delivered"
+  },
+  {
+   "name": "Paving",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    17.996000289916992,
+    35.99599838256836,
+    0.04399999976158142
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Stringer",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.9200000762939453,
+    35.9900016784668,
+    0.014000000199303031
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Cut lozenge",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    1.704127311706543,
+    35.70412826538086,
+    0.012999999802559614
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Inlay",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    3.209920883178711,
+    35.9299201965332,
+    0.007999999914318323
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Tile roof",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.555646896362305,
+    36.369998931884766,
+    2.9266014099121094
+   ],
+   "material": "tegula",
+   "source": "delivered"
+  },
+  {
+   "name": "Raking cornice",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.582498550415039,
+    36.65599822998047,
+    3.011691093444824
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "End wall",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.0,
+    36.41999816894531,
+    1.196000099182129
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "High lintel",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.0,
+    36.41999816894531,
+    1.0289993286132812
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Pier",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.003999710083008,
+    36.41999816894531,
+    2.3199996948242188
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Jamb",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.116000175476074,
+    35.74399948120117,
+    2.4099998474121094
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Screen",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.017999649047852,
+    36.077999114990234,
+    2.2699999809265137
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Entablature",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    11.4399995803833,
+    35.625999450683594,
+    3.316999912261963
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Rhombus",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    10.88309383392334,
+    35.60499954223633,
+    0.17109394073486328
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Soffit",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    12.319799423217773,
+    36.099998474121094,
+    2.759714126586914
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Return",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    18.500999450683594,
+    36.41999816894531,
+    5.779999805497937
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "Lintel",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.659999847412109,
+    0.43553924560546875,
+    1.686999797821045
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Timber boards",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.580999851226807,
+    0.06599998474121094,
+    4.254000186920166
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Straps",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.542570114135742,
+    0.049999237060546875,
+    2.5718119144439697
+   ],
+   "material": "cedar",
+   "source": "delivered"
+  },
+  {
+   "name": "Back wall",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    5.651000022888184,
+    0.4199981689453125,
+    5.519999980926514
+   ],
+   "material": "stucco",
+   "source": "delivered"
+  },
+  {
+   "name": "End veneer",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    17.0310001373291,
+    0.10700035095214844,
+    2.7020000172778964
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Vein-cut panel",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    16.860000610351562,
+    0.09449958801269531,
+    2.4619998931884766
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "End moulding",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    17.889999389648438,
+    0.36100006103515625,
+    6.309999939054251
+   ],
+   "material": "calcite",
+   "source": "delivered"
+  },
+  {
+   "name": "Seat rails",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5199999809265137,
+    0.3939990997314453,
+    0.05849999934434891
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "Frame",
+   "origin_m": [
+    0,
+    0,
+    0
+   ],
+   "yaw_deg": 0.0,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6309999823570251,
+    0.45999908447265625,
+    0.06749999523162842
+   ],
+   "material": "gold",
+   "source": "delivered"
+  },
+  {
+   "name": "body_0",
+   "origin_m": [
+    2.38,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.753926545381546,
+    0.5561420023441315,
+    1.4554815173905808
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_0",
+   "origin_m": [
+    2.38,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8085089027881622,
+    0.607033759355545,
+    1.1861320734024048
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_0",
+   "origin_m": [
+    2.38,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5411513149738312,
+    0.44894854724407196,
+    0.5259954333305359
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_0",
+   "origin_m": [
+    2.38,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27131300792098045,
+    0.23574820160865784,
+    0.2568361759185791
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_0",
+   "origin_m": [
+    2.38,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27374968864023685,
+    0.23832104355096817,
+    0.2563720941543579
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_1",
+   "origin_m": [
+    2.38,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7101032808423042,
+    0.5378089547157288,
+    1.3705642261193134
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_1",
+   "origin_m": [
+    2.38,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.761978879570961,
+    0.5785859525203705,
+    1.1255387514829636
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_1",
+   "origin_m": [
+    2.38,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5287829041481018,
+    0.40867795050144196,
+    0.505896270275116
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_1",
+   "origin_m": [
+    2.38,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.21365287154912949,
+    0.19223152101039886,
+    0.1995995044708252
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_1",
+   "origin_m": [
+    2.38,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.21621187776327133,
+    0.19698842614889145,
+    0.19722390174865723
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_2",
+   "origin_m": [
+    2.38,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6575597375631332,
+    0.596824049949646,
+    1.4098883677797858
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_2",
+   "origin_m": [
+    2.38,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7076786607503891,
+    0.6363818347454071,
+    1.156499795615673
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_2",
+   "origin_m": [
+    2.38,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4810170978307724,
+    0.3857918977737427,
+    0.5301932692527771
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_2",
+   "origin_m": [
+    2.38,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.19617093354463577,
+    0.17376480996608734,
+    0.20583868026733398
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_2",
+   "origin_m": [
+    2.38,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.19815286248922348,
+    0.17481452226638794,
+    0.20720887184143066
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_3",
+   "origin_m": [
+    2.38,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8203823268413544,
+    0.6031073033809662,
+    1.4268682524561882
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_3",
+   "origin_m": [
+    2.38,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8687369376420975,
+    0.6604006588459015,
+    1.1637832149863243
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_3",
+   "origin_m": [
+    2.38,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5909032821655273,
+    0.488542765378952,
+    0.5108322501182556
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_3",
+   "origin_m": [
+    2.38,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2956285700201988,
+    0.25736065208911896,
+    0.24977731704711914
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_3",
+   "origin_m": [
+    2.38,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2923386078327894,
+    0.2571602091193199,
+    0.2494741678237915
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_4",
+   "origin_m": [
+    3.548,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7101032808423042,
+    0.5468717813491821,
+    1.4051637687371112
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_4",
+   "origin_m": [
+    3.548,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.761978879570961,
+    0.5888295769691467,
+    1.154110237956047
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_4",
+   "origin_m": [
+    3.548,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5208108872175217,
+    0.42876236140727997,
+    0.5249039530754089
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_4",
+   "origin_m": [
+    3.548,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2145841270685196,
+    0.19533014297485352,
+    0.2070988416671753
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_4",
+   "origin_m": [
+    3.548,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2178470343351364,
+    0.19760454446077347,
+    0.2046339511871338
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_5",
+   "origin_m": [
+    3.548,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.753926545381546,
+    0.5629140138626099,
+    1.45033358343062
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_5",
+   "origin_m": [
+    3.548,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8085089027881622,
+    0.6140459775924683,
+    1.18191659450531
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_5",
+   "origin_m": [
+    3.548,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5431494414806366,
+    0.45017097890377045,
+    0.5233032703399658
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_5",
+   "origin_m": [
+    3.548,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27247996255755424,
+    0.2392539530992508,
+    0.2555215358734131
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_5",
+   "origin_m": [
+    3.548,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27442142739892006,
+    0.24221020191907883,
+    0.2550598382949829
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_6",
+   "origin_m": [
+    3.548,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8203823268413544,
+    0.6000920236110687,
+    1.4438150450587273
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_6",
+   "origin_m": [
+    3.548,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8687369376420975,
+    0.6582962572574615,
+    1.1776544079184532
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_6",
+   "origin_m": [
+    3.548,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5885480791330338,
+    0.49162574112415314,
+    0.5196906924247742
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_6",
+   "origin_m": [
+    3.548,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2936276737600565,
+    0.2547963336110115,
+    0.2541087865829468
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_6",
+   "origin_m": [
+    3.548,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2910909093916416,
+    0.2541021406650543,
+    0.25380027294158936
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_7",
+   "origin_m": [
+    3.548,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6575597375631332,
+    0.5948646664619446,
+    1.407708029873902
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_7",
+   "origin_m": [
+    3.548,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7076786607503891,
+    0.6355503499507904,
+    1.154697708785534
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_7",
+   "origin_m": [
+    3.548,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.4867926090955734,
+    0.37533538043498993,
+    0.5289894342422485
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_7",
+   "origin_m": [
+    3.548,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.1992146298289299,
+    0.17295541614294052,
+    0.20537126064300537
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_7",
+   "origin_m": [
+    3.548,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.20000680536031723,
+    0.17498153448104858,
+    0.20673835277557373
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_8",
+   "origin_m": [
+    4.715999999999999,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6575597375631332,
+    0.5809486210346222,
+    1.356815557606751
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_8",
+   "origin_m": [
+    4.715999999999999,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7076786607503891,
+    0.6214850544929504,
+    1.112635187804699
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_8",
+   "origin_m": [
+    4.715999999999999,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.49140918254852295,
+    0.36071746051311493,
+    0.5008901953697205
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_8",
+   "origin_m": [
+    4.715999999999999,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.19989166408777237,
+    0.1695573553442955,
+    0.19446218013763428
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_8",
+   "origin_m": [
+    4.715999999999999,
+    12.57,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2014540731906891,
+    0.17101508378982544,
+    0.1957566738128662
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_9",
+   "origin_m": [
+    4.715999999999999,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8203823268413544,
+    0.606997936964035,
+    1.479869894683361
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_9",
+   "origin_m": [
+    4.715999999999999,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8687369376420975,
+    0.66527059674263,
+    1.2071658596396446
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_9",
+   "origin_m": [
+    4.715999999999999,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5897573381662369,
+    0.4946001470088959,
+    0.5385370850563049
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_9",
+   "origin_m": [
+    4.715999999999999,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.29482840187847614,
+    0.2585381865501404,
+    0.2633240222930908
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_9",
+   "origin_m": [
+    4.715999999999999,
+    13.25,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2918799389153719,
+    0.25811662524938583,
+    0.2630043029785156
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_10",
+   "origin_m": [
+    4.715999999999999,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.753926545381546,
+    0.5663302838802338,
+    1.4453420520585496
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_10",
+   "origin_m": [
+    4.715999999999999,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8085089027881622,
+    0.6155615150928497,
+    1.1778292655944824
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_10",
+   "origin_m": [
+    4.715999999999999,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5514721274375916,
+    0.437944695353508,
+    0.5206928253173828
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_10",
+   "origin_m": [
+    4.715999999999999,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27152418717741966,
+    0.23915258795022964,
+    0.25424695014953613
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_10",
+   "origin_m": [
+    4.715999999999999,
+    13.93,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27129064314067364,
+    0.24322909116744995,
+    0.2537875175476074
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_11",
+   "origin_m": [
+    4.715999999999999,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7101032808423042,
+    0.5353187620639801,
+    1.3793203868553974
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_11",
+   "origin_m": [
+    4.715999999999999,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.761978879570961,
+    0.5761390626430511,
+    1.1327693909406662
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_11",
+   "origin_m": [
+    4.715999999999999,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5239607095718384,
+    0.41259588301181793,
+    0.5107065439224243
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_11",
+   "origin_m": [
+    4.715999999999999,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.21445666253566742,
+    0.19132212549448013,
+    0.20149731636047363
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_11",
+   "origin_m": [
+    4.715999999999999,
+    14.61,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.21733159571886063,
+    0.19495464116334915,
+    0.19909906387329102
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_12",
+   "origin_m": [
+    2.38,
+    9.55,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6575597375631332,
+    0.5893009603023529,
+    1.4048175622301642
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_12",
+   "origin_m": [
+    2.38,
+    9.55,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7076786607503891,
+    0.6297966837882996,
+    1.1523087546229362
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_12",
+   "origin_m": [
+    2.38,
+    9.55,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.48782578110694885,
+    0.3704232722520828,
+    0.5273935794830322
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_12",
+   "origin_m": [
+    2.38,
+    9.55,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.1994619369506836,
+    0.1712813451886177,
+    0.2047518491744995
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_12",
+   "origin_m": [
+    2.38,
+    9.55,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2003924623131752,
+    0.1734442263841629,
+    0.20611464977264404
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_13",
+   "origin_m": [
+    2.38,
+    10.23,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.753926545381546,
+    0.5594811737537384,
+    1.4261282563966233
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_13",
+   "origin_m": [
+    2.38,
+    10.23,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8085089027881622,
+    0.6080228686332703,
+    1.1620957851409912
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_13",
+   "origin_m": [
+    2.38,
+    10.23,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.5516617894172668,
+    0.4333217442035675,
+    0.5106446146965027
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_13",
+   "origin_m": [
+    2.38,
+    10.23,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.27108541317284107,
+    0.235968180000782,
+    0.24934041500091553
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_13",
+   "origin_m": [
+    2.38,
+    10.23,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2707438599318266,
+    0.24002130329608917,
+    0.24889004230499268
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_14",
+   "origin_m": [
+    2.38,
+    10.91,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.7101032808423042,
+    0.5341151356697083,
+    1.4107972421334125
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_14",
+   "origin_m": [
+    2.38,
+    10.91,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.761978879570961,
+    0.5750374794006348,
+    1.1587622612714767
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_14",
+   "origin_m": [
+    2.38,
+    10.91,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.543702706694603,
+    0.3963882774114609,
+    0.5279987454414368
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_14",
+   "origin_m": [
+    2.38,
+    10.91,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2134602963924408,
+    0.19164858013391495,
+    0.20831990242004395
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_14",
+   "origin_m": [
+    2.38,
+    10.91,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2156829759478569,
+    0.1957966387271881,
+    0.2058405876159668
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "body_15",
+   "origin_m": [
+    2.38,
+    11.59,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8203823268413544,
+    0.6267167031764984,
+    1.4410466477274895
+   ],
+   "material": "plaster",
+   "source": "delivered"
+  },
+  {
+   "name": "robe_15",
+   "origin_m": [
+    2.38,
+    11.59,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.8687369376420975,
+    0.6791466474533081,
+    1.175388477742672
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "mantle_15",
+   "origin_m": [
+    2.38,
+    11.59,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.6051893830299377,
+    0.48675623536109924,
+    0.5182435512542725
+   ],
+   "material": "linen",
+   "source": "delivered"
+  },
+  {
+   "name": "hair_15",
+   "origin_m": [
+    2.38,
+    11.59,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2934118676930666,
+    0.2634907737374306,
+    0.25340116024017334
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  },
+  {
+   "name": "hair2_15",
+   "origin_m": [
+    2.38,
+    11.59,
+    0.002
+   ],
+   "yaw_deg": -90,
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "size_m": [
+    0.2931344583630562,
+    0.26525361835956573,
+    0.2530937194824219
+   ],
+   "material": "pigment",
+   "source": "delivered"
+  }
+ ]
+}

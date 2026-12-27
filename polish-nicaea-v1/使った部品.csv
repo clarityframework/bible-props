@@ -1,0 +1,10 @@
+場面,元の枝,版,ファイル,使う部分
+聴衆,delivery-nicaea-325-v1,51ada303d94962e760ded3b706b305aa135f8727,models/aula.glb,広間と長椅子
+聴衆,delivery-listening-crowd-v1,0102158df2a5698896d722df7228a3e1fc8b3928,points/hall80.npz,聴く姿勢の個人差
+聴衆,delivery-seated-cloth-v1,f059bff951f40032b95535ce802a2e418a30f173,motion/02-rise.npz,再生関数から体と服
+夜の机,delivery-nicaea-325-v1,51ada303d94962e760ded3b706b305aa135f8727,models/scribe.glb,書記室と羊皮紙と灯火
+夜の机,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,points/tell.npz,二人の体と服と身振り
+夜の机,delivery-writing-v1,16e279bd42416f567bf3c9f1a78f60ba1e7a7bb8,assets/tools.glb,机上の筆記具
+湖岸,delivery-nicaea-325-v1,51ada303d94962e760ded3b706b305aa135f8727,models/shore.glb,岸辺と荷
+湖岸,delivery-early-church-v1,cb35489610be566cfc24647ad07652d7e9ab9f9a,models/Domus.glb,巻物
+湖岸,delivery-speaking-body-v1,8d6cffeb9ffb809e0a759cc5e94bc15c9e61a27e,points/tell.npz,足元と上衣
