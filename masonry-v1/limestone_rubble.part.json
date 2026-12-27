@@ -1,0 +1,98 @@
+{
+  "name": "limestone_rubble",
+  "kind": "place",
+  "ja": "ユダの石灰岩",
+  "words": [
+    "ユダの石灰岩",
+    "limestone",
+    "rubble",
+    "壁",
+    "壁面",
+    "wall",
+    "窓",
+    "lintel"
+  ],
+  "module": "parts.py",
+  "call": "wall('limestone_rubble')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    4.0,
+    0.6406819820404053,
+    2.5999999046325684
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      0.68,
+      -0.36,
+      90
+    ],
+    [
+      3.32,
+      -0.36,
+      90
+    ]
+  ],
+  "clear_m": 0.32,
+  "light": {
+    "sun": [
+      0.92,
+      -0.32,
+      0.42
+    ]
+  },
+  "never": [
+    "耐力設計、実測値の引用、独立した石の取り外し"
+  ],
+  "from": "Procedural geometry and materials, MIT. See LICENSE and 資料.md.",
+  "views": [
+    {
+      "eye": [
+        0.891,
+        -0.478,
+        1.174
+      ],
+      "look": [
+        0.966,
+        0,
+        1.15
+      ],
+      "lens": 29,
+      "hour": "day",
+      "says": "ユダの石灰岩の表面と目地"
+    },
+    {
+      "eye": [
+        -0.86,
+        -4.87,
+        1.84
+      ],
+      "look": [
+        1.914,
+        0,
+        1.292
+      ],
+      "lens": 36,
+      "hour": "day",
+      "says": "ユダの石灰岩の開口と左の出隅"
+    },
+    {
+      "eye": [
+        6.45,
+        -9.92,
+        2.08
+      ],
+      "look": [
+        2,
+        0.21,
+        1.25
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "ユダの石灰岩の遠景"
+    }
+  ]
+}

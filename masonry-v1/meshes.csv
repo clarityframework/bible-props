@@ -1,0 +1,17 @@
+name,lod,triangles,bytes,protrusion_mm,foot_z_m
+basalt_rubble,near,107416,20243508,24.485,0.0
+basalt_rubble,far,3220,885036,8.26,0.0
+limestone_rubble,near,122400,18730384,23.9303,0.0
+limestone_rubble,far,3548,807228,7.8695,0.0
+drafted_ashlar,near,107416,17489444,17.9011,0.0
+drafted_ashlar,far,3220,687336,5.738,0.0
+mud_brick,near,124784,18289884,17.0664,0.0
+mud_brick,far,3412,753392,5.7393,0.0
+fired_brick,near,104312,17390488,11.5856,0.0
+fired_brick,far,3156,769964,3.9031,0.0
+medieval_fieldstone,near,119912,18215812,24.485,0.0
+medieval_fieldstone,far,3492,789220,8.26,0.0
+lime,near,107416,16241512,24.485,0.0
+lime,far,3220,738000,8.26,0.0
+earth,near,123584,15294096,22.2029,0.0
+earth,far,3480,637864,7.3641,0.0

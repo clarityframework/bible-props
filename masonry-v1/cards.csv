@@ -1,0 +1,9 @@
+name,sole_corners,max_gap_m,near_hit_m,mid_hit_m,far_hit_m
+basalt_rubble,16,0.0,0.475261,through,through
+limestone_rubble,16,0.0,0.4861,through,through
+drafted_ashlar,16,0.0,0.473886,through,through
+mud_brick,16,0.0,0.47413,through,through
+fired_brick,16,0.0,0.476795,through,through
+medieval_fieldstone,16,0.0,0.476041,through,through
+lime,16,0.0,0.46411,through,through
+earth,16,0.0,0.485075,through,through

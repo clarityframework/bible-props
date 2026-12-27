@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>石と土の積み方</title>
+<style>
+body{margin:0 auto;color:#352d27;background:#f6f3e9;font:16px/1.65 system-ui,sans-serif;max-width:1230px;padding:2vw}
+h1,h2{font-family:serif;line-height:1.4}header{display:flex;align-items:center;gap:1em;flex-wrap:wrap;border-bottom:2px solid #513712;padding-bottom:1rem;margin-bottom:1.4rem}h1{font-size:clamp(22px,3vw,36px);margin:0 auto 0 0}
+button,summary{cursor:pointer;padding:.6em 1em;border-radius:.4em;border:1px solid #826548;color:inherit;font:inherit;background:transparent}
+button:hover,button:focus-visible,button[aria-current=true]{background:#62391d;color:white}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(98%,285px),1fr));gap:.5em;margin:.6em 0}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7em}
+img{width:100%;display:block;border-radius:.2em}figure{margin:0}figcaption{font-size:.88em;color:#655442;line-height:1.5;margin:.34em 0}
+article{padding:1em 0;border-bottom:1px solid #bea98d}article h2{margin-bottom:.25em}
+.look{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1em;align-items:center}
+table{width:100%;text-align:left;border-collapse:collapse}td,th{border-bottom:1px solid #b7ae9a;padding:.6em .2em}
+a{color:#704422}#pos{font-weight:bold}footer{margin-top:2em}select{max-width:100%;font:inherit}
+@media(max-width:710px){.look,.photos{grid-template-columns:1fr}header{gap:.5em}h1{width:100%}#compare{display:flex;align-items:center;gap:.6em}#compare img{max-width:38vw;max-height:115px;object-fit:contain}}
+</style></head><body>
+<header><h1>石と土の積み方</h1><button id="begin">6問を始める</button><button id="show">全景と答え</button></header>
+<main>
+<section id="start"><h2>どこで、いつ使う壁か</h2>
+<p>右の比較写真は全問共通で自由に切り替えられます。目地、石の大きさ、角、戸口の形から、左の壁の想定に近いものを選びます。初めてなら先に6問を試してください。答えは最後にまとめて表示します。</p>
+<p>画面の写真を押すと原寸画像が開きます。実際の遺構には複数の時代の積み直しもあります。ここでの答えは設計上の想定です。</p></section>
+<section id="trial" hidden>
+<p id="pos"></p><div class="look"><figure><a id="full" target="_blank"><img id="target" alt="判別する壁"></a><figcaption><button id="nextView">近くで見る</button></figcaption></figure>
+<figure id="compare"><img id="ref" alt="比較資料"><figcaption><select aria-label="比較資料" id="menu"></select><br>Met Open Access ・ CC0<br>形、積み方、陰影の比較用。左の壁そのものの記録ではありません。</figcaption></figure></div>
+<div id="choices"></div></section>
+<section id="score" hidden aria-live="polite"><h2 id="sum"></h2><table><thead><tr><th>問</th><th>選択</th><th>想定</th></tr></thead><tbody></tbody></table><p>解答は端末内で採点し、保存・送信しません。</p></section>
+<section id="gallery" hidden><h2>横光で見る8面</h2>左から50cm以内、壁全体、遠景用モデル。タップすると拡大できます。<div id="grid"></div></section>
+</main>
+<footer><small>壁はすべて手続き生成。比較資料の出所は資料.md に記載。</small></footer>
+<script>
+const $=id=>document.getElementById(id)
+const titles=['ガリラヤ・1世紀','ユダ山地・1世紀','エルサレム・紀元前1世紀末〜1世紀','ナイル流域・古代','ローマ・帝政期','西欧・中世','玄武岩にしっくい','日干しれんがに土塗り']
+const notes=['多孔質の黒い玄武岩。大石の間を小石と土で埋める。','白っぽい石灰岩。窓の下の長い一石と縦枠。','切り石の周縁を低く彫る。中央の面に細長い影が落ちる。','日干しれんがの厚い段。下段を大きくし、角を丸める。','薄い焼きれんが。開口上のくさびが左右の受けに乗る。','色幅の広い割石と、窓周りを補う加工石。','隅、裾、垂れ水に沿って地の石が見える。','指の筋と乾燥ひび。目地をまたぐ塗りの剥落。']
+const samples=[[286665,'ギザの発掘現場'],[270439,'エルサレムの石造入口'],[321979,'古代の粘土れんが'],[265076,'ローマの石造入口'],[265775,'イングランドの修道院跡']]
+samples.forEach(([id,n])=>$('menu').add(new Option(n,id)))
+const refresh=()=>$('ref').src='refs/'+$('menu').value+'.jpg'
+$('menu').onchange=refresh
+refresh()
+function mix(a){for(let i=a.length-1;i>0;i--){let j=Math.floor((i+1)*Math.random());[a[i],a[j]]=[a[j],a[i]]}return a}
+let order=[],answers=[],near=false
+const src=(i,j)=>'images/'+i+'-'+j+'.jpg'
+function display(){
+ const url=src(order[answers.length],near?0:1)
+ $('target').src=url;$('full').href=url;$('nextView').textContent=near?'全体を見る':'近くで見る'
+}
+$('nextView').onclick=()=>{near=!near;display()}
+function present(){
+ near=false
+ if(answers.length===6){
+  $('trial').hidden=true;$('score').hidden=false
+  $('sum').textContent='6問中 '+answers.filter((v,i)=>order[i]===v).length+' 問が一致'
+  document.querySelector('tbody').innerHTML=answers.map((v,i)=>'<tr><th>'+(i+1)+'</th><td>'+titles[v]+'</td><td>'+titles[order[i]]+'</td></tr>').join('')
+  return
+ }
+ $('pos').textContent='第 '+(answers.length+1)+' 問　/　6';display();$('choices').replaceChildren()
+ for(const i of mix([0,1,2,3,4,5])){
+  const b=document.createElement('button');b.textContent=titles[i];b.onclick=()=>{answers.push(i);present()};$('choices').appendChild(b)
+ }
+}
+$('begin').onclick=()=>{for(const k of ['gallery','score','start'])$(k).hidden=true;$('trial').hidden=false;order=mix([0,1,2,3,4,5]);answers=[];present()}
+$('show').onclick=()=>{
+ $('start').hidden=$('trial').hidden=true;$('gallery').hidden=false
+ $('grid').innerHTML=titles.map((t,i)=>'<article><h2>'+t+'</h2><p>'+notes[i]+'</p><div class="photos">'+['近く','中景','遠景'].map((n,j)=>'<figure><a href="'+src(i,j)+'" target="_blank"><img alt="'+n+'" src="'+src(i,j)+'"></a><figcaption>'+n+'</figcaption></figure>').join('')+'</div></article>').join('')
+}
+</script></body></html>
