@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>印象の記録</title>
+<style>
+*{box-sizing:border-box}body{background:#171714;color:#f7edd5;max-width:1000px;margin:auto;padding:1.3em;font:16px/1.6 system-ui}
+h1{font:normal 1.45rem serif;letter-spacing:.12em}img{width:100%;max-height:57vh;object-fit:contain}
+fieldset{border:0;padding:0;margin:10px 0}button,select{background:#fff8e7;border:0;font:inherit;color:#211805;padding:.35em .85em;border-radius:3px}
+button{cursor:pointer;background:#edcf84}label{display:inline-block;margin-right:1em;padding:5px 0}
+td,th{border-bottom:1px solid #775f39;text-align:left;padding:.3em 1em}small{color:#c7bfa8}
+</style>
+<h1 id="title">印象の記録</h1>
+<main id="start">
+<p>六枚の絵を順不同で一枚ずつ表示します。絵を初めて見る方が、最初に受けた印象を記録してください。</p>
+<p>選択肢は毎回同じです。題材や出典は最後まで表示しません。個人情報の入力はありません。選択結果はこの画面内だけで集計します。</p>
+<button id="go">始める</button>
+</main>
+<form hidden id="trial">
+<img id="image" alt="評価する絵">
+<fieldset><legend>いちばん近い印象を選んでください</legend>
+<label><input type="radio" name="style" value="絵画" required>古い宗教画</label>
+<label><input type="radio" name="style" value="ゲーム">ゲームの画面</label>
+<label><input type="radio" name="style" value="その他">どちらでもない</label></fieldset>
+<label>古い宗教画の印象の強さ
+<select name="rating" required><option value="">選択</option></select>
+</label>
+<small>0 が最も弱く、10 が最も強い</small>
+<p><button id="next">確定して次へ</button></p>
+</form>
+<section hidden id="result"><p id="summary"></p>
+<table><thead><tr><th>絵</th><th>印象</th><th>評点</th></tr></thead><tbody></tbody></table>
+<p>判定の目安は各絵で「古い宗教画」かつ8点以上です。別の方が使う場合は先に結果を控え、読み込み直してください。</p></section>
+<script>
+'use strict'
+const bank=[['backlit1','使い'],['throne1','座と灯'],['emerge2','海'],['gate2','戸'],['seraph1','六翼'],['creature1','四面']]
+const find=s=>document.querySelector(s)
+const form=find('#trial')
+for(let j=0;j<=10;j++) form.elements.rating.add(new Option(String(j),String(j)))
+for(let j=bank.length-1;j>0;j--){
+ const k=Math.floor(Math.random()*(j+1))
+ const saved=bank[j]
+ bank[j]=bank[k]
+ bank[k]=saved
+}
+let index=0
+const answers=[]
+function show(){
+ form.reset()
+ find('#title').textContent='絵　'+(index+1)+' / '+bank.length
+ find('#image').src=bank[index][0]+'.jpg'
+ find('#next').textContent=index+1===bank.length?'確定して結果を見る':'確定して次へ'
+}
+find('#go').onclick=()=>{find('#start').hidden=true
+ form.hidden=false
+ show()}
+form.onsubmit=e=>{
+ e.preventDefault()
+ if(!find('#image').naturalWidth) return
+ let data=new FormData(form)
+ answers.push([bank[index][1],data.get('style'),Number(data.get('rating'))])
+ index++
+ if(index<bank.length){show()
+ return}
+ form.hidden=true
+ find('#title').textContent='記録'
+ find('#result').hidden=false
+ for(const row of answers){
+  let tr=find('tbody').insertRow()
+  for(const item of row)tr.insertCell().textContent=item
+ }
+ const n=answers.filter(r=>r[1]==='絵画'&&r[2]>7).length
+ const g=answers.filter(r=>r[1]==='ゲーム').length
+ find('#summary').textContent='宗教画で8点以上 '+n+' / 6　ゲーム '+g+' / 6'
+}
+</script>
+</html>

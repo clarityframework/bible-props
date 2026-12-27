@@ -1,0 +1,77 @@
+{
+  "name": "four",
+  "kind": "place",
+  "ja": "四面と輪",
+  "words": [
+    "生き物",
+    "鷲",
+    "牛",
+    "獅子",
+    "人",
+    "輪",
+    "creature",
+    "four",
+    "faces",
+    "wheels"
+  ],
+  "module": "render.py",
+  "call": "make('four')",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    24.0,
+    24.0,
+    5.911489963531494
+  ],
+  "ground": "ground('four',x,y) -> z",
+  "stand": [
+    [
+      -4.2,
+      -1.316,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.947,
+        -10.17,
+        2.181
+      ],
+      "look": [
+        0,
+        0,
+        2.484
+      ],
+      "lens": 33.151876,
+      "hour": "day",
+      "says": "四面と輪"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        0.0,
+        -0.9869999885559082,
+        3.5160000324249268
+      ],
+      [
+        -3.628000020980835,
+        -3.0,
+        5.96999979019165
+      ],
+      [
+        1.0,
+        -0.8399999737739563,
+        4.7729997634887695
+      ]
+    ]
+  },
+  "never": [
+    "特定の人の肖像",
+    "実在の建物の復元"
+  ],
+  "from": "Original procedural geometry, light and motion. Textual references in 文と形.md (BSB public domain)."
+}

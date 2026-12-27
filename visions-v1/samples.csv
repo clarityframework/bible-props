@@ -1,0 +1,7 @@
+file,moving_nodes,channels,max_component_error,max_m_per_frame,max_m_per_frame2,max_rad_per_frame
+visit,5,5,1.17e-07,0.0025539,0.0001526,0.0
+court,10,10,2.358e-07,0.005856,0.0001879,0.0
+deep,9,9,7.629e-07,0.2708321,0.0097189,0.0
+doors,44,44,4.767e-07,0.2493363,0.0074376,0.0218961
+six,0,0,0.0,0.0,0.0,0.0
+four,0,0,0.0,0.0,0.0,0.0

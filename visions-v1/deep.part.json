@@ -1,0 +1,70 @@
+{
+  "name": "deep",
+  "kind": "place",
+  "ja": "荒い海と四獣",
+  "words": [
+    "獅子",
+    "熊",
+    "豹",
+    "角",
+    "storm",
+    "beasts",
+    "horns",
+    "waves"
+  ],
+  "module": "render.py",
+  "call": "make('deep')",
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "size_m": [
+    102.0,
+    110.0,
+    16.94488
+  ],
+  "ground": "ground('deep',x,y) -> z",
+  "stand": [
+    [
+      -8.426,
+      -13.734,
+      90
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.2290294032558705,
+        -31.405460430791955,
+        4.626628401756821
+      ],
+      "look": [
+        4.776,
+        2.46,
+        3.561
+      ],
+      "lens": 28.25434,
+      "hour": "night",
+      "says": "荒い海と四獣"
+    }
+  ],
+  "light": {
+    "lamps": [
+      [
+        -8.420999526977539,
+        22.0,
+        15.40999984741211
+      ],
+      [
+        -13.550000190734863,
+        -15.430999755859375,
+        10.5
+      ]
+    ]
+  },
+  "never": [
+    "特定の人の肖像",
+    "実在の建物の復元"
+  ],
+  "from": "Original procedural geometry, light and motion. Textual references in 文と形.md (BSB public domain)."
+}
