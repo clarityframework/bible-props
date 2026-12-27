@@ -1,0 +1,12 @@
+scene,repo,branch,commit,source,role
+all,proofgauge/terramesh,delivery-map-journeys-v1,6e7d18049c878f953bbf9e30669daf3936468ede,map-journeys-v1/{legacy+relief+letter+tracks}.py,投影と陸海と道路の折れ点と文字
+sea,clarityframework/bible-props,delivery-ships-v2,03a4a71a20ee3e1a0edfcfcc4fc503324279419d,ships-v2/models/grain.glb,穀物船
+sea,clarityframework/bible-props,delivery-ships-v2,03a4a71a20ee3e1a0edfcfcc4fc503324279419d,ships-v2/models/quay.glb,岸壁と係留具と積荷
+ascent,clarityframework/bible-props,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,terrain-v1/examples/samaria.glb,丘陵と道
+exile,clarityframework/bible-props,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,terrain-v1/examples/judean_desert.glb,乾いた谷と道
+ascent,clarityframework/bible-props,delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,mountains-rocks-v1/assets/basalt/hand.glb,転石
+exile,clarityframework/bible-props,delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,mountains-rocks-v1/assets/chalk/hand.glb,白い転石
+sea,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/linen.glb,作業着
+ascent,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/wool.glb,毛織の服
+exile,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/models/caravan.glb,旅の服
+all,proofgauge/morphstage,delivery-robe-fit-medieval-ot-v2,9a098eb364791a9d3e9fdf98b30fa8da9ce62746,robe-fit-medieval-ot-v2/src/assemble.py,build 各衣装の Body 一式と立位
