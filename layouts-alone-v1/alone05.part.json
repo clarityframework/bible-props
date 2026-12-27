@@ -1,0 +1,59 @@
+{
+  "name": "alone05",
+  "kind": "place",
+  "ja": "岸で振り向く",
+  "words": [
+    "岸で振り向く",
+    "alone05",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone05')",
+  "size_m": [
+    184.0,
+    206.586992,
+    4.366465
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.861142,
+        -4.458819,
+        2.75
+      ],
+      "look": [
+        -0.597595,
+        0.24944,
+        1.091
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "岸で振り向く"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.471892,
+      0.798053,
+      0.374738
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

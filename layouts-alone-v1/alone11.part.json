@@ -1,0 +1,59 @@
+{
+  "name": "alone11",
+  "kind": "place",
+  "ja": "木陰の本",
+  "words": [
+    "木陰の本",
+    "alone11",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone11')",
+  "size_m": [
+    184.0,
+    182.0,
+    5.059693
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -3.1,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.904067,
+        -4.253302,
+        1.526
+      ],
+      "look": [
+        -0.544872,
+        0.115816,
+        0.891
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "木陰の本"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.884241,
+      -0.452904,
+      0.113996
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "alone02",
+  "kind": "place",
+  "ja": "夜の園",
+  "words": [
+    "夜の園",
+    "alone02",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone02')",
+  "size_m": [
+    184.0,
+    182.0,
+    5.381708
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -3.1,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.487312,
+        -2.319456,
+        0.954
+      ],
+      "look": [
+        0.428975,
+        -0.460019,
+        0.85
+      ],
+      "lens": 24,
+      "hour": "night",
+      "says": "夜の園"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.906045,
+      -0.191723,
+      0.377261
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

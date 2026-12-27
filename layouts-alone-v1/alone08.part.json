@@ -1,0 +1,59 @@
+{
+  "name": "alone08",
+  "kind": "place",
+  "ja": "格子の光",
+  "words": [
+    "格子の光",
+    "alone08",
+    "すり切れた敷物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone08')",
+  "size_m": [
+    184.0,
+    182.0,
+    4.838472
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.86177,
+        -1.46627,
+        4.72
+      ],
+      "look": [
+        0.518492,
+        -0.304733,
+        0.68
+      ],
+      "lens": 24,
+      "hour": "night",
+      "says": "格子の光"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.085405,
+      0.735531,
+      0.672087
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

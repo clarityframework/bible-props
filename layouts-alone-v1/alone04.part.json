@@ -1,0 +1,59 @@
+{
+  "name": "alone04",
+  "kind": "place",
+  "ja": "一段目の前",
+  "words": [
+    "一段目の前",
+    "alone04",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone04')",
+  "size_m": [
+    184.0,
+    182.0,
+    5.946
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.930477,
+        -9.381823,
+        2.75
+      ],
+      "look": [
+        0.843752,
+        -0.083682,
+        1.193
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "一段目の前"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

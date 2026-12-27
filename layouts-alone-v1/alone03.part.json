@@ -1,0 +1,59 @@
+{
+  "name": "alone03",
+  "kind": "place",
+  "ja": "屋根の向こう",
+  "words": [
+    "屋根の向こう",
+    "alone03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone03')",
+  "size_m": [
+    184.0,
+    220.179993,
+    5.681362
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -4.812607,
+        -5.955817,
+        2.75
+      ],
+      "look": [
+        -0.772545,
+        0.624256,
+        1.088
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "屋根の向こう"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.119695,
+      0.156744,
+      0.980359
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

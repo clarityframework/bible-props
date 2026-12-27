@@ -1,0 +1,59 @@
+{
+  "name": "alone07",
+  "kind": "place",
+  "ja": "海を前に",
+  "words": [
+    "海を前に",
+    "alone07",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone07')",
+  "size_m": [
+    184.0,
+    293.00499,
+    2.026823
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -6.986835,
+        -15.134769,
+        1.526
+      ],
+      "look": [
+        -0.790241,
+        0.364808,
+        1.09
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "海を前に"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

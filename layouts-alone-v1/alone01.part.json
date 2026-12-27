@@ -1,0 +1,59 @@
+{
+  "name": "alone01",
+  "kind": "place",
+  "ja": "乾いた平野",
+  "words": [
+    "乾いた平野",
+    "alone01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone01')",
+  "size_m": [
+    223.559998,
+    184.050003,
+    10.3733
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -10.91725,
+        -13.481681,
+        0.44
+      ],
+      "look": [
+        -1.709975,
+        1.384711,
+        1.04
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "乾いた平野"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.417832,
+      0.706628,
+      0.571046
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

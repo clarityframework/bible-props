@@ -1,0 +1,59 @@
+{
+  "name": "alone12",
+  "kind": "place",
+  "ja": "露岩",
+  "words": [
+    "露岩",
+    "alone12",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone12')",
+  "size_m": [
+    184.0,
+    182.0,
+    7.826
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        4.013308,
+        -8.418613,
+        2.75
+      ],
+      "look": [
+        -1.079195,
+        -0.514472,
+        1.345
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "露岩"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.818528,
+      -0.419246,
+      0.39274
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

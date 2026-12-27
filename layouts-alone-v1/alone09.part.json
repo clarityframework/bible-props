@@ -1,0 +1,59 @@
+{
+  "name": "alone09",
+  "kind": "place",
+  "ja": "朝の会堂",
+  "words": [
+    "朝の会堂",
+    "alone09",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('alone09')",
+  "size_m": [
+    184.0,
+    182.0,
+    4.556
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -2.25,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -3.949953,
+        -5.05571,
+        0.954
+      ],
+      "look": [
+        -0.640878,
+        0.500708,
+        0.99
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "朝の会堂"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.119695,
+      0.156744,
+      0.980359
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
