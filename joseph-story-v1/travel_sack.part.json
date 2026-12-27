@@ -1,0 +1,24 @@
+{
+  "name": "travel_sack",
+  "kind": "prop",
+  "ja": "口を縛った袋",
+  "words": [
+    "口を縛った袋",
+    "麦",
+    "荷物",
+    "tied",
+    "sack"
+  ],
+  "module": "parts.py",
+  "call": "load('travel_sack', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.499811,
+    0.47736,
+    0.723272
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

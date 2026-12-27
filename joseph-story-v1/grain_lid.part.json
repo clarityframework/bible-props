@@ -1,0 +1,24 @@
+{
+  "name": "grain_lid",
+  "kind": "prop",
+  "ja": "木ぶた",
+  "words": [
+    "木ぶた",
+    "穀倉",
+    "取っ手",
+    "silo",
+    "lid"
+  ],
+  "module": "parts.py",
+  "call": "load('grain_lid', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.852,
+    0.850014,
+    0.148708
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

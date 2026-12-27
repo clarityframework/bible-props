@@ -1,0 +1,50 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六つの場所</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.65 system-ui,sans-serif;margin:0 auto;max-width:1440px;padding:1.6rem;background:#1b2222;color:#fff9e8}header,.row,.rail{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #56615e;padding-bottom:.85rem;margin-bottom:.95rem}h1{margin:0;font-size:1.34rem;letter-spacing:.08em}button{font:inherit;font-weight:500;color:inherit;background:#2a3837;cursor:pointer;border:1px solid #61716c;border-radius:.3rem;padding:.42rem 1rem}button:hover,button:focus-visible,.on{background:#f1d9ac;color:#1b2222}#image{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;max-height:66vh;cursor:zoom-in}#window{margin:1rem 0;max-height:68vh;overflow:auto;background:#131817}#image.big{cursor:zoom-out;max-height:none;width:3200px}#answers{display:grid;grid-template-columns:repeat(6,1fr);gap:.61rem}.notes{color:#e7c893}#strip button{font-size:.91rem;padding:.35rem .64rem}#strip{margin-top:.9rem}.line{display:block;padding:.57rem 0;border-bottom:1px solid #455452}#intro{margin:0}.line b{color:#ecd29b}small{color:#b5c5be}.hidden{display:none!important}@media(max-width:805px){#answers{grid-template-columns:repeat(3,1fr)}body{padding:.75rem}button{padding:.52rem .3rem}header{gap:.8rem}}
+</style>
+<header><h1>六つの場所</h1><nav class="row"><button id="quiz">名前を伏せる</button><button id="gallery">全景と細部</button></nav></header>
+<section id="test"><p id="intro"></p><div id="window"><img id="image" alt="場所の問題"></div><div id="answers"></div><div class="row" id="pager"><button id="prev">前の絵</button><button id="next">次の絵</button><small>画像を押すと原寸の2倍で見る</small></div><div class="rail" id="strip"></div></section>
+<section id="results"></section>
+<script>
+const list=__DATA__, picks=__PICKS__, by=id=>document.getElementById(id),picture=by('image')
+let order=[],choices=[],page=0,mode='test'
+function mix(a){let b=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor((i+1)*Math.random());[b[i],b[j]]=[b[j],b[i]]}return b}
+function button(text,action,parent,on=false){let b=document.createElement('button');b.textContent=text;b.onclick=action;b.classList.toggle('on',on);by(parent).append(b)}
+function start(m,i=0){
+ mode=m;page=i;choices=[];order=mix(Object.keys(picks))
+ by('results').replaceChildren();by('test').classList.remove('hidden')
+ by('pager').classList.toggle('hidden',m==='test')
+ by('answers').classList.toggle('hidden',m!=='test')
+ by('strip').classList.toggle('hidden',m==='test')
+ by('quiz').classList.toggle('on',m==='test');by('gallery').classList.toggle('on',m!=='test')
+ render()
+}
+function render(){
+ picture.classList.remove('big')
+ let test=mode==='test',i=test?+order[page]:page
+ let [file,label]=list[i]
+ picture.alt=test?'第'+(page+1)+'問':label
+ picture.src=file
+ by('intro').textContent=test?'第 '+(page+1)+' 問 ／ 6　ここはどこでしょう。絵に合う場所を選んでください。':(i+1)+' ／ '+list.length+'　'+label
+ if(test){
+  by('answers').replaceChildren()
+  for(let name of Object.values(picks))button(name,()=>{choices.push(name);if(++page===order.length)finish();else render()},'answers')
+ }else{
+  by('strip').replaceChildren()
+  list.forEach((v,k)=>button(v[1],()=>{page=k;render()},'strip',i===k))
+ }
+}
+function finish(){
+ by('test').classList.add('hidden')
+ let marks=choices.map((v,i)=>v===picks[order[i]])
+ let h=document.createElement('h2');h.textContent='正解 '+marks.filter(Boolean).length+' ／ 6';by('results').append(h)
+ choices.forEach((v,i)=>{let line=document.createElement('div');line.className='line';line.textContent=(i+1)+'　'+(marks[i]?'○':'×')+'　選んだ答え　'+v+'　　正解　'+picks[order[i]]+'　';by('results').append(line)})
+ button('もう一度',()=>start('test'),'results');button('細部も見る',()=>start('album'),'results')
+}
+by('prev').onclick=()=>{page=(page+list.length-1)%list.length;render()}
+by('next').onclick=()=>{page=(page+1)%list.length;render()}
+by('quiz').onclick=()=>start('test');by('gallery').onclick=()=>start('album')
+picture.onclick=e=>{let p=e.offsetX/picture.width,q=e.offsetY/picture.height,w=by('window');if(picture.classList.toggle('big')){w.scrollLeft=p*picture.width-w.clientWidth/2;w.scrollTop=q*picture.height-w.clientHeight/2}}
+start('test')
+</script></html>

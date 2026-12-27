@@ -1,0 +1,24 @@
+{
+  "name": "prison_door",
+  "kind": "prop",
+  "ja": "格子窓付き木戸",
+  "words": [
+    "格子窓付き木戸",
+    "牢",
+    "扉",
+    "prison",
+    "door"
+  ],
+  "module": "parts.py",
+  "call": "load('prison_door', angle=None)",
+  "world": "bible",
+  "size_m": [
+    1.070526,
+    0.170775,
+    2.153
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

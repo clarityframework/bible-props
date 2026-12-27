@@ -1,0 +1,24 @@
+{
+  "name": "wood_door",
+  "kind": "prop",
+  "ja": "片開きの木戸",
+  "words": [
+    "片開きの木戸",
+    "戸",
+    "扉",
+    "wood",
+    "door"
+  ],
+  "module": "parts.py",
+  "call": "load('wood_door', angle=None)",
+  "world": "bible",
+  "size_m": [
+    1.070264,
+    0.170775,
+    2.153
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

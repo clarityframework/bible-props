@@ -1,0 +1,24 @@
+{
+  "name": "seal_ring",
+  "kind": "prop",
+  "ja": "金の指輪",
+  "words": [
+    "金の指輪",
+    "印章",
+    "指輪",
+    "ring",
+    "signet"
+  ],
+  "module": "parts.py",
+  "call": "load('seal_ring', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.026266,
+    0.012108,
+    0.030044
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

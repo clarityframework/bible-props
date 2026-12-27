@@ -1,0 +1,24 @@
+{
+  "name": "sleeved_coat",
+  "kind": "prop",
+  "ja": "色柄の長袖上着",
+  "words": [
+    "色柄の長袖上着",
+    "長袖",
+    "衣",
+    "coat",
+    "garment"
+  ],
+  "module": "parts.py",
+  "call": "load('sleeved_coat', angle=None)",
+  "world": "bible",
+  "size_m": [
+    1.176042,
+    0.480067,
+    1.1392
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

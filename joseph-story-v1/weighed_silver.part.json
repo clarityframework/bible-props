@@ -1,0 +1,24 @@
+{
+  "name": "weighed_silver",
+  "kind": "prop",
+  "ja": "銀の包み",
+  "words": [
+    "銀の包み",
+    "銀片",
+    "布包み",
+    "weighed",
+    "silver"
+  ],
+  "module": "parts.py",
+  "call": "load('weighed_silver', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.357949,
+    0.403683,
+    0.054922
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

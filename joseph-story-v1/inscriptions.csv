@@ -1,0 +1,4 @@
+場面,ノード,場所,代表点m_X,代表点m_Y,代表点m_Z,符号,原字,読み,意味,語と綴りの照合先
+house,HouseWord,柱廊の戸の右,0.969,5.030,1.890,O1 Z1,𓉐𓏤,pr,家,https://en.wiktionary.org/wiki/pr#Egyptian
+hall,Reading_life,広間の奥の左,-0.816,6.949,3.219,S34,𓋹,ꜥnḫ,命,https://en.wiktionary.org/wiki/ꜥnḫ#Egyptian
+hall,Reading_sun,広間の奥の右,0.812,6.949,3.219,N5 Z1,𓇳𓏤,rꜥ,太陽,https://en.wiktionary.org/wiki/rꜥ#Egyptian

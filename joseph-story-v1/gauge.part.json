@@ -1,0 +1,25 @@
+{
+  "name": "gauge",
+  "kind": "person",
+  "ja": "身長1.70mの木型",
+  "words": [
+    "身長1.70mの木型",
+    "寸法",
+    "身長",
+    "人形",
+    "mannequin",
+    "scale"
+  ],
+  "module": "parts.py",
+  "call": "load('gauge', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.606633,
+    0.302663,
+    1.7
+  ],
+  "never": [
+    "人体の最終表示に使わない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

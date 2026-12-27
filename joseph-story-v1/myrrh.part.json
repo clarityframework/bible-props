@@ -1,0 +1,24 @@
+{
+  "name": "myrrh",
+  "kind": "prop",
+  "ja": "没薬袋",
+  "words": [
+    "没薬袋",
+    "没薬",
+    "香料",
+    "myrrh",
+    "resin"
+  ],
+  "module": "parts.py",
+  "call": "load('myrrh', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.50488,
+    0.477358,
+    0.599702
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

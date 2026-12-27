@@ -1,0 +1,24 @@
+{
+  "name": "silver_cup",
+  "kind": "prop",
+  "ja": "銀の杯",
+  "words": [
+    "銀の杯",
+    "杯",
+    "銀器",
+    "silver",
+    "cup"
+  ],
+  "module": "parts.py",
+  "call": "load('silver_cup', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.146,
+    0.146,
+    0.122
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

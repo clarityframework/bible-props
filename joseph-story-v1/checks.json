@@ -1,0 +1,520 @@
+{
+  "models": {
+    "camp": {
+      "bytes": 8263792,
+      "stand": [
+        {
+          "point": [
+            1.42,
+            -1.11,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            -0.32,
+            0.0,
+            -4.526
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "岩場の野営地と水ため",
+          "first": "Family",
+          "centre_m": 12.9023,
+          "nearest_m": 7.2048
+        },
+        {
+          "subject": "乾いた穴の石縁と綱",
+          "first": "Bottle",
+          "centre_m": 6.9135,
+          "nearest_m": 2.378
+        },
+        {
+          "subject": "水ための底から見た空",
+          "first": "Sky",
+          "centre_m": null,
+          "nearest_m": 2.7854
+        },
+        {
+          "subject": "長袖の色布",
+          "first": "Sleeved",
+          "centre_m": 1.9638,
+          "nearest_m": 1.9559
+        }
+      ]
+    },
+    "cell": {
+      "bytes": 2801068,
+      "stand": [
+        {
+          "point": [
+            0.73,
+            -0.61,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            1.12,
+            1.445,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "高窓と木戸の牢",
+          "first": "Wall",
+          "centre_m": 6.3234,
+          "nearest_m": 3.434
+        },
+        {
+          "subject": "木の足かせとわら",
+          "first": "Stocks",
+          "centre_m": 1.5839,
+          "nearest_m": 1.2879
+        },
+        {
+          "subject": "木格子と閂",
+          "first": "Rear",
+          "centre_m": 4.2,
+          "nearest_m": 1.9037
+        }
+      ]
+    },
+    "famine": {
+      "bytes": 6189264,
+      "stand": [
+        {
+          "point": [
+            0.157,
+            -3.77,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            1.469,
+            -3.167,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "飢饉の穀倉と庭",
+          "first": "Dome1",
+          "centre_m": 12.4452,
+          "nearest_m": 8.4345
+        },
+        {
+          "subject": "飢饉の倉の上口",
+          "first": "Floor1",
+          "centre_m": 4.4059,
+          "nearest_m": 1.5119
+        },
+        {
+          "subject": "飢饉の升",
+          "first": "Bench",
+          "centre_m": 2.1755,
+          "nearest_m": 1.4513
+        },
+        {
+          "subject": "飢饉の取り出し口",
+          "first": "Dome1",
+          "centre_m": 4.3192,
+          "nearest_m": 1.6014
+        }
+      ]
+    },
+    "fittings": {
+      "bytes": 4601796,
+      "stand": [
+        {
+          "point": [
+            0.0,
+            -1.302,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "1.70 m の木型と戸、上着、杯、ふた、袋",
+          "first": "Back",
+          "centre_m": 8.6573,
+          "nearest_m": 6.1336
+        },
+        {
+          "subject": "杯の足と手のひら",
+          "first": "TestCup",
+          "centre_m": 0.7454,
+          "nearest_m": 0.719
+        },
+        {
+          "subject": "木ぶたを持つ指",
+          "first": "TestLid",
+          "centre_m": 1.1445,
+          "nearest_m": 0.905
+        },
+        {
+          "subject": "結び目と両手",
+          "first": "TestSack",
+          "centre_m": 1.0997,
+          "nearest_m": 1.0785
+        }
+      ]
+    },
+    "gauge": {
+      "bytes": 623548,
+      "stand": [],
+      "views": []
+    },
+    "grain_lid": {
+      "bytes": 412448,
+      "stand": [],
+      "views": []
+    },
+    "grain_sack": {
+      "bytes": 561756,
+      "stand": [],
+      "views": []
+    },
+    "hall": {
+      "bytes": 8199740,
+      "stand": [
+        {
+          "point": [
+            1.856,
+            -0.346,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            -1.91,
+            0.31,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "彩色列柱と王座",
+          "first": "North",
+          "centre_m": 12.8875,
+          "nearest_m": 5.1628
+        },
+        {
+          "subject": "段と背のある椅子",
+          "first": "Throne",
+          "centre_m": 4.4583,
+          "nearest_m": 3.5048
+        },
+        {
+          "subject": "命と太陽の字",
+          "first": "North",
+          "centre_m": 3.7385,
+          "nearest_m": 3.6739
+        },
+        {
+          "subject": "銀の杯と指輪",
+          "first": "Folio",
+          "centre_m": 0.7346,
+          "nearest_m": 0.5398
+        },
+        {
+          "subject": "石を留めた指輪",
+          "first": "Tribute",
+          "centre_m": 0.2064,
+          "nearest_m": 0.1464
+        }
+      ]
+    },
+    "house": {
+      "bytes": 7267004,
+      "stand": [
+        {
+          "point": [
+            -1.781,
+            0.19,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            -2.04,
+            4.895,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            3.119,
+            -3.453,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "中庭と柱の間",
+          "first": "PlaqueEdge",
+          "centre_m": 9.3041,
+          "nearest_m": 4.4698
+        },
+        {
+          "subject": "平屋の中庭",
+          "first": "PalmHall",
+          "centre_m": 11.2921,
+          "nearest_m": 5.2034
+        },
+        {
+          "subject": "地面に張った織機",
+          "first": "Ground",
+          "centre_m": 3.7445,
+          "nearest_m": 1.725
+        },
+        {
+          "subject": "戸と家の文字",
+          "first": "House",
+          "centre_m": 2.8682,
+          "nearest_m": 2.1649
+        }
+      ]
+    },
+    "incense": {
+      "bytes": 502132,
+      "stand": [],
+      "views": []
+    },
+    "myrrh": {
+      "bytes": 502128,
+      "stand": [],
+      "views": []
+    },
+    "plenty": {
+      "bytes": 12802764,
+      "stand": [
+        {
+          "point": [
+            0.157,
+            -3.77,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        },
+        {
+          "point": [
+            1.469,
+            -3.167,
+            -0.0
+          ],
+          "sole_mm": 0.0
+        }
+      ],
+      "views": [
+        {
+          "subject": "豊作の穀倉と庭",
+          "first": "Dome1",
+          "centre_m": 12.4452,
+          "nearest_m": 8.4345
+        },
+        {
+          "subject": "豊作の倉の上口",
+          "first": "Wheat1",
+          "centre_m": 1.4982,
+          "nearest_m": 1.4982
+        },
+        {
+          "subject": "豊作の升",
+          "first": "Bench",
+          "centre_m": 2.1755,
+          "nearest_m": 1.4513
+        },
+        {
+          "subject": "豊作の取り出し口",
+          "first": "Shutter1",
+          "centre_m": 1.6244,
+          "nearest_m": 1.6014
+        },
+        {
+          "subject": "書記机と顔料",
+          "first": "Papyrus",
+          "centre_m": 1.9088,
+          "nearest_m": 1.5185
+        },
+        {
+          "subject": "布包みと銀片",
+          "first": "Purse",
+          "centre_m": 0.5358,
+          "nearest_m": 0.4477
+        }
+      ]
+    },
+    "prison_door": {
+      "bytes": 432804,
+      "stand": [],
+      "views": []
+    },
+    "road": {
+      "bytes": 20531720,
+      "stand": [
+        {
+          "point": [
+            1.4,
+            -1.9,
+            0.050208
+          ],
+          "sole_mm": 5.691
+        },
+        {
+          "point": [
+            -1.0,
+            3.8,
+            0.037846
+          ],
+          "sole_mm": 6.955
+        }
+      ],
+      "views": [
+        {
+          "subject": "荷物と谷の道",
+          "first": "Path",
+          "centre_m": 12.1567,
+          "nearest_m": 5.2548
+        },
+        {
+          "subject": "香料と乳香と没薬",
+          "first": "incense",
+          "centre_m": 2.4517,
+          "nearest_m": 2.3908
+        },
+        {
+          "subject": "道に残るひづめ",
+          "first": "Path",
+          "centre_m": 1.6246,
+          "nearest_m": 1.2733
+        }
+      ]
+    },
+    "seal_ring": {
+      "bytes": 30152,
+      "stand": [],
+      "views": []
+    },
+    "silver_cup": {
+      "bytes": 179708,
+      "stand": [],
+      "views": []
+    },
+    "sleeved_coat": {
+      "bytes": 1685380,
+      "stand": [],
+      "views": []
+    },
+    "spice": {
+      "bytes": 901872,
+      "stand": [],
+      "views": []
+    },
+    "travel_sack": {
+      "bytes": 838264,
+      "stand": [],
+      "views": []
+    },
+    "weighed_silver": {
+      "bytes": 768916,
+      "stand": [],
+      "views": []
+    },
+    "wood_door": {
+      "bytes": 416008,
+      "stand": [],
+      "views": []
+    }
+  },
+  "doors": {
+    "house": {
+      "samples": 111,
+      "pass_at_deg": 81,
+      "body_stations": 91,
+      "axis_to_leaf_m": 0.38489
+    },
+    "cell": {
+      "samples": 111,
+      "pass_at_deg": 90,
+      "body_stations": 91,
+      "axis_to_leaf_m": 0.53908
+    }
+  },
+  "nearest_mm": {
+    "TestCup": 0.0,
+    "TestLid": 0.388,
+    "TestSack": 0.0078
+  },
+  "comparison": {
+    "fixed_nodes": [
+      "Bench",
+      "Courses0",
+      "Courses1",
+      "Courses2",
+      "Courses3",
+      "Courses4",
+      "Desk",
+      "Dome0",
+      "Dome1",
+      "Dome2",
+      "Dome3",
+      "Dome4",
+      "Floor0",
+      "Floor1",
+      "Floor2",
+      "Floor3",
+      "Floor4",
+      "Foot0",
+      "Foot1",
+      "Foot2",
+      "Foot3",
+      "Foot4",
+      "Frame0",
+      "Frame1",
+      "Frame2",
+      "Frame3",
+      "Frame4",
+      "Ground",
+      "Kneel",
+      "Ladder0",
+      "Ladder2",
+      "Ladder3",
+      "Palette",
+      "Palms",
+      "Papyrus",
+      "Pigment",
+      "Purse",
+      "Reeds",
+      "Scroll",
+      "Strike",
+      "WaterPot",
+      "Yard",
+      "YardBack"
+    ],
+    "neck_max_radius_m": 0.65399,
+    "lower_min_radius_m": 2.03953,
+    "depth_m": 4.526
+  }
+}

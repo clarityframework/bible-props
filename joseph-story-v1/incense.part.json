@@ -1,0 +1,24 @@
+{
+  "name": "incense",
+  "kind": "prop",
+  "ja": "乳香袋",
+  "words": [
+    "乳香袋",
+    "乳香",
+    "樹脂",
+    "frankincense",
+    "resin"
+  ],
+  "module": "parts.py",
+  "call": "load('incense', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.50488,
+    0.477358,
+    0.599702
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "grain_sack",
+  "kind": "prop",
+  "ja": "麦の入った開き袋",
+  "words": [
+    "麦の入った開き袋",
+    "麻袋",
+    "grain",
+    "sack",
+    "wheat",
+    "emmer"
+  ],
+  "module": "parts.py",
+  "call": "load('grain_sack', angle=None)",
+  "world": "bible",
+  "size_m": [
+    0.50488,
+    0.477358,
+    0.599702
+  ],
+  "never": [
+    "年代や出土地を特定する資料には使えない"
+  ],
+  "from": "Local procedural mesh, MIT • 資料.md"
+}
