@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>都と谷 ｜ 紀元30年ごろの復元案</title>
+<style>
+*{box-sizing:border-box} body{margin:auto;color:#f9ebcf;background:#191d22;font:16px/1.45 system-ui;max-width:1320px;padding:1rem}
+header,nav,footer,section{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem} header,footer{justify-content:space-between}
+h1{font:500 1.6rem serif;letter-spacing:.1em;margin:.15em 0} button,select{font:inherit;color:inherit;border-radius:4px;border:1px solid #535861;background:#212730;padding:.45rem .7rem;cursor:pointer;max-width:100%}
+button[aria-pressed=true],button:hover{background:#f0cc88;color:#241b12} img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;margin:.7rem 0;background:#0e1216}small,a{color:#cbc2ae}a{padding:.4em}#m{margin-left:auto}
+@media(max-width:750px){#m{margin-left:0}button,select{font-size:.88rem} small{margin-bottom:.44rem}}
+</style>
+<header><h1>都と谷</h1><small>紀元30年ごろの復元案　｜　エルサレム</small></header>
+<nav><button id="prev" aria-label="前の地点">←</button><select id="s" aria-label="地点"></select><button id="next" aria-label="次の地点">→</button><section id="m"></section></nav>
+<a id="link" style="padding:0"><img id="photo" alt=""></a>
+<footer><strong id="title"></strong><small id="lens"></small><a href="資料.md">復元の根拠</a></footer>
+<script>
+const locationsData = /*DATA*/[];
+const el = id=>document.getElementById(id), s=el("s"), photo=el("photo")
+let hour="昼"
+locationsData.forEach((r,i)=>s.add(new Option(String(i+1).padStart(2,"0")+"　"+r.label, i)))
+function show(){
+ const r=locationsData[s.selectedIndex], pic=r.choices.find(c=>c[0]===hour)||r.choices[0]
+ el("m").replaceChildren()
+ for(const [label] of r.choices){
+   const b=document.createElement("button")
+   b.textContent=label;b.setAttribute("aria-pressed",String(pic[0]===label))
+   b.onclick=()=>{hour=label;show()};el("m").append(b)
+ }
+ el("title").textContent=photo.alt=r.label+"　／　"+pic[0]
+ el("lens").textContent=r.key+"　眼の位置 ("+r.eye.join(", ")+") m　水平画角 "+r.fov+"°"
+ el("link").href=photo.src="pictures/"+pic[1]
+}
+function step(n){s.selectedIndex=(s.selectedIndex+n+locationsData.length)%locationsData.length;show()}
+el("next").onclick=()=>step(1); el("prev").onclick=()=>step(-1)
+s.onchange=show
+document.addEventListener("keydown",e=>{if(e.target===s)return;if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)})
+show()
+</script></html>
