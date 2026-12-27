@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エルサレムの街並み ｜ 1 世紀</title>
+<style>
+:root{color-scheme:dark;--ivory:#f1e6cf;--copper:#e9b579;--muted:#b9b3a4;--rule:#454237}
+*{box-sizing:border-box}
+body{background:#151916;color:var(--ivory);margin:auto;max-width:1720px;padding:24px clamp(12px,4vw,66px) 45px;font:15px/1.6 system-ui,sans-serif}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:14px}
+h1{font:500 clamp(22px,3vw,36px) serif;letter-spacing:.08em;margin:0}
+small{color:var(--copper);font:bold 11px/2 system-ui;letter-spacing:.19em}
+nav{margin:18px 0}
+button,select{border:1px solid var(--rule);padding:9px 15px;color:inherit;background:#212722;font:inherit;border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ivory);color:#151916;border-color:var(--ivory)}
+button:hover,select:hover{border-color:var(--copper)}
+select{min-width:min(260px,63vw)}
+input{accent-color:var(--copper);vertical-align:middle}
+#stage{position:relative;--reveal:49%;background:#0d110d;overflow:hidden;aspect-ratio:16/9}
+img{display:block;width:100%;height:auto}
+#layer{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--reveal)) 0 0)}
+#rule{position:absolute;left:var(--reveal);top:0;bottom:0;width:2px;background:#f6ebd9;pointer-events:none}
+#handle{position:absolute;top:50%;transform:translate(-50%,-50%);background:#f6ebd9;color:#23170e;padding:6px;border-radius:100%;font-weight:bold;width:38px;text-align:center}
+#slider{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#stage:focus-within{outline:2px solid var(--copper)}
+.label{position:absolute;top:12px;padding:4px 10px;border-radius:3px;background:#151916eb;color:var(--ivory);font-size:13px}
+#left{left:12px}#right{right:12px}
+#stage.two{display:grid;grid-template-columns:1fr 1fr;gap:3px;aspect-ratio:auto}
+#stage.two #layer{position:relative;clip-path:none;grid-column:1;grid-row:1}
+#stage.two #base{grid-column:2;grid-row:1}
+#stage.two #slider,#stage.two #rule{display:none}
+footer{margin:14px 0 24px;color:var(--muted);font-size:14px}
+a{color:var(--copper);text-underline-offset:4px}
+#list{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:25px}
+#list button{text-align:left;padding:0 0 8px;overflow:hidden;font-size:13px}
+#list img{margin-bottom:6px}
+#list span{padding:0 9px;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media(max-width:640px){body{padding-top:10px}.row{gap:6px}nav{margin:10px 0}button,select{font-size:14px;padding:7px 10px}#list{grid-template-columns:1fr 1fr}}
+</style>
+<header>
+ <div><small>JERUSALEM　/　1ST CENTURY</small><h1>エルサレムの街並み</h1></div>
+ <div class="row"><label><input id="blind" type="checkbox"> 版名を隠す</label><button id="pair" aria-pressed="false">横に並べる</button></div>
+</header>
+<nav aria-label="表示設定">
+ <div class="row"><button id="prev" aria-label="前の視点">←</button><select id="view" aria-label="視点"></select><button id="next" aria-label="次の視点">→</button></div>
+ <div id="hours" class="row"></div>
+</nav>
+<div id="stage">
+ <img id="base" alt="右側の比較画像"><img id="layer" alt="左側の比較画像">
+ <div class="label" id="left"></div><div class="label" id="right"></div>
+ <div id="rule"><div id="handle">↔</div></div>
+ <input type="range" id="slider" min="0" max="100" value="49" aria-label="左右の境界">
+</div>
+<footer><div id="note">画像を左右にドラッグして比較できます。</div>
+ <div class="row"><a id="one" target="_blank" rel="noopener">左を拡大</a><a id="two" target="_blank" rel="noopener">右を拡大</a></div>
+</footer>
+<div id="list"></div>
+<footer id="docs"><div>15視点　/　46組　/　1440 × 810 px</div>
+ <div class="row"><a href="views.csv">撮影位置</a><a href="district.csv">街区の寸法</a><a href="changes.csv">形の比較</a><a href="資料.md">資料</a><a href="弱い所.md">弱い所</a></div>
+</footer>
+<script>
+const data=__VIEWS__, $=id=>document.getElementById(id), title=['朝','昼','夕方','月の夜'];
+let seq=0,hour=1,flip=false;
+const url=(v,side,h)=>side+'/'+v.id+'-'+h+'.webp';
+for (const [i,v] of data.entries()){
+ const name=String(i+1).padStart(2,'0')+'　'+v.title
+ $('view').add(new Option(name,i))
+ let btn=document.createElement('button'), img=new Image(), span=document.createElement('span')
+ img.alt=''; img.loading='lazy';span.textContent=name
+ btn.append(img,span);btn.onclick=()=>{go(i);$('view').focus();window.scrollTo(0,0)}
+ $('list').append(btn)
+}
+function go(i){
+ seq=(i+data.length)%data.length
+ let v=data[seq],hidden=$('blind').checked
+ if(!v.hours.includes(hour))hour=1
+ let a=flip?'after':'before', b=flip?'before':'after'
+ $('view').value=seq
+ $('layer').src=$('one').href=url(v,a,hour)
+ $('base').src=$('two').href=url(v,b,hour)
+ $('left').textContent=hidden?'A':(flip?'変更後　v2':'変更前　v1')
+ $('right').textContent=hidden?'B':(flip?'変更前　v1':'変更後　v2')
+ $('docs').hidden=$('one').hidden=$('two').hidden=hidden
+ $('hours').replaceChildren()
+ for(let h of [...v.hours].sort()){
+  let btn=document.createElement('button')
+  btn.textContent=title[h]
+  btn.setAttribute('aria-pressed',h===hour)
+  btn.onclick=()=>{hour=h;go(seq)}
+  $('hours').append(btn)
+ }
+ Array.from($('list').children).forEach((btn,j)=>{
+  btn.setAttribute('aria-pressed',j===seq)
+  btn.querySelector('img').src=url(data[j],b,1)
+ })
+}
+$('slider').oninput=e=>$('stage').style.setProperty('--reveal',e.target.value+'%')
+$('blind').onchange=e=>{if(e.target.checked)flip=Math.random()<.5;go(seq)}
+$('view').onchange=e=>go(Number(e.target.value))
+$('prev').onclick=()=>go(seq-1)
+$('next').onclick=()=>go(seq+1)
+$('pair').onclick=()=>{
+ let side=$('stage').classList.toggle('two')
+ $('pair').setAttribute('aria-pressed',side)
+ $('note').textContent=side?'左右でカメラと時刻をそろえています。':'画像を左右にドラッグして比較できます。'
+}
+go(0)
+</script>
+</html>

@@ -1,0 +1,13 @@
+camera,region,pixels,roads_and_earth,percent
+east1,walls,364557,8044,2.2065
+east1,residential,150989,899,0.5954
+east2,walls,441405,19652,4.4521
+east2,residential,315584,11098,3.5167
+south1,walls,379179,28663,7.5592
+south1,residential,332414,13479,4.0549
+south2,walls,511609,11288,2.2064
+south2,residential,465200,2207,0.4744
+south3,walls,767835,19885,2.5897
+south3,residential,673034,4253,0.6319
+plan,walls,217355,20053,9.2259
+plan,residential,169683,11481,6.7661

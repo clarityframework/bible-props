@@ -1,0 +1,34 @@
+metric,value
+houses,3813.0
+blocks,318.0
+types,56.0
+courtyards,1484.0
+shared_edges,5382.0
+min_houses,5.0
+max_houses,20.0
+min_nearest_m,2.233564
+max_nearest_m,2.724573
+median_adjacent_height_delta_m,1.837553
+rooftop_checks,4761.0
+rooftop_min_m,0.792583
+frontage_checks,14014.0
+frontage_min_m,0.952624
+ascent_Vent_checks,20.0
+ascent_Vent_min_m,1.062486
+court_Vent_checks,14.0
+court_Vent_min_m,0.710991
+gate_Vent_checks,8.0
+gate_Vent_min_m,1.317531
+lane_Vent_checks,76.0
+lane_Vent_min_m,0.68099
+lane_Lane opening_checks,32.0
+lane_Lane opening_min_m,1.243361
+ascent_Air opening_checks,48.0
+ascent_Air opening_min_m,0.706013
+stones,29769.0
+min_stone_m,0.204008
+max_stone_m,0.486777
+visitors,432.0
+pitch_x_m,1.728
+pitch_y_m,1.44
+baskets,65.0

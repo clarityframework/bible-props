@@ -93,7 +93,9 @@ def landmark(s):
         for sign in [-1, 1]:
             for i in range(ceil(d / 4)):
                 yy = yp - d * 0.5 + (i + 0.5) * d / ceil(d / 4)
-                s.brick("West colonnade", [xp + sign * w * 0.5, yy, base + 5], [0.3, 2.86, 8.21], dark * 0.63)
+                s.brick(
+                    "West colonnade", [xp + sign * w * 0.5, yy, base + 5], [0.3, 2.86, 8.21], dark * 0.63
+                )
                 s.brick(
                     "West pilaster", [xp + sign * w * 0.5, yy + 1.652, base + 5], [0.682, 0.49, 9.4], marble
                 )
@@ -176,5 +178,6 @@ def build():
     landmark(s)
     orchards(s)
     from parcels import populate
+
     s.stats = populate(s)
     return s

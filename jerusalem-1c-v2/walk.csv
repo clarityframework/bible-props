@@ -1,0 +1,4 @@
+part,length_m,width_m,samples,max_grade_delta_m,min_clear_m
+gate,30,0.6,7813,0.007,6.17036
+lane,60,0.6,15613,7e-06,2.82708
+ascent,95,0.6,24713,0.005001,4900.059

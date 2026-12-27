@@ -14,14 +14,14 @@ def ptr(a):
 bank = []
 extents = {}
 labels = []
-meshes=[]
-parts=[]
+meshes = []
+parts = []
 
 
 def send(k, v, f):
     v = np.ascontiguousarray(v, dtype="f")
     f = np.ascontiguousarray(f, dtype="i")
-    meshes.append((v,f))
+    meshes.append((v, f))
     bank.extend((v, f))
     lib.geometry(len(v), len(f), k, ptr(v), ptr(f))
 
@@ -49,7 +49,7 @@ def load(file, pose=0, omit=()):
         a = np.asarray(Image.open(io.BytesIO(view(im["bufferView"]))))
         bank.append(a)
         typ, end = im["name"].split("_")
-        lib.texture((MAPS+["slabs"]).index(typ) * 2 + (end == "normal"), len(a), ptr(a))
+        lib.texture((MAPS + ["slabs"]).index(typ) * 2 + (end == "normal"), len(a), ptr(a))
     allnodes = defaultdict(list)
     for n in d["nodes"]:
         allnodes[n["mesh"]].append(n)
@@ -85,26 +85,28 @@ def load(file, pose=0, omit=()):
             v[:, 11:14] = ungl(t)
             v[:, 14] = t[:, 3]
         f = read(pr["indices"]).reshape(-1, 3)
-        nodes=allnodes[i]
+        nodes = allnodes[i]
         # One rotation matrix per placement. Batched transforms avoid a
         # second copy per individual roof, tree and courtyard visitor.
-        rot=np.array([n["rotation"] for n in nodes])
-        theta=2*np.arctan2(rot[:,1],rot[:,3])
-        R=np.broadcast_to(np.eye(3),(len(nodes),3,3)).copy()
-        R[:,0,0]=R[:,1,1]=np.cos(theta)
-        R[:,0,1]=np.sin(theta)
-        R[:,1,0]=-R[:,0,1]
-        scale=np.array([n["scale"] for n in nodes])[:,None,[0,2,1]]
-        trans=ungl(np.array([n["translation"] for n in nodes]))
-        buf=np.broadcast_to(v,(len(nodes),*v.shape)).copy()
-        buf[:,:,:3]=(v[:,:3]*scale)@R+trans[:,None,:]
-        buf[:,:,3:6]=unit(v[:,3:6]/scale)@R
-        if k<4 or k==17:
-            buf[:,:,11:14]=v[:,11:14]@R
-        faces=(f.astype("i")[None,:,:]+nv*np.arange(len(nodes),dtype="i")[:,None,None]).reshape(-1,3)
-        verts=buf.reshape(-1,15)
-        labels.append((file,m["name"]))
-        parts.append((file,m["name"],k,v,f,nodes))
+        rot = np.array([n["rotation"] for n in nodes])
+        theta = 2 * np.arctan2(rot[:, 1], rot[:, 3])
+        R = np.broadcast_to(np.eye(3), (len(nodes), 3, 3)).copy()
+        R[:, 0, 0] = R[:, 1, 1] = np.cos(theta)
+        R[:, 0, 1] = np.sin(theta)
+        R[:, 1, 0] = -R[:, 0, 1]
+        scale = np.array([n["scale"] for n in nodes])[:, None, [0, 2, 1]]
+        trans = ungl(np.array([n["translation"] for n in nodes]))
+        buf = np.broadcast_to(v, (len(nodes), *v.shape)).copy()
+        buf[:, :, :3] = (v[:, :3] * scale) @ R + trans[:, None, :]
+        buf[:, :, 3:6] = unit(v[:, 3:6] / scale) @ R
+        if k < 4 or k == 17:
+            buf[:, :, 11:14] = v[:, 11:14] @ R
+        faces = (f.astype("i")[None, :, :] + nv * np.arange(len(nodes), dtype="i")[:, None, None]).reshape(
+            -1, 3
+        )
+        verts = buf.reshape(-1, 15)
+        labels.append((file, m["name"]))
+        parts.append((file, m["name"], k, v, f, nodes))
         lo = np.minimum(lo, verts[:, :3].min(0))
         hi = np.maximum(hi, verts[:, :3].max(0))
         send(k, verts, faces)

@@ -117,7 +117,10 @@ def hill(x, y):
     ridge = 84 + dry * 1.458 - 33 * ease((-y - 141) / 520) + 12 * sin((y - 59) / 166)
     h = blend(h, ridge, ease((x - valley) / 422))
     h += ease((np.maximum(abs(x), abs(y)) - 943) / 662) * (
-        15 + 43 * sin(0.004 * x + 0.006 * y) * cos(0.005 * y) + 28 * sin(x * 0.00278 - y * 0.008) + dry * 1.78
+        15
+        + 43 * sin(0.004 * x + 0.006 * y) * cos(0.005 * y)
+        + 28 * sin(x * 0.00278 - y * 0.008)
+        + dry * 1.78
     )
     # Four-sided bench and the supports for the existing 22 m retaining walls.
     distance = np.maximum(np.maximum(x - 155, -184 - x), np.maximum(y - 241, -300 - y))
@@ -215,17 +218,22 @@ def terrain(s):
 
 def land(x, y):
     """Height on the two actual triangles in each watershed grid cell."""
-    ax,ay,z=mesh_heights()
-    i=np.clip(np.searchsorted(ax,x)-1,0,len(ax)-2)
-    j=np.clip(np.searchsorted(ay,y)-1,0,len(ay)-2)
-    u=(x-ax[i])/(ax[i+1]-ax[i])
-    v=(y-ay[j])/(ay[j+1]-ay[j])
-    w=np.minimum(u,v)
-    return z[j,i]*(1-np.maximum(u,v))+w*z[j+1,i+1]+(u-w)*z[j,i+1]+(v-w)*z[j+1,i]
+    ax, ay, z = mesh_heights()
+    i = np.clip(np.searchsorted(ax, x) - 1, 0, len(ax) - 2)
+    j = np.clip(np.searchsorted(ay, y) - 1, 0, len(ay) - 2)
+    u = (x - ax[i]) / (ax[i + 1] - ax[i])
+    v = (y - ay[j]) / (ay[j + 1] - ay[j])
+    w = np.minimum(u, v)
+    return (
+        z[j, i] * (1 - np.maximum(u, v))
+        + w * z[j + 1, i + 1]
+        + (u - w) * z[j, i + 1]
+        + (v - w) * z[j + 1, i]
+    )
 
 
 @lru_cache(None)
 def mesh_heights():
-    x=np.r_[lin(-4100,-1120,36)[:-1],lin(-1120,930,260),lin(950,4100,39)]
-    y=np.r_[lin(-3650,-1070,30)[:-1],lin(-1070,816,265),lin(837,3550,38)]
-    return x,y,hill(*np.meshgrid(x,y))
+    x = np.r_[lin(-4100, -1120, 36)[:-1], lin(-1120, 930, 260), lin(950, 4100, 39)]
+    y = np.r_[lin(-3650, -1070, 30)[:-1], lin(-1070, 816, 265), lin(837, 3550, 38)]
+    return x, y, hill(*np.meshgrid(x, y))

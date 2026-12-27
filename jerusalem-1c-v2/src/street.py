@@ -1,5 +1,5 @@
 from craft import *
-from produce import KINDS,trays
+from produce import KINDS, trays
 
 
 def goods(s):
@@ -32,14 +32,14 @@ def stall(s, side, t, idx):
         )
     for q in range(5):
         p = V([x - side * 0.177, -t + (q - 2) * 0.623, z + 0.821])
-        s.at(KINDS[(idx+q)%5], p, s.r.uniform(-pi, pi), 1.07)
+        s.at(KINDS[(idx + q) % 5], p, s.r.uniform(-pi, pi), 1.07)
         if q % 2 == 0:
             s.at("Jar", p + [side * 0.405, 0, 0], 0, 0.659)
     p = V([x + side * 0.11, -t + 1.99, stepz(t - 1.99)])
-    s.at("Lime flask", p-Z*.002, 0.14, 1.515)
-    s.at("Jar", [p[0]+side*.51,p[1]+.44,stepz(t-2.43)-.032], 1.52, 1.138)
+    s.at("Lime flask", p - Z * 0.002, 0.14, 1.515)
+    s.at("Jar", [p[0] + side * 0.51, p[1] + 0.44, stepz(t - 2.43) - 0.005], 1.52, 1.138)
     s.lamp([x + side * 0.028, -t + 1.531, z + 0.823])
-    s.at("Guest" + str(idx % 6), [side * 4.514, -t, z], pi * (side < 0), s.r.uniform(0.956, 1.061))
+    s.at("Guest" + str(idx % 6), [side * 4.514, -t, z - 0.0385], pi * (side < 0), s.r.uniform(0.956, 1.061))
 
 
 def make_street():
@@ -161,8 +161,10 @@ def make_street():
         )
     for n in range(10):
         t = 90 + n * 3
+        if np.min(abs(MARKS - t)) < 0.22:
+            t += 0.27
         for side in (1, -1):
-            s.at("Jar", [side * 4.1, -t, stepz(t)-.002], n, r.uniform(0.8, 1.45))
+            s.at("Jar", [side * 4.349, -t, stepz(t) - 0.04], n, r.uniform(0.8, 1.45))
     # The pool is a local approximation, adjoining the wide end of the route.
     p = V([0.0, -611.0, stepz(600.0) - 2.63])
     s.brick("Water", p, [37.86, 19.84, 0.32], [0.077, 0.185, 0.149], 15)

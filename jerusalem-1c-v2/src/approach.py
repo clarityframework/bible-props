@@ -48,7 +48,9 @@ def entrance():
         for z in (0.412, 1.865, 3.731):
             s.brick("Strap", [sign * 1.918, -1.747, z], [0.087, 2.318, 0.138], dark * 0.67, BRONZE)
             for j in range(5):
-                s.ball("Stud", [sign * 1.871, -2.566 + j * 0.401, z], [0.053, 0.053, 0.054], cedar, 7, BRONZE)
+                s.ball(
+                    "Stud", [sign * 1.871, -2.566 + j * 0.401, z], [0.053, 0.053, 0.054], cedar, 7, BRONZE
+                )
         for y in (-4.49, 4.49):
             s.brick("Lamp block", [sign * 2.081, y, 0.522], [0.537, 0.642, 1.044], LIME, CUT)
             s.lamp([sign * 2.081, y, 1.045])
@@ -87,14 +89,14 @@ def entrance():
             [
                 r.choice([-1.0, 1.0]) * r.uniform(2.02, 2.81),
                 r.choice([-1.0, 1.0]) * r.uniform(6.0, 16.0),
-                0.002,
+                -0.002,
             ],
             r.uniform(-pi, pi),
         )
-    for name,seq in s.place.items():
+    for name, seq in s.place.items():
         if name.startswith("Flint"):
-            for i,(p,a,scale) in enumerate(seq):
-                seq[i]=([*p[:2],-.028 if abs(p[0])>3 or abs(p[1]+2)>19 else -.004],a,scale)
+            for i, (p, a, scale) in enumerate(seq):
+                seq[i] = ([*p[:2], -0.028 if abs(p[0]) > 3 or abs(p[1] + 2) > 19 else -0.004], a, scale)
     return s.attach(GATE)
 
 
@@ -189,24 +191,32 @@ def festival():
             s.at("Jar", p + V([1.66, -2.37, 0.016]) @ yaw(a), a, 1.032)
     # Keep the former flock's transforms, consuming the same random draws
     # so the positions of the people and the other camp details stay fixed.
-    r.random(4*(2*93+65))
+    r.random(4 * (2 * 93 + 65))
     import csv
 
-    with (ROOT/"animal_stand.csv").open("w",newline="") as stream:
-        out=csv.writer(stream,lineterminator="\n")
-        out.writerow(["id","x","y","ground_z","yaw_deg","scale"])
+    with (ROOT / "animal_stand.csv").open("w", newline="") as stream:
+        out = csv.writer(stream, lineterminator="\n")
+        out.writerow(["id", "x", "y", "ground_z", "yaw_deg", "scale"])
         for j in range(2):
             for i in range(7):
-                p=V([2.36+i*1.198,-3.7+j*3.13,-.017])+r.uniform([-.135,-.193,0],[.127,.232,0])
-                theta=pi/2+r.uniform(-.399,.388)
-                scale=r.uniform(.818,1.081)
-                out.writerow([j*7+i,*(V(CAMP)+p),np.degrees(theta),scale])
-                post=V([2.36+i*1.198,-3.7+j*3.13+1.98,-.017])
-                s.bar("Tether stake",post,post+Z*1.17,.055,cedar,WOOD)
+                p = V([2.36 + i * 1.198, -3.7 + j * 3.13, -0.017]) + r.uniform(
+                    [-0.135, -0.193, 0], [0.127, 0.232, 0]
+                )
+                theta = pi / 2 + r.uniform(-0.399, 0.388)
+                scale = r.uniform(0.818, 1.081)
+                out.writerow([j * 7 + i, *(V(CAMP) + p), np.degrees(theta), scale])
+                post = V([2.36 + i * 1.198, -3.7 + j * 3.13 + 1.98, -0.017])
+                s.bar("Tether stake", post, post + Z * 1.17, 0.055, cedar, WOOD)
                 r.random(14)
-            for k in (0,1):
-                s.bar("Sheep rail",post-7.5*X+Z*(.33+k*.552),
-                      post+.31*X+Z*(.33+k*.552),.047,cedar,WOOD)
+            for k in (0, 1):
+                s.bar(
+                    "Sheep rail",
+                    post - 7.5 * X + Z * (0.33 + k * 0.552),
+                    post + 0.31 * X + Z * (0.33 + k * 0.552),
+                    0.047,
+                    cedar,
+                    WOOD,
+                )
     for i in range(4):
         visitor(s, "Traveller" + str(i), [stone, TEAL, cedar, RUSSET][i], i)
         s.at("Traveller" + str(i), [-1.51 + i * 0.719, 4.0 + 0.342 * i, 0], 1.22 * i)
@@ -217,25 +227,31 @@ def festival():
         for j in range(2):
             s.at("Jar", [p[0] + j * 0.62 + 0.974, p[1] - 0.338, 0], j * 1.92, 1.071)
     scatter(s, [45, 35], 983)
+
     # Barycentric evaluation of the same two triangles emitted by grid().
     # The base of a jar is open at z=0. Bury the low edge in loose earth.
     def floor(p):
-        u=(p[0]+43)*78/86
-        v=(p[1]+35)*66/70
-        i,j=int(u),int(v)
-        a,b=u-i,v-j
-        return (1-max(a,b))*g[j,i]+max(0,a-b)*g[j,i+1]+max(0,b-a)*g[j+1,i]+min(a,b)*g[j+1,i+1]
+        u = (p[0] + 43) * 78 / 86
+        v = (p[1] + 35) * 66 / 70
+        i, j = int(u), int(v)
+        a, b = u - i, v - j
+        return (
+            (1 - max(a, b)) * g[j, i]
+            + max(0, a - b) * g[j, i + 1]
+            + max(0, b - a) * g[j + 1, i]
+            + min(a, b) * g[j + 1, i + 1]
+        )
 
-    for name,seq in s.place.items():
-        if name.startswith(("Jar","Shelter","Traveller","Flint")):
-            for k,(p,a,scale) in enumerate(seq):
-                p=V(p,dtype=float)
-                z=floor(p)
-                if name=="Jar":
-                    z-=.002
+    for name, seq in s.place.items():
+        if name.startswith(("Jar", "Shelter", "Traveller", "Flint")):
+            for k, (p, a, scale) in enumerate(seq):
+                p = V(p, dtype=float)
+                z = floor(p)
+                if name == "Jar":
+                    z -= 0.002
                 elif name.startswith("Shelter"):
-                    e=np.array([[i,j,0.] for i in (-1.89,1.89) for j in (-1.88,1.88)])
-                    z=min(z,min(floor(q) for q in p+(e*scale)@yaw(a)))
-                p[2]=z
-                seq[k]=(p,a,scale)
+                    e = np.array([[i, j, 0.0] for i in (-1.89, 1.89) for j in (-1.88, 1.88)])
+                    z = min(z, min(floor(q) for q in p + (e * scale) @ yaw(a)))
+                p[2] = z
+                seq[k] = (p, a, scale)
     return s.attach(CAMP)

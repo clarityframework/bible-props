@@ -86,14 +86,21 @@ class Site(Model):
             b = r - x
             t = 0.938 + self.r.random() * 0.139
             pos = V(p) + (x + b * 0.5) * dx
-            color=self.mat(kind)*t
-            spans=[(x,r)]
-            if label=="Foot course" and self.opening:
-                gap=min(w*.244,1.473)/2+.187
-                spans=[(x,min(w/2-gap,r)),(max(x,w/2+gap),r)]
-            for a,b in spans:
-                if b-a>.011:
-                    self.brick(label,V(p)+dx*(a+b)/2,[b-a-.009,.142,h-.011],color,CUT,atan2(dx[1],dx[0]))
+            color = self.mat(kind) * t
+            spans = [(x, r)]
+            if label == "Foot course" and self.opening:
+                gap = min(w * 0.244, 1.473) / 2 + 0.187
+                spans = [(x, min(w / 2 - gap, r)), (max(x, w / 2 + gap), r)]
+            for a, b in spans:
+                if b - a > 0.011:
+                    self.brick(
+                        label,
+                        V(p) + dx * (a + b) / 2,
+                        [b - a - 0.009, 0.142, h - 0.011],
+                        color,
+                        CUT,
+                        atan2(dx[1], dx[0]),
+                    )
             x = r
 
     def portal(self, label, x, y, z, w, h, facing=-1, paint=cedar):
@@ -102,7 +109,11 @@ class Site(Model):
         for j in range(n):
             u = w * ((j + 0.5) / n - 0.5)
             self.brick(
-                label, p + [u, 0, h * 0.5], [w / n - 0.01, 0.082, h], paint * self.r.uniform(0.65, 1.19), WOOD
+                label,
+                p + [u, 0, h * 0.5],
+                [w / n - 0.01, 0.082, h],
+                paint * self.r.uniform(0.65, 1.19),
+                WOOD,
             )
         for f in [0.18, 0.762]:
             self.brick(label, p + [0, 0.06 * facing, f * h], [w * 0.985, 0.079, 0.119], cedar * 0.719, WOOD)
@@ -181,11 +192,12 @@ class Site(Model):
     def building(self, label, p, w, d, h, shade=1.0, fine=True, front=-1, stair=False):
         x, y, z = p
         r = self.r
-        if label in {"Lower house","Attic","Back lot"}:
+        if label in {"Lower house", "Attic", "Back lot"}:
             from rubble import dwelling
-            if not hasattr(self,"section"):
-                self.section=0
-            return dwelling(self,label,p,w,d,h,shade,stair)
+
+            if not hasattr(self, "section"):
+                self.section = 0
+            return dwelling(self, label, p, w, d, h, shade, stair)
         c = LIME * shade * r.uniform(0.73, 1.018)
         # Continuous body beneath the plaster, separate footings and roof assembly.
         self.brick(label, [x, y, z + h / 2 - 1.25], [w, d, h + 2.5], c, CUT)
@@ -218,13 +230,19 @@ class Site(Model):
                 CUT,
             )
             self.brick(
-                "Roof curb", [x, y + sign * (d - 0.214) / 2, z + h + 0.486], [w - 0.391, 0.235, 0.52], c, CUT
+                "Roof curb",
+                [x, y + sign * (d - 0.214) / 2, z + h + 0.486],
+                [w - 0.391, 0.235, 0.52],
+                c,
+                CUT,
             )
             for j in range(3):
-                if label=="Long wing" or (label=="Shop" and j==1):
+                if label == "Long wing" or (label == "Shop" and j == 1):
                     continue
                 yy = y + (j - 1) * d * 0.29
-                self.brick("Air opening", [x + w * 0.5 * sign, yy, z + h - 0.942], [0.075, 0.51, 0.589], void)
+                self.brick(
+                    "Air opening", [x + w * 0.5 * sign, yy, z + h - 0.942], [0.075, 0.51, 0.589], void
+                )
                 self.brick(
                     "Jamb",
                     [x + (w * 0.5 + 0.051) * sign, yy, z + h - 0.624],
@@ -236,20 +254,37 @@ class Site(Model):
             "Timber gate", x, end + front * 0.064, z, min(w * 0.244, 1.473), min(2.18, h * 0.71), front
         )
         if fine:
-            self.opening=label in ("Reception","Solar","Long wing","Flanking wing","Roof room","Shop")
+            self.opening = label in (
+                "Reception",
+                "Solar",
+                "Long wing",
+                "Flanking wing",
+                "Roof room",
+                "Shop",
+            )
             for j in range(2):
                 self.dressed("Foot course", [x - w / 2, end + front * 0.035, z + 0.23 + j * 0.46], w, 0.46)
             for sign in (-1, 1):
                 self.brick(
                     "Vent",
-                    [x + sign * max(0.304*w, min(w*.244,1.473)/2+1.023), end + front * 0.02, z + h - 0.811],
+                    [
+                        x + sign * max(0.304 * w, min(w * 0.244, 1.473) / 2 + 1.023),
+                        end + front * 0.02,
+                        z + h - 0.811,
+                    ],
                     [0.634, 0.084, 0.688],
                     void,
                 )
                 for j in range(4):
                     self.brick(
                         "Screen",
-                        [x + sign * max(0.304*w, min(w*.244,1.473)/2+1.023) + (j - 1.5) * 0.157, end + front * 0.1, z + h - 0.803],
+                        [
+                            x
+                            + sign * max(0.304 * w, min(w * 0.244, 1.473) / 2 + 1.023)
+                            + (j - 1.5) * 0.157,
+                            end + front * 0.1,
+                            z + h - 0.803,
+                        ],
                         [0.031, 0.053, 0.712],
                         cedar,
                         WOOD,
@@ -257,7 +292,11 @@ class Site(Model):
                 for j in range(2):
                     self.brick(
                         "Cill",
-                        [x + sign * max(0.304*w, min(w*.244,1.473)/2+1.023), end + front * 0.082, z + h - 0.811 + (j - 0.5) * 0.778],
+                        [
+                            x + sign * max(0.304 * w, min(w * 0.244, 1.473) / 2 + 1.023),
+                            end + front * 0.082,
+                            z + h - 0.811 + (j - 0.5) * 0.778,
+                        ],
                         [0.832, 0.233, 0.114],
                         self.mat(1),
                         CUT,
@@ -286,7 +325,11 @@ class Site(Model):
         for i in range(n):
             h = target * (i + 1) / n
             self.brick(
-                "Roof stair", [x, y + i * 0.31, z + h / 2 - 0.138 - 0.001*i], [w + 0.001*i, 0.311, h + 0.276 + 0.002*i], self.mat(), CUT
+                "Roof stair",
+                [x, y + i * 0.31, z + h / 2 - 0.138 - 0.001 * i],
+                [w + 0.001 * i, 0.311, h + 0.276 + 0.002 * i],
+                self.mat(),
+                CUT,
             )
             self.brick(
                 "Stair nose",

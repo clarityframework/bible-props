@@ -4,7 +4,7 @@ from city import *
 from pathlib import Path
 import importlib.util, ast, json, csv, struct, hashlib
 
-HASH = {
+ORIGINAL = {
     "precinct": "2ca0a58e32671650d0ec142e093e92e58b0fa7188a91cfe35aca158c951894d7",
     "courts": "8285308cca50d92aabd594eb05adbf11e3dea1852b26d8750d4157205882c33b",
 }
@@ -14,7 +14,10 @@ LABELS = {
     "lane": ("下の町の坂", ["路地", "坂", "小さい家", "外階段", "alley", "stairs", "lower town"]),
     "court": ("上の町の中庭", ["中庭", "大きな家", "平らな屋根", "mansion", "upper town"]),
     "gate": ("北の門", ["門", "城門", "城壁", "north gate", "ramparts"]),
-    "camp": ("祭りの天幕", ["幕営", "天幕", "羊", "煙", "festival", "tents", "sheep", "cook fire"]),
+    "camp": (
+        "祭りの天幕",
+        ["幕営", "天幕", "つなぎ場", "煙", "festival", "tents", "tethering", "cook fire"],
+    ),
 }
 
 
@@ -26,6 +29,11 @@ def write(name, header, rows):
 
 
 def geometry():
+    with (ROOT / "baseline.csv").open() as fp:
+        sha = {r["glb"]: r["sha256"] for r in csv.DictReader(fp)}
+    assert all(sha[key] == digest for key, digest in ORIGINAL.items())
+    expected = json.loads((ROOT / "checksums.json").read_text())
+    assert set(expected) == set(FILES)
     geo = []
     details = {}
     kept = {
@@ -49,8 +57,7 @@ def geometry():
         raw = (ROOT / "models" / (key + ".glb")).read_bytes()
         assert len(raw) <= 30_000_000
         match = hashlib.sha256(raw).hexdigest()
-        if key in HASH:
-            assert match == HASH[key]
+        assert match == expected[key], key
         header = struct.unpack_from("<I", raw, 12)[0]
         d = json.loads(raw[20 : 20 + header])
 
@@ -192,7 +199,7 @@ def card(k):
         light=dict(sun=unit(V(L[1][0])).tolist(), lamps=lamps),
         never=["測量地図", "年代を特定した全戸の考証", "第三城壁を含む時代"],
         **{
-            "from": "Procedural geometry in jerusalem-1c-v1, aligned with temple-1c-v1. No third-party asset. See 資料.md."
+            "from": "Procedural geometry in jerusalem-1c-v2, derived from jerusalem-1c-v1, aligned with temple-1c-v1. No third-party asset. See 資料.md."
         },
     )
 
@@ -220,7 +227,9 @@ def walks():
         clear = 0.059 + rays(pts + Z * 0.059, Z)
         print(k, min(dz), max(dz), min(clear), flush=True)
         assert abs(dz).max() < 0.05 and clear.min() >= 1.75, (k, pts[abs(dz).argmax()], pts[clear.argmin()])
-        rows.append([k, length, 0.60, len(pts), round(float(abs(dz).max()), 6), round(float(min(clear)), 5)])
+        rows.append(
+            [k, length, 0.60, len(pts), round(float(abs(dz).max()), 6), round(float(min(clear)), 5)]
+        )
     write("walk", "part length_m width_m samples max_grade_delta_m min_clear_m", rows)
 
 

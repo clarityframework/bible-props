@@ -32,8 +32,16 @@ BUILD = dict(
     gate=entrance,
     camp=festival,
 )
+
+
+def export(keys):
+    from concurrent.futures import ProcessPoolExecutor
+
+    with ProcessPoolExecutor(max_workers=min(4, len(keys))) as pool:
+        list(pool.map(one, keys))
+
+
 if __name__ == "__main__":
     for d in ["lamps", "models", "work", "preview", "textures"]:
         (ROOT / d).mkdir(exist_ok=True)
-    for key in sys.argv[1:] or BUILD:
-        one(key)
+    export(sys.argv[1:] or BUILD)

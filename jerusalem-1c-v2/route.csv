@@ -1,0 +1,721 @@
+camera,chainage_m,first_hit_m,visible,behind_house,object
+east2,2.5,784.379,0,0,South drafted courses
+east2,7.5,799.297,0,0,South drafted courses
+east2,12.5,813.895,1,0,Slabs
+east2,17.5,813.118,1,0,Slabs
+east2,22.5,812.371,1,0,Slabs
+east2,27.5,811.654,1,0,Slabs
+east2,32.5,811.002,1,0,Slabs
+east2,37.5,810.346,1,0,Slabs
+east2,42.5,809.72,1,0,Slabs
+east2,47.5,809.125,1,0,Slabs
+east2,52.5,808.595,1,0,Slabs
+east2,57.5,793.628,0,0,Garden3
+east2,62.5,799.235,0,1,Terrace floor
+east2,67.5,796.293,0,0,Trimmed terrace
+east2,72.5,769.937,0,0,Garden1
+east2,77.5,672.619,0,1,Atrium3
+east2,82.5,673.172,0,1,Atrium3
+east2,87.5,687.661,0,1,Common wall
+east2,92.5,687.642,0,1,Common wall
+east2,97.5,673.637,0,1,Atrium7
+east2,102.5,678.41,0,1,Street wall
+east2,107.5,678.134,0,1,Street wall
+east2,112.5,665.066,0,1,Atrium12
+east2,117.5,674.892,0,1,Terrace floor
+east2,122.5,671.162,0,1,Terrace13
+east2,127.5,676.718,0,1,Edge brick
+east2,132.5,676.212,0,1,Edge brick
+east2,137.5,675.794,0,1,Street wall
+east2,142.5,675.403,0,1,Street wall
+east2,147.5,674.943,0,1,Edge brick
+east2,152.5,674.508,0,1,Street wall
+east2,157.5,681.142,0,1,Atrium11
+east2,162.5,688.894,0,1,Terrace floor
+east2,167.5,681.471,0,1,Common wall
+east2,172.5,670.233,0,1,Edge coping
+east2,177.5,677.779,0,1,Terrace floor
+east2,182.5,675.707,0,1,Terrace floor
+east2,187.5,677.868,0,1,Terrace18
+east2,192.5,684.047,0,1,Terrace floor
+east2,197.5,678.179,0,1,Terrace18
+east2,202.5,714.234,0,1,Terrace floor
+east2,207.5,701.711,0,0,Garden4
+east2,212.5,708.42,0,1,Edge return
+east2,217.5,717.227,0,1,Terrace floor
+east2,222.5,715.212,0,1,Terrace floor
+east2,227.5,712.206,0,1,Street wall
+east2,232.5,716.803,0,1,Terrace floor
+east2,237.5,713.035,0,1,Edge brick
+east2,242.5,713.543,0,1,Street wall
+east2,247.5,714.061,0,1,Street wall
+east2,252.5,714.672,0,1,Street wall
+east2,257.5,715.275,0,1,Street wall
+east2,262.5,716.551,0,1,Street wall
+east2,267.5,717.288,0,1,Street wall
+east2,272.5,718.051,0,1,Street wall
+east2,277.5,718.811,0,1,Street wall
+east2,282.5,719.61,0,1,Street wall
+east2,287.5,720.471,0,1,Street wall
+east2,292.5,721.323,0,1,Street wall
+east2,297.5,722.234,0,1,Street wall
+east2,302.5,717.016,0,1,Atrium15
+east2,307.5,727.317,0,1,Street wall
+east2,312.5,725.03,0,1,Street wall
+east2,317.5,726.023,0,1,Street wall
+east2,322.5,713.864,0,1,Atrium4
+east2,327.5,712.41,0,1,Atrium4
+east2,332.5,718.592,0,1,Terrace floor
+east2,337.5,710.89,0,1,Terrace floor
+east2,342.5,704.056,0,1,Terrace10
+east2,347.5,697.885,0,1,Terrace5
+east2,352.5,698.844,0,1,Terrace5
+east2,357.5,703.435,0,1,Terrace floor
+east2,362.5,701.233,0,1,Terrace floor
+east2,367.5,700.232,0,1,Well walls
+east2,372.5,698.245,0,1,Terrace floor
+east2,377.5,701.705,0,1,Edge coping
+east2,382.5,699.835,0,1,Atrium4
+east2,387.5,699.169,0,1,Atrium4
+east2,392.5,698.711,0,1,Edge brick
+east2,397.5,699.828,0,1,Street wall
+east2,402.5,700.99,0,1,Reveals
+east2,407.5,702.216,0,1,Street wall
+east2,412.5,703.43,0,1,Street wall
+east2,417.5,700.952,0,1,Terrace floor
+east2,422.5,699.165,0,1,Terrace floor
+east2,427.5,690.255,0,1,Atrium23
+east2,432.5,692.921,0,1,Atrium23
+east2,437.5,695.233,0,1,Terrace floor
+east2,442.5,701.231,0,1,Common wall
+east2,447.5,702.681,0,1,Common wall
+east2,452.5,707.922,0,1,Atrium13
+east2,457.5,708.294,0,1,Terrace floor
+east2,462.5,707.336,0,1,Terrace floor
+east2,467.5,711.47,0,1,Terrace5
+east2,472.5,712.568,0,1,Terrace floor
+east2,477.5,712.739,0,1,Common wall
+east2,482.5,709.436,0,1,Atrium26
+east2,487.5,717.532,0,1,Common wall
+east2,492.5,716.309,0,1,Terrace10
+east2,497.5,722.699,0,1,Terrace floor
+east2,502.5,721.929,0,1,Terrace floor
+east2,507.5,721.184,0,1,Terrace floor
+east2,512.5,716.902,0,1,Terrace0
+east2,517.5,719.18,0,1,Terrace floor
+east2,522.5,719.046,0,1,Street wall
+east2,527.5,725.558,0,1,Terrace4
+east2,532.5,724.203,0,1,Street wall
+east2,537.5,726.804,0,1,Street wall
+east2,542.5,732.072,0,1,Edge brick
+east2,547.5,732.064,0,1,Street wall
+east2,552.5,727.361,0,0,Circuit top
+east2,557.5,728.758,0,0,Circuit top
+east2,562.5,734.234,0,0,Circuit
+east2,567.5,740.299,0,0,Circuit
+east2,572.5,746.485,0,0,Circuit
+east2,577.5,752.718,0,0,Circuit
+east2,582.5,759.038,0,0,Circuit
+east2,587.5,763.71,0,0,Watershed
+east2,592.5,764.557,0,0,Watershed
+east2,597.5,765.439,0,0,Watershed
+south1,2.5,1028.989,1,0,Slabs
+south1,7.5,1024.005,1,0,Slabs
+south1,12.5,1019.028,1,0,Slabs
+south1,17.5,1014.044,1,0,Slabs
+south1,22.5,1009.06,1,0,Slabs
+south1,27.5,1004.076,1,0,Slabs
+south1,32.5,999.101,1,0,Slabs
+south1,37.5,994.118,1,0,Slabs
+south1,42.5,989.135,1,0,Slabs
+south1,47.5,984.152,1,0,Slabs
+south1,52.5,979.179,1,0,Slabs
+south1,57.5,974.197,1,0,Slabs
+south1,62.5,969.027,1,0,Stone grade
+south1,67.5,964.252,1,0,Slabs
+south1,72.5,959.28,1,0,Slabs
+south1,77.5,954.309,1,0,Slabs
+south1,82.5,949.338,1,0,Slabs
+south1,87.5,944.368,1,0,Slabs
+south1,92.5,939.399,1,0,Slabs
+south1,97.5,934.274,1,0,Stone grade
+south1,102.5,929.472,1,0,Slabs
+south1,107.5,924.505,1,0,Slabs
+south1,112.5,919.538,1,0,Slabs
+south1,117.5,914.571,1,0,L1000 flag
+south1,122.5,909.595,1,0,L1000 flag
+south1,127.5,904.619,1,0,L1000 flag
+south1,132.5,899.643,1,0,L1000 flag
+south1,137.5,894.677,1,0,Stone grade
+south1,142.5,889.738,1,0,Slabs
+south1,147.5,884.787,1,0,Slabs
+south1,152.5,879.836,1,0,Slabs
+south1,157.5,874.888,1,0,Slabs
+south1,162.5,869.94,1,0,Slabs
+south1,167.5,864.993,1,0,Slabs
+south1,172.5,859.786,1,0,Stone grade
+south1,177.5,855.034,1,0,Stone grade
+south1,182.5,850.172,1,0,Slabs
+south1,187.5,845.23,1,0,Slabs
+south1,192.5,840.289,1,0,Slabs
+south1,197.5,835.349,1,0,Slabs
+south1,202.5,830.411,1,0,Slabs
+south1,207.5,825.473,1,0,Slabs
+south1,212.5,820.552,1,0,Slabs
+south1,217.5,815.632,1,0,Slabs
+south1,222.5,810.729,1,0,Slabs
+south1,227.5,805.76,1,0,Stone grade
+south1,232.5,800.915,1,0,Slabs
+south1,237.5,796.004,1,0,Slabs
+south1,242.5,790.892,1,0,Stone grade
+south1,247.5,786.202,1,0,Slabs
+south1,252.5,781.314,1,0,Slabs
+south1,257.5,776.411,1,0,Slabs
+south1,262.5,771.561,1,0,Earth grade
+south1,267.5,766.679,1,0,Earth grade
+south1,272.5,761.715,1,0,Earth grade
+south1,277.5,756.905,1,0,Earth grade
+south1,282.5,752.012,1,0,Earth grade
+south1,287.5,746.907,1,0,Earth grade
+south1,292.5,742.253,1,0,Earth grade
+south1,297.5,737.388,1,0,Earth grade
+south1,302.5,732.505,1,0,Earth grade
+south1,307.5,727.581,1,0,Slabs
+south1,312.5,722.726,1,0,Slabs
+south1,317.5,717.866,1,0,Stone grade
+south1,322.5,713.002,1,0,Slabs
+south1,327.5,708.134,1,0,Slabs
+south1,332.5,703.13,1,0,Stone grade
+south1,337.5,698.428,1,0,Slabs
+south1,342.5,693.592,1,0,Slabs
+south1,347.5,688.736,1,0,Slabs
+south1,352.5,683.882,1,0,Slabs
+south1,357.5,679.056,1,0,Slabs
+south1,362.5,674.234,1,0,Slabs
+south1,367.5,669.391,1,0,Slabs
+south1,372.5,664.551,1,0,Slabs
+south1,377.5,659.601,1,0,Stone grade
+south1,382.5,654.907,1,0,Slabs
+south1,387.5,650.105,1,0,Slabs
+south1,392.5,645.279,1,0,Slabs
+south1,397.5,640.457,1,0,Slabs
+south1,402.5,635.667,1,0,Slabs
+south1,407.5,630.881,1,0,Slabs
+south1,412.5,626.071,1,0,Slabs
+south1,417.5,621.266,1,0,Slabs
+south1,422.5,616.374,1,0,Stone grade
+south1,427.5,611.697,1,0,Slabs
+south1,432.5,606.935,1,0,Slabs
+south1,437.5,602.147,1,0,Slabs
+south1,442.5,597.363,1,0,Slabs
+south1,447.5,592.617,1,0,Slabs
+south1,452.5,587.876,1,0,Slabs
+south1,457.5,583.107,1,0,Slabs
+south1,462.5,578.343,1,0,Slabs
+south1,467.5,573.515,1,0,Stone grade
+south1,472.5,568.867,1,0,Slabs
+south1,477.5,564.155,1,0,Slabs
+south1,482.5,559.413,1,0,Slabs
+south1,487.5,554.677,1,0,Slabs
+south1,492.5,549.984,1,0,Slabs
+south1,497.5,545.299,1,0,Slabs
+south1,502.5,540.582,1,0,Slabs
+south1,507.5,535.87,1,0,Slabs
+south1,512.5,531.116,1,0,Stone grade
+south1,517.5,526.508,1,0,Slabs
+south1,522.5,521.859,1,0,Slabs
+south1,527.5,517.348,1,0,Slabs
+south1,532.5,512.805,1,0,Slabs
+south1,537.5,508.275,1,0,Slabs
+south1,542.5,503.803,1,0,Slabs
+south1,547.5,499.299,1,0,Slabs
+south1,552.5,494.807,1,0,Slabs
+south1,557.5,490.378,1,0,Slabs
+south1,562.5,485.915,1,0,Slabs
+south1,567.5,481.465,1,0,Slabs
+south1,572.5,477.082,1,0,Slabs
+south1,577.5,472.663,1,0,Slabs
+south1,582.5,468.26,1,0,Slabs
+south1,587.5,463.927,1,0,Slabs
+south1,592.5,418.59,0,0,Tower crown
+south1,597.5,415.975,0,0,Strings
+south2,2.5,710.252,0,1,Atrium10
+south2,7.5,788.139,0,1,Terrace26
+south2,12.5,788.171,0,1,Terrace26
+south2,17.5,812.804,0,0,Garden3
+south2,22.5,785.433,0,1,Edge brick
+south2,27.5,719.306,0,1,Atrium16
+south2,32.5,719.498,0,1,Atrium16
+south2,37.5,719.688,0,1,Atrium16
+south2,42.5,719.882,0,1,Atrium16
+south2,47.5,730.202,0,1,Edge return
+south2,52.5,721.475,0,1,Terrace floor
+south2,57.5,709.147,0,1,Terrace10
+south2,62.5,709.519,0,1,Terrace10
+south2,67.5,718.749,0,1,Common wall
+south2,72.5,755.843,0,1,Common wall
+south2,77.5,726.269,0,1,Terrace19
+south2,82.5,726.259,0,1,Terrace19
+south2,87.5,726.234,0,1,Terrace19
+south2,92.5,734.068,0,1,Common wall
+south2,97.5,706.467,0,1,Terrace1
+south2,102.5,706.557,0,1,Terrace1
+south2,107.5,706.652,0,1,Terrace1
+south2,112.5,706.752,0,1,Terrace1
+south2,117.5,718.927,0,1,Street wall
+south2,122.5,729.802,0,0,Shop
+south2,127.5,728.151,0,0,Roof curb
+south2,132.5,701.299,0,1,Terrace27
+south2,137.5,710.654,0,0,Roof curb
+south2,142.5,711.389,0,0,Shop
+south2,147.5,703.429,0,0,Loft
+south2,152.5,688.604,0,1,Terrace21
+south2,157.5,692.549,0,0,Roof curb
+south2,162.5,661.413,0,1,Terrace18
+south2,167.5,660.088,0,1,Terrace18
+south2,172.5,646.389,0,0,Garden3
+south2,177.5,671.011,0,1,Atrium24
+south2,182.5,665.157,0,1,Common wall
+south2,187.5,665.274,0,1,Common wall
+south2,192.5,665.399,0,1,Common wall
+south2,197.5,656.135,0,1,Terrace16
+south2,202.5,656.43,0,1,Terrace16
+south2,207.5,665.415,0,1,Edge return
+south2,212.5,654.466,0,1,Common wall
+south2,217.5,654.809,0,1,Common wall
+south2,222.5,648.825,0,1,Edge brick
+south2,227.5,662.655,1,0,Stone grade
+south2,232.5,658.236,1,0,Slabs
+south2,237.5,653.761,1,0,Slabs
+south2,242.5,649.084,1,0,Stone grade
+south2,247.5,644.853,1,0,Slabs
+south2,252.5,615.872,0,1,Terrace3
+south2,257.5,589.391,0,1,Terrace19
+south2,262.5,617.398,0,1,Edge return
+south2,267.5,608.108,0,1,Common wall
+south2,272.5,608.379,0,1,Terrace floor
+south2,277.5,597.032,0,1,Street wall
+south2,282.5,597.29,0,1,Street wall
+south2,287.5,587.348,0,1,Terrace7
+south2,292.5,572.137,0,1,Terrace5
+south2,297.5,572.526,0,1,Terrace5
+south2,302.5,572.842,0,1,Terrace5
+south2,307.5,564.58,0,1,Atrium5
+south2,312.5,564.937,0,1,Atrium5
+south2,317.5,565.313,0,1,Atrium5
+south2,322.5,551.626,0,1,Terrace23
+south2,327.5,551.258,0,1,Terrace23
+south2,332.5,551.57,0,1,Terrace23
+south2,337.5,547.707,0,1,Terrace floor
+south2,342.5,545.154,0,1,Common wall
+south2,347.5,541.177,0,1,Edge brick
+south2,352.5,553.889,1,0,Slabs
+south2,357.5,549.712,1,0,Slabs
+south2,362.5,545.551,1,0,Slabs
+south2,367.5,541.379,1,0,Slabs
+south2,372.5,537.222,1,0,Slabs
+south2,377.5,532.975,1,0,Stone grade
+south2,382.5,528.983,1,0,Slabs
+south2,387.5,480.334,0,1,Atrium15
+south2,392.5,496.282,0,1,Atrium14
+south2,397.5,488.881,0,1,Atrium21
+south2,402.5,473.952,0,1,Edge brick
+south2,407.5,483.234,0,1,Terrace8
+south2,412.5,482.626,0,1,Terrace floor
+south2,417.5,476.288,0,1,Street wall
+south2,422.5,477.083,0,1,Street wall
+south2,427.5,475.171,0,1,Edge return
+south2,432.5,467.347,0,1,Terrace floor
+south2,437.5,462.547,0,1,Common wall
+south2,442.5,463.444,0,1,Common wall
+south2,447.5,464.415,0,1,Common wall
+south2,452.5,454.72,0,1,Terrace26
+south2,457.5,456.299,0,1,Terrace floor
+south2,462.5,444.967,0,0,Garden2
+south2,467.5,444.101,0,1,Terrace19
+south2,472.5,446.173,0,1,Terrace floor
+south2,477.5,442.134,0,1,Street wall
+south2,482.5,438.666,0,1,Terrace floor
+south2,487.5,435.981,0,1,Street wall
+south2,492.5,443.57,1,0,Slabs
+south2,497.5,439.988,1,0,Slabs
+south2,502.5,436.394,1,0,Slabs
+south2,507.5,432.83,1,0,Slabs
+south2,512.5,429.255,1,0,Stone grade
+south2,517.5,415.123,0,1,Terrace floor
+south2,522.5,412.998,0,1,Edge return
+south2,527.5,402.658,0,1,Edge brick
+south2,532.5,397.872,0,1,Terrace17
+south2,537.5,393.852,0,1,Terrace17
+south2,542.5,393.683,0,1,Common wall
+south2,547.5,396.198,0,1,Common wall
+south2,552.5,388.821,0,1,Terrace19
+south2,557.5,387.402,0,1,Common wall
+south2,562.5,397.29,1,0,Slabs
+south2,567.5,394.324,1,0,Slabs
+south2,572.5,391.46,1,0,Slabs
+south2,577.5,388.587,1,0,Slabs
+south2,582.5,385.763,1,0,Slabs
+south2,587.5,383.047,1,0,Slabs
+south2,592.5,380.322,1,0,Slabs
+south2,597.5,377.649,1,0,Slabs
+south3,2.5,812.519,1,0,Slabs
+south3,7.5,807.696,1,0,Slabs
+south3,12.5,802.894,1,0,Slabs
+south3,17.5,798.076,1,0,Slabs
+south3,22.5,793.259,1,0,Slabs
+south3,27.5,788.446,1,0,Slabs
+south3,32.5,783.654,1,0,Slabs
+south3,37.5,778.845,1,0,Slabs
+south3,42.5,730.737,0,0,Roof curb
+south3,47.5,725.927,0,0,Roof curb
+south3,52.5,726.324,0,0,Loft
+south3,57.5,726.698,0,0,Loft
+south3,62.5,727.1,0,0,Loft
+south3,67.5,726.931,0,0,Earthen cap
+south3,72.5,723.159,0,0,Earthen cap
+south3,77.5,715.178,0,0,Roof curb
+south3,82.5,707.206,0,0,Roof curb
+south3,87.5,707.651,0,0,Shop
+south3,92.5,726.303,1,0,Slabs
+south3,97.5,713.284,0,0,Side braces
+south3,102.5,702.725,0,0,Cloth rail
+south3,107.5,673.267,0,0,Earthen cap
+south3,112.5,669.445,0,0,Loft
+south3,117.5,669.804,0,0,Timber gate
+south3,122.5,670.37,0,0,Loft
+south3,127.5,670.256,0,0,Roof curb
+south3,132.5,677.629,0,0,Cloth rail
+south3,137.5,683.655,1,0,Slabs
+south3,142.5,657.797,0,0,Roof curb
+south3,147.5,641.631,0,0,Roof curb
+south3,152.5,642.192,0,0,Loft
+south3,157.5,645.199,0,0,Roof curb
+south3,162.5,660.252,1,0,Slabs
+south3,167.5,635.224,0,0,Roof curb
+south3,172.5,650.82,1,0,Stone grade
+south3,177.5,627.916,0,0,Earthen cap
+south3,182.5,606.708,0,1,Atrium24
+south3,187.5,607.761,0,1,Atrium24
+south3,192.5,605.951,0,0,Trimmed terrace
+south3,197.5,603.36,0,1,Common wall
+south3,202.5,623.122,1,0,Slabs
+south3,207.5,618.505,1,0,Slabs
+south3,212.5,613.925,1,0,Slabs
+south3,217.5,609.353,1,0,Slabs
+south3,222.5,604.819,1,0,Slabs
+south3,227.5,600.295,1,0,Slabs
+south3,232.5,595.747,1,0,Slabs
+south3,237.5,591.207,1,0,Slabs
+south3,242.5,586.6,1,0,Stone grade
+south3,247.5,582.188,1,0,Slabs
+south3,252.5,577.71,1,0,Slabs
+south3,257.5,573.206,1,0,Slabs
+south3,262.5,568.738,1,0,Earth grade
+south3,267.5,564.29,1,0,Earth grade
+south3,272.5,559.852,1,0,Earth grade
+south3,277.5,555.388,1,0,Earth grade
+south3,282.5,550.934,1,0,Earth grade
+south3,287.5,546.41,1,0,Earth grade
+south3,292.5,542.098,1,0,Earth grade
+south3,297.5,537.717,1,0,Earth grade
+south3,302.5,533.308,1,0,Earth grade
+south3,307.5,528.888,1,0,Slabs
+south3,312.5,524.545,1,0,Slabs
+south3,317.5,520.215,1,0,Slabs
+south3,322.5,515.856,1,0,Slabs
+south3,327.5,511.509,1,0,Slabs
+south3,332.5,507.138,1,0,Stone grade
+south3,337.5,502.902,1,0,Slabs
+south3,342.5,498.643,1,0,Slabs
+south3,347.5,494.353,1,0,Slabs
+south3,352.5,490.077,1,0,Slabs
+south3,357.5,485.865,1,0,Slabs
+south3,362.5,481.669,1,0,Slabs
+south3,367.5,477.442,1,0,Slabs
+south3,372.5,473.23,1,0,Slabs
+south3,377.5,469.014,1,0,Stone grade
+south3,382.5,464.91,1,0,Slabs
+south3,387.5,460.803,1,0,Slabs
+south3,392.5,456.663,1,0,Slabs
+south3,397.5,452.541,1,0,Slabs
+south3,402.5,433.334,0,1,Terrace floor
+south3,407.5,429.107,0,1,Terrace floor
+south3,412.5,419.359,0,1,Terrace8
+south3,417.5,421.91,0,1,Terrace floor
+south3,422.5,415.224,0,1,Terrace floor
+south3,427.5,413.258,0,1,Street wall
+south3,432.5,424.497,1,0,Slabs
+south3,437.5,406.423,0,1,Terrace floor
+south3,442.5,400.479,0,1,Terrace floor
+south3,447.5,412.785,1,0,Slabs
+south3,452.5,408.975,1,0,Slabs
+south3,457.5,405.127,1,0,Slabs
+south3,462.5,401.307,1,0,Slabs
+south3,467.5,397.526,1,0,Stone grade
+south3,472.5,393.818,1,0,Slabs
+south3,477.5,390.153,1,0,Slabs
+south3,482.5,386.449,1,0,Slabs
+south3,487.5,382.777,1,0,Slabs
+south3,492.5,379.209,1,0,Slabs
+south3,497.5,375.676,1,0,Slabs
+south3,502.5,372.105,1,0,Slabs
+south3,507.5,368.568,1,0,Slabs
+south3,512.5,365.096,1,0,Stone grade
+south3,517.5,361.68,1,0,Slabs
+south3,522.5,358.334,1,0,Slabs
+south3,527.5,355.271,1,0,Slabs
+south3,532.5,340.256,0,1,Edge brick
+south3,537.5,349.131,1,0,Slabs
+south3,542.5,332.813,0,1,Terrace floor
+south3,547.5,343.278,1,0,Slabs
+south3,552.5,340.389,1,0,Slabs
+south3,557.5,337.644,1,0,Slabs
+south3,562.5,334.867,1,0,Slabs
+south3,567.5,332.146,1,0,Slabs
+south3,572.5,329.579,1,0,Slabs
+south3,577.5,326.979,1,0,Slabs
+south3,582.5,324.44,1,0,Slabs
+south3,587.5,322.063,1,0,Slabs
+south3,592.5,319.653,1,0,Slabs
+south3,597.5,317.309,1,0,Slabs
+high2,2.5,212.576,0,1,Street wall
+high2,7.5,211.52,0,1,Street wall
+high2,12.5,210.523,0,1,Street wall
+high2,17.5,209.545,0,1,Street wall
+high2,22.5,208.607,0,1,Street wall
+high2,27.5,207.707,0,1,Street wall
+high2,32.5,213.078,0,1,Street wall
+high2,37.5,206.103,0,1,Street wall
+high2,42.5,205.37,0,1,Street wall
+high2,47.5,204.673,0,1,Street wall
+high2,52.5,204.032,0,1,Street wall
+high2,57.5,203.419,0,1,Street wall
+high2,62.5,202.948,0,1,Street wall
+high2,67.5,202.512,0,1,Street wall
+high2,72.5,202.109,0,1,Street wall
+high2,77.5,201.739,0,1,Street wall
+high2,82.5,201.402,0,1,Street wall
+high2,87.5,201.135,0,1,Street wall
+high2,92.5,200.985,0,1,Street wall
+high2,97.5,200.887,0,1,Street wall
+high2,102.5,200.798,0,1,Street wall
+high2,107.5,203.138,0,1,Reveals
+high2,112.5,200.807,0,1,Street wall
+high2,117.5,185.192,0,1,Common wall
+high2,122.5,185.413,0,1,Common wall
+high2,127.5,185.661,0,1,Common wall
+high2,132.5,185.935,0,1,Common wall
+high2,137.5,186.271,0,1,Common wall
+high2,142.5,186.632,0,1,Common wall
+high2,147.5,194.202,0,0,Watershed
+high2,152.5,187.423,0,1,Street wall
+high2,157.5,176.938,0,1,Common wall
+high2,162.5,177.227,0,1,Common wall
+high2,167.5,177.537,0,1,Common wall
+high2,172.5,177.887,0,1,Common wall
+high2,177.5,178.241,0,1,Common wall
+high2,182.5,178.616,0,1,Common wall
+high2,187.5,174.348,0,1,Atrium5
+high2,192.5,169.22,0,1,Atrium5
+high2,197.5,169.77,0,1,Atrium5
+high2,202.5,175.949,0,1,Terrace floor
+high2,207.5,173.643,0,1,Atrium21
+high2,212.5,175.181,0,1,Terrace floor
+high2,217.5,174.679,0,1,Terrace floor
+high2,222.5,171.854,0,1,Edge brick
+high2,227.5,172.849,0,1,Edge brick
+high2,232.5,173.848,0,1,Street wall
+high2,237.5,174.867,0,1,Street wall
+high2,242.5,175.922,0,1,Street wall
+high2,247.5,177.086,0,1,Street wall
+high2,252.5,178.351,0,1,Street wall
+high2,257.5,179.62,0,1,Street wall
+high2,262.5,180.911,0,1,Street wall
+high2,267.5,182.241,0,1,Street wall
+high2,272.5,183.591,0,1,Street wall
+high2,277.5,184.946,0,1,Street wall
+high2,282.5,189.48,0,1,Street wall
+high2,287.5,187.874,0,1,Street wall
+high2,292.5,189.425,0,1,Street wall
+high2,297.5,191.016,0,1,Street wall
+high2,302.5,186.12,0,1,Terrace8
+high2,307.5,185.486,0,1,Terrace8
+high2,312.5,187.005,0,1,Terrace8
+high2,317.5,185.112,0,0,Garden0
+high2,322.5,184.974,0,0,Garden0
+high2,327.5,185.818,0,0,Garden0
+high2,332.5,194.012,0,1,Terrace floor
+high2,337.5,198.477,0,1,Terrace15
+high2,342.5,198.199,0,1,Terrace15
+high2,347.5,199.681,0,1,Terrace15
+high2,352.5,184.744,0,1,Atrium22
+high2,357.5,184.688,0,1,Atrium22
+high2,362.5,201.407,0,1,Terrace floor
+high2,367.5,187.609,0,1,Terrace10
+high2,372.5,186.45,0,1,Terrace10
+high2,377.5,185.344,0,1,Terrace10
+high2,382.5,185.033,0,1,Terrace10
+high2,387.5,195.236,0,1,Terrace floor
+high2,392.5,205.31,0,1,Atrium22
+high2,397.5,198.611,0,1,Atrium4
+high2,402.5,199.067,0,1,Atrium4
+high2,407.5,198.911,0,1,Atrium4
+high2,412.5,197.959,0,1,Atrium4
+high2,417.5,209.77,0,1,Common wall
+high2,422.5,210.8,0,1,Edge return
+high2,427.5,209.56,0,1,Edge return
+high2,432.5,219.597,0,1,Street wall
+high2,437.5,216.817,0,1,Edge coping
+high2,442.5,213.143,0,1,Atrium11
+high2,447.5,211.854,0,1,Atrium11
+high2,452.5,210.605,0,1,Atrium11
+high2,457.5,211.137,0,1,Atrium11
+high2,462.5,219.217,0,1,Terrace floor
+high2,467.5,218.712,0,1,Common wall
+high2,472.5,217.527,0,1,Common wall
+high2,477.5,216.392,0,1,Common wall
+high2,482.5,207.859,0,0,Garden0
+high2,487.5,206.689,0,0,Garden0
+high2,492.5,206.719,0,0,Garden0
+high2,497.5,213.485,0,1,Terrace floor
+high2,502.5,213.726,0,1,Terrace floor
+high2,507.5,213.971,0,1,Terrace floor
+high2,512.5,213.164,0,1,Terrace10
+high2,517.5,213.102,0,1,Terrace10
+high2,522.5,213.397,0,1,Terrace10
+high2,527.5,212.607,0,1,Terrace10
+high2,532.5,213.01,0,1,Terrace floor
+high2,537.5,213.663,0,1,Common wall
+high2,542.5,215.154,0,1,Common wall
+high2,547.5,216.638,0,1,Common wall
+high2,552.5,218.128,0,1,Common wall
+high2,557.5,219.64,0,1,Common wall
+high2,562.5,226.575,0,1,Terrace floor
+high2,567.5,226.16,0,1,Terrace floor
+high2,572.5,225.515,0,1,Terrace floor
+high2,577.5,226.912,0,1,Common wall
+high2,582.5,227.712,0,1,Terrace floor
+high2,587.5,227.101,0,1,Terrace floor
+high2,592.5,222.06,0,0,Garden1
+high2,597.5,220.27,0,0,Garden1
+basin2,2.5,380.446,0,1,Common wall
+basin2,7.5,377.385,0,1,Common wall
+basin2,12.5,374.13,0,1,Common wall
+basin2,17.5,370.781,0,1,Common wall
+basin2,22.5,370.011,0,1,Common wall
+basin2,27.5,373.569,0,1,Common wall
+basin2,32.5,377.258,0,1,Common wall
+basin2,37.5,376.31,0,1,Common wall
+basin2,42.5,373.61,0,1,Common wall
+basin2,47.5,370.932,0,1,Common wall
+basin2,52.5,370.647,0,1,Street wall
+basin2,57.5,375.357,0,1,Street wall
+basin2,62.5,380.268,0,1,Street wall
+basin2,67.5,383.53,0,1,Street wall
+basin2,72.5,380.598,0,1,Street wall
+basin2,77.5,377.693,0,1,Street wall
+basin2,82.5,380.563,0,1,Common wall
+basin2,87.5,383.77,0,1,Common wall
+basin2,92.5,387.426,0,1,Common wall
+basin2,97.5,391.723,0,1,Common wall
+basin2,102.5,387.527,0,1,Terrace floor
+basin2,107.5,380.309,0,1,Terrace floor
+basin2,112.5,379.015,0,1,Street wall
+basin2,117.5,383.027,0,1,Street wall
+basin2,122.5,387.187,0,1,Street wall
+basin2,127.5,391.075,0,1,Street wall
+basin2,132.5,395.06,0,1,Street wall
+basin2,137.5,399.474,0,1,Street wall
+basin2,142.5,396.964,0,1,Street wall
+basin2,147.5,375.493,0,1,Terrace26
+basin2,152.5,373.39,0,1,Terrace26
+basin2,157.5,389.772,0,1,Street wall
+basin2,162.5,387.5,0,1,Street wall
+basin2,167.5,385.259,0,1,Street wall
+basin2,172.5,383.057,0,1,Street wall
+basin2,177.5,380.922,0,1,Street wall
+basin2,182.5,378.823,0,1,Street wall
+basin2,187.5,378.57,0,1,Reveals
+basin2,192.5,368.042,0,1,Terrace5
+basin2,197.5,366.065,0,1,Terrace5
+basin2,202.5,371.561,0,1,Street wall
+basin2,207.5,357.82,0,0,Garden3
+basin2,212.5,358.417,0,1,Terrace12
+basin2,217.5,366.017,0,1,Street wall
+basin2,222.5,364.258,0,1,Street wall
+basin2,227.5,347.622,0,1,Atrium15
+basin2,232.5,353.975,0,1,Atrium15
+basin2,237.5,359.161,0,1,Street wall
+basin2,242.5,354.315,0,1,Edge return
+basin2,247.5,347.64,0,1,Edge return
+basin2,252.5,337.879,0,1,Atrium4
+basin2,257.5,315.225,0,1,Terrace5
+basin2,262.5,315.368,0,1,Terrace5
+basin2,267.5,305.082,0,1,Edge brick
+basin2,272.5,303.715,0,1,Street wall
+basin2,277.5,302.369,0,1,Street wall
+basin2,282.5,301.046,0,1,Reveals
+basin2,287.5,302.204,0,1,Street wall
+basin2,292.5,298.551,0,1,Street wall
+basin2,297.5,280.368,0,1,Atrium25
+basin2,302.5,296.183,0,1,Street wall
+basin2,307.5,295.057,0,1,Street wall
+basin2,312.5,293.988,0,1,Street wall
+basin2,317.5,292.956,0,1,Street wall
+basin2,322.5,288.827,0,1,Edge return
+basin2,327.5,276.4,0,1,Terrace floor
+basin2,332.5,272.038,0,1,Common wall
+basin2,337.5,271.197,0,1,Common wall
+basin2,342.5,270.409,0,1,Common wall
+basin2,347.5,269.641,0,1,Common wall
+basin2,352.5,277.226,0,1,Common wall
+basin2,357.5,276.612,0,1,Common wall
+basin2,362.5,276.036,0,1,Common wall
+basin2,367.5,275.48,0,1,Common wall
+basin2,372.5,274.971,0,1,Common wall
+basin2,377.5,263.646,0,1,Terrace24
+basin2,382.5,264.006,0,1,Terrace24
+basin2,387.5,273.771,0,1,Common wall
+basin2,392.5,273.71,0,1,Common wall
+basin2,397.5,273.688,0,1,Common wall
+basin2,402.5,266.751,0,1,Atrium26
+basin2,407.5,272.773,0,1,Edge coping
+basin2,412.5,274.293,0,1,Common wall
+basin2,417.5,269.618,0,1,Terrace10
+basin2,422.5,271.864,0,1,Terrace10
+basin2,427.5,274.162,0,1,Terrace floor
+basin2,432.5,268.851,0,1,Common wall
+basin2,437.5,263.701,0,1,Street wall
+basin2,442.5,264.185,0,1,Street wall
+basin2,447.5,264.729,0,1,Street wall
+basin2,452.5,265.311,0,1,Street wall
+basin2,457.5,265.925,0,1,Street wall
+basin2,462.5,266.588,0,1,Street wall
+basin2,467.5,267.313,0,1,Street wall
+basin2,472.5,268.054,0,1,Street wall
+basin2,477.5,268.857,0,1,Street wall
+basin2,482.5,269.896,0,1,Edge brick
+basin2,487.5,270.491,0,1,Street wall
+basin2,492.5,266.5,0,0,Circuit top
+basin2,497.5,267.374,0,0,Circuit top
+basin2,502.5,267.765,0,0,Circuit capping
+basin2,507.5,270.619,0,0,Circuit
+basin2,512.5,273.382,0,0,Circuit
+basin2,517.5,276.202,0,0,Circuit
+basin2,522.5,279.127,0,0,Circuit
+basin2,527.5,282.21,0,0,Circuit
+basin2,532.5,285.354,0,0,Circuit
+basin2,537.5,288.587,0,0,Circuit
+basin2,542.5,291.937,0,0,Circuit
+basin2,547.5,294.752,0,0,Battered tower
+basin2,552.5,295.31,0,0,Battered tower
+basin2,557.5,297.469,0,0,Watershed
+basin2,562.5,297.283,0,0,Watershed
+basin2,567.5,298.081,0,0,Watershed
+basin2,572.5,298.653,0,0,Watershed
+basin2,577.5,299.792,0,0,Watershed
+basin2,582.5,300.974,0,0,Watershed
+basin2,587.5,302.242,0,0,Watershed
+basin2,592.5,304.369,0,0,Watershed
+basin2,597.5,306.952,0,0,Watershed

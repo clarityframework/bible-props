@@ -1,0 +1,32 @@
+part,anchor,count,min_offset_mm,max_offset_mm,clear
+hills,Atrium,1900,-0.004,0.004,0
+hills,Cypress,557,-0.038,0.03,0
+hills,Garden,501,-0.004,0.004,0
+hills,Olive,4293,-0.056,0.047,0
+hills,Terrace,1913,-0.004,0.004,0
+precinct,Courtyard visitor,432,-0.0,-0.0,0
+precinct,LongColumn,464,-0.0,-0.0,0
+precinct,Low,80,-0.0,-0.0,0
+precinct,Royal,82,-0.0,-0.0,0
+precinct,Scale_170,4,-1.648,-0.338,0
+courts,Scale_170,6,-5.415,-0.303,0
+ascent,Bread,13,-0.0,-0.0,0
+ascent,Date,13,-0.0,-0.0,0
+ascent,Fig,13,-0.0,-0.0,0
+ascent,Guest,44,-0.0,-0.0,0
+ascent,Jar,72,-5.001,-0.0,0
+ascent,Lime flask,13,-2.001,-1.999,0
+ascent,Onion,13,-0.0,-0.0,0
+ascent,Pomegranate,13,-0.0,-0.0,0
+court,Courtyard column,5,-2.0,-2.0,0
+court,Jar,6,-1.0,-1.0,0
+lane,Flint,371,-234.844,-10.354,0
+lane,Jar,51,-3.003,-0.999,0
+gate,Flint,1322,-52.315,-10.26,0
+gate,Jar,4,-1.0,-1.0,0
+gate,Passer,6,-3.922,-1.291,0
+camp,Flint,937,-49.126,-10.492,0
+camp,Jar,47,-2.001,-1.999,0
+camp,Shelter,41,-113.417,-0.0,0
+camp,Traveller,4,-0.0,-0.0,0
+camp,reserved,14,-0.0,-0.0,0

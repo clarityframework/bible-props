@@ -223,9 +223,10 @@ class Scene:
         materials = {}
         moving = []
         from bond import lookup, fit
-        joint=lookup()
+
+        joint = lookup()
         for name, k, v, f, places in self.items():
-            fit(v,joint.get((file,name,k)))
+            fit(v, joint.get((file, name, k)))
             if k not in materials:
                 pbr = dict(metallicFactor=0.0, roughnessFactor=0.86)
                 m = dict(name=NAMES[k], doubleSided=True, pbrMetallicRoughness=pbr)
@@ -245,7 +246,9 @@ class Scene:
                     m["emissiveFactor"] = [1.0, 0.43, 0.06]
                 materials[k] = push("materials", m)
             cols = np.round(np.column_stack([np.clip(v[:, 8:11], 0, 1), np.ones(len(v))]) * 255)
-            a = dict(POSITION=acc(gl(v[:, :3]), pos=True), NORMAL=acc(gl(v[:, 3:6])), COLOR_0=acc(cols, "B"))
+            a = dict(
+                POSITION=acc(gl(v[:, :3]), pos=True), NORMAL=acc(gl(v[:, 3:6])), COLOR_0=acc(cols, "B")
+            )
             if k < 4 or k == 17:
                 a["TEXCOORD_0"] = acc(v[:, 6:8])
                 # Accumulate surface derivatives per vertex and encode UV handedness.
@@ -265,7 +268,8 @@ class Scene:
                 a["TANGENT"] = acc(np.column_stack([gl(tang), np.where(sign < 0, -1, 1)]))
             idx = acc(f.ravel(), "H" if len(v) < 65536 else "I")
             mesh = push(
-                "meshes", dict(name=name, primitives=[dict(attributes=a, indices=idx, material=materials[k])])
+                "meshes",
+                dict(name=name, primitives=[dict(attributes=a, indices=idx, material=materials[k])]),
             )
             if (name, k) in self.targets:
                 prim = D["meshes"][mesh]["primitives"][0]

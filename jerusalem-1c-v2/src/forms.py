@@ -203,21 +203,23 @@ def column(s, label, height=12.5, r=0.70, rich=False, leaves=False):
         s.brick(label, [0, 0, h - 0.149], [r * 2.91, r * 2.91, 0.30], c, CUT)
         if leaves:
             # Two staggered rings, central rib and curled tips of acanthus.
-            for tier in (0,1):
-                w,t=np.meshgrid(lin(-1,1,12),lin(0,1,14))
+            for tier in (0, 1):
+                w, t = np.meshgrid(lin(-1, 1, 12), lin(0, 1, 14))
                 for j in range(8):
-                    a=(j+.5*tier)*pi/4
-                    u=V([cos(a),sin(a),0])
-                    v=np.cross(Z,u)
-                    start=h-1.19+.315*tier
-                    htt=.537+.038*tier
-                    lobe=.911+.113*sin(t*27+1)*sin(pi*t)
-                    ridge=.025*np.exp(-w*w*23)+.008*cos(w*11+3*t)
-                    reach=.166+.023*tier+.049*t+.157*t**3+ridge
-                    spread=w*(.023+.072*sin(pi*t)**.6)*lobe
-                    rise=start+htt*t-.137*t**8-.052*w*w+.017*sin(t*27)*abs(w)
-                    pts=reach[...,None]*u+spread[...,None]*v+rise[...,None]*Z
-                    s.grid(label,CUT,pts,w*.13,t*.54,stone*(.87+.13*t[...,None]))
+                    a = (j + 0.5 * tier) * pi / 4
+                    u = V([cos(a), sin(a), 0])
+                    v = np.cross(Z, u)
+                    start = h - 1.19 + 0.315 * tier
+                    htt = 0.537 + 0.038 * tier
+                    lobe = 0.911 + 0.113 * sin(t * 27 + 1) * sin(pi * t)
+                    ridge = 0.025 * np.exp(-w * w * 23) + 0.008 * cos(w * 11 + 3 * t)
+                    reach = 0.166 + 0.023 * tier + 0.049 * t + 0.157 * t**3 + ridge
+                    spread = w * (0.023 + 0.072 * sin(pi * t) ** 0.6) * lobe
+                    rise = start + htt * t - 0.137 * t**8 - 0.052 * w * w + 0.017 * sin(t * 27) * abs(w)
+                    pts = reach[..., None] * u + spread[..., None] * v + rise[..., None] * Z
+                    s.grid(label, CUT, pts, w * 0.13, t * 0.54, stone * (0.87 + 0.13 * t[..., None]))
+            # Keep subsequent placements aligned with the original 28 UV offsets.
+            s.r.random(2 * (28 - 16))
             return
         for tier in range(2):
             for j in range(12):

@@ -40,7 +40,12 @@ def make(kind, side, span):
     else:
         rough = kind == 1
         warp = (
-            0.012 * n(5) + 0.005 * n(10) + 0.002 * n(32) + 0.001 * n(75) + 0.0009 * n(256) + 0.00028 * n(side)
+            0.012 * n(5)
+            + 0.005 * n(10)
+            + 0.002 * n(32)
+            + 0.001 * n(75)
+            + 0.0009 * n(256)
+            + 0.00028 * n(side)
         )
         layer = n(5, 24, warp) + 0.67 * n(10, 50, warp) + 0.36 * n(18, 102, warp)
         cloud = (
@@ -52,7 +57,9 @@ def make(kind, side, span):
         flint = clamp((n(66, 116, warp) + 0.56 * speck + 0.58 * cloud - 1.65) * 1.6)
         dust = n(side)
         h = cloud * 0.86 + 0.4 * layer + 0.13 * speck + 0.085 * dust - 1.35 * pores - 0.57 * stain
-        tone = 1 + 0.045 * cloud + 0.043 * layer + 0.029 * speck + 0.025 * dust - 0.23 * pores - 0.092 * stain
+        tone = (
+            1 + 0.045 * cloud + 0.043 * layer + 0.029 * speck + 0.025 * dust - 0.23 * pores - 0.092 * stain
+        )
         rgb = (
             tone[..., None] * [202, 184, 155]
             - stain[..., None] * [8, 20, 29]
@@ -116,7 +123,12 @@ def make(kind, side, span):
                     a = 0.68 * a + 0.32 * base + r.normal(0, 0.39)
                     l = r.uniform(4, 18)
                     mark(
-                        x + l * 0.5 * cos(a), y + l * 0.5 * sin(a), a, l * 0.53, w * (1 - 0.8 * k / size), 2.4
+                        x + l * 0.5 * cos(a),
+                        y + l * 0.5 * sin(a),
+                        a,
+                        l * 0.53,
+                        w * (1 - 0.8 * k / size),
+                        2.4,
                     )
                     if w > 2 and r.random() < 0.065:
                         vein(x, y, a + r.choice([-1.0, 1.0]), int(r.integers(7, 22)), w * 0.51)

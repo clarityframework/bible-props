@@ -63,7 +63,7 @@ def small():
             s.lamp([edge - 0.179 * sign, py - 0.589, floor + 0.096])
             for z in (0.782, 1.71):
                 s.brick("Rail", [edge - 0.1 * sign, py, floor + z], [0.067, 1.291, 0.098], cedar, WOOD)
-            s.at("Jar", [edge - 0.283 * sign, py + 1.619, floor + 1.619*.104-.003], 1.21, 1.237)
+            s.at("Jar", [edge - 0.283 * sign, py + 1.619, floor + 1.619 * 0.104 - 0.003], 1.21, 1.237)
             if j % 3 != 0:
                 for m in range(2 + j % 3):
                     s.at(
@@ -143,7 +143,7 @@ def wealthy():
     s.pave([0, 0, 0], 24.0, 25.0, edge=1.08)
     for side in [-1, 1]:
         s.building("Long wing", [side * 9.251, 0.0, 0], 5.489, 15.0, 4.174, 1.18, True)
-        s.building("Flanking wing", [side * 6, -10, 0], 11.986, 4.99, 4.174, 0.941, True, 1)
+        s.building("Flanking wing", [side * 6, -10, 0], 11.986, 4.99, 4.174, 0.941, True, -1)
         for j in range(3):
             y = (j - 1) * 4.06
             s.brick("Wing door", [side * 6.487, y, 1.12], [0.099, 1.267, 2.24], cedar * 0.723, WOOD)
@@ -181,21 +181,28 @@ def wealthy():
         for i in range(24):
             s.brick(
                 "Border pattern",
-                [sign * 2.193, (i - 12) * 0.2 - 0.9, 0.013],
+                [sign * 2.193, (i - 12) * 0.2 - 0.9, 0.007],
                 [0.189, 0.192, 0.019],
                 red if i % 2 else dark,
             )
             s.brick(
                 "Border pattern",
-                [(i - 12) * 0.2, -0.909 + sign * 2.391, 0.013],
+                [(i - 12) * 0.2, -0.909 + sign * 2.391, 0.007],
                 [0.189, 0.191, 0.019],
                 marble if i % 2 else dark,
             )
         for i in range(3):
-            s.at("Jar", [sign * (3.221 + 0.447 * i), 6.904, 0.150], r.uniform(0, 6), r.uniform(0.931, 1.642))
+            s.at(
+                "Jar", [sign * (3.221 + 0.447 * i), 6.904, 0.150], r.uniform(0, 6), r.uniform(0.931, 1.642)
+            )
     for j in range(6):
         s.bar(
-            "Vine arbor", [3.211, -6.72 + j * 0.71, 2.87], [6.58, -6.72 + j * 0.71, 2.87], 0.052, cedar, WOOD
+            "Vine arbor",
+            [3.211, -6.72 + j * 0.71, 2.87],
+            [6.58, -6.72 + j * 0.71, 2.87],
+            0.052,
+            cedar,
+            WOOD,
         )
         for i in range(4):
             s.vine(V([3.62 + i * 0.811, -6.72 + j * 0.71, 2.88]), num=49)

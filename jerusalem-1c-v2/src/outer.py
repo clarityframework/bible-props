@@ -96,7 +96,9 @@ def walls(s, far=False):
     x = V(corners)
     for ix in ([0, 1, 2], [0, 2, 3]):
         pts = x[ix]
-        vs = np.column_stack([pts, np.tile(Z, (3, 1)), pts[:, :2] / SPAN[17], np.tile(stone * 0.827, (3, 1))])
+        vs = np.column_stack(
+            [pts, np.tile(Z, (3, 1)), pts[:, :2] / SPAN[17], np.tile(stone * 0.827, (3, 1))]
+        )
         s.add("Plateau", 17, (vs, np.array([[0, 1, 2]])))
     s.brick("Lower terrace", [0, -274, -21.25], [320, 46, 1], stone, SOIL if not far else FLAT)
     for x, n in portals:
@@ -151,8 +153,8 @@ def porticos(s, far=False):
         last = 33 if j == 3 else 14
         for y in [2.31, 13.57]:
             for x in np.linspace(first, w - last, int((w - first - last) / 5) + 1):
-                if j==2 and y>10:
-                    x=np.clip(x,first+2.41,w-last-2.41)
+                if j == 2 and y > 10:
+                    x = max(x, first + 2.41) if x < w - last - 0.01 else x + 2.41
                 s.at("LongColumn", p + x * u + y * v, a)
         center = p + u * (w + first - last) * 0.5
         for y in (2.31, 13.57):
@@ -204,7 +206,8 @@ def precinct():
     porticos(s)
     figure(s)
     for x, z, j in [(-42, -15.0, 0), (-37, -16.86, 10), (25, -15.0, 0), (-46.25, -17.79, 15)]:
-        s.at("Scale_170", [x, -255.43 - 0.675 * j, z], pi / 2)
+        s.at("Scale_170", [x, -255.43 - 0.675 * j, z - 0.002], pi / 2)
     from paving import pilgrims
+
     pilgrims(s)
     return s
