@@ -1,0 +1,49 @@
+{
+  "name": "candle",
+  "kind": "prop",
+  "ja": "ろうそくと燭台",
+  "words": [
+    "candle",
+    "火",
+    "灯",
+    "あかり"
+  ],
+  "module": "parts.py",
+  "call": "part('candle')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.2150000035762787,
+    0.18547990918159485,
+    0.3109999895095825
+  ],
+  "views": [
+    {
+      "eye": [
+        0.21504,
+        -0.64512,
+        0.430528
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.152
+      ],
+      "lens": 32.47285959488563,
+      "hour": "day",
+      "says": "ろうそくと燭台"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

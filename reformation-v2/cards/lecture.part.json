@@ -1,0 +1,72 @@
+{
+  "name": "lecture",
+  "kind": "place",
+  "ja": "講義室",
+  "words": [
+    "lecture",
+    "書物",
+    "ラテン語",
+    "講壇"
+  ],
+  "module": "parts.py",
+  "call": "part('lecture')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.682500123977661,
+    10.133000135421753,
+    4.181000009179115
+  ],
+  "views": [
+    {
+      "eye": [
+        2.694,
+        -3.83,
+        2.197
+      ],
+      "look": [
+        -0.3,
+        1,
+        1.214
+      ],
+      "lens": 25.23506930057405,
+      "hour": "day",
+      "says": "講義室"
+    },
+    {
+      "eye": [
+        1.221,
+        -1.533,
+        1.945
+      ],
+      "look": [
+        0.023,
+        2.583,
+        2.023
+      ],
+      "lens": 31.814892292372033,
+      "hour": "day",
+      "says": "講義の板"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      0,
+      -1.444,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

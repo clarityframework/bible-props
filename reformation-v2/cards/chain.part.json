@@ -1,0 +1,51 @@
+{
+  "name": "chain",
+  "kind": "prop",
+  "ja": "鎖付きの大判本",
+  "words": [
+    "chain",
+    "book",
+    "bible",
+    "読書",
+    "鎖",
+    "本"
+  ],
+  "module": "parts.py",
+  "call": "part('chain')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.9954429864883423,
+    0.4059999883174896,
+    0.11687363412056584
+  ],
+  "views": [
+    {
+      "eye": [
+        0.33370999999999995,
+        -0.476993,
+        0.301021
+      ],
+      "look": [
+        0.119,
+        0.0,
+        0.048
+      ],
+      "lens": 29.957030682309323,
+      "hour": "day",
+      "says": "鎖付きの大判本"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

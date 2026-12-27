@@ -1,0 +1,66 @@
+{
+  "name": "cell",
+  "kind": "place",
+  "ja": "小部屋",
+  "words": [
+    "cell",
+    "書斎",
+    "机",
+    "開いた本",
+    "desk"
+  ],
+  "module": "parts.py",
+  "call": "part('cell')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    4.294500112533569,
+    10.133000135421753,
+    3.450999990105629
+  ],
+  "views": [
+    {
+      "eye": [
+        1.38,
+        -2.153,
+        1.603
+      ],
+      "look": [
+        -1.063,
+        0.601,
+        0.854
+      ],
+      "lens": 22.228148817630927,
+      "hour": "day",
+      "says": "小部屋"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      0,
+      -0.81,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "seat": [
+    [
+      -1.174,
+      0.038,
+      0.456,
+      90
+    ]
+  ],
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

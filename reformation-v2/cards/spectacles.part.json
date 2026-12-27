@@ -1,0 +1,49 @@
+{
+  "name": "spectacles",
+  "kind": "prop",
+  "ja": "鋲留めの眼鏡",
+  "words": [
+    "spectacles",
+    "眼鏡",
+    "めがね",
+    "読む"
+  ],
+  "module": "parts.py",
+  "call": "part('spectacles')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.12060000002384186,
+    0.07808240316808224,
+    0.008959999773651361
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.00816,
+        -0.09036000000000001,
+        0.17132800000000004
+      ],
+      "look": [
+        0.031,
+        0,
+        0.004
+      ],
+      "lens": 32.47285959488563,
+      "hour": "day",
+      "says": "鋲留めの眼鏡"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

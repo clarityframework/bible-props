@@ -1,0 +1,57 @@
+{
+  "name": "steps",
+  "kind": "place",
+  "ja": "石段と掲示した戸",
+  "words": [
+    "steps",
+    "door",
+    "掲示",
+    "階段"
+  ],
+  "module": "parts.py",
+  "call": "part('steps')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    26.91699981689453,
+    11.000000238418579,
+    10.385999530553818
+  ],
+  "views": [
+    {
+      "eye": [
+        -3.35,
+        -11.52,
+        2.593
+      ],
+      "look": [
+        0.054,
+        0,
+        3.176
+      ],
+      "lens": 27.19503348506822,
+      "hour": "day",
+      "says": "石段と掲示した戸"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      0,
+      -4.163,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "light": {
+    "sun": [
+      0.974,
+      -0.41,
+      0.456
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

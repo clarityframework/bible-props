@@ -1,0 +1,50 @@
+{
+  "name": "press",
+  "kind": "prop",
+  "ja": "木製印刷機",
+  "words": [
+    "press",
+    "impression",
+    "印刷",
+    "版台",
+    "ねじ"
+  ],
+  "module": "parts.py",
+  "call": "part('press')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    1.816819429397583,
+    2.0389999663829803,
+    2.550499952340033
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.73,
+        -2.96,
+        1.51
+      ],
+      "look": [
+        0,
+        -0.345,
+        1.211
+      ],
+      "lens": 20.706631329978173,
+      "hour": "day",
+      "says": "木製印刷機"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

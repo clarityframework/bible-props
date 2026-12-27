@@ -1,0 +1,65 @@
+{
+  "name": "supper",
+  "kind": "place",
+  "ja": "商家の食卓",
+  "words": [
+    "supper",
+    "room",
+    "食卓",
+    "パン"
+  ],
+  "module": "parts.py",
+  "call": "part('supper')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.682500123977661,
+    10.133000135421753,
+    4.181000009179115
+  ],
+  "views": [
+    {
+      "eye": [
+        2.631,
+        -2.93,
+        1.53
+      ],
+      "look": [
+        0,
+        0.43,
+        0.858
+      ],
+      "lens": 22.228148817630927,
+      "hour": "day",
+      "says": "商家の食卓"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      1.87,
+      -1.87,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "seat": [
+    [
+      0,
+      -0.986,
+      0.456,
+      90
+    ]
+  ],
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

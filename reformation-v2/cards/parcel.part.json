@@ -1,0 +1,50 @@
+{
+  "name": "parcel",
+  "kind": "prop",
+  "ja": "麻ひもの荷",
+  "words": [
+    "bale",
+    "parcel",
+    "麻布",
+    "荷ひも",
+    "結び目"
+  ],
+  "module": "parts.py",
+  "call": "part('parcel')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.6522897779941559,
+    0.4265391081571579,
+    0.2950121760368347
+  ],
+  "views": [
+    {
+      "eye": [
+        0.482,
+        -0.855,
+        0.643
+      ],
+      "look": [
+        0,
+        0,
+        0.137
+      ],
+      "lens": 42.40534258482755,
+      "hour": "day",
+      "says": "麻ひもの荷"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

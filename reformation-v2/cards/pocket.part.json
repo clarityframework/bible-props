@@ -1,0 +1,50 @@
+{
+  "name": "pocket",
+  "kind": "prop",
+  "ja": "携帯本",
+  "words": [
+    "pocket",
+    "bible",
+    "小さい本",
+    "革",
+    "紙"
+  ],
+  "module": "parts.py",
+  "call": "part('pocket')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.1538354977965355,
+    0.20999999344348907,
+    0.06244700029492378
+  ],
+  "views": [
+    {
+      "eye": [
+        0.158,
+        -0.331,
+        0.177
+      ],
+      "look": [
+        0.003,
+        -0.013,
+        0.03
+      ],
+      "lens": 35.326989099092714,
+      "hour": "day",
+      "says": "携帯本"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

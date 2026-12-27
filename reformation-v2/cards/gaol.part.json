@@ -1,0 +1,57 @@
+{
+  "name": "gaol",
+  "kind": "place",
+  "ja": "石の牢",
+  "words": [
+    "gaol",
+    "prison",
+    "牢",
+    "屋内"
+  ],
+  "module": "parts.py",
+  "call": "part('gaol')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    4.494999885559082,
+    5.9802000522613525,
+    3.450999990105629
+  ],
+  "views": [
+    {
+      "eye": [
+        1.58,
+        -2.12,
+        1.436
+      ],
+      "look": [
+        1.04,
+        0.51,
+        0.504
+      ],
+      "lens": 19.643553019246884,
+      "hour": "day",
+      "says": "石の牢"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      0.016,
+      -0.488,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

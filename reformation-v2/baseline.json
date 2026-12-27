@@ -1,0 +1,1595 @@
+{
+ "models": {
+  "candle": {
+   "nodes": 6,
+   "tris": 2766,
+   "dims": [
+    0.215,
+    0.18548,
+    0.311
+   ],
+   "file": "465a17693fce7835c764d9363982f67d58fbabdd7796cf0c324408b1f16a84ed",
+   "shapes": {
+    "base": [
+     "f8845eff000153629035ea906f1cd55058ae15d92e6c063402b117e48263307d"
+    ],
+    "loop": [
+     "0515fffed246b84ae38706b36e676c9611ada582e605959b9d52347c7ea5cfd9"
+    ],
+    "wax": [
+     "62d1d713cc937c740f8833080bcfcb83da966fbd2185742ec259cfb13e6a085e"
+    ],
+    "drip": [
+     "723ab5c28f8feda921a15e8d7243b6cb69eec8b0c142e53425ee3de98e02f85c"
+    ],
+    "wick": [
+     "4bb5275a9e602344206cb1c1da9f68e0be4fbc00ec15fb48b511d67ec745682d"
+    ],
+    "light": [
+     "79f21545354784fefafed384ccb35d10b9e415e5183838281470429a47778042"
+    ]
+   }
+  },
+  "cell": {
+   "nodes": 42,
+   "tris": 18698,
+   "dims": [
+    4.2945,
+    10.133,
+    3.451
+   ],
+   "file": "6ed9eecda1bd790d2d4bebe1a0fb957fa26de034c161a7f461fb90606650dc52",
+   "shapes": {
+    "peg": [
+     "cfbb660f33366915946210b5008dd806464c9e163cd7214949445f3b72ced0d3"
+    ],
+    "knocker": [
+     "f9dc659d3f265842e2774c4f67c52cb66c7e79bbd7ff94689a91956f69dd227f"
+    ],
+    "mattress": [
+     "e132031eba75fb5ed5cbcef1e9705e4298fbfbc52188182c78a42928842a3814"
+    ],
+    "blanket": [
+     "cd2335472cbd3383a93b6c81c400e9282908a80effe82dee131e1a5765c8c2a7"
+    ],
+    "leg": [
+     "dcc197d429d94ac05919e62205dd8760272011167ef83a12356d50c635f7d044"
+    ],
+    "text": [
+     "5a4a0c8fee743e2229ab91e941a6a89de362f07ab813865c6b146748437232e0",
+     "9bdb6150d69676014e00583e54df72d3709c0352e2914bed5f6706042fe5bd40"
+    ],
+    "edge": [
+     "40be9f5c266003324009676553dea03099ea23cae484da8edc8ce982b42eae59"
+    ],
+    "base": [
+     "549ff9ad5f020d744b7f1527fa83a0bc19b20b54a130e79585d213180287e5ad"
+    ],
+    "loop": [
+     "b6e19053a03077067b385d9b4cfaa36a1aff23c81515de98d7c1236d269189ed"
+    ],
+    "wax": [
+     "05864d95101cce0379b05887039993bfab89ddeae6304c5abd17f8097a46c135"
+    ],
+    "drip": [
+     "8e027597e343cdac806defa9ceb3a1078a021d65c032411b46f008288900c676"
+    ],
+    "wick": [
+     "599cede10f98e46ebc1715fb6e73237297f08bb0a1fe4ab3fff4c50931ec01ff"
+    ],
+    "light": [
+     "958e99fb030390d1e7cedbf8c0290840b985f1ee0f45e2f7656ad52c1edfd880"
+    ],
+    "pillow": [
+     "ebdd74f7aa7b76a8982117866c435fa8bb50cc80a63baf951063c3a51e51cd53"
+    ],
+    "planks": [
+     "224e5396bda15494d3215fc575d700c6f91a5d7c02799fa16348e45ef091dc4b"
+    ],
+    "floor": [
+     "95a08f0e6572eaee91274517eff023f262d64f9234f53fa30be95edad7e099a9"
+    ],
+    "lime": [
+     "db32654ff278fd80a1590c7366ad2fed957a7f23c4a2f594f6514c6cb6f9a57d"
+    ],
+    "tie": [
+     "7c3c18c4f5c3f492f57bf3dba0cb797bc5d57952373e95a2f7967c15658e2594"
+    ],
+    "stud": [
+     "fa8c9270c55d7b426268fe2abbb318cccdb04b7a601dc3e3b23571886ea53c91"
+    ],
+    "window-wall": [
+     "78e717c2c80d9dc6f6b0f17a77335697311400e80a72d2cf47fd2203201a52a8"
+    ],
+    "spandrel": [
+     "889af3d551aacf08f5b8ac008a50b03427f08db34be3047a4c2e92db6be892d2"
+    ],
+    "jamb": [
+     "d93fc61ba5eea6867522f57b51879515c1ca7b47c66340b5bf3cb714109f5ead"
+    ],
+    "sill": [
+     "0febd76302c35dfd49ea87db0084e2a4bfd125b52b42b648b18f290ae361663a"
+    ],
+    "mullion": [
+     "b79d7f7a61a8b8c6ae280a3a32ab666aaea06c6231288ae8bc90e1bda15b4552"
+    ],
+    "transom": [
+     "fc2a91aafde3942732f5d513b25877a1e0728e8419a3a4ae05d66d067ea13557"
+    ],
+    "lead": [
+     "0399efded8810b8b086551b74922280d07a498539b61ac387eb514bb28321207"
+    ],
+    "beam": [
+     "edbef846d0385dcc276309c0e30bb5603b416b313942ee8616adc5629fd55b29"
+    ],
+    "ceiling": [
+     "3b6edf01cbabd6d6670908ed9bd7fa6556ca98118f1252d299124b28008edffa"
+    ],
+    "knee": [
+     "1270d1c1d3d21caca44f4d7848e662891850fac83072a04e1ad3b31d53314616"
+    ],
+    "skirting": [
+     "a5889dc583221649bf4d4af3f00d21448131c394336df7fb89484ba4cbeb2511"
+    ],
+    "door": [
+     "2fb0b30ce290003fa62b078715a4d4e46f1a9d1bcd70fc3d56ddc2b88c86355d"
+    ],
+    "frame": [
+     "ac94f62e382a0a9a7d0f7b6461cf623082a1758d2fc040390d1bf060da8bda80"
+    ],
+    "hinge": [
+     "98ffa5dd0dcf7f9d223c45a4fe40e1677bc932a16208607dada0d928abd312f4"
+    ],
+    "cot": [
+     "d4e2b0abb487a8503e915405dcca34e8f721a7f8c5adfaff13d65cb5e989ea1f"
+    ],
+    "board": [
+     "4f329d838cec9b6b7f9946bab78889485060d96c40be38e549dcefb15439494e"
+    ],
+    "rail": [
+     "8675bb9830d924a075230c177ef2921d42b50e82f1e3b441f8398bc583ad6016"
+    ],
+    "binding": [
+     "6e068b7d6874dba3ff9e39779c8e72c304ac3cf2bbf1457a6678a814cf0ed641"
+    ],
+    "leaves": [
+     "95d802fa1ac2d43462037ef9d0888bbf5762f2c33d0f901428a17e875f8107d5"
+    ],
+    "back": [
+     "baf0bbc5242a70a08c72ade6f4984e020e96e3ca4a33547532e6d476b4d2ed8d"
+    ],
+    "cross": [
+     "21331e3a8e2720d3ac21131928f399e12cf1e6c2399d5bc3630055ebdcadf007"
+    ],
+    "stool": [
+     "1d94eca44b2d13effc16531461e716c30300c521842ab8f2e6b58be083e859bc"
+    ]
+   }
+  },
+  "chain": {
+   "nodes": 14,
+   "tris": 5998,
+   "dims": [
+    0.996292,
+    0.406,
+    0.119766
+   ],
+   "file": "3edad747da199c200e4f9ec4140feed4df6201754993c355e8a9606cc018c200",
+   "shapes": {
+    "raised-bands": [
+     "9e1290e6f8ed1922f09c832d57aa2936b750061c6a34ad2eef8088b621c732d1"
+    ],
+    "boss": [
+     "6c696991379961896ff1a96296d0accf2bfbd43a81c5e33d5b766f91e9a8a664"
+    ],
+    "front-leaf": [
+     "bc644fccea0190a079e2e0810f0f83862343400940cf35b51dfac1ce8fda631b"
+    ],
+    "ring": [
+     "0ece4cb36c7aaf3b120869e92c49500225e8310f9d3b93f3298576a4a84253a4"
+    ],
+    "chain": [
+     "16f9cb4f32d87503fcc0546e67d5ee943d17e770b1760e9f295863ca5c232203"
+    ],
+    "terminal": [
+     "d943516834cd7be9c1a9e9ae621b7803852e17217c03a497e9c6cbdd5ace40b2"
+    ],
+    "binding": [
+     "8e676b3a7b2211cf5444cc1b33df15c323012acb8a1f5ec815df0ff2774eb039"
+    ],
+    "leaves": [
+     "0e2a3b4274d2f2e23759af65cd06d9ae19fd7f05264d8afc174803494f877571"
+    ],
+    "spine": [
+     "f02e3e143229f1552822bcebdb036bc45db049a7775a76aebce07aceeb6d14db"
+    ],
+    "fillet": [
+     "41656f2834b8fb4af585613440095fec1ccf69a0bb0f7ea6e38a3ff31849dedb"
+    ],
+    "foil": [
+     "84ce2f97775d32cdcf3aea38c41c76aca6d1522ffc81cef2c645d2d9741383b2",
+     "8c5df096845a2a0c870e72792200715c51ec4aa807215cabff8aef35f5b9f7c1"
+    ],
+    "fore-edge": [
+     "015e3251fafff03dd218faf239b62180644d2a0eec90d5812ce2123f001770a9"
+    ],
+    "anchor": [
+     "d2575cec5125fdf08cfe1ee1ebc4ce0a499b0da9e8d8ce68b25ace0326663fb5"
+    ]
+   }
+  },
+  "desk": {
+   "nodes": 2,
+   "tris": 312,
+   "dims": [
+    4.0,
+    3.7736,
+    2.044
+   ],
+   "file": "7bc16cb13f9ca997c255478a2dba90227845eb6716f2e443acb2d15785047eec",
+   "shapes": {
+    "writing-surface": [
+     "68f9f349ac1d885b7867e671f5e31d3b15a5381ba4be44a8dff02135c55ef8ba"
+    ],
+    "wall": [
+     "417d51de11e90437704426936e29a7bd7ac8832495e9a3cc37a28f61210c7c7b"
+    ]
+   }
+  },
+  "gaol": {
+   "nodes": 21,
+   "tris": 16944,
+   "dims": [
+    4.495,
+    5.9802,
+    3.451
+   ],
+   "file": "2d65667f7fc9a8096c5a1ce69572607a34479723f558c650b195a6c6e7548aae",
+   "shapes": {
+    "bar": [
+     "c9661f31af7a11fff66416c6da36858c95071ebdceaf6d6b809cd27897901813"
+    ],
+    "mattress": [
+     "d5bbd91f8851e58b4e5cc2a1c6303c9088e7b0fee372eff324adde7bbed4a41b"
+    ],
+    "blanket": [
+     "cd2335472cbd3383a93b6c81c400e9282908a80effe82dee131e1a5765c8c2a7"
+    ],
+    "ring": [
+     "57a6e735e13154be77f41ec36e6d509d6d1790b68c03964e9be8282a9eddeada"
+    ],
+    "links": [
+     "f8f79410263bd671db85dfa997b0331d35f4ef4bb6bb59a58da31d106287e211"
+    ],
+    "bowl": [
+     "2989eb3f864ea82ce13450be9b464937ae57f4b7363aaa94b5848722f676491a"
+    ],
+    "flags": [
+     "7d0faa1b9a0f57a52ec5547fbf4e0e2323d164dd046710db7e99452c50201c77"
+    ],
+    "floor": [
+     "95a08f0e6572eaee91274517eff023f262d64f9234f53fa30be95edad7e099a9"
+    ],
+    "block": [
+     "97c56ef3626cdf435ddafe498a63a56b6f6cfacc12fe84d4dc9749a791396a3f"
+    ],
+    "mortar": [
+     "827cbbfb0f75b798b3eeb627ff3901283fdb72d30bb0eb9aaa60fdd8666bb616"
+    ],
+    "window-wall": [
+     "78e717c2c80d9dc6f6b0f17a77335697311400e80a72d2cf47fd2203201a52a8"
+    ],
+    "spandrel": [
+     "8df9a03e7118b6f9d8de797a97d8310a8a814d89a5f33f30df6e1f762ff25a2f"
+    ],
+    "jamb": [
+     "5c07b4bbfd63f3c5092979fdb426e0ec64d5721503fcfcfa4606844da7d0fbd1"
+    ],
+    "sill": [
+     "617db862c24249f784e22409ecc0f20eb052db168e009537c18377289466bef9"
+    ],
+    "grille": [
+     "7669282c36504f8a29b4b6a3d97c3963542e2821c8f8da9182cfc299a9524749"
+    ],
+    "beam": [
+     "edbef846d0385dcc276309c0e30bb5603b416b313942ee8616adc5629fd55b29"
+    ],
+    "ceiling": [
+     "3b6edf01cbabd6d6670908ed9bd7fa6556ca98118f1252d299124b28008edffa"
+    ],
+    "door": [
+     "d9514ac167365e8069106dcc75c8f7815c5dcc16cd87cd3c1839f42f4cedaeb5"
+    ],
+    "bars": [
+     "419d8a63fbee8a829f43b0345c2aa1ab7015946873c3efc27edb8154ae879f15"
+    ],
+    "cot": [
+     "d4e2b0abb487a8503e915405dcca34e8f721a7f8c5adfaff13d65cb5e989ea1f"
+    ],
+    "straw": [
+     "9b6cb825002b4888b489b7d885f9f6d5469a0382aebe7cc95d916bd8948a5a95"
+    ]
+   }
+  },
+  "glass": {
+   "nodes": 5,
+   "tris": 3140,
+   "dims": [
+    0.1924,
+    0.1924,
+    0.276
+   ],
+   "file": "f688016a5503071f458f8e7133578addc8930872cab20a63cd714ea81d5781b9",
+   "shapes": {
+    "disc": [
+     "558654c41af6565034b773a7fba7c1bb966e8dddebc31bccf1daa10ac535de1b"
+    ],
+    "inlay": [
+     "787ff56af74e583ddad993424a99418055b4dbc3c059299b2e2677013e9ad74b"
+    ],
+    "post": [
+     "b07e538070a405aa18aa26c8b4f8883c591527866f7e1cf01c07873b7d2f1eac"
+    ],
+    "bulb": [
+     "46150ffe2088fb62ada36eed43741a1743abec651691e0eb7dc806e8f343048b"
+    ],
+    "sand": [
+     "e2635cf215042ecffb66e57bcd9a0c8e812d6e194451174980c300057f29013d"
+    ]
+   }
+  },
+  "lecture": {
+   "nodes": 49,
+   "tris": 30252,
+   "dims": [
+    6.6825,
+    10.133,
+    4.181
+   ],
+   "file": "1fef62483d5ff23bcc4d0732318096f3e309ade6aa4100de2371adea2b8c18b7",
+   "shapes": {
+    "peg": [
+     "85276a1bcc22031007409ddba7335150bb0b488a4cd80515b11747c6b607a7c7"
+    ],
+    "knocker": [
+     "ab3389de435ebaa4add83fab0ec8c48aa3b36738dfa8e93e7abd08ef38a55125"
+    ],
+    "text": [
+     "0e2582581d1c407cb356471d4007686fbb10fb0f342b952c1cf8de2eb19e6b1b",
+     "e5b20899ff016d6921219cac1e7be22acd32c087e92b247839567281cd9f1cef"
+    ],
+    "edge": [
+     "11c9ac3b30eb100fea550aaf8ec0d816207a562993b31da584ca3a6354217ab5"
+    ],
+    "disc": [
+     "728dfc6068f322355e142149a6c4e38983641e6ff2b51208d46dd6c1538216d4"
+    ],
+    "inlay": [
+     "fb68068e9c25a06415e8c7d13d4d1ca8edf13e26cbfe50c58370a97ce9204dff"
+    ],
+    "post": [
+     "ddddc7d25199b105d518d406a449d687f0dd32bbd4ecb4885d73cae0c12b8078"
+    ],
+    "bulb": [
+     "f4ac954ee1ca3cfd26050d2b48ff6f3a632e63714bbb34ad328fd0712202e428"
+    ],
+    "sand": [
+     "be95be98dc25eb3740311725e9ff813ee7f444870db0497b56396a684d19f91c"
+    ],
+    "leg": [
+     "b2eac4ae33101d41d66616c33235e9011966018115482f058e2c4ba8bdfbbb2a"
+    ],
+    "raised-bands": [
+     "8f5422d8ff8136a0bdf3da3135e2d1a0545146dc35793ec339f60293a7a485b8"
+    ],
+    "boss": [
+     "eee66a2f349df22a79bfa01f90f829accc844b4da8ffd71a64c1dd871a2caf5a"
+    ],
+    "binding": [
+     "3c378ddd7c0c7f6f6929e8eeb7c5d172b30652a4f9e9fd8e55bd99942d84495c"
+    ],
+    "leaves": [
+     "31bd9b59ae0782ecc14a2869eb7b0609ccee0e1a4dbbf220cb5310f0de0e48ed"
+    ],
+    "spine": [
+     "4dc0c1e227677da4bd2d07908da9f08b66ef24be7c68a712147f163cd253226c"
+    ],
+    "fillet": [
+     "8099054d6ebb59ff323cea1a31d8ddfbc2dfb0d539d189990a601a40d194ee41"
+    ],
+    "foil": [
+     "366181e18e54b38c2eb55c1b932a89288a6f307e34ea7e5f1798817b2406c060",
+     "aea796f3bb18e37359d16541859ea601fe212cb7172fb7578629f51ce292e841"
+    ],
+    "fore-edge": [
+     "1b1b40b647f69b374b8e1ca25fcdacfa79d612eae05df60394abb5f67be9de5f"
+    ],
+    "orbits": [
+     "e78deb4d223a659a9da600ada9fd5880547ac965883c9c778731959ba9e85c9e"
+    ],
+    "orbs": [
+     "934d0e2d636c2c21f66611a5704901e8ed8740e4eb56a783defd0678dc1a5647"
+    ],
+    "planks": [
+     "839a9e79025bddfc6473db17bf58a15bf0acf88c1e5ee6398ec063926a90d3a9"
+    ],
+    "floor": [
+     "ff93bc184f01d682133d1cb73679984eea7f460704f6f84cd643bb485d3bac2b"
+    ],
+    "lime": [
+     "3b520875a386a33eb89f15000676332e24d9bc6786e409fa013da24246a22865"
+    ],
+    "tie": [
+     "26cbf12d2c0b1a304041614d100d0a9ef1f68463b615ae53d7df48c6e2c62c8f"
+    ],
+    "stud": [
+     "c65bcd689d09f54804bda71de038c8cd5e46929945352fb2c859e23c677978c9"
+    ],
+    "panelling": [
+     "56145938ad7062a393fbeb263f019214205b70dea635b2346a0dfcd3d1a9933d"
+    ],
+    "window-wall": [
+     "d1bb15bbb2559f801c1e28db7fff36db892b869f74c11d61270c0dd365a28ed1"
+    ],
+    "spandrel": [
+     "5b37fb48f170cf1f6e51c4945fb1dd51d59d0c4f62047b5a6a7c26c0155bbc49"
+    ],
+    "jamb": [
+     "99b3e7d6dc9a1be7864bafb761aa0a4c4b15a14f6f3418e41013e2f9bd335941"
+    ],
+    "sill": [
+     "d9e1bbcc104547eb755025d8a5e017cd3dcf76c4acc790e638c29f83c4c00355"
+    ],
+    "mullion": [
+     "d8fc06b49223cc16fc82b484bd071b43bd681a69ce670f0952c0cd8f7fa48e4d"
+    ],
+    "transom": [
+     "a3102ea9e2f19caaffb22e840e944dd4f59db42d0e94530a8a5c4623a9a57253"
+    ],
+    "lead": [
+     "9465ddd0dba3e1d35fff0b3922535673797612aeb2d3bb46255a55767e161f20"
+    ],
+    "beam": [
+     "bf352b3eff53c567d5e70bdec474e6466385fc60d3e4115f35fa732b6b2c12f5"
+    ],
+    "ceiling": [
+     "3105cc9a46d7025e1113d4ce5b60362104e0573e76af95f8ba7b048db4302a1f"
+    ],
+    "knee": [
+     "e4bc9f20635c4ee0b3ab5239871f30521dfdc03d3b87ca20599b27c697ce778a"
+    ],
+    "skirting": [
+     "99e831a517d1bba328970512bae1ba8c63466c7c9f1dbe7d90899b55925b95f3"
+    ],
+    "door": [
+     "974a17e6ab4e5ee22d01d272c920fe8708fe71cf46ccc534aff21c12db182b6d"
+    ],
+    "frame": [
+     "aafa53d8e35332deaf0f09e56e8dd5020b43781f96d03e934a903741e72b317c"
+    ],
+    "hinge": [
+     "5352df899cd5996650f49fd4523f44f8d7b1a0a7274cad487d2f28bacd11a864"
+    ],
+    "stage": [
+     "1b4671a56892637a8b067fe54237a9e26fa6f3759e0c360c688eee0f610f5d34"
+    ],
+    "lectern": [
+     "e2b2a164cd02dba517785ba47c3cfcaf0bbe8ce78a76926e2391858b99c639e6"
+    ],
+    "panels": [
+     "548edf0e7e37000fa2aa461dac4921721697c2ef2639696dca0c93018999be2f"
+    ],
+    "ledge": [
+     "980f2f1c31da4068ecc4eb9ef33b2ad6c55d91c75849a7bf5728f5acc5d6a3b3"
+    ],
+    "board": [
+     "59c986f1020b26ba586414af76ed4d9bf66091b55ce33e4e946610163a41f817"
+    ],
+    "rail": [
+     "1cd639e8b1113e113d57e29b0f662c29766ab93b6846848f43f51b16d0d02d15"
+    ],
+    "back-board": [
+     "20535e8256ea3d263fedcb611dfcd0163fe47f753866ef7fcac4723281d0cb44"
+    ]
+   }
+  },
+  "letter": {
+   "nodes": 5,
+   "tris": 912,
+   "dims": [
+    0.213068,
+    0.143096,
+    0.011975
+   ],
+   "file": "015c9b6bd85e29cae5e583c7563005e0b3b1d7d20f771b7b7336b274d3eaa3e7",
+   "shapes": {
+    "wax": [
+     "a0964fbf16bb6c0d109cf0bbfba2955a609fbf90a5c2642556078402f6ad89d4"
+    ],
+    "stamp": [
+     "9cf6af768ee89196f39a92f8a8cd999b4d1f25e2a47a2741b21c64d5bad59f8e"
+    ],
+    "fold": [
+     "a1716550e50dbbd82f401c243e6c4ee2109080ce31cc673ff747bae78339cf09"
+    ],
+    "crease": [
+     "1c3811b7900073e5bb37cda4b60bbc3a7f3baada596aea4ec0b08e5e5150b49e"
+    ],
+    "cord": [
+     "ef6c3bdc64c72d9fe127e903279b9eb57c7e527d326f1a91bf4d844c3b46ed0c"
+    ]
+   }
+  },
+  "market": {
+   "nodes": 32,
+   "tris": 62108,
+   "dims": [
+    28.855979,
+    17.476037,
+    11.900363
+   ],
+   "file": "0c04f1ba486efa22c27c05a8d2ee0a7005c53dffd8cb02e76b91b017c1dd3fa8",
+   "shapes": {
+    "knob": [
+     "912601b1b15aaf94d609d874333f45017359787b88e65372614b99630167dd6e"
+    ],
+    "facade": [
+     "c7381c51c92488a790b632e8c2a24fb8ccbd52b7e29f916765757e163341603e",
+     "e8ba0ad32bc3e649b4ad1729e80c3a95b8b62128ad4282ccac6d486e03830815",
+     "fd6df9385e6753402a944254af3c0d3910df0e59fce4d4a713c856f24e2df19d"
+    ],
+    "diagonals": [
+     "7f3151a279fbf3bc7be3236c0044adcd565df8071f66aa76010b6060704db018"
+    ],
+    "fascia": [
+     "40ee9c83de921cee61bee4226641de6c0cb2397755391b2d0dc1f079eba9c5b7"
+    ],
+    "tiles": [
+     "3d4a7c4a92080088e4b511fbac5607d13acd0382a6b2baee0f1006daad81f662"
+    ],
+    "ridge-board": [
+     "b7e5d2ff0f4020b750d9c48b5d7b666e54e191e8e4f67fe6f7842d253f34299d"
+    ],
+    "awning": [
+     "29f607513c197efc05d00c415df086b8e91cc373057e69f95a82fc74591675b4"
+    ],
+    "leg": [
+     "6e96ee84f62b0332b633b261683310c373a10cb52e5eb78abbc51062871d77b4"
+    ],
+    "staves": [
+     "28cfff7c97ac8702391c57172c95e87aad78d5c063d3b21122b4fbf7dea28f29"
+    ],
+    "hoops": [
+     "a26ef16f2984576856d7327b0ea7fb83692fdac404660caa88c51947b7b6e7e0"
+    ],
+    "head": [
+     "b36314d5347df93b8dbbbee5fc36ac1def8cab073bbbbd042c91603949adbd40"
+    ],
+    "pot": [
+     "1bd07bc6533a97ba7fe99b1e6c0365bbf353305fa38f73c1763dab6273be069d"
+    ],
+    "raised-bands": [
+     "805661d789ee2b4477bbc5077d40876ca05d283a5ef9919e436da855e38b1ded"
+    ],
+    "boss": [
+     "bff685c790dbb384a7a869cf2b2a124d2224f5219a8d8b8a6541f062161cd30c"
+    ],
+    "binding": [
+     "96d8432ee7d87c8939e2cce26515f1a7439cdb898ca3ae4247401f6362a72270"
+    ],
+    "leaves": [
+     "770e9b1a9b90559d05e1e8179239b0946411bfe8ae0cb9558e259d1a9ef30eff"
+    ],
+    "spine": [
+     "5ac9230d269cad038d842b9950126124b7a69698e5db73fe1c2f27f1f7bdcf88"
+    ],
+    "fillet": [
+     "967b1a8ecb1ea48ff6547f825e26a073f30b5e75ed6e04c4fd7eecede0623c0d"
+    ],
+    "foil": [
+     "01f354a33ef06a6cd9693efe60ceea1708350b5981594f0527de460efc7933db",
+     "9b457e6ae975ae85f3a7e3d1ac2293eaac742d887abacd74dfe36096ce07c112"
+    ],
+    "fore-edge": [
+     "0d95d47740bd2e7e9a65090677ad0c2c21d9cd4ce8994562fb08544b112b246c"
+    ],
+    "well": [
+     "bf87ff07002f0fc73624b8e580c777c5866858c8d727a1dcce110a108ceae87e"
+    ],
+    "shaft": [
+     "e832b208e3280b8f971fddca362457a3afab1b5ae16ab1564cdf68becb254cd0"
+    ],
+    "orb": [
+     "3afed69ad7dacbb755d23da33d9d6b4665b50c4a75c1f2a5037217ead0a8fbc7"
+    ],
+    "base": [
+     "73c3810518ab962058edae33c3cb90b4f2162bdbba3066e8092f92f515d0a319"
+    ],
+    "flag": [
+     "02ff03faa8ac95ea6ece52291591236af698635f03c70cfb9b5f2f3570473f9c"
+    ],
+    "stall": [
+     "c77a1588b03128782ac1cbf528bffe2256b4e925a512ea424f34d6fbf7459be2"
+    ],
+    "board": [
+     "7f74977506868ea220a2f896260efd4fb3e27dd8e137a25a7336b1e3822e2025"
+    ],
+    "rail": [
+     "c005fd4a7afb1f4f7bbbf667ff8d3c3ccca259c6d59685555129d1ba9f0bd18e"
+    ],
+    "fountain": [
+     "64d243f8e8fb3cb8d2208fde16101f8a83e8b2b6907d6cf753fb40eca60718a9"
+    ]
+   }
+  },
+  "pages": {
+   "nodes": 4,
+   "tris": 316,
+   "dims": [
+    4.0,
+    3.7736,
+    2.044
+   ],
+   "file": "48a22c87f6acd13346b1f29e1a7b6d7afc2b637c14df3cba6ea19343d2a89e6d",
+   "shapes": {
+    "writing-surface": [
+     "68f9f349ac1d885b7867e671f5e31d3b15a5381ba4be44a8dff02135c55ef8ba"
+    ],
+    "wall": [
+     "417d51de11e90437704426936e29a7bd7ac8832495e9a3cc37a28f61210c7c7b"
+    ],
+    "proof": [
+     "bc129cc3a2dca3997db7256e339da83ecf7b4a7483b15b2328a4fe65b2e0a249",
+     "2844558d997c4723c17acaeaa65ebd8adc34bf1f1b1e74246c5c658df1832a35"
+    ]
+   }
+  },
+  "pocket": {
+   "nodes": 10,
+   "tris": 874,
+   "dims": [
+    0.154276,
+    0.21,
+    0.0641
+   ],
+   "file": "58deef4d03b6b1a913db1aec8ab7ed87c16fc6707bc66d69bea8c801612ad30f",
+   "shapes": {
+    "raised-bands": [
+     "32af8b4de2dc93a61c918b82e649568ba4b698b718645e7982b2e35bdf80eb6f"
+    ],
+    "boss": [
+     "e356d134aafb555331c437ed4d3b6812f2d31193065e093f33adeaea11ab4d54"
+    ],
+    "front-leaf": [
+     "e47b05bf38c224d72836e479d0f6def0d17da3a9b4bd6ddf16f1716832bf1feb"
+    ],
+    "binding": [
+     "62e2b6b444acb4472f6ca757743c31934dbdf7ca022f456a615f05c731c7c33a"
+    ],
+    "leaves": [
+     "253fd4c674f932f2af6cdc7e2aae3b2a5ebb19c8c3dea30281a771918d54caf0"
+    ],
+    "spine": [
+     "2501954befdabd9d0408809b29cc6d42fab59b5e2be765a6b00ca11462cf7661"
+    ],
+    "fillet": [
+     "620171cea85b4d88dd5cfc8792bf14939873b4fc26ad9445a5dffcb1ce8d5732"
+    ],
+    "foil": [
+     "65cf6330e3ec55e23b58fe6a3d35bb3d082ecd5c425bde52ca882bf7d64396f4",
+     "009dcdfd611c9966b33c3ec8bf25a74b56c8673596ef014647fa070c4973e806"
+    ],
+    "fore-edge": [
+     "f7df4f98ce89a1210916b68beebe935f2d7720e058a523800a84501919ab46fb"
+    ]
+   }
+  },
+  "press": {
+   "nodes": 41,
+   "tris": 11766,
+   "dims": [
+    1.816819,
+    2.039,
+    2.5505
+   ],
+   "file": "95ce7096a0b45c11a20dfd3240e3604a004dd37d6bdfa8b916d4b59fd701c6b5",
+   "shapes": {
+    "bolts": [
+     "8cc51f59699f958d24c3c9a2c204a9964a3403c9e948dc292b21a2c6d0153520"
+    ],
+    "nut": [
+     "297e6fde965b9b6f0b38a4284da2186e797a3819af7c38ae4e32725d4381d7f3"
+    ],
+    "spindle": [
+     "f9d209fa7277f2003512959ef8f8ca5573e57a55acef044b4949e01a603915a4",
+     "3c4561b7f8301d6161630c5dc1f73a58d7c6d969c0290df21b7b1506e89ae176"
+    ],
+    "bed": [
+     "98b5c03c9dac7412d2be3311a7b924f7392bf22ac5fd0cdc54e13149d8f9d6f5",
+     "8d53e1755bbe3b7f42b96f2e70f70e8c3a18b3a5f95f70a52fead280b080b781",
+     "17b51dad0e0402c55715137c9ff859953a730cd5a17779a8ea80748b6406ae8d",
+     "920587f087a3b70dc431934f2c99b2201b63f64955048dc8fe3d234e41ccdc41",
+     "38a47bd609c5bb2f991371eee8a917a6e6ae8981806616804b0ada76d524b2ff"
+    ],
+    "tympan": [
+     "4a4ebc89e3f7016d7300d9b25ff49c70b520e94bb5ae7687243f710bcffba064",
+     "6939f203123d261b245a744fb8c8032c31f84418cf5332d719ae6d6f7e92a837",
+     "1f3aac754f5b2a84823a40a801cab0f6b03a7c00efb9346d5473b9e8cf2534fc"
+    ],
+    "frisket": [
+     "059172f0fa9335139914c176dcab5f550db7b1c662609d4ecb362835c30d91d2"
+    ],
+    "impression": [
+     "cabd84f19e9b8559762ffc35e9e38a3639ea450aa0d9d7d26b170b601a9eb469"
+    ],
+    "leaf": [
+     "9b91004b5d417d8510edeb0160567614fc763176f6223f19c8853e3c3e016bd6"
+    ],
+    "dauber-1": [
+     "72c7ef784b2215b2106743e63749deda122d8e59ee75d60db362f579d7a844bd",
+     "00b89dba332b93e37fc0d602d7b03cac67a6591256a3d869e79b4815e40d6014",
+     "ca287ca004dfa9fcaa97e9ba16d74760ae0863d3da3122e0978fa3e3783a61fd"
+    ],
+    "dauber1": [
+     "200eeb7f8dcf76cfec5f872834b2043381416075abc68154336018ca2c3cdf95",
+     "949f042d421f9dfa318067cc39783fb77969b2ffdb69db17208db149117f6a07",
+     "70bc694d55c495cf7ceffdcf299e427d310a986f1ed2f821f484b8f9a324eac6"
+    ],
+    "drum": [
+     "2d974f5c0adb22f929ecdc7be851cbcba35af982c43365a7cd8bd9fd5c310e2f",
+     "e51c670cd388a8947331bb587f9181a12081e6e4e8c79aa8f262cdf312cd3e52"
+    ],
+    "sleeper": [
+     "c72d1066e9b771171b5c836db9aa8d619fd71ab593ee909879184bcb118ac9e5"
+    ],
+    "cheek": [
+     "df0a44c39264f4b287608b891e8c41ac6e47ff7e5eb6359f09cd64c3f6960be9"
+    ],
+    "straps": [
+     "a3760f897a952290a04610b22e5bce742673e0e148e5d7dcf6d6476bfdfbbcda"
+    ],
+    "brace": [
+     "ec43519932b05e713e28221ea0d4ae55b627ca0c148c15ec5b4ddfd8f7b781bb"
+    ],
+    "keys": [
+     "bf860a3445de5486ec182da55c4a6abb3943abae91b57f81e4b20e02b651ace8"
+    ],
+    "followers": [
+     "53d9dab551bf2bdd4361400c6f6029bd94308c8354930684dfbbea57765013f2"
+    ],
+    "rails": [
+     "9d9de60b89e57f98519933fe2dfff2562b57d14bdb3be2a298985f09799ae6e0"
+    ],
+    "feet": [
+     "bff232845f3fefa3468d7df582b45e795d853b1e000374a1a4e4c378a9c7d4aa"
+    ],
+    "truss": [
+     "772e6fac123c6b1ac3dd24092a113e9e4ae309a6fc45dd774935e31bbba4f4a3"
+    ],
+    "head": [
+     "1e3566626332e4703f16ceb4ba1123bec14a3079b9c797a094055640d0b50701"
+    ],
+    "crown": [
+     "ab2e61764857bca8d4fab1da672a1bb54adae206477c69a06f77b9dc175d3bc2"
+    ],
+    "incision": [
+     "05d6b8edaf1a08bb00ab9d735ae58646d83ffe91681b883691bad150e76222d1"
+    ],
+    "carving": [
+     "329f7e6780d8c838923afbb45dc82744f23371544b2d5ba667ceb249d71a2aca"
+    ],
+    "frame": [
+     "964bd8bcce1b652222da6ea8f6d0efe2f670cefb7862d6eeca0c2e4ed043c473"
+    ],
+    "platen": [
+     "df74fc29245ab12fc64f26825dea9ea31f57dec5f4f0ada7506daf5d9433cb8e",
+     "78212378a85d631e5e2a3939f5c94329975feaf129a49d0fc080c58080e7e644"
+    ],
+    "ink-table": [
+     "47a2d4e32d15e1fe93a9945154370a9688f9216ca9fce3c25295489cd4f52df6",
+     "99a001f63acc235f65cd097c0b551a7ac97dafd41ed363c6aacea54a9b01cdb3"
+    ]
+   }
+  },
+  "quill": {
+   "nodes": 4,
+   "tris": 896,
+   "dims": [
+    0.167727,
+    0.10032,
+    0.343302
+   ],
+   "file": "f06303b783fc2f1f475103b60a12338e82f9c9e8bd8ee91b1db9029e1ea37b6d",
+   "shapes": {
+    "pot": [
+     "e1cb793ddb5287111b261406198ff6b3053056014f24a7783aae5419b5c9190a"
+    ],
+    "ink": [
+     "418d013b8b261111cdf48d4a1d2d602ce22920e7a8182677d707a65d63a332fe"
+    ],
+    "shaft": [
+     "3f9a1fe0d8f371a5b794e70ce31b1a63cd4b8b5db0d90d018eaa9b318bb76e1b"
+    ],
+    "vanes": [
+     "ec367a5154b842c0927b48b8bca24508711bd46d5fe94271b70a721df4439137"
+    ]
+   }
+  },
+  "seal": {
+   "nodes": 3,
+   "tris": 560,
+   "dims": [
+    0.052,
+    0.052,
+    0.096
+   ],
+   "file": "0fdf357a7b94824c53147fa8320831aa1e15f25e4ffda799742bff964591dd60",
+   "shapes": {
+    "handle": [
+     "a0b83ddcc53b585afb3b4c230eb5ab34e15b5521eab5c61f51f147064ef9e805"
+    ],
+    "die": [
+     "f9ed31da054092cce6c42c108e3cb3334998f7673a5ec18425fab982715ab4e0"
+    ],
+    "ferrule": [
+     "743720445c6c43141738c197a1fff014c0ec60e1f3528cf0ee43bac6783f38c3"
+    ]
+   }
+  },
+  "shop": {
+   "nodes": 55,
+   "tris": 72708,
+   "dims": [
+    6.6545,
+    10.133,
+    4.181
+   ],
+   "file": "28608218c49232eae082353cd4175a8c7b6b9681645170e0acf08749a4993ded",
+   "shapes": {
+    "peg": [
+     "85276a1bcc22031007409ddba7335150bb0b488a4cd80515b11747c6b607a7c7",
+     "a52e6c01bc33a79ee9f91f2ea2954ddc684fcff9b5fd67530b5b74983d9460ef"
+    ],
+    "knocker": [
+     "ab3389de435ebaa4add83fab0ec8c48aa3b36738dfa8e93e7abd08ef38a55125"
+    ],
+    "leg": [
+     "fbf9824cb8b95297c4d741e6f1dfd3d0ac22fece31c8e2d9b1b0269e1a5e3f8b"
+    ],
+    "raised-bands": [
+     "26359a981c4f05b3cac5128f27d5be6292fae713db99a63ac4e808c8961cf052"
+    ],
+    "boss": [
+     "a16f52cb7a186d365111469a2ea4ca22f7f388d332e8ccaddb4da139f4ebde3b"
+    ],
+    "binding": [
+     "dc4a928f62e0e45b30b1c091dd028dc19fe16d4194bd6aebb01d36a6a86fb792"
+    ],
+    "leaves": [
+     "79e9f742786e4a6f693997691766461cec0ca8ff4f86d4e55f9ea6599de82dec"
+    ],
+    "spine": [
+     "53f3daddece3332b7e6469ad3d7ede37ff7ab17299d8a6f448bdab9a59c466be"
+    ],
+    "fillet": [
+     "7c56abaae806974a30669f787dd8d8c8e65ae719479ba7562bd274fb04418a92"
+    ],
+    "foil": [
+     "05fe551911f81b315789e86a845af9e30a604725002d5945379bcf1b7da50ce0",
+     "afc4364a11594c67aff38932b2f265cdff972caee767c92acda65e71b6001fe1"
+    ],
+    "fore-edge": [
+     "663c52023950c7f3f0af4abe5e4ee286bf0039caae125585535d220b1b991359"
+    ],
+    "line": [
+     "a805dc9e31d90961daa553dc86d3061946f1d51ab048f072f412a9aad2285686"
+    ],
+    "drying-paper": [
+     "9aa9aeba6736f096298944989a960a276fa34045ebd0027be81b09d635c42042",
+     "b14e662c22a3bf67757cc4599f5ad5c6b4ceed26047bee8b77ac1eb43e418ba1"
+    ],
+    "pull": [
+     "33dd022b405dc17dba9ac8eec632282f28702c575d2d4cdd3695423af86471c9"
+    ],
+    "handle": [
+     "73b02d3c39ab51ad582b7c35529a1c167b0029157adacea1a72cf2308e9eaeab"
+    ],
+    "planks": [
+     "839a9e79025bddfc6473db17bf58a15bf0acf88c1e5ee6398ec063926a90d3a9"
+    ],
+    "floor": [
+     "ff93bc184f01d682133d1cb73679984eea7f460704f6f84cd643bb485d3bac2b"
+    ],
+    "lime": [
+     "3b520875a386a33eb89f15000676332e24d9bc6786e409fa013da24246a22865"
+    ],
+    "tie": [
+     "26cbf12d2c0b1a304041614d100d0a9ef1f68463b615ae53d7df48c6e2c62c8f"
+    ],
+    "stud": [
+     "c65bcd689d09f54804bda71de038c8cd5e46929945352fb2c859e23c677978c9"
+    ],
+    "window-wall": [
+     "d1bb15bbb2559f801c1e28db7fff36db892b869f74c11d61270c0dd365a28ed1"
+    ],
+    "spandrel": [
+     "5b37fb48f170cf1f6e51c4945fb1dd51d59d0c4f62047b5a6a7c26c0155bbc49"
+    ],
+    "jamb": [
+     "99b3e7d6dc9a1be7864bafb761aa0a4c4b15a14f6f3418e41013e2f9bd335941"
+    ],
+    "sill": [
+     "d9e1bbcc104547eb755025d8a5e017cd3dcf76c4acc790e638c29f83c4c00355"
+    ],
+    "mullion": [
+     "d8fc06b49223cc16fc82b484bd071b43bd681a69ce670f0952c0cd8f7fa48e4d"
+    ],
+    "transom": [
+     "a3102ea9e2f19caaffb22e840e944dd4f59db42d0e94530a8a5c4623a9a57253"
+    ],
+    "lead": [
+     "9465ddd0dba3e1d35fff0b3922535673797612aeb2d3bb46255a55767e161f20"
+    ],
+    "beam": [
+     "bf352b3eff53c567d5e70bdec474e6466385fc60d3e4115f35fa732b6b2c12f5"
+    ],
+    "ceiling": [
+     "3105cc9a46d7025e1113d4ce5b60362104e0573e76af95f8ba7b048db4302a1f"
+    ],
+    "knee": [
+     "e4bc9f20635c4ee0b3ab5239871f30521dfdc03d3b87ca20599b27c697ce778a"
+    ],
+    "skirting": [
+     "99e831a517d1bba328970512bae1ba8c63466c7c9f1dbe7d90899b55925b95f3"
+    ],
+    "door": [
+     "974a17e6ab4e5ee22d01d272c920fe8708fe71cf46ccc534aff21c12db182b6d"
+    ],
+    "frame": [
+     "aafa53d8e35332deaf0f09e56e8dd5020b43781f96d03e934a903741e72b317c"
+    ],
+    "hinge": [
+     "5352df899cd5996650f49fd4523f44f8d7b1a0a7274cad487d2f28bacd11a864"
+    ],
+    "board": [
+     "cdfb0bcdc353b1da3caa27a7426bc951b5b779afac72f8a5febe82f78a95a627"
+    ],
+    "rail": [
+     "c5337c57359a9b51f02180671222a3c49400fb5c71c4b644816813989c86f1fb"
+    ],
+    "type-case": [
+     "6b9af193c1723e89ae588b8e0a23fe1291d4a8633f27a76e6abc736d76d64653"
+    ],
+    "long-divider": [
+     "54bde2fa93bc5e29284e74a63e4ca0a2fe79ab10f8aa833aa9030d8c1994500b"
+    ],
+    "short-divider": [
+     "a053b3a3e0739fe04bf2ae95b66ba0a6bbc40b9865c5f7751ede9d7a8e759e50"
+    ],
+    "sorts": [
+     "857350ecd3bb7776a69a92ea0d9bd03a20c9c1fca4384f09a6e39fc5a32a428e"
+    ],
+    "slug": [
+     "d9bdd38aa1b3141c560d63eb3cf804be75e2e8f3ed7bdb59b4ccee0723b78690"
+    ],
+    "face": [
+     "55a3620347bcce9879c3688222a8ed4a31e0645ceb1b8afae315b9476fce4e6b"
+    ],
+    "pin": [
+     "014efeb7d3d083c5a84cb3e58cfc30202657d3c077badd99d082d9d81d509bc4"
+    ],
+    "ream": [
+     "62b85db69e3a0de3d071d12db6be5b3365f4eec9d794f079317b29b09460d73b"
+    ],
+    "stock": [
+     "54e00bdc0c226fc4fd43cfcacc721816054ef653f520a31e41024bd118d9fa1d"
+    ],
+    "back": [
+     "19f4c7a334c354c7c0415112dba9e45bb396531465c535eb43d601d5d501c33a"
+    ],
+    "drawer": [
+     "ce004aa6229cffb6bc114c872d20b7ae0878310370dd7db1049d053179658144"
+    ],
+    "type-shelf": [
+     "03d50de08e2ead9941fb8120594ac5dfdcb199c8d39c51e0c99dc65f3fcfd2b4"
+    ],
+    "binding-string": [
+     "ca5e9348d9846fed566f5247ed4aa4fbd4e638b88ed94f76ae4d3ed02d0895f5"
+    ],
+    "sort-pie": [
+     "42cbe6c3cda38d1e839501cd4cc2cf60a7c2ab746e07355efdf654f3eeee4c75"
+    ],
+    "paper-stack": [
+     "5687ee9e23569362e8de8d754f9dbea363dbaff2bc0283c151158d4c3bdf0d01"
+    ],
+    "panels": [
+     "0b53645375dee69a2237f098c797e6738e75f8ad78beede6af3ef9229dbf16d8"
+    ]
+   }
+  },
+  "spectacles": {
+   "nodes": 5,
+   "tris": 7644,
+   "dims": [
+    0.1206,
+    0.078082,
+    0.00896
+   ],
+   "file": "8ef3c87465cec125d14609cc1b2f985719c2362f0b1d0aa0b1bdfe4affa48768",
+   "shapes": {
+    "frame": [
+     "5b93bb697218f779d76b5fbac5e17d311c072d34dfd514bd40a775b119e43d66"
+    ],
+    "wire": [
+     "9182255f1e2ed7e7028e34c90244e3173aa9ef08244138c9c2d728c3d76f4f43"
+    ],
+    "lens": [
+     "a5a25702be2f2028e4ee802523e220cd1ef8eec9b9d1a56744da5144e433b7aa"
+    ],
+    "rivet": [
+     "7a293015e44da737448fd2b703f626912be9244c360f7a1c63330c36944daf5e"
+    ],
+    "bridge": [
+     "f7e082f164be9eda3e79ffd0321639ed10fb8dfdb895fc7193c394f55387fbdc"
+    ]
+   }
+  },
+  "steps": {
+   "nodes": 25,
+   "tris": 52608,
+   "dims": [
+    26.917,
+    11.0,
+    10.386
+   ],
+   "file": "9714d4fc842a035b078284592d6efdd5f3ada8e89c8009b7e67899934e88c3a4",
+   "shapes": {
+    "tip": [
+     "0ed47650ffcb581666f2b226d86464ec33a64c2b61cb17b0945b4e1791f3e669"
+    ],
+    "stud": [
+     "c9b3550bdb9afbec659cd212813af543f257b9a38a2d56aa15f0a106256da743"
+    ],
+    "knocker": [
+     "2e21b2a5d0a9aa206ca1562ec3fa812f8f88f1b6bd1bdadf9cd122657e6cd24a"
+    ],
+    "boss": [
+     "1421c87ca91d214d3d8b3d9bc88c1b72445a412ee8a6eaeb2256c166b4335ae5"
+    ],
+    "oculus": [
+     "294a6f38427f7c5fb6a449b8ebbde9cbfdc8caf43d0dd080cb98654d887381f1"
+    ],
+    "shadow": [
+     "d420785c22786887e5cbd4b2d609f766f48c0a64b5146a296c5ec8d2259bfb32"
+    ],
+    "tracery": [
+     "c0d458266e4956dc1650a1bf8b5c54fa72dcbf9805d74dd56e9f01cf63d925da"
+    ],
+    "posted": [
+     "c2b55f442208bbe4dc0064fde74ce9817871ac1ed752d79a74913b196c346610"
+    ],
+    "fastener": [
+     "f947f4fd4b2654f7a8c4100038bd4b6a5c25ecd253888fc660045d8b106a7441"
+    ],
+    "base": [
+     "5ba497aabb97f65849057e350cac4da3a1ee6bf765739d445aeb00b8ad2d7b2a"
+    ],
+    "flag": [
+     "bb3ef918155039c2dcce716f784ae8a90aa91ae01b43c06221e2924aa053d0bb"
+    ],
+    "stair-base": [
+     "77ca3f78609e9d2336eb770060ff0f3c9e18ef45d62d83c86bc7a2026c3a4326"
+    ],
+    "tread": [
+     "8e9b0407bec0cb69e8de3b4ba4ae686689e8acd8b1fd8db9ac996a2cbbe56e8c"
+    ],
+    "landing": [
+     "ad1e6b500ef80e10536bcc6b7af61b7c1b723218ad16f0a22f40e546605f3997"
+    ],
+    "ashlar": [
+     "c8caefb1089cbc7a2840d7df9a8f584567289dd90a889572bb89ad3906072cdf"
+    ],
+    "mortar": [
+     "ca6cd180f6abce2d5ed14601304030a9b22603175e24771864441fa727cf2fc8"
+    ],
+    "leaves": [
+     "2a4d69a464d280e213fb4a5faa8c605e752cb816685374d3eb5ed633aaf31930"
+    ],
+    "meeting": [
+     "27fb6cf297a211348d7fd889c82a9119a1f80c5dd309ed07ecb8c256abebca1e"
+    ],
+    "strap": [
+     "810554b6a835ac84c256bb61dac9546a2cfcbb5af41044f92e5706a0cacbc120"
+    ],
+    "finial": [
+     "045cf3d5ff2344dd0e60fdc9e942b8b63c9d21bb935520ab8fe10e478373b6d9"
+    ],
+    "jamb": [
+     "cce174cf4bd66d3e506931ba8051dfbbd3964e0390a5db24e60ebffdae1a7eba"
+    ],
+    "arch": [
+     "c27329d6c68b20aa5529b909c236514734f6ab60ffde9617504c201246b38ba8"
+    ],
+    "moulding": [
+     "80854906f7fe721a05e5d0a97d22e184290994ff335c8def7a2e7d7732ecb526"
+    ],
+    "buttress": [
+     "fa5bff2d9c11670251866ce523ac092f4ea5393f1800fdf8005748a7128c26fb"
+    ],
+    "weathering": [
+     "813ffa08d9db9119b7ca99a09d447a125e384761ace43689f5420dbb3687d986"
+    ]
+   }
+  },
+  "supper": {
+   "nodes": 54,
+   "tris": 55894,
+   "dims": [
+    6.6825,
+    10.133,
+    4.181
+   ],
+   "file": "bdcea7325035b23044f1fcb10936d10325d3a41493d7ba8cf808102b42328b9a",
+   "shapes": {
+    "peg": [
+     "85276a1bcc22031007409ddba7335150bb0b488a4cd80515b11747c6b607a7c7"
+    ],
+    "knocker": [
+     "ab3389de435ebaa4add83fab0ec8c48aa3b36738dfa8e93e7abd08ef38a55125"
+    ],
+    "leg": [
+     "f6a416f0ca0b2ea78cd664f88c5059a865f0a7f4c1f459ef48c0ea938717544d"
+    ],
+    "cloth": [
+     "296641d6d97d838ae73b7655ec3f1f9c7584d2a4a086820289723f01b29a7f38"
+    ],
+    "dish": [
+     "e1068891cce71887711ac332f11bd86f98869276099b5ed1a37e22c6960085dd"
+    ],
+    "bread": [
+     "d954e4c2b74bba422d8c683ef627c51cbdaa1231afd771d2dd4f0bd5fb7dd7ca"
+    ],
+    "cup": [
+     "a8951bb3799d16c0f666135d9a48edf81433613d1f4376ca443a6bae30997304"
+    ],
+    "base": [
+     "e33583d229ecd6b6c34fdb673ae29f3df531d3e9b6c06a3cb016a2999514d552"
+    ],
+    "loop": [
+     "405e77a339de199c40701d9ed17beeb011989450da21a4ecee52ebb4138897f4"
+    ],
+    "wax": [
+     "e8ca6cb98f0b9f95a3a4c1259edd4baf8af78e612bb415842331d4792af1072d"
+    ],
+    "drip": [
+     "91ecc553c1eaa6280f42bfb5fd769519d025288a040ebf9fee8dcb15d24ddab0"
+    ],
+    "wick": [
+     "2e894480d7a0808b5d080e4daa6eca9b2e88dbb2f3268666b5ba0ee489d706b3"
+    ],
+    "light": [
+     "6f64e884d5f2544141bf13415678f8b4efce987911d4ef336db4992259f1c06a"
+    ],
+    "jug": [
+     "d29f7d1d6825763b6973b6b113619a8fdb0370bd55371429e4dd95a0af51be1f"
+    ],
+    "raised-bands": [
+     "07db8b48f530429eea80dc7f48c3067f2b953e6f410b858ce2abde0f09194d11"
+    ],
+    "boss": [
+     "39301de0bcd79dd46745fc8dce347bec626f8047685c9d7880f6f82033fce238"
+    ],
+    "front-leaf": [
+     "a4666b3c65f1d3ad6dd69302c2046be6fb08f4bdf0443b2155ba5ba153566212"
+    ],
+    "ring": [
+     "8cb84ff3c387044b9e6a744f4e547b6320d44167d01056e01abcdc6c3b2ce2e0"
+    ],
+    "chain": [
+     "dda2ace822dc180d83d6cd71b50e32bd90036cf096386724fda215c1d1855506"
+    ],
+    "terminal": [
+     "8f7bd61d249f627c51589e28ffe08cfe80d5e12c1164d0555462287f0b258c83"
+    ],
+    "binding": [
+     "0708e136ff554a3748ffc0010c47a07c42b036ab6df8e36200005a58e9a2629a"
+    ],
+    "leaves": [
+     "3c3772debbf2348cadf13f62bb832c2d832a59f6c07a5e5755c6508eef19bbf0"
+    ],
+    "spine": [
+     "8f537d8fab55d4fc67657a51d646061c89d41ce987ee074a200bbbce476d90ce"
+    ],
+    "fillet": [
+     "60929c52e34b445cb544b4a9d425b542757289b132d462317b6e0a2059d927fb"
+    ],
+    "foil": [
+     "e822b5e90ea3695b75f4d92eb81d54673fae5e0440dcc9b4098f4d5a97196c0f",
+     "71460eb06fd1bdcd476957f795fa60d9dd7b0da371775ddf67bd8ed5ba9dfa34"
+    ],
+    "fore-edge": [
+     "33f668191cabc6922bd66cb14870f230f7884cf0eec0a31e4ebc969397cb451f"
+    ],
+    "anchor": [
+     "aedc7c9ee68007db7190265c5d88284244959cebb5ff52a09cb6306fc6698af2"
+    ],
+    "lip": [
+     "2df02b72fa8d2a816755c2856e11cfbed1c2b4dc137083397bef9a69201f7158"
+    ],
+    "bowl": [
+     "1c69032c4a82cc989af3d8e950c19dc314150cc37a4495fcdc750f1fca581d3b"
+    ],
+    "planks": [
+     "839a9e79025bddfc6473db17bf58a15bf0acf88c1e5ee6398ec063926a90d3a9"
+    ],
+    "floor": [
+     "ff93bc184f01d682133d1cb73679984eea7f460704f6f84cd643bb485d3bac2b"
+    ],
+    "lime": [
+     "3b520875a386a33eb89f15000676332e24d9bc6786e409fa013da24246a22865"
+    ],
+    "tie": [
+     "26cbf12d2c0b1a304041614d100d0a9ef1f68463b615ae53d7df48c6e2c62c8f"
+    ],
+    "stud": [
+     "c65bcd689d09f54804bda71de038c8cd5e46929945352fb2c859e23c677978c9"
+    ],
+    "panelling": [
+     "56145938ad7062a393fbeb263f019214205b70dea635b2346a0dfcd3d1a9933d"
+    ],
+    "window-wall": [
+     "d1bb15bbb2559f801c1e28db7fff36db892b869f74c11d61270c0dd365a28ed1"
+    ],
+    "spandrel": [
+     "5b37fb48f170cf1f6e51c4945fb1dd51d59d0c4f62047b5a6a7c26c0155bbc49"
+    ],
+    "jamb": [
+     "99b3e7d6dc9a1be7864bafb761aa0a4c4b15a14f6f3418e41013e2f9bd335941"
+    ],
+    "sill": [
+     "d9e1bbcc104547eb755025d8a5e017cd3dcf76c4acc790e638c29f83c4c00355"
+    ],
+    "mullion": [
+     "d8fc06b49223cc16fc82b484bd071b43bd681a69ce670f0952c0cd8f7fa48e4d"
+    ],
+    "transom": [
+     "a3102ea9e2f19caaffb22e840e944dd4f59db42d0e94530a8a5c4623a9a57253"
+    ],
+    "lead": [
+     "9465ddd0dba3e1d35fff0b3922535673797612aeb2d3bb46255a55767e161f20"
+    ],
+    "beam": [
+     "bf352b3eff53c567d5e70bdec474e6466385fc60d3e4115f35fa732b6b2c12f5"
+    ],
+    "ceiling": [
+     "3105cc9a46d7025e1113d4ce5b60362104e0573e76af95f8ba7b048db4302a1f"
+    ],
+    "knee": [
+     "e4bc9f20635c4ee0b3ab5239871f30521dfdc03d3b87ca20599b27c697ce778a"
+    ],
+    "skirting": [
+     "99e831a517d1bba328970512bae1ba8c63466c7c9f1dbe7d90899b55925b95f3"
+    ],
+    "door": [
+     "974a17e6ab4e5ee22d01d272c920fe8708fe71cf46ccc534aff21c12db182b6d"
+    ],
+    "frame": [
+     "aafa53d8e35332deaf0f09e56e8dd5020b43781f96d03e934a903741e72b317c"
+    ],
+    "hinge": [
+     "5352df899cd5996650f49fd4523f44f8d7b1a0a7274cad487d2f28bacd11a864"
+    ],
+    "board": [
+     "64f84d177231881e6e24254002f7f66025d808bc2da979746d2f2fadfc4fd283"
+    ],
+    "rail": [
+     "9a07a87474703eb2c3c78eee405e0f974d90254f9f1f3c902ef9b75620c1f362"
+    ],
+    "back": [
+     "04658222eab06bcdd052b152979ee227ae45245b1378e00ac138789e6f4f6063"
+    ],
+    "dresser": [
+     "6bdbcf31720efa8282b1504b7200f96e38cccd20e55aa1303c06a36e19f6c66a"
+    ]
+   }
+  },
+  "tower": {
+   "nodes": 57,
+   "tris": 85854,
+   "dims": [
+    4.495,
+    5.9802,
+    3.451
+   ],
+   "file": "d4da2877e9cc24cc14c125e0ea806377f8b3870e962add9e8faa6fe81a71126c",
+   "shapes": {
+    "leg": [
+     "54deb58447bbd51491376e411248cf4c47a51457beff4ef24e1493ac8e38b7f6"
+    ],
+    "text": [
+     "b0d57b92e26ee680a142dbb635b4096b7acfa9dfa0cb100ad4a09c3b0c1b2cc2",
+     "9b768e41c2126abc615859144f8b0b6379a241f1b8453a93700c33a9abaf784f"
+    ],
+    "edge": [
+     "a78df4ea224763b340654f583cbc320e829207d889878f4d3a3ec07304729334"
+    ],
+    "wax": [
+     "b1c969254f3274aeb294b9f368b0be2a731a9b86f455da5ddbdee530a33aac90"
+    ],
+    "stamp": [
+     "f17e84e376057091f2e348e903ca287d5486a4eba5429880d15c50cc3d01ba9b"
+    ],
+    "fold": [
+     "0a8112af688584d581ce9edab6b6c89442f9610e552202a840dcca64f0d40137"
+    ],
+    "crease": [
+     "b6483c8494ba3cafff45e997f6cea0820ad8ad4f38d132ec15910820f8cf97f9"
+    ],
+    "cord": [
+     "f7e4f10035cc3dadb32b9e484ed8523a836acf53c4a1217c0a667cd28cb968ab"
+    ],
+    "frame": [
+     "b816bb616cdd517ffb5e2e25f70c23540779e01e6e72387b728ca4b4d1ee0a2e"
+    ],
+    "wire": [
+     "d292e480c97b3063c789ce68ad0faaa995f62e592ff890657e7bf1c3932bbd4d"
+    ],
+    "lens": [
+     "7f3183af759e0d8a7339257af7bed2cd87701c3902fb4869d03a4b33b6ee4c6d"
+    ],
+    "rivet": [
+     "dcd10fe2972bac5076ef28616a6f30738f02550e16c5e2a45a58dda8d75c087d"
+    ],
+    "bridge": [
+     "0893a7092494e47e265411b57b60e02651df04968aa900396cfd08c0eda9b78d"
+    ],
+    "pot": [
+     "fe732628f5e41c723284710d82528016679e99b6f77d8160eaebb7f15ceac6bb"
+    ],
+    "ink": [
+     "2092c3f1cf8ede9c63603a2ae3ca81bf97d70eb5dbbb72457f53796eabc86c94"
+    ],
+    "shaft": [
+     "72cd027cde4ec02ab97dc186b89ba564ef0c0e2ab0454bc5b0941c2d362a2938"
+    ],
+    "vanes": [
+     "9051ad08d421cb99d2331fd84492a01943b8725591eab2f8c4295500a19c0929"
+    ],
+    "base": [
+     "606588c50612193c48ecf2dd3d585ec8646943bb30f2970e3747fbf013b54933"
+    ],
+    "loop": [
+     "6b2da12d24b78fcc3f3fad4f674f0d790e3c2c63e9e0fb266a4b4c65f6316e87"
+    ],
+    "drip": [
+     "1c9c8b0252a34b5f016b9c6d4e5b5856c299fd99b5d3b8e093dfb590385298c2"
+    ],
+    "wick": [
+     "3e2a166e0257597dec70471bc3145d8a45a40e626e4281b580e0142d84ca2a50"
+    ],
+    "light": [
+     "afb008aeaccb8cbf7c84834eb577250136736c6344cd32d07e8e4ed213bf49a9"
+    ],
+    "handle": [
+     "c7584d26956eac7dce9d00259de63a83d25e55c6cfcddbf805df94797127bbca"
+    ],
+    "die": [
+     "72e7e7d797a3014e190646e58566e8941aad8cfd2555eff652090960d8ae31a3"
+    ],
+    "ferrule": [
+     "2c71938afa6e4042fca539f35c7fff6879587a2e7ffdf16b1477be8b5fefdb13"
+    ],
+    "disc": [
+     "84dfc932f497b61579c3b0efcb6c3dd8f601a7a26d202d00cfe2707ba1c9be5a"
+    ],
+    "inlay": [
+     "a42e43ce08f20d4804af09005a7c0930ad1cba97a1645423cf15ba8124d6a8b2"
+    ],
+    "post": [
+     "63263022ec1441cf4f2680cda53b24b6867b958879e98d514687d5b4ac7f490c"
+    ],
+    "bulb": [
+     "9ecc644392372ae6ed33c5706df1e7ae523f1717dbf38fc4fc1010f75dd99cd3"
+    ],
+    "sand": [
+     "f089042db90ad81754c350806e4a42a8d9c2a97d5b4a9a4d53eeb3ed6e37b5df"
+    ],
+    "raised-bands": [
+     "bd5261b8c97a6903758f0e126d8ab908d8e07309401e39eb52035955d0144c49"
+    ],
+    "boss": [
+     "19530b289997a44089b80cdea84f16f47706640d71345de0ef05ab01ac6762c9"
+    ],
+    "binding": [
+     "b57f80c701ae4db4bea4102d573c7e730bbce87922f80d52bc653e8c42e8ced7"
+    ],
+    "leaves": [
+     "ada52ea2f34bd4e9fbc522f83ae8864e78a3ea8d1a6528ba0fa955f240afca73"
+    ],
+    "spine": [
+     "9c449bc3941431af2e8963da175c5b7c00c410d5ab9cb1f9779e35d483793b3b"
+    ],
+    "fillet": [
+     "bfe8a18c2b3210e490295c09166b6c48d9c84d37d28680200b2ca7792f6c6242"
+    ],
+    "foil": [
+     "642e36f0295fb0b53e8ef621111ba11ed90492904f43d15985fe211d16d33126",
+     "d6140bbdcaf84215906139a9cce1744ff561d96ec584d921057f16a4a1317aac"
+    ],
+    "fore-edge": [
+     "8c861ea6e8d6e35e360ea5d34272388015b9ffe3e2b78c5a94db37acad3fa888"
+    ],
+    "flags": [
+     "7d0faa1b9a0f57a52ec5547fbf4e0e2323d164dd046710db7e99452c50201c77"
+    ],
+    "floor": [
+     "95a08f0e6572eaee91274517eff023f262d64f9234f53fa30be95edad7e099a9"
+    ],
+    "block": [
+     "4b01b0e33e090bdbcbb2c93533e04c02ecbe25d3e2ca274359776f7fdad0845f"
+    ],
+    "mortar": [
+     "827cbbfb0f75b798b3eeb627ff3901283fdb72d30bb0eb9aaa60fdd8666bb616"
+    ],
+    "window-wall": [
+     "78e717c2c80d9dc6f6b0f17a77335697311400e80a72d2cf47fd2203201a52a8"
+    ],
+    "spandrel": [
+     "889af3d551aacf08f5b8ac008a50b03427f08db34be3047a4c2e92db6be892d2"
+    ],
+    "jamb": [
+     "d93fc61ba5eea6867522f57b51879515c1ca7b47c66340b5bf3cb714109f5ead"
+    ],
+    "sill": [
+     "0febd76302c35dfd49ea87db0084e2a4bfd125b52b42b648b18f290ae361663a"
+    ],
+    "mullion": [
+     "b79d7f7a61a8b8c6ae280a3a32ab666aaea06c6231288ae8bc90e1bda15b4552"
+    ],
+    "transom": [
+     "fc2a91aafde3942732f5d513b25877a1e0728e8419a3a4ae05d66d067ea13557"
+    ],
+    "lead": [
+     "0399efded8810b8b086551b74922280d07a498539b61ac387eb514bb28321207"
+    ],
+    "beam": [
+     "edbef846d0385dcc276309c0e30bb5603b416b313942ee8616adc5629fd55b29"
+    ],
+    "ceiling": [
+     "3b6edf01cbabd6d6670908ed9bd7fa6556ca98118f1252d299124b28008edffa"
+    ],
+    "board": [
+     "4bec8f77977b2dcb560cb5da8af0ec426f568af64b75f0cb3b426efbd426e87f"
+    ],
+    "rail": [
+     "1e312f486515d4ddbb6028eb5b94654ff9142343b9d90bd0f47b5e47bda9157f"
+    ],
+    "back": [
+     "5d72933c005437beb4bdecca03f008da771fd8beaae0a460f09673a348d2a20b"
+    ],
+    "shelf": [
+     "f9867f6ee8925db32442a7f6dc3e92fc515a0a184eaf61671860ba58fb6398a3"
+    ]
+   }
+  },
+  "wharf": {
+   "nodes": 36,
+   "tris": 196424,
+   "dims": [
+    50.0,
+    28.4,
+    9.703831
+   ],
+   "file": "ee0432315be2a77cac2e7a9c9cb53e3dd1f6fbfd4a8bb09237db9e79da62e19d",
+   "shapes": {
+    "knob": [
+     "51b1be1ce38e3a8c68962d5f13c3417263a2b2374f4326b2cb8bb9f6cd26914f"
+    ],
+    "river": [
+     "b2dbd0bebb8640d3c7aea2384d78feb3fdad55d03bad6f96a3cbea766c605cb3"
+    ],
+    "bollard": [
+     "5a43d3df6106ef8fd8442bf13846d5ad9ef85b4a4220a81b9622732b4e0062d7"
+    ],
+    "rope": [
+     "bbcc00ce83f994cc493b4aba4d4e5441742a8be721d603b78000c90f124a1431"
+    ],
+    "barge": [
+     "6a7650b9cfb069e62cd25bab016379b807b92d4a4309d11590abefcdaeae0d9c"
+    ],
+    "staves": [
+     "1f07369c82e8a2a454a2e9cee039a42aa68e18df3959cd4ebdcf9b8cc1942998"
+    ],
+    "hoops": [
+     "13091635d5c023d348388071d31ca68933ebd744c35d26fdaebb932b2225822f"
+    ],
+    "head": [
+     "2a0477d193b413029f8d0c61b4f8ae49f27d82f819fa88e4ba7bc86667343c21"
+    ],
+    "leg": [
+     "439d42f83937ec092fd46eb368651a2d07d1dd211eaf8169dc828f5198716723"
+    ],
+    "bolt": [
+     "010e8393101e7e9ea43a1960298f269a315f2049fd9f4e15b42e5dce6074cc71"
+    ],
+    "raised-bands": [
+     "2def66ce3551ca6c7febe6fafb7ea2273e90af22a7e0d87328b598dfb4d52c72"
+    ],
+    "boss": [
+     "636fbb8262b97832d87150a54462f150e53893c66ef700caaa66b604ea1d25e4"
+    ],
+    "binding": [
+     "d6df9cbbc2c23ac9e3034396b72948f38204335c2644335030b1b2f8e7c38f31"
+    ],
+    "leaves": [
+     "4feb613fecbd67ace30a0a192dfa9569d33ef571dd8266eb4878d2793c10e584"
+    ],
+    "spine": [
+     "f5e44f04ce25db699cce2c7a6f43882ac30d3e3a0b4179eff3eefee40e183388"
+    ],
+    "fillet": [
+     "a0528f1318c92270b132836a8d10b204992ffab2f05b5183de22bd03bd84cfe1"
+    ],
+    "foil": [
+     "9f29a6657da6b571e6afa2160e2159d680c056930f4f0049218260662840e3f5",
+     "da413c4099455ecd1e5991e583fcad2e8b107550fa3abf5ebaa4a2f2354cdc21"
+    ],
+    "fore-edge": [
+     "428eb1d2cb2ab76ee1a1f38acf843248e5dd3da389905acf043ae9816af217c7"
+    ],
+    "flap": [
+     "65e7e72395c458fdd1667ba030151402db71216ab4ba1d02ecb4b602fac5328e"
+    ],
+    "crease": [
+     "75250e6fe12593a945db9adbd89b1dff352e9c2f1b12206bd0b0a5b8cda4e99e"
+    ],
+    "selvage": [
+     "8a989c9ad09ee7f5d66dad3f72621232bbd27f6362a1218d43935b5b9558a9a0"
+    ],
+    "base": [
+     "b748f43c760c0455c724ed902c5ef28e8a263f0682ef4bfe13a2eb9bb996248a"
+    ],
+    "flag": [
+     "231673646bb85ca798c68bb2410e89bd36bb3e7e0f067b57b0723307b926dbef"
+    ],
+    "edge": [
+     "16e281a2f46820573a6523e6ec409d822e7d30c793a4e14eecb9c984a58ff614"
+    ],
+    "facade": [
+     "a586c096322b43965e608be69ed89c64645705199ed3eaf66835b7cdb0a0299b",
+     "77de0dac88aa268fdff2676aabdd985fa218e4c523d9a85c068ca11117771478",
+     "556939dbc1ae5944e595886e1e05e0e5e2d2788fdd754691a681f3a1719c2fd8"
+    ],
+    "diagonals": [
+     "668a8b59c41b3b270901f6067853d903fd7a893a16b037fbde7aaab903d16b63"
+    ],
+    "fascia": [
+     "bde2ff073fbc8b74dadcee90974b0bf4824f1567027972a3830bf224ec7f5225"
+    ],
+    "tiles": [
+     "9ff7bfc47d3206449d34ab4780e09fea34112e9a4c4b4f55460b761f9dee1022"
+    ],
+    "ridge-board": [
+     "4849177e41f38381f74aa13c7bd97a0ce1920cbb70505f519e70af5e0e5ac301"
+    ],
+    "thwarts": [
+     "033ca749731ed5f1db438fbba774720b7234224ed681abf9c41d7317187a68cd"
+    ],
+    "board": [
+     "2a1b6f4c934a683c2d2c58b31d8e45e7095904871bc18229a0c7f5c5ef916c39"
+    ],
+    "rail": [
+     "a4d1eb962ed581a64f4e597e68bb9e182c9a2c0fee784a3d9ab2369041167762"
+    ],
+    "linen": [
+     "638dda01bd73e9eca16aed5500ca7fde0d597872c93e9fff3b4e88a9eae8f1a8"
+    ]
+   }
+  }
+ },
+ "movie": "b63d3ec32ffc1ea2106ba607c19eb14a441bd60c4e3e15a13785f11a7611550a",
+ "tracks": {
+  "grips.csv": "03f6f4496384d5c6245a31f778c3b48dc5e88a9cb35f440423390e55f174ec61",
+  "motion.csv": "1adc7f67a41f9c6290e13ec388b0cf41e95fb853da568f4eec0cbad6db971dee"
+ }
+}

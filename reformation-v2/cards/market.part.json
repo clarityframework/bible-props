@@ -1,0 +1,63 @@
+{
+  "name": "market",
+  "kind": "place",
+  "ja": "市の広場",
+  "words": [
+    "town",
+    "square",
+    "木組み",
+    "市場",
+    "噴水"
+  ],
+  "module": "parts.py",
+  "call": "part('market')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    29.09541130065918,
+    17.561373710632324,
+    12.250472143292427
+  ],
+  "views": [
+    {
+      "eye": [
+        1.591,
+        -7.56,
+        1.683
+      ],
+      "look": [
+        1.299,
+        -0.176,
+        2.391
+      ],
+      "lens": 15.373452338342402,
+      "hour": "day",
+      "says": "市の広場"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      -0.66,
+      -2.14,
+      86
+    ],
+    [
+      3.47,
+      -2.31,
+      94
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "light": {
+    "sun": [
+      0.62,
+      -0.98,
+      1.53
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

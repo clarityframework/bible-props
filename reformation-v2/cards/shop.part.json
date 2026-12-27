@@ -1,0 +1,58 @@
+{
+  "name": "shop",
+  "kind": "place",
+  "ja": "印刷工房",
+  "words": [
+    "print",
+    "shop",
+    "作業台",
+    "活字",
+    "紙"
+  ],
+  "module": "parts.py",
+  "call": "part('shop')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    6.6545000076293945,
+    10.133000135421753,
+    4.181000009179115
+  ],
+  "views": [
+    {
+      "eye": [
+        -2.81,
+        -3.46,
+        1.71
+      ],
+      "look": [
+        1.84,
+        0.309,
+        0.957
+      ],
+      "lens": 25.23506930057405,
+      "hour": "day",
+      "says": "印刷工房"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "stand": [
+    [
+      1.57,
+      -0.982,
+      90
+    ]
+  ],
+  "ground": "ground(x,y) -> z",
+  "light": {
+    "sun": [
+      -1,
+      0.39,
+      0.32
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

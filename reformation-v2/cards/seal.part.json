@@ -1,0 +1,50 @@
+{
+  "name": "seal",
+  "kind": "prop",
+  "ja": "封印具",
+  "words": [
+    "seal",
+    "印",
+    "ろう",
+    "封",
+    "銅"
+  ],
+  "module": "parts.py",
+  "call": "part('seal')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.0421999990940094,
+    0.0421999990940094,
+    0.09799999743700027
+  ],
+  "views": [
+    {
+      "eye": [
+        0.075,
+        -0.223,
+        0.144
+      ],
+      "look": [
+        0,
+        0,
+        0.051
+      ],
+      "lens": 36.90546914842733,
+      "hour": "day",
+      "says": "封印具"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

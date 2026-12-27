@@ -1,0 +1,50 @@
+{
+  "name": "desk",
+  "kind": "prop",
+  "ja": "机の天板",
+  "words": [
+    "desk",
+    "table",
+    "机",
+    "近景",
+    "板"
+  ],
+  "module": "parts.py",
+  "call": "part('desk')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    4.0,
+    3.7736001014709473,
+    2.0439999997615814
+  ],
+  "views": [
+    {
+      "eye": [
+        0.01,
+        -0.437,
+        0.456
+      ],
+      "look": [
+        0,
+        0.017,
+        0
+      ],
+      "lens": 33.15187594860224,
+      "hour": "day",
+      "says": "机の天板"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}

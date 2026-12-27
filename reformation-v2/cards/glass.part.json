@@ -1,0 +1,49 @@
+{
+  "name": "glass",
+  "kind": "prop",
+  "ja": "砂時計",
+  "words": [
+    "hourglass",
+    "時間",
+    "計る",
+    "glass"
+  ],
+  "module": "parts.py",
+  "call": "part('glass')",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    0.1923999935388565,
+    0.1923999935388565,
+    0.2759999930858612
+  ],
+  "views": [
+    {
+      "eye": [
+        0.20159999999999997,
+        -0.6048,
+        0.39312
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.132
+      ],
+      "lens": 32.47285959488563,
+      "hour": "day",
+      "says": "砂時計"
+    }
+  ],
+  "never": [
+    "16世紀の西・中央ヨーロッパを想定した例。特定の建物や所蔵品の実測復元として使わない。"
+  ],
+  "light": {
+    "sun": [
+      -0.96,
+      0.29,
+      0.82
+    ]
+  },
+  "from": "Procedural shapes and maps. Reformation v1, revision 8ed6a99 and v2 code. See 資料.md."
+}
