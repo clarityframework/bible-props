@@ -1,0 +1,288 @@
+{
+  "01a": {
+    "model": "study",
+    "lighting": "sun",
+    "under16_percent": 12.358,
+    "under24_percent": 20.625,
+    "y10_50_90": [
+      13.0,
+      87.0,
+      196.0
+    ]
+  },
+  "01b": {
+    "model": "study",
+    "lighting": "sun",
+    "under16_percent": 8.908,
+    "under24_percent": 17.525,
+    "y10_50_90": [
+      17.0,
+      84.0,
+      174.0
+    ]
+  },
+  "02a": {
+    "model": "prison",
+    "lighting": "cell",
+    "under16_percent": 5.193,
+    "under24_percent": 8.799,
+    "y10_50_90": [
+      25.0,
+      55.0,
+      88.0
+    ]
+  },
+  "02b": {
+    "model": "prison",
+    "lighting": "cell",
+    "under16_percent": 4.909,
+    "under24_percent": 10.886,
+    "y10_50_90": [
+      23.0,
+      70.0,
+      113.0
+    ]
+  },
+  "06a": {
+    "model": "entry",
+    "lighting": "dusk",
+    "under16_percent": 3.122,
+    "under24_percent": 6.641,
+    "y10_50_90": [
+      29.0,
+      87.0,
+      166.0
+    ]
+  },
+  "06b": {
+    "model": "entry",
+    "lighting": "dusk",
+    "under16_percent": 1.618,
+    "under24_percent": 5.021,
+    "y10_50_90": [
+      30.0,
+      77.0,
+      173.0
+    ]
+  },
+  "07a": {
+    "model": "loft",
+    "lighting": "sun",
+    "under16_percent": 0.243,
+    "under24_percent": 1.069,
+    "y10_50_90": [
+      46.0,
+      140.0,
+      175.0
+    ]
+  },
+  "07b": {
+    "model": "loft",
+    "lighting": "sun",
+    "under16_percent": 0.463,
+    "under24_percent": 1.845,
+    "y10_50_90": [
+      49.0,
+      122.0,
+      162.0
+    ]
+  },
+  "l1": {
+    "model": "study",
+    "lighting": "lamp",
+    "under16_percent": 11.996,
+    "under24_percent": 16.838,
+    "y10_50_90": [
+      12.0,
+      56.0,
+      165.0
+    ]
+  },
+  "l2": {
+    "model": "prison",
+    "lighting": "lamp",
+    "under16_percent": 7.974,
+    "under24_percent": 17.815,
+    "y10_50_90": [
+      18.0,
+      51.0,
+      98.0
+    ]
+  },
+  "l3": {
+    "model": "entry",
+    "lighting": "lamp",
+    "under16_percent": 7.742,
+    "under24_percent": 15.61,
+    "y10_50_90": [
+      18.0,
+      58.0,
+      144.0
+    ]
+  },
+  "l4": {
+    "model": "loft",
+    "lighting": "lamp",
+    "under16_percent": 3.853,
+    "under24_percent": 7.864,
+    "y10_50_90": [
+      27.0,
+      63.0,
+      98.0
+    ]
+  },
+  "z1": {
+    "model": "study",
+    "lighting": "sun",
+    "under16_percent": 0.716,
+    "under24_percent": 1.449,
+    "y10_50_90": [
+      49.0,
+      65.0,
+      199.0
+    ]
+  },
+  "z2": {
+    "model": "prison",
+    "lighting": "slot",
+    "under16_percent": 5.037,
+    "under24_percent": 13.004,
+    "y10_50_90": [
+      21.0,
+      44.0,
+      88.0
+    ]
+  },
+  "z6": {
+    "model": "entry",
+    "lighting": "dusk",
+    "under16_percent": 10.173,
+    "under24_percent": 21.95,
+    "y10_50_90": [
+      15.0,
+      49.0,
+      78.0
+    ]
+  },
+  "z7": {
+    "model": "loft",
+    "lighting": "sun",
+    "under16_percent": 0.328,
+    "under24_percent": 0.829,
+    "y10_50_90": [
+      74.0,
+      118.0,
+      160.0
+    ]
+  },
+  "03a": {
+    "model": "gate",
+    "lighting": "wall",
+    "under16_percent": 0.207,
+    "under24_percent": 0.56,
+    "y10_50_90": [
+      79.0,
+      162.0,
+      224.0
+    ]
+  },
+  "03b": {
+    "model": "gate",
+    "lighting": "wall",
+    "under16_percent": 2.98,
+    "under24_percent": 5.295,
+    "y10_50_90": [
+      37.0,
+      102.0,
+      180.0
+    ]
+  },
+  "04a": {
+    "model": "quay",
+    "lighting": "sea",
+    "under16_percent": 1.003,
+    "under24_percent": 2.103,
+    "y10_50_90": [
+      64.0,
+      162.0,
+      226.0
+    ]
+  },
+  "04b": {
+    "model": "quay",
+    "lighting": "sea",
+    "under16_percent": 3.923,
+    "under24_percent": 6.336,
+    "y10_50_90": [
+      47.0,
+      215.0,
+      228.0
+    ]
+  },
+  "z3": {
+    "model": "gate",
+    "lighting": "wall",
+    "under16_percent": 5.063,
+    "under24_percent": 13.666,
+    "y10_50_90": [
+      20.0,
+      79.0,
+      220.0
+    ]
+  },
+  "z4": {
+    "model": "quay",
+    "lighting": "rope",
+    "under16_percent": 12.235,
+    "under24_percent": 22.672,
+    "y10_50_90": [
+      14.0,
+      50.0,
+      172.0
+    ]
+  },
+  "05a": {
+    "model": "citadel",
+    "lighting": "ridge",
+    "under16_percent": 0.0,
+    "under24_percent": 0.0,
+    "y10_50_90": [
+      105.0,
+      183.0,
+      222.0
+    ]
+  },
+  "05b": {
+    "model": "citadel",
+    "lighting": "ridge",
+    "under16_percent": 0.896,
+    "under24_percent": 1.884,
+    "y10_50_90": [
+      47.0,
+      176.0,
+      218.0
+    ]
+  },
+  "z5": {
+    "model": "citadel",
+    "lighting": "tower",
+    "under16_percent": 8.127,
+    "under24_percent": 18.743,
+    "y10_50_90": [
+      17.0,
+      48.0,
+      169.0
+    ]
+  },
+  "05c": {
+    "model": "citadel",
+    "lighting": "ridge",
+    "under16_percent": 0.0,
+    "under24_percent": 0.001,
+    "y10_50_90": [
+      131.0,
+      184.0,
+      229.0
+    ]
+  }
+}
