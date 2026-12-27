@@ -1,0 +1,6 @@
+__pycache__/
+*.so
+*.blend*
+out/
+.venv/
+node_modules/

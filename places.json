@@ -1,0 +1,1037 @@
+[
+  {
+    "node": "Cut_Gate",
+    "kind": "seat",
+    "point_m": [
+      0.12,
+      -4.584,
+      0.444
+    ],
+    "forward": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "rotation_z_radians": 0
+  },
+  {
+    "node": "Cut_Gate",
+    "kind": "seat",
+    "point_m": [
+      2.04,
+      -4.584,
+      0.444
+    ],
+    "forward": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "rotation_z_radians": 0
+  },
+  {
+    "node": "Cut_Gate",
+    "kind": "standing",
+    "point_m": [
+      -2.063,
+      -4.22,
+      0.001
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_01",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -2.284,
+      0.174
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_02",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -1.994,
+      0.35075
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_03",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -1.704,
+      0.5275
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_04",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -1.414,
+      0.70425
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_05",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -1.124,
+      0.881
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_06",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -0.834,
+      1.061
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_07",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -0.544,
+      1.241
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_08",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      -0.254,
+      1.421
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_09",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      0.036,
+      1.601
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_10",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      0.326,
+      1.781
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_11",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      0.616,
+      1.961
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_12",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      0.906,
+      2.141
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_13",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      1.196,
+      2.321
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_14",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      1.486,
+      2.501
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_15",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      1.776,
+      2.681
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_16",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      2.066,
+      2.861
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Tread_17",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      2.356,
+      3.041
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Landing",
+    "kind": "standing",
+    "point_m": [
+      3.58,
+      2.98,
+      3.06
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "UpperFloor",
+    "kind": "standing",
+    "point_m": [
+      3.47,
+      4.265,
+      3.06
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "Seat_1_01",
+    "kind": "seat",
+    "point_m": [
+      1.42695,
+      5.61556,
+      3.546
+    ],
+    "forward": [
+      -0.9807853,
+      -0.1950903,
+      0.0
+    ],
+    "rotation_z_radians": -1.37444679
+  },
+  {
+    "node": "Seat_1_02",
+    "kind": "seat",
+    "point_m": [
+      1.17013,
+      6.23558,
+      3.546
+    ],
+    "forward": [
+      -0.8314696,
+      -0.5555702,
+      0.0
+    ],
+    "rotation_z_radians": -0.9817477
+  },
+  {
+    "node": "Seat_1_03",
+    "kind": "seat",
+    "point_m": [
+      0.69558,
+      6.71013,
+      3.546
+    ],
+    "forward": [
+      -0.5555702,
+      -0.8314696,
+      0.0
+    ],
+    "rotation_z_radians": -0.58904862
+  },
+  {
+    "node": "Seat_1_04",
+    "kind": "seat",
+    "point_m": [
+      0.07556,
+      6.96695,
+      3.546
+    ],
+    "forward": [
+      -0.1950903,
+      -0.9807853,
+      0.0
+    ],
+    "rotation_z_radians": -0.19634954
+  },
+  {
+    "node": "Seat_1_05",
+    "kind": "seat",
+    "point_m": [
+      -0.59556,
+      6.96695,
+      3.546
+    ],
+    "forward": [
+      0.1950903,
+      -0.9807853,
+      0.0
+    ],
+    "rotation_z_radians": 0.19634954
+  },
+  {
+    "node": "Seat_1_06",
+    "kind": "seat",
+    "point_m": [
+      -1.21558,
+      6.71013,
+      3.546
+    ],
+    "forward": [
+      0.5555702,
+      -0.8314696,
+      0.0
+    ],
+    "rotation_z_radians": 0.58904862
+  },
+  {
+    "node": "Seat_1_07",
+    "kind": "seat",
+    "point_m": [
+      -1.69013,
+      6.23558,
+      3.546
+    ],
+    "forward": [
+      0.8314696,
+      -0.5555702,
+      0.0
+    ],
+    "rotation_z_radians": 0.9817477
+  },
+  {
+    "node": "Seat_1_08",
+    "kind": "seat",
+    "point_m": [
+      -1.94695,
+      5.61556,
+      3.546
+    ],
+    "forward": [
+      0.9807853,
+      -0.1950903,
+      0.0
+    ],
+    "rotation_z_radians": 1.37444679
+  },
+  {
+    "node": "Seat_2_01",
+    "kind": "seat",
+    "point_m": [
+      2.3475,
+      5.62328,
+      3.546
+    ],
+    "forward": [
+      -0.9914449,
+      -0.1305262,
+      0.0
+    ],
+    "rotation_z_radians": -1.43989663
+  },
+  {
+    "node": "Seat_2_02",
+    "kind": "seat",
+    "point_m": [
+      2.1698,
+      6.28646,
+      3.546
+    ],
+    "forward": [
+      -0.9238795,
+      -0.3826834,
+      0.0
+    ],
+    "rotation_z_radians": -1.17809725
+  },
+  {
+    "node": "Seat_2_03",
+    "kind": "seat",
+    "point_m": [
+      1.82652,
+      6.88104,
+      3.546
+    ],
+    "forward": [
+      -0.7933533,
+      -0.6087614,
+      0.0
+    ],
+    "rotation_z_radians": -0.91629786
+  },
+  {
+    "node": "Seat_2_04",
+    "kind": "seat",
+    "point_m": [
+      1.34104,
+      7.36652,
+      3.546
+    ],
+    "forward": [
+      -0.6087614,
+      -0.7933533,
+      0.0
+    ],
+    "rotation_z_radians": -0.65449847
+  },
+  {
+    "node": "Seat_2_05",
+    "kind": "seat",
+    "point_m": [
+      0.74646,
+      7.7098,
+      3.546
+    ],
+    "forward": [
+      -0.3826834,
+      -0.9238795,
+      0.0
+    ],
+    "rotation_z_radians": -0.39269908
+  },
+  {
+    "node": "Seat_2_06",
+    "kind": "seat",
+    "point_m": [
+      0.08328,
+      7.8875,
+      3.546
+    ],
+    "forward": [
+      -0.1305262,
+      -0.9914449,
+      0.0
+    ],
+    "rotation_z_radians": -0.13089969
+  },
+  {
+    "node": "Seat_2_07",
+    "kind": "seat",
+    "point_m": [
+      -0.60328,
+      7.8875,
+      3.546
+    ],
+    "forward": [
+      0.1305262,
+      -0.9914449,
+      0.0
+    ],
+    "rotation_z_radians": 0.13089969
+  },
+  {
+    "node": "Seat_2_08",
+    "kind": "seat",
+    "point_m": [
+      -1.26646,
+      7.7098,
+      3.546
+    ],
+    "forward": [
+      0.3826834,
+      -0.9238795,
+      0.0
+    ],
+    "rotation_z_radians": 0.39269908
+  },
+  {
+    "node": "Seat_2_09",
+    "kind": "seat",
+    "point_m": [
+      -1.86104,
+      7.36652,
+      3.546
+    ],
+    "forward": [
+      0.6087614,
+      -0.7933533,
+      0.0
+    ],
+    "rotation_z_radians": 0.65449847
+  },
+  {
+    "node": "Seat_2_10",
+    "kind": "seat",
+    "point_m": [
+      -2.34652,
+      6.88104,
+      3.546
+    ],
+    "forward": [
+      0.7933533,
+      -0.6087614,
+      0.0
+    ],
+    "rotation_z_radians": 0.91629786
+  },
+  {
+    "node": "Seat_2_11",
+    "kind": "seat",
+    "point_m": [
+      -2.6898,
+      6.28646,
+      3.546
+    ],
+    "forward": [
+      0.9238795,
+      -0.3826834,
+      0.0
+    ],
+    "rotation_z_radians": 1.17809725
+  },
+  {
+    "node": "Seat_2_12",
+    "kind": "seat",
+    "point_m": [
+      -2.8675,
+      5.62328,
+      3.546
+    ],
+    "forward": [
+      0.9914449,
+      -0.1305262,
+      0.0
+    ],
+    "rotation_z_radians": 1.43989663
+  },
+  {
+    "node": "Seat_3_01",
+    "kind": "seat",
+    "point_m": [
+      3.26295,
+      5.62698,
+      3.546
+    ],
+    "forward": [
+      -0.9951847,
+      -0.0980171,
+      0.0
+    ],
+    "rotation_z_radians": -1.47262156
+  },
+  {
+    "node": "Seat_3_02",
+    "kind": "seat",
+    "point_m": [
+      3.12757,
+      6.30761,
+      3.546
+    ],
+    "forward": [
+      -0.9569403,
+      -0.2902847,
+      0.0
+    ],
+    "rotation_z_radians": -1.27627202
+  },
+  {
+    "node": "Seat_3_03",
+    "kind": "seat",
+    "point_m": [
+      2.862,
+      6.94874,
+      3.546
+    ],
+    "forward": [
+      -0.8819213,
+      -0.4713967,
+      0.0
+    ],
+    "rotation_z_radians": -1.07992247
+  },
+  {
+    "node": "Seat_3_04",
+    "kind": "seat",
+    "point_m": [
+      2.47646,
+      7.52575,
+      3.546
+    ],
+    "forward": [
+      -0.7730105,
+      -0.6343933,
+      0.0
+    ],
+    "rotation_z_radians": -0.88357293
+  },
+  {
+    "node": "Seat_3_05",
+    "kind": "seat",
+    "point_m": [
+      1.98575,
+      8.01646,
+      3.546
+    ],
+    "forward": [
+      -0.6343933,
+      -0.7730105,
+      0.0
+    ],
+    "rotation_z_radians": -0.68722339
+  },
+  {
+    "node": "Seat_3_06",
+    "kind": "seat",
+    "point_m": [
+      1.40874,
+      8.402,
+      3.546
+    ],
+    "forward": [
+      -0.4713967,
+      -0.8819213,
+      0.0
+    ],
+    "rotation_z_radians": -0.49087385
+  },
+  {
+    "node": "Seat_3_07",
+    "kind": "seat",
+    "point_m": [
+      0.76761,
+      8.66757,
+      3.546
+    ],
+    "forward": [
+      -0.2902847,
+      -0.9569403,
+      0.0
+    ],
+    "rotation_z_radians": -0.29452431
+  },
+  {
+    "node": "Seat_3_08",
+    "kind": "seat",
+    "point_m": [
+      0.08698,
+      8.80295,
+      3.546
+    ],
+    "forward": [
+      -0.0980171,
+      -0.9951847,
+      0.0
+    ],
+    "rotation_z_radians": -0.09817477
+  },
+  {
+    "node": "Seat_3_09",
+    "kind": "seat",
+    "point_m": [
+      -0.60698,
+      8.80295,
+      3.546
+    ],
+    "forward": [
+      0.0980171,
+      -0.9951847,
+      0.0
+    ],
+    "rotation_z_radians": 0.09817477
+  },
+  {
+    "node": "Seat_3_10",
+    "kind": "seat",
+    "point_m": [
+      -1.28761,
+      8.66757,
+      3.546
+    ],
+    "forward": [
+      0.2902847,
+      -0.9569403,
+      0.0
+    ],
+    "rotation_z_radians": 0.29452431
+  },
+  {
+    "node": "Seat_3_11",
+    "kind": "seat",
+    "point_m": [
+      -1.92874,
+      8.402,
+      3.546
+    ],
+    "forward": [
+      0.4713967,
+      -0.8819213,
+      0.0
+    ],
+    "rotation_z_radians": 0.49087385
+  },
+  {
+    "node": "Seat_3_12",
+    "kind": "seat",
+    "point_m": [
+      -2.50575,
+      8.01646,
+      3.546
+    ],
+    "forward": [
+      0.6343933,
+      -0.7730105,
+      0.0
+    ],
+    "rotation_z_radians": 0.68722339
+  },
+  {
+    "node": "Seat_3_13",
+    "kind": "seat",
+    "point_m": [
+      -2.99646,
+      7.52575,
+      3.546
+    ],
+    "forward": [
+      0.7730105,
+      -0.6343933,
+      0.0
+    ],
+    "rotation_z_radians": 0.88357293
+  },
+  {
+    "node": "Seat_3_14",
+    "kind": "seat",
+    "point_m": [
+      -3.382,
+      6.94874,
+      3.546
+    ],
+    "forward": [
+      0.8819213,
+      -0.4713967,
+      0.0
+    ],
+    "rotation_z_radians": 1.07992247
+  },
+  {
+    "node": "Seat_3_15",
+    "kind": "seat",
+    "point_m": [
+      -3.64757,
+      6.30761,
+      3.546
+    ],
+    "forward": [
+      0.9569403,
+      -0.2902847,
+      0.0
+    ],
+    "rotation_z_radians": 1.27627202
+  },
+  {
+    "node": "Seat_3_16",
+    "kind": "seat",
+    "point_m": [
+      -3.78295,
+      5.62698,
+      3.546
+    ],
+    "forward": [
+      0.9951847,
+      -0.0980171,
+      0.0
+    ],
+    "rotation_z_radians": 1.47262156
+  },
+  {
+    "node": "DeskStool",
+    "kind": "seat",
+    "point_m": [
+      -0.36,
+      4.416,
+      3.534
+    ],
+    "forward": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation_z_radians": 3.14159265
+  },
+  {
+    "node": "EmptyStone",
+    "kind": "seat",
+    "point_m": [
+      0.197,
+      -0.268,
+      0.428
+    ],
+    "forward": [
+      -0.917997,
+      -0.3965873,
+      0.0
+    ],
+    "rotation_z_radians": -1.163
+  },
+  {
+    "node": "LowBlock",
+    "kind": "seat",
+    "point_m": [
+      -2.02,
+      0.333,
+      0.366
+    ],
+    "forward": [
+      0.8110823,
+      -0.5849321,
+      0.0
+    ],
+    "rotation_z_radians": 0.946
+  },
+  {
+    "node": "WoodBench",
+    "kind": "seat",
+    "point_m": [
+      -0.971,
+      0.893,
+      0.453
+    ],
+    "forward": [
+      0.155368,
+      -0.9878567,
+      0.0
+    ],
+    "rotation_z_radians": 0.156
+  },
+  {
+    "node": "LowBench",
+    "kind": "seat",
+    "point_m": [
+      -3.489,
+      -1.417,
+      0.425
+    ],
+    "forward": [
+      0.980305,
+      -0.1974895,
+      0.0
+    ],
+    "rotation_z_radians": 1.372
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      -1.883,
+      -1.41,
+      0.0
+    ],
+    "forward": [
+      0.7082206,
+      0.7059912,
+      0.0
+    ],
+    "rotation_z_radians": 2.35461803
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      -0.224,
+      -1.523,
+      0.0
+    ],
+    "forward": [
+      -0.5532526,
+      0.8330135,
+      0.0
+    ],
+    "rotation_z_radians": -2.5553288
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      1.984,
+      0.789,
+      0.0
+    ],
+    "forward": [
+      -0.9191287,
+      -0.3939574,
+      0.0
+    ],
+    "rotation_z_radians": -1.16586312
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      0.914,
+      2.431,
+      0.0
+    ],
+    "forward": [
+      -0.5377621,
+      -0.8430966,
+      0.0
+    ],
+    "rotation_z_radians": -0.56778046
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      2.311,
+      -2.37,
+      0.0
+    ],
+    "forward": [
+      -0.8615239,
+      0.507717,
+      0.0
+    ],
+    "rotation_z_radians": -2.10332905
+  },
+  {
+    "node": "Court",
+    "kind": "standing",
+    "point_m": [
+      -2.718,
+      -0.786,
+      0.0
+    ],
+    "forward": [
+      0.9837818,
+      0.1793696,
+      0.0
+    ],
+    "rotation_z_radians": 1.75114195
+  }
+]
