@@ -1,0 +1,10 @@
+model,check,distance_m
+basalt,palm_to_line,1.0641980292194701e-07
+basalt,bucket_vertex_clearance,0.12891429588791323
+basalt,stairs_top,2.8789854
+chalk,palm_to_line,1.0641980292194701e-07
+chalk,bucket_vertex_clearance,0.12666177472071719
+chalk,stairs_top,2.8782403
+quay,pier_width,1.812571
+hall,seat_height,0.44742918
+hall,foot_to_floor,-0.000500001
