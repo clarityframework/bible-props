@@ -1,0 +1,55 @@
+{
+  "name": "chalk-hand",
+  "kind": "prop",
+  "ja": "荒れ野の石灰岩・手石",
+  "words": [
+    "荒れ野の石灰岩",
+    "chalk",
+    "hand",
+    "手石"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='chalk', name='hand')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.15199999511241913,
+    0.12859199941158295,
+    0.08816000074148178
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        0.231,
+        -0.291,
+        0.168
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.044
+      ],
+      "lens": 39,
+      "hour": "day",
+      "says": "掌大の石"
+    }
+  ]
+}

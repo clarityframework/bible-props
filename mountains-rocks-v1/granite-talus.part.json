@@ -1,0 +1,38 @@
+{
+  "name": "granite-talus",
+  "kind": "place",
+  "ja": "半島の赤い花こう岩・崩れ石",
+  "words": [
+    "半島の赤い花こう岩",
+    "granite",
+    "talus",
+    "崩れ石"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='granite', name='talus')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    25.006443977355957,
+    11.941325187683105,
+    3.3884726762771606
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  }
+}

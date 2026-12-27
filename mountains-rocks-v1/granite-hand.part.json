@@ -1,0 +1,55 @@
+{
+  "name": "granite-hand",
+  "kind": "prop",
+  "ja": "半島の赤い花こう岩・手石",
+  "words": [
+    "半島の赤い花こう岩",
+    "granite",
+    "hand",
+    "手石"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='granite', name='hand')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.15199999511241913,
+    0.1181040033698082,
+    0.1117200031876564
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        0.231,
+        -0.291,
+        0.168
+      ],
+      "look": [
+        0.0,
+        0.0,
+        0.055
+      ],
+      "lens": 39,
+      "hour": "day",
+      "says": "掌大の石"
+    }
+  ]
+}

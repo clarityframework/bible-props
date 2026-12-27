@@ -1,0 +1,350 @@
+[
+  {
+    "name": "chalk-outcrop",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.195
+    ],
+    "bytes": 9450236,
+    "triangles": 82668,
+    "min_scale": 0.9999835129317239,
+    "max_scale": 1.000031177835027,
+    "steep": 22774
+  },
+  {
+    "name": "chalk-seat",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 866360,
+    "triangles": 12288,
+    "min_scale": 0.999993174016438,
+    "max_scale": 1.0000042897273504,
+    "steep": 2081
+  },
+  {
+    "name": "chalk-trail",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 8255568,
+    "triangles": 83496,
+    "min_scale": 0.9999888408547252,
+    "max_scale": 1.0000082964484978,
+    "steep": 0
+  },
+  {
+    "name": "chalk-talus",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 10179776,
+    "triangles": 88128,
+    "min_scale": 0.9999761510849506,
+    "max_scale": 1.0000271401738305,
+    "steep": 24527
+  },
+  {
+    "name": "chalk-cliff",
+    "foot_mm": 0.0,
+    "sight_m": [
+      23.07
+    ],
+    "bytes": 7054344,
+    "triangles": 119424,
+    "min_scale": 0.9999398611045749,
+    "max_scale": 1.0000498784805705,
+    "steep": 17616
+  },
+  {
+    "name": "chalk-range",
+    "foot_mm": 0.0,
+    "sight_m": [
+      1952.574
+    ],
+    "bytes": 3981840,
+    "triangles": 29760,
+    "min_scale": 0.9999942454421377,
+    "max_scale": 1.0000070105076595,
+    "steep": 0
+  },
+  {
+    "name": "chalk-hand",
+    "foot_mm": 0.0,
+    "sight_m": [
+      0.341
+    ],
+    "bytes": 840660,
+    "triangles": 12288,
+    "min_scale": 0.9999931377180281,
+    "max_scale": 1.0000031822686875,
+    "steep": 2450
+  },
+  {
+    "name": "chalk-site",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.195,
+      23.07,
+      1952.574
+    ]
+  },
+  {
+    "name": "basalt-outcrop",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.354
+    ],
+    "bytes": 8149892,
+    "triangles": 82668,
+    "min_scale": 0.999971360296649,
+    "max_scale": 1.0000380307390833,
+    "steep": 44651
+  },
+  {
+    "name": "basalt-seat",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 907328,
+    "triangles": 12288,
+    "min_scale": 0.9999927992267216,
+    "max_scale": 1.0000038176337505,
+    "steep": 4214
+  },
+  {
+    "name": "basalt-trail",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 8536376,
+    "triangles": 83496,
+    "min_scale": 0.9999888408547252,
+    "max_scale": 1.0000082964484978,
+    "steep": 0
+  },
+  {
+    "name": "basalt-talus",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 11140244,
+    "triangles": 88128,
+    "min_scale": 0.999980681022282,
+    "max_scale": 1.0000250363550778,
+    "steep": 29012
+  },
+  {
+    "name": "basalt-cliff",
+    "foot_mm": 0.0,
+    "sight_m": [
+      23.21
+    ],
+    "bytes": 7023400,
+    "triangles": 119424,
+    "min_scale": 0.9999471397895676,
+    "max_scale": 1.0000425990477007,
+    "steep": 41473
+  },
+  {
+    "name": "basalt-range",
+    "foot_mm": 0.0,
+    "sight_m": [
+      2110.328
+    ],
+    "bytes": 3615372,
+    "triangles": 29760,
+    "min_scale": 0.9999944591474405,
+    "max_scale": 1.0000072027998617,
+    "steep": 0
+  },
+  {
+    "name": "basalt-hand",
+    "foot_mm": 0.0,
+    "sight_m": [
+      0.311
+    ],
+    "bytes": 887956,
+    "triangles": 12288,
+    "min_scale": 0.9999910245431307,
+    "max_scale": 1.0000050218076102,
+    "steep": 5941
+  },
+  {
+    "name": "basalt-site",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.354,
+      23.21,
+      2110.328
+    ]
+  },
+  {
+    "name": "granite-outcrop",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.209
+    ],
+    "bytes": 10063988,
+    "triangles": 82668,
+    "min_scale": 0.9999823962024081,
+    "max_scale": 1.0000326064070248,
+    "steep": 24703
+  },
+  {
+    "name": "granite-seat",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 923780,
+    "triangles": 12288,
+    "min_scale": 0.9999934356860047,
+    "max_scale": 1.0000035785549408,
+    "steep": 2247
+  },
+  {
+    "name": "granite-trail",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 8740060,
+    "triangles": 83496,
+    "min_scale": 0.9999888408547252,
+    "max_scale": 1.0000082964484978,
+    "steep": 0
+  },
+  {
+    "name": "granite-talus",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 11119368,
+    "triangles": 88128,
+    "min_scale": 0.999977171858407,
+    "max_scale": 1.000024290773611,
+    "steep": 26508
+  },
+  {
+    "name": "granite-cliff",
+    "foot_mm": 0.0,
+    "sight_m": [
+      22.63
+    ],
+    "bytes": 7334980,
+    "triangles": 119424,
+    "min_scale": 0.9999214593975125,
+    "max_scale": 1.0000682825508793,
+    "steep": 32864
+  },
+  {
+    "name": "granite-range",
+    "foot_mm": 0.0,
+    "sight_m": [
+      1546.479
+    ],
+    "bytes": 4431364,
+    "triangles": 29760,
+    "min_scale": 0.9999940651598795,
+    "max_scale": 1.0000084993772653,
+    "steep": 7
+  },
+  {
+    "name": "granite-hand",
+    "foot_mm": 0.0,
+    "sight_m": [
+      0.337
+    ],
+    "bytes": 899472,
+    "triangles": 12288,
+    "min_scale": 0.9999928199129439,
+    "max_scale": 1.0000037061535054,
+    "steep": 3423
+  },
+  {
+    "name": "granite-site",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.209,
+      22.63,
+      1546.479
+    ]
+  },
+  {
+    "name": "alpine-outcrop",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.327
+    ],
+    "bytes": 8052968,
+    "triangles": 82668,
+    "min_scale": 0.9999854036780408,
+    "max_scale": 1.0000283548903701,
+    "steep": 36589
+  },
+  {
+    "name": "alpine-seat",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 802184,
+    "triangles": 12288,
+    "min_scale": 0.9999927484552539,
+    "max_scale": 1.0000039579649882,
+    "steep": 2613
+  },
+  {
+    "name": "alpine-trail",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 7718004,
+    "triangles": 83496,
+    "min_scale": 0.9999888408547252,
+    "max_scale": 1.0000082964484978,
+    "steep": 0
+  },
+  {
+    "name": "alpine-talus",
+    "foot_mm": 0.0,
+    "sight_m": [],
+    "bytes": 9808484,
+    "triangles": 88128,
+    "min_scale": 0.9999781252453734,
+    "max_scale": 1.0000261347774557,
+    "steep": 30872
+  },
+  {
+    "name": "alpine-cliff",
+    "foot_mm": 0.0,
+    "sight_m": [
+      23.707
+    ],
+    "bytes": 6688408,
+    "triangles": 119424,
+    "min_scale": 0.9999195463953325,
+    "max_scale": 1.00007019583765,
+    "steep": 33147
+  },
+  {
+    "name": "alpine-range",
+    "foot_mm": 0.0,
+    "sight_m": [
+      1779.881
+    ],
+    "bytes": 3558184,
+    "triangles": 29760,
+    "min_scale": 0.9999918347484074,
+    "max_scale": 1.0000087674174591,
+    "steep": 4
+  },
+  {
+    "name": "alpine-hand",
+    "foot_mm": 0.0,
+    "sight_m": [
+      0.34
+    ],
+    "bytes": 804984,
+    "triangles": 12288,
+    "min_scale": 0.999991468189138,
+    "max_scale": 1.0000045781555902,
+    "steep": 5042
+  },
+  {
+    "name": "alpine-site",
+    "foot_mm": 0.0,
+    "sight_m": [
+      4.327,
+      23.707,
+      1779.881
+    ]
+  }
+]

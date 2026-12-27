@@ -1,0 +1,55 @@
+{
+  "name": "granite-outcrop",
+  "kind": "prop",
+  "ja": "半島の赤い花こう岩・人の丈の岩",
+  "words": [
+    "半島の赤い花こう岩",
+    "granite",
+    "outcrop",
+    "人の丈の岩"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='granite', name='outcrop')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.0199999809265137,
+    1.6549999713897705,
+    1.690000057220459
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        2.236,
+        -4.37,
+        1.121
+      ],
+      "look": [
+        0.008,
+        0,
+        0.882
+      ],
+      "lens": 38,
+      "hour": "day",
+      "says": "正面の割れ目と層"
+    }
+  ]
+}

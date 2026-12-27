@@ -1,0 +1,38 @@
+{
+  "name": "chalk-talus",
+  "kind": "place",
+  "ja": "荒れ野の石灰岩・崩れ石",
+  "words": [
+    "荒れ野の石灰岩",
+    "chalk",
+    "talus",
+    "崩れ石"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='chalk', name='talus')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    25.03218936920166,
+    11.924638748168945,
+    3.3752405047416687
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  }
+}

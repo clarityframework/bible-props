@@ -1,0 +1,55 @@
+{
+  "name": "chalk-range",
+  "kind": "place",
+  "ja": "荒れ野の石灰岩・遠山",
+  "words": [
+    "荒れ野の石灰岩",
+    "chalk",
+    "range",
+    "遠山"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='chalk', name='range')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    3840.0,
+    2232.0,
+    569.7034912109375
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        -236,
+        -579,
+        453
+      ],
+      "look": [
+        88,
+        1581,
+        317
+      ],
+      "lens": 34,
+      "hour": "day",
+      "says": "侵食谷と稜線"
+    }
+  ]
+}

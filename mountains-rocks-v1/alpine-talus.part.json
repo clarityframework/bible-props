@@ -1,0 +1,38 @@
+{
+  "name": "alpine-talus",
+  "kind": "place",
+  "ja": "東の雪山の岩・崩れ石",
+  "words": [
+    "東の雪山の岩",
+    "alpine",
+    "talus",
+    "崩れ石"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='alpine', name='talus')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    25.062469482421875,
+    11.957226276397705,
+    3.481781452894211
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  }
+}

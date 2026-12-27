@@ -1,0 +1,55 @@
+{
+  "name": "alpine-cliff",
+  "kind": "place",
+  "ja": "東の雪山の岩・崖",
+  "words": [
+    "東の雪山の岩",
+    "alpine",
+    "cliff",
+    "崖"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='alpine', name='cliff')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    48.0,
+    9.781792640686035,
+    19.73424530029297
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        -5.2,
+        -13.42,
+        2.11
+      ],
+      "look": [
+        0.22,
+        8.45,
+        5.344
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "道と転石の奥の崖"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "alpine-range",
+  "kind": "place",
+  "ja": "東の雪山の岩・遠山",
+  "words": [
+    "東の雪山の岩",
+    "alpine",
+    "range",
+    "遠山"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='alpine', name='range')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    3840.0,
+    2232.0,
+    1458.1327934265137
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        -236,
+        -579,
+        856
+      ],
+      "look": [
+        88,
+        1581,
+        809
+      ],
+      "lens": 28,
+      "hour": "day",
+      "says": "侵食谷と稜線"
+    }
+  ]
+}

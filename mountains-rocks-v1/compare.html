@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岩の見比べ</title>
+<style>
+body{margin:0;background:#171d21;color:#ebe2d4;font:16px/1.8 system-ui}main{max-width:1240px;margin:auto;padding:3vw}
+h1,h2{font-family:serif;font-weight:normal}p{max-width:47em}section{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin:26px 0 58px}img{width:100%;display:block;object-fit:contain;max-height:60vh}
+a,summary{color:#edc88f}button,select{padding:8px 15px;border:none;margin:5px 8px 12px 0;background:#3a484a;color:white}section div{background:#20292f;padding:1em}button:focus,button:hover{background:#766244}details{margin-top:12px}img:not([src]){display:none}
+</style>
+<main><h1>岩の見比べ</h1>
+<p>距離を変え、岩の筋や割れ、地形から四つの地域を選んでください。最後に答えを開くと現地資料へのリンクが出ます。手元にある比較写真を選んで右に並べられます。写真はどこにも送信されません。</p>
+<article></article></main>
+<script>
+const rock=['荒れ野の石灰岩','湖の北の玄武岩','半島の赤い花こう岩','高山の岩と雪'];
+const order=[0,1,2,3];
+for(let i=3;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+order.forEach((i,n)=>{
+ const id=['chalk','basalt','granite','alpine'][i],source=[130445406,200651333,60417716,66201832][i];
+ const s=document.createElement('section');
+ s.innerHTML='<div><h2>'+('ABCD'[n])+'</h2><nav></nav><img alt="岩の距離別画像"></div><div><h2>どの岩ですか</h2><select><option>未選択</option>'+rock.map(x=>'<option>'+x+'</option>').join('')+'</select><details><summary>答えと資料</summary>'+rock[i]+'　<a rel="noreferrer" target="_blank" href="https://commons.wikimedia.org/?curid='+source+'">現地の資料（CC0）</a></details><p>比較写真を開く</p><input type="file" accept="image/jpeg,image/png"><img alt="選択した写真"></div>';
+ let [left,right]=s.querySelectorAll('img');
+ s.querySelector('input').onchange=e=>{if(right.src)URL.revokeObjectURL(right.src);let f=e.target.files[0];if(f)right.src=URL.createObjectURL(f)};
+ ['near','middle','far','hand'].forEach((q,j)=>{let b=document.createElement('button');b.textContent=['近く','中ほど','遠く','手元'][j];b.onclick=()=>left.src=id+'-'+q+'.jpg';s.querySelector('nav').append(b);if(j==0)b.click()});
+ document.querySelector('article').append(s)
+});
+</script></html>

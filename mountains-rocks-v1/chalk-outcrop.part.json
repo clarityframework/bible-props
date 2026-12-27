@@ -1,0 +1,55 @@
+{
+  "name": "chalk-outcrop",
+  "kind": "prop",
+  "ja": "荒れ野の石灰岩・人の丈の岩",
+  "words": [
+    "荒れ野の石灰岩",
+    "chalk",
+    "outcrop",
+    "人の丈の岩"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='chalk', name='outcrop')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    2.319999933242798,
+    1.5299999713897705,
+    1.6799999475479126
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        2.236,
+        -4.37,
+        1.121
+      ],
+      "look": [
+        0.008,
+        0,
+        0.882
+      ],
+      "lens": 38,
+      "hour": "day",
+      "says": "正面の割れ目と層"
+    }
+  ]
+}

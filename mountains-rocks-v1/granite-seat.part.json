@@ -1,0 +1,38 @@
+{
+  "name": "granite-seat",
+  "kind": "prop",
+  "ja": "半島の赤い花こう岩・腰掛け岩",
+  "words": [
+    "半島の赤い花こう岩",
+    "granite",
+    "seat",
+    "腰掛け岩"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='granite', name='seat')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    0.9270000457763672,
+    0.738999992609024,
+    0.4449999928474426
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  }
+}

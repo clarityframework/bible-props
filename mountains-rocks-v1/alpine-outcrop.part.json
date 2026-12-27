@@ -1,0 +1,55 @@
+{
+  "name": "alpine-outcrop",
+  "kind": "prop",
+  "ja": "東の雪山の岩・人の丈の岩",
+  "words": [
+    "東の雪山の岩",
+    "alpine",
+    "outcrop",
+    "人の丈の岩"
+  ],
+  "module": "parts.py",
+  "call": "load(kind='alpine', name='outcrop')",
+  "world": "bible",
+  "hours": [
+    "morning",
+    "day",
+    "dusk",
+    "night"
+  ],
+  "size_m": [
+    1.4229999780654907,
+    1.3949999809265137,
+    1.840000033378601
+  ],
+  "never": [
+    "実在の地点の測量図として使わない",
+    "道以外の歩行保証なし"
+  ],
+  "from": "Local procedural geometry & materials, seed 37. Repository terms. See notes/fieldstone.md.",
+  "light": {
+    "sun": [
+      0.45110194257964764,
+      -0.32651188224812594,
+      0.8306004022101449
+    ],
+    "lamps": []
+  },
+  "views": [
+    {
+      "eye": [
+        2.236,
+        -4.37,
+        1.121
+      ],
+      "look": [
+        0.008,
+        0,
+        0.882
+      ],
+      "lens": 36,
+      "hour": "day",
+      "says": "正面の割れ目と層"
+    }
+  ]
+}
