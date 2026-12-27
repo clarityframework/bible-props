@@ -1,0 +1,59 @@
+{
+  "name": "isle09",
+  "kind": "place",
+  "ja": "船首の先の煙",
+  "words": [
+    "船首の先の煙",
+    "isle09",
+    "崩れた屋根と煙"
+  ],
+  "module": "reader.py",
+  "call": "read('isle09')",
+  "size_m": [
+    220.0,
+    206.366997,
+    6.43884
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      15.971,
+      3.04,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        5.635046,
+        -8.90498,
+        3.445
+      ],
+      "look": [
+        1.366729,
+        2.419703,
+        3.198
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "船首の先の煙"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.264997,
+      0.692155,
+      0.67134
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "isle10",
+  "kind": "place",
+  "ja": "川沿いの道",
+  "words": [
+    "川沿いの道",
+    "isle10",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('isle10')",
+  "size_m": [
+    169.886002,
+    138.0,
+    6.0431
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -11.075556,
+        -18.013004,
+        3.445
+      ],
+      "look": [
+        2.2696,
+        2.567581,
+        1.294
+      ],
+      "lens": 50,
+      "hour": "day",
+      "says": "川沿いの道"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.840925,
+      0.376354,
+      0.38885
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

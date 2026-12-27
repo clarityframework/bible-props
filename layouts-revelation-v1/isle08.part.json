@@ -1,0 +1,59 @@
+{
+  "name": "isle08",
+  "kind": "place",
+  "ja": "乾いた舟底",
+  "words": [
+    "乾いた舟底",
+    "isle08",
+    "乾いた地面の舟"
+  ],
+  "module": "reader.py",
+  "call": "read('isle08')",
+  "size_m": [
+    184.0,
+    180.0,
+    3.01944
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -0.890081,
+        -10.173678,
+        1.605
+      ],
+      "look": [
+        2.20848,
+        -0.193217,
+        0.989
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "乾いた舟底"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.099325,
+      0.130069,
+      0.986517
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

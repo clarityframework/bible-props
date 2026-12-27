@@ -1,0 +1,59 @@
+{
+  "name": "isle07",
+  "kind": "place",
+  "ja": "遠くまで続く白",
+  "words": [
+    "遠くまで続く白",
+    "isle07",
+    "遠くを行く人"
+  ],
+  "module": "reader.py",
+  "call": "read('isle07')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.50556
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -18.641163,
+        -53.421599,
+        1.605
+      ],
+      "look": [
+        -2.088616,
+        4.628633,
+        1.426
+      ],
+      "lens": 85,
+      "hour": "day",
+      "says": "遠くまで続く白"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.797305,
+      0.549021,
+      0.250759
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

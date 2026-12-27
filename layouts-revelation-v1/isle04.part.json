@@ -1,0 +1,59 @@
+{
+  "name": "isle04",
+  "kind": "place",
+  "ja": "戸をたたく影",
+  "words": [
+    "戸をたたく影",
+    "isle04",
+    "戸に映る人影"
+  ],
+  "module": "reader.py",
+  "call": "read('isle04')",
+  "size_m": [
+    184.0,
+    180.0,
+    6.055
+  ],
+  "world": "bible",
+  "hours": [
+    "night"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.960527,
+        -5.674595,
+        1.605
+      ],
+      "look": [
+        0.397498,
+        0.616473,
+        1.226
+      ],
+      "lens": 50,
+      "hour": "night",
+      "says": "戸をたたく影"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.188466,
+      -0.982066,
+      0.005105
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

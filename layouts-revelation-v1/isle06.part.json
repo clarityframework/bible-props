@@ -1,0 +1,59 @@
+{
+  "name": "isle06",
+  "kind": "place",
+  "ja": "四つの歩み",
+  "words": [
+    "四つの歩み",
+    "isle06",
+    "遠くを行く人"
+  ],
+  "module": "reader.py",
+  "call": "read('isle06')",
+  "size_m": [
+    184.0,
+    180.0,
+    4.32048
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -4.415256,
+        -10.928142,
+        0.917
+      ],
+      "look": [
+        1.409964,
+        -0.569662,
+        1.351
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "四つの歩み"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.786044,
+      -0.16633,
+      0.595373
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

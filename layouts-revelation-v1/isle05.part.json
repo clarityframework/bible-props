@@ -1,0 +1,59 @@
+{
+  "name": "isle05",
+  "kind": "place",
+  "ja": "解かれない封",
+  "words": [
+    "解かれない封",
+    "isle05",
+    "封じた巻物"
+  ],
+  "module": "reader.py",
+  "call": "read('isle05')",
+  "size_m": [
+    184.0,
+    180.0,
+    7.201
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.074748,
+        -2.109312,
+        1.994
+      ],
+      "look": [
+        -0.224757,
+        0.114519,
+        0.861
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "解かれない封"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.794914,
+      -0.585522,
+      -0.158983
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

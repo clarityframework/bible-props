@@ -1,0 +1,59 @@
+{
+  "name": "isle03",
+  "kind": "place",
+  "ja": "道と七つの町",
+  "words": [
+    "道と七つの町",
+    "isle03",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('isle03')",
+  "size_m": [
+    184.0,
+    240.0,
+    6.91839
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        2.83936,
+        -13.358139,
+        3.445
+      ],
+      "look": [
+        0.668544,
+        0.142103,
+        2.203
+      ],
+      "lens": 24,
+      "hour": "day",
+      "says": "道と七つの町"
+    }
+  ],
+  "light": {
+    "sun": [
+      -0.082088,
+      0.107496,
+      0.990811
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}

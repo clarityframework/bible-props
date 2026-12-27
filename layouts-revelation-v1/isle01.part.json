@@ -1,0 +1,59 @@
+{
+  "name": "isle01",
+  "kind": "place",
+  "ja": "島の端で",
+  "words": [
+    "島の端で",
+    "isle01",
+    "長衣の人物"
+  ],
+  "module": "reader.py",
+  "call": "read('isle01')",
+  "size_m": [
+    220.0,
+    217.040001,
+    2.466087
+  ],
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "ground": "ground(x,y) -> z",
+  "stand": [
+    [
+      -1.75,
+      -1.75,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -1.814305,
+        -8.535636,
+        1.605
+      ],
+      "look": [
+        -1.268825,
+        0.269697,
+        1.343
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "島の端で"
+    }
+  ],
+  "light": {
+    "sun": [
+      0.819782,
+      -0.419888,
+      0.389425
+    ],
+    "lamps": []
+  },
+  "never": [
+    "建物の実測図",
+    "椅子の空きの推定"
+  ],
+  "from": "SOURCES.md, MIT placement data"
+}
