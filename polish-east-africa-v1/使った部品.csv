@@ -1,0 +1,9 @@
+scene,repository,branch,commit,source,use
+cross,bible-props,delivery-east-africa-church-v1,ed9cca36df7413759eb0023d8fe9d567630806b5,models/cross.glb,建築と地面と備品
+oasis,bible-props,delivery-east-africa-church-v1,ed9cca36df7413759eb0023d8fe9d567630806b5,models/oasis.glb,建築と地面と備品
+white,bible-props,delivery-east-africa-church-v1,ed9cca36df7413759eb0023d8fe9d567630806b5,models/white.glb,建築と地面と備品
+cross+oasis+white,proofgauge/morphstage,delivery-robe-7c-v1,5121c73882a3861394711bccdc240f2fdeffb703,monk-stand-168.npz,同じ姿勢の体と衣装
+white,proofgauge/morphstage,delivery-listening-crowd-v1,0102158df2a5698896d722df7228a3e1fc8b3928,points/stand30.npz,人の間隔と視線の基準
+cross,bible-props,delivery-mountains-rocks-v1,4a052697a7a91cac43fb730f9502e52fd44b1ff4,assets/basalt/hand.glb,縁の石
+oasis,bible-props,delivery-terrain-v1,6f7909c349d02d09f772806fcd50a27f7dd01158,examples/sinai.glb,遠景の稜線
+cross+white,proofgauge/morphstage,delivery-robe-7c-v1,5121c73882a3861394711bccdc240f2fdeffb703,monk-stand-185-lowered.npz,うつむいた人物の体と衣装
