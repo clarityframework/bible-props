@@ -176,6 +176,37 @@ static V shade(V origin,V dir,const Camera& cam,unsigned& seed,int depth,float& 
  if(cam.evidence)return c*(.48f+.36f*occ+.18f*(ambient?ns:0));
  return mix(col,air,haze);
 }
+// Single scattering of sunlit mineral dust. Integrate up to the first
+// surface so a wave behind a parapet cannot reduce foreground contrast.
+static V scatter(V c,V d,float end,const Camera& cam){
+ if(cam.evidence || (cam.site!=3 && cam.site!=5) || cam.age<=.045f || cam.age>=.55f) return c;
+ const bool pool=cam.site==3;
+ float phase=fade((cam.age-.045f)*8.4f)*fade((.55f-cam.age)*8.6f);
+ float step=pool?3.1f:6.8f;
+ float density=0;
+ for(int k=0;k<14;k++){
+   float s=step*(k+.5f);
+   if(s>=end+step*.5f) break;
+   V q=cam.eye+d*s;
+   float w=0;
+   if(pool){
+    float depth=fade((q.y-4.f)*.18f)*fade((23-q.y)*.17f);
+    float side=fade((.328f-fabsf(cam.age-.175f-.0044f*q.x)) *6.f);
+    w=depth*side*fade((12.f-q.z)*.22f)*fade((q.z+1.f)*.33f);
+   }else{
+    float r=sqrt(q.x*q.x+q.y*q.y*.535f);
+    float start=.041f+.304f*sat(.5f+atan2f(q.x,.818f*q.y)/4.09f);
+    w=fade((r-13.f)*.102f)*fade((57.f-r)*.104f)*fade((25-q.z)*.126f)*
+        fade((cam.age-start+.072f)*8.6f)*fade((start+.237f-cam.age)*7.2f);
+   }
+   if(w>0.f){
+    float swirl=field(q.x*.131f+cam.age*2.4f,(q.z+.31f*q.y)*.214f-1.8f*cam.age);
+    density+=w*(.63f+.72f*swirl)*sat(.5f+(end-s)/step);
+   }
+ }
+ float cover=1-expf(-density*(pool?.137f:.103f)*phase);
+ return mix(c,V{.435f,.309f,.199f},cover);
+}
 static float transfer(float x){
  x=max(.0005f,x-.012f);
  return powf(sat((x*(2.51f*x+.03f))/(x*(2.43f*x+.59f)+.14f)),1/2.2f);
@@ -191,7 +222,8 @@ extern "C" void picture(int w,int h,int samples,int ao,Camera* cam,Pixel* rgb){
    float v=(.5f*h-y-fract((j*.618033989f)+.5f))/w;
    V d=(c.fwd*c.focal+c.right*u+c.up*v).unit();
    float d0;
-   sum=sum+shade(c.eye,d,c,s,0,d0,ao);
+   V lit=shade(c.eye,d,c,s,0,d0,ao);
+   sum=sum+scatter(lit,d,d0,c);
    near=min(near,d0);
   }
   V q=sum*(.717f/samples);

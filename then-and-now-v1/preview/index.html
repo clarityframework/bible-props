@@ -33,7 +33,7 @@ input{accent-color:#efc48d;width:84%}
 <video playsinline controls preload="none" id="movie" hidden></video>
 <div class="controls"><button id="split">見比べる</button><button id="past">古代</button><button id="future">現代</button><button id="key">復元の根拠</button><button id="watch">7秒の変化</button></div>
 <nav id="sites" aria-label="場所"></nav>
-<p>実測図ではありません。発掘や整備によって現地の様子は変わります。寸法や時代の扱いは資料表をご覧ください。</p>
+<p>実測図ではありません。発掘や整備によって現地の様子は変わります。寸法や時代の扱いは同じフォルダの「資料.md」に記しています。</p>
 </section>
 <section id="trial" hidden>
 <h2>二つの景色</h2><p id="note">3秒間だけ左右に並びます。消えてから、同じ場所かどうかお答えください。全14問です。</p>
@@ -78,7 +78,7 @@ function select(i){
 series.forEach(([id,title],i)=>{
  const b=document.createElement('button');b.textContent=title;b.onclick=()=>select(i);get('sites').append(b);
 });
-get('enter').onclick=()=>{get('start').hidden=true;get('study').hidden=false;select(0)};
+get('enter').onclick=()=>{get('start').hidden=true;get('trial').hidden=true;get('study').hidden=false;select(0)};
 get('slider').oninput=e=>split(e.target.value);
 for(const [id,v] of [['past',100],['future',0],['split',50]])get(id).onclick=()=>{view('deck');split(v)};
 get('key').onclick=()=>view('proof');
