@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同じ場所の、昔と今</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{background:#131e23;color:#f5eee0;font:16px/1.65 system-ui,sans-serif;margin:0 auto;padding:clamp(12px,3vw,50px);max-width:1760px}
+p{color:#cad4d2;margin:.45rem 0 1.2rem}h1,h2{font:500 clamp(1.3rem,3vw,2.15rem)/1.45 serif;margin:0}
+nav,.controls{display:flex;flex-wrap:wrap;gap:.55em;margin:.9em 0}
+nav{border-top:1px solid #4c5c5c;padding:.9rem 0}
+button,a{color:inherit;background:none;font:inherit;border:1px solid #61706b;padding:.39em .9em;border-radius:2em;text-decoration:none;cursor:pointer}
+button:hover,a:hover{border-color:#f6c27d}button[aria-pressed=true],.primary{background:#efc48d;color:#18211f;border-color:#efc48d}
+button:disabled{opacity:.4;cursor:default}
+img,video{display:block;width:100%;height:auto}
+#deck{position:relative;background:#1d2e36}#deck img+img{position:absolute;inset:0;clip-path:inset(0 0 0 var(--line,50%))}
+#cursor{position:absolute;inset:0 auto 0 var(--line,50%);width:2px;background:#f7d597;pointer-events:none}
+#labels{display:flex;justify-content:space-between;margin:.45rem 0;align-items:center;color:#ecd5ad}
+input{accent-color:#efc48d;width:84%}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;background:#0d171b;min-height:22vw;align-items:center}
+#pair span{grid-column:1/-1;text-align:center;font:2rem serif;color:#ecd5ad}#score{white-space:pre-line}
+[hidden]{display:none!important}@media(max-width:640px){#pair{grid-template-columns:1fr;min-height:102vw}body{font-size:14px}button{padding:.4em .7em}}
+</style></head><body>
+<main>
+<section id="start">
+<h1>同じ場所の、昔と今</h1>
+<p>7か所の新旧を、同じ視点で見比べます。初めて見る方は、先に3秒の観察をお試しください。</p>
+<div class="controls"><button class="primary" id="enter">7か所を見る</button><button id="try">3秒の観察</button></div>
+</section>
+<section id="study" hidden>
+<h2 id="title"></h2><p id="comment"></p>
+<div id="deck"><img id="left" alt="古代の復元"><img id="right" alt="現代の推定図"><span id="cursor"></span></div>
+<div id="labels"><span>古代</span><input aria-label="新旧の境界" type="range" min="0" max="100" value="50" id="slider"><span>現代</span></div>
+<img id="proof" alt="資料を根拠にした形は青緑、推定は黄土色" hidden>
+<video playsinline controls preload="none" id="movie" hidden></video>
+<div class="controls"><button id="split">見比べる</button><button id="past">古代</button><button id="future">現代</button><button id="key">復元の根拠</button><button id="watch">7秒の変化</button></div>
+<nav id="sites" aria-label="場所"></nav>
+<p>実測図ではありません。発掘や整備によって現地の様子は変わります。寸法や時代の扱いは資料表をご覧ください。</p>
+</section>
+<section id="trial" hidden>
+<h2>二つの景色</h2><p id="note">3秒間だけ左右に並びます。消えてから、同じ場所かどうかお答えください。全14問です。</p>
+<div id="pair"><span>＋</span></div>
+<div class="controls"><button id="show" class="primary">始める</button><button id="yes" hidden>同じ場所</button><button id="no" hidden>違う場所</button><button id="unsure" hidden>分からない</button></div>
+<p id="score"></p>
+</section>
+</main>
+<script>
+'use strict';
+const get=id=>document.getElementById(id);
+const series=[
+ ['south','神殿の丘の南の段','石段の幅と入口の位置を手掛かりに、塞がれた三つのアーチを追います。'],
+ ['olive','ゲッセマネの園','園の位置や樹齢には諸説があり、岩を比較の目印とした想像図です。'],
+ ['shore','ガリラヤ湖の北岸','低い桟橋の足元にある黒い石と、対岸の稜線が目印です。'],
+ ['pool','シロアムの池','水に下りる階段と、発掘で現れた踊り場を見比べます。現代側は発掘の一時期です。'],
+ ['rome','ローマの円形競技場','外壁が失われた側に、内部のれんがのアーチが現れます。'],
+ ['lyon','リヨンの三ガリア円形劇場','草地の向こうに、低い客席と北の入口が残っています。'],
+ ['ephesus','エフェソの大劇場','斜面に広がる客席と、舞台のあった側の柱を見比べます。']
+];
+let current=0;
+function split(pos){
+ get('slider').value=pos;
+ get('deck').style.setProperty('--line',pos+'%');
+ get('cursor').hidden=+pos===0||+pos===100;
+}
+function view(which){
+ get('movie').pause();
+ for(const id of ['deck','movie','proof'])get(id).hidden=id!==which;
+ get('labels').hidden=which!=='deck';
+}
+function select(i){
+ current=i;
+ const [id,title,text]=series[i];
+ view('deck');split(50);
+ get('title').textContent='0'+(i+1)+'　'+title;
+ get('comment').textContent=text;
+ get('left').src=id+'-then.jpg';get('right').src=id+'-now.jpg';get('proof').src=id+'-evidence.jpg';
+ get('watch').hidden=![0,3,5].includes(i);
+ Array.from(get('sites').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+}
+series.forEach(([id,title],i)=>{
+ const b=document.createElement('button');b.textContent=title;b.onclick=()=>select(i);get('sites').append(b);
+});
+get('enter').onclick=()=>{get('start').hidden=true;get('study').hidden=false;select(0)};
+get('slider').oninput=e=>split(e.target.value);
+for(const [id,v] of [['past',100],['future',0],['split',50]])get(id).onclick=()=>{view('deck');split(v)};
+get('key').onclick=()=>view('proof');
+get('watch').onclick=()=>{view('movie');get('movie').src=series[current][0]+'.mp4';get('movie').play().catch(()=>{})};
+const trial=[],answers=['yes','no','unsure'];
+const shift=1+Math.floor(Math.random()*6);
+series.forEach((row,i)=>trial.push([i,i],[i,(i+shift)%7]));
+for(let i=13;i>0;i--){const j=Math.floor(Math.random()*(i+1));[trial[i],trial[j]]=[trial[j],trial[i]]}
+let idx=0,watching=false,timer=0,invalid=false;
+get('try').onclick=()=>{get('start').hidden=true;get('trial').hidden=false};
+function cross(){const s=document.createElement('span');s.textContent='＋';get('pair').replaceChildren(s)}
+get('show').onclick=async()=>{
+ get('show').disabled=true;
+ const [a,b]=trial[idx];
+ const pics=[new Image(),new Image()];
+ pics[0].src=series[a][0]+'-then.jpg';pics[1].src=series[b][0]+'-now.jpg';
+ try{await Promise.all(pics.map(p=>p.decode()))}catch{get('note').textContent='全ての画像と一緒にZIPを展開してください。';return}
+ if(document.hidden){get('show').disabled=false;return}
+ get('note').textContent=(idx+1)+' / 14';get('pair').replaceChildren(...pics);watching=true;
+ timer=setTimeout(()=>{watching=false;cross();get('show').hidden=true;answers.forEach(id=>get(id).hidden=false)},3000);
+};
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden&&watching){clearTimeout(timer);invalid=true;cross();watching=false;get('show').disabled=false;get('note').textContent='中断したため集計対象外です。続けると再表示します。'}
+});
+answers.forEach((id,k)=>get(id).onclick=()=>{
+ trial[idx++].push(k);answers.forEach(id=>get(id).hidden=true);
+ if(idx<14){get('show').textContent='次へ';get('show').hidden=false;get('show').disabled=false;return}
+ get('start').hidden=false;get('try').hidden=true;get('pair').hidden=true;
+ get('note').textContent=invalid?'中断があったため参考値です。':'観察は終了です。';
+ const yes=trial.filter(([a,b,k])=>a===b&&k===0).length;
+ const no=trial.filter(([a,b,k])=>a!==b&&k===1).length;
+ get('score').textContent='同じ場所を見分けた数　'+yes+' / 7　　別の場所を見分けた数　'+no+' / 7\n'+trial.map(([a,b,k])=>series[a][1]+' ／ '+series[b][1]+'　'+get(answers[k]).textContent).join('\n');
+});
+</script></body></html>

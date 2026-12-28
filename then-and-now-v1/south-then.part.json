@@ -1,0 +1,61 @@
+{
+  "name": "south-then",
+  "kind": "place",
+  "ja": "神殿の丘の南の段・古代",
+  "words": [
+    "神殿の丘の南の段",
+    "南の段と三つの入口",
+    "Southern Steps Jerusalem",
+    "ancient"
+  ],
+  "module": "scene.py",
+  "call": "load(\"south-then\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    132.8214
+  ],
+  "ground": "ground(load(\"south-then\"), x, y) -> z",
+  "stand": [
+    [
+      0.1,
+      -2,
+      8
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -13,
+        -17.6,
+        6.6
+      ],
+      "look": [
+        1.0,
+        14.5,
+        11.51
+      ],
+      "lens": 23.2,
+      "hour": "day",
+      "says": "南の段と三つの入口"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      -0.7154498816626003,
+      -0.468743025916876,
+      0.5180843970660208
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

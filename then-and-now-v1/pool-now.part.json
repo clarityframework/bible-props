@@ -1,0 +1,61 @@
+{
+  "name": "pool-now",
+  "kind": "place",
+  "ja": "シロアムの池・現代",
+  "words": [
+    "シロアムの池",
+    "踊り場と池の石段",
+    "Pool of Siloam",
+    "modern"
+  ],
+  "module": "scene.py",
+  "call": "load(\"pool-now\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    191.6789
+  ],
+  "ground": "ground(load(\"pool-now\"), x, y) -> z",
+  "stand": [
+    [
+      -36.79,
+      -1.5,
+      45
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -22,
+        -7.1,
+        4.3
+      ],
+      "look": [
+        -1.0,
+        3.7,
+        1.46
+      ],
+      "lens": 38,
+      "hour": "day",
+      "says": "踊り場と池の石段"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      -0.7433265621717247,
+      -0.23957693843149114,
+      0.6245546513650816
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

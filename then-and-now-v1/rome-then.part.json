@@ -1,0 +1,61 @@
+{
+  "name": "rome-then",
+  "kind": "place",
+  "ja": "ローマの円形競技場・古代",
+  "words": [
+    "ローマの円形競技場",
+    "楕円を描く連続アーチ",
+    "Colosseum Rome",
+    "ancient"
+  ],
+  "module": "scene.py",
+  "call": "load(\"rome-then\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    133.8029
+  ],
+  "ground": "ground(load(\"rome-then\"), x, y) -> z",
+  "stand": [
+    [
+      0,
+      -104,
+      15
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        78,
+        -198,
+        8.9
+      ],
+      "look": [
+        8.0,
+        -21,
+        23
+      ],
+      "lens": 29,
+      "hour": "day",
+      "says": "楕円を描く連続アーチ"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      -0.6585151443177254,
+      -0.5149926128638622,
+      0.5487626202647712
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

@@ -1,0 +1,61 @@
+{
+  "name": "ephesus-now",
+  "kind": "place",
+  "ja": "エフェソの大劇場・現代",
+  "words": [
+    "エフェソの大劇場",
+    "三つに分かれた客席と舞台側",
+    "Great Theatre Ephesus",
+    "modern"
+  ],
+  "module": "scene.py",
+  "call": "load(\"ephesus-now\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    200.5472
+  ],
+  "ground": "ground(load(\"ephesus-now\"), x, y) -> z",
+  "stand": [
+    [
+      -0.4,
+      4,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -62,
+        6.0,
+        29
+      ],
+      "look": [
+        6,
+        20,
+        12.6
+      ],
+      "lens": 27,
+      "hour": "day",
+      "says": "三つに分かれた客席と舞台側"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      0.7116551814700183,
+      -0.42858680355130707,
+      0.5566509269807683
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

@@ -1,0 +1,61 @@
+{
+  "name": "shore-then",
+  "kind": "place",
+  "ja": "ガリラヤ湖の北岸・古代",
+  "words": [
+    "ガリラヤ湖の北岸",
+    "岸の黒い石と船着き場",
+    "Sea of Galilee shore",
+    "ancient"
+  ],
+  "module": "scene.py",
+  "call": "load(\"shore-then\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    56000.0,
+    38645.0,
+    4736.2832
+  ],
+  "ground": "ground(load(\"shore-then\"), x, y) -> z",
+  "stand": [
+    [
+      1.24,
+      -4.82,
+      14
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        11.0,
+        -10.5,
+        3.57
+      ],
+      "look": [
+        -3.8,
+        6.9,
+        0.86
+      ],
+      "lens": 35,
+      "hour": "day",
+      "says": "岸の黒い石と船着き場"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      0.686687661657501,
+      -0.5493501293260008,
+      0.47610344541586735
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

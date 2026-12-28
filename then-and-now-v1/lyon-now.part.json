@@ -1,0 +1,61 @@
+{
+  "name": "lyon-now",
+  "kind": "place",
+  "ja": "リヨンの三ガリア円形劇場・現代",
+  "words": [
+    "リヨンの三ガリア円形劇場",
+    "北の入口と客席の弧",
+    "Three Gauls Lyon",
+    "modern"
+  ],
+  "module": "scene.py",
+  "call": "load(\"lyon-now\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    153.3921
+  ],
+  "ground": "ground(load(\"lyon-now\"), x, y) -> z",
+  "stand": [
+    [
+      -3,
+      -17,
+      0
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -27.4,
+        -33.1,
+        13.8
+      ],
+      "look": [
+        2,
+        16,
+        5.02
+      ],
+      "lens": 32,
+      "hour": "day",
+      "says": "北の入口と客席の弧"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      -0.6142843807991981,
+      -0.1861213956332203,
+      0.766820399828857
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

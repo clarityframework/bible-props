@@ -1,0 +1,61 @@
+{
+  "name": "rome-now",
+  "kind": "place",
+  "ja": "ローマの円形競技場・現代",
+  "words": [
+    "ローマの円形競技場",
+    "楕円を描く連続アーチ",
+    "Colosseum Rome",
+    "modern"
+  ],
+  "module": "scene.py",
+  "call": "load(\"rome-now\")",
+  "world": "modern",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    129.7979
+  ],
+  "ground": "ground(load(\"rome-now\"), x, y) -> z",
+  "stand": [
+    [
+      0,
+      -104,
+      15
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        78,
+        -198,
+        8.9
+      ],
+      "look": [
+        8.0,
+        -21,
+        23
+      ],
+      "lens": 29,
+      "hour": "day",
+      "says": "楕円を描く連続アーチ"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      -0.7180122721371444,
+      -0.42815647100166315,
+      0.5487626202647712
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}

@@ -1,0 +1,61 @@
+{
+  "name": "olive-then",
+  "kind": "place",
+  "ja": "ゲッセマネの園・古代",
+  "words": [
+    "ゲッセマネの園",
+    "岩とオリーブの木立",
+    "Garden of Gethsemane",
+    "ancient"
+  ],
+  "module": "scene.py",
+  "call": "load(\"olive-then\")",
+  "world": "bible",
+  "hours": [
+    "day"
+  ],
+  "size_m": [
+    903.8906,
+    903.9,
+    180.978
+  ],
+  "ground": "ground(load(\"olive-then\"), x, y) -> z",
+  "stand": [
+    [
+      0.36,
+      -3.7,
+      24
+    ]
+  ],
+  "views": [
+    {
+      "eye": [
+        -4.1,
+        -9.5,
+        2.03
+      ],
+      "look": [
+        0.94,
+        4.0,
+        2.54
+      ],
+      "lens": 38,
+      "hour": "day",
+      "says": "岩とオリーブの木立"
+    }
+  ],
+  "clear_m": 0.3,
+  "light": {
+    "sun": [
+      0.7738837856651405,
+      -0.4521568185908686,
+      0.4434614951564288
+    ]
+  },
+  "never": [
+    "測量・遺構の同定",
+    "裏側や見えない室内の復元",
+    "年代や位置の断定"
+  ],
+  "from": "Original procedural geometry. MIT. Numerical and visual references in 資料.md."
+}
